@@ -1951,7 +1951,7 @@ Music: Girl
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_COMFEY
+SPECIES_CLEFAIRY
 Level: 52
 
 === TRAINER_VICTORIA_HNS ===
@@ -1963,10 +1963,10 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_DACHSBUN
+SPECIES_WIGGLYTUFF
 Level: 51
 
-SPECIES_ALCREMIE
+SPECIES_AZUMARILL
 Level: 52
 
 === TRAINER_SAMANTHA_HNS ===
@@ -1978,7 +1978,7 @@ Music: Female
 Double Battle: No
 AI: Check Bad Move
 
-SPECIES_FLOETTE
+SPECIES_TOGETIC
 Level: 52
 
 === TRAINER_BRIDGET_HNS ===
@@ -1993,7 +1993,7 @@ AI: Check Bad Move
 SPECIES_SNUBBULL
 Level: 51
 
-SPECIES_SPRITZEE
+SPECIES_MR_MIME
 Level: 51
 
 === TRAINER_GRUNT_3_HNS ===

@@ -62056,7 +62056,7 @@
               {
                 "min_level": 52,
                 "max_level": 52,
-                "species": "SPECIES_HOOTHOOT"
+                "species": "SPECIES_PETILIL"
               },
               {
                 "min_level": 52,
@@ -62073,7 +62073,145 @@
         },
         {
           "map": "MAP_ETERNA_FOREST_SINNOH",
+          "base_label": "gEternaForest_Sinnoh_Night",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_BUDEW"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_BIDOOF"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_WURMPLE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_VESPIQUEN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_KRICKETOT"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_SILCOON"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_CASCOON"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_HOOTHOOT"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_GASTLY"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_PETILIL"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ETERNA_FOREST_SINNOH",
           "base_label": "gEternaForest_PostLeague_Sinnoh",
+          "land_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_BUDEW"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_BUNEARY"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_BIDOOF"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_WURMPLE"
+              },
+              {
+                "min_level": 51,
+                "max_level": 51,
+                "species": "SPECIES_VESPIQUEN"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_BRAMBLEGHAST"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_KRICKETOT"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_SILCOON"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_CASCOON"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_PETILIL"
+              },
+              {
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_GASTLY"
+              },
+              {
+                "min_level": 53,
+                "max_level": 53,
+                "species": "SPECIES_BEAUTIFLY"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ETERNA_FOREST_SINNOH",
+          "base_label": "gEternaForest_PostLeague_Sinnoh_Night",
           "land_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -62133,9 +62271,9 @@
                 "species": "SPECIES_GASTLY"
               },
               {
-                "min_level": 53,
-                "max_level": 53,
-                "species": "SPECIES_BEAUTIFLY"
+                "min_level": 52,
+                "max_level": 52,
+                "species": "SPECIES_PETILIL"
               }
             ]
           }

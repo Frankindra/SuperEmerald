@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Super Emerald: Johto Gym Leader rematches (after beating Red), with the HeartGold /
 SoulSilver rematch teams, moves and held items. HGSS 48-62 -> 70-75, like the Kanto ones.
+Whitney uses a Super Emerald original Fairy-type team rather than HGSS Normal types.
 
 Usage (repo root): python3 tools/sfr/hns/gen_johto_rematch.py <pokeheartgold>/files/poketool/trainer/trainers.json
 Writes TRAINER_SE_LEADER_<NAME>_REMATCH into src/data/trainers_se_johto.party."""
@@ -12,6 +13,16 @@ JOHTO = [(712, 'FALKNER'), (713, 'BUGSY'), (714, 'WHITNEY'), (715, 'MORTY'),
          (718, 'CHUCK'), (717, 'JASMINE'), (716, 'PRYCE'), (719, 'CLAIR')]
 
 
+WHITNEY_FAIRY_REMATCH = [
+    ('Granbull', 71, 'Intimidate', ['Play Rough', 'Crunch', 'Close Combat', 'Earthquake']),
+    ('Wigglytuff', 71, 'Competitive', ['Hyper Voice', 'Dazzling Gleam', 'Fire Blast', 'Ice Beam']),
+    ('Mr Mime @ Light Clay', 72, 'Filter', ['Psychic', 'Dazzling Gleam', 'Light Screen', 'Reflect']),
+    ('Azumarill @ Sitrus Berry', 72, 'Huge Power', ['Play Rough', 'Liquidation', 'Aqua Jet', 'Belly Drum']),
+    ('Togekiss', 71, 'Serene Grace', ['Air Slash', 'Dazzling Gleam', 'Aura Sphere', 'Thunder Wave']),
+    ('Clefable @ Lum Berry', 73, 'Magic Guard', ['Moonblast', 'Flamethrower', 'Moonlight', 'Calm Mind'])
+]
+
+
 def main(src):
     hg = json.load(open(src))['trainers']
     valid_moves = set(re.findall(r'^\s*(MOVE_\w+)\s*=', open('include/constants/moves.h').read(), re.M))
@@ -20,7 +31,13 @@ def main(src):
     for idx, name in JOHTO:
         header = k.header_of(se, 'TRAINER_SE_LEADER_' + name,
                              {'Items': 'Full Restore / Full Restore / Full Restore'})
-        body = '\n\n'.join(k.mon_lines(p, k.leader2, valid_moves, valid_items) for p in hg[idx]['party'])
+        if name == 'WHITNEY':
+            body = '\n\n'.join('\n'.join([species, f'Level: {level}',
+                f'IVs: {k.IVS} HP / {k.IVS} Atk / {k.IVS} Def / {k.IVS} SpA / {k.IVS} SpD / {k.IVS} Spe',
+                f'Ability: {ability}'] + ['- ' + move for move in moves])
+                for species, level, ability, moves in WHITNEY_FAIRY_REMATCH)
+        else:
+            body = '\n\n'.join(k.mon_lines(p, k.leader2, valid_moves, valid_items) for p in hg[idx]['party'])
         se = k.set_block(se, 'TRAINER_SE_LEADER_%s_REMATCH' % name, header, body)
     # Oro, daily rematch at Indigo Plateau after the Kanto League (hand-made teams)
     for blk in re.split(r'\n(?==== )', open('tools/sfr/rival_rematch_oro.party').read().strip()):

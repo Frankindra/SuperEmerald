@@ -153,8 +153,10 @@ GoldenrodCity_EventScript_Beauty::
 
 GoldenrodCity_Text_Beauty::
 	.string "This is the Goldenrod Gym!\p"
-	.string "Our leader Whitney is the cutest\n"
-	.string "gym leader in all of Johto!$"
+	.string "It used to be a NORMAL-type gym,\n"
+	.string "but Whitney uses FAIRY types now.\p"
+	.string "She's the cutest gym leader in\n"
+	.string "all of Johto!$"
 
 GoldenrodCity_EventScript_SignRadio::
 	lock
