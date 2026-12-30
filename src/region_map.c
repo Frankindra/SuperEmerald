@@ -27,6 +27,7 @@
 #include "heal_location.h"
 #include "constants/field_specials.h"
 #include "constants/heal_locations.h"
+#include "constants/vars.h"
 #include "constants/rgb.h"
 #include "constants/weather.h"
 
@@ -471,6 +472,7 @@ static const u8 sMapHealLocations[][3] =
     [MAPSEC_BLACKTHORN_CITY] = {MAP_GROUP(MAP_BLACKTHORN_CITY_HNS), MAP_NUM(MAP_BLACKTHORN_CITY_HNS), HEAL_LOCATION_BLACKTHORN_CITY_HNS},
     [MAPSEC_MT_SILVER] = {MAP_GROUP(MAP_MT_SILVER_OUTSIDE_HNS), MAP_NUM(MAP_MT_SILVER_OUTSIDE_HNS), HEAL_LOCATION_MT_SILVER_HNS},
     [MAPSEC_ROUTE_26] = {MAP_GROUP(MAP_ROUTE26NORTH_HNS), MAP_NUM(MAP_ROUTE26NORTH_HNS), HEAL_LOCATION_ROUTE26NORTH_HNS},
+    [MAPSEC_ROUTE_32] = {MAP_GROUP(MAP_ROUTE32_HNS), MAP_NUM(MAP_ROUTE32_HNS), HEAL_LOCATION_ROUTE_32_HNS},
     [MAPSEC_LITTLEROOT_TOWN] = {MAP_GROUP(MAP_LITTLEROOT_TOWN), MAP_NUM(MAP_LITTLEROOT_TOWN), HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F},
     [MAPSEC_OLDALE_TOWN] = {MAP_GROUP(MAP_OLDALE_TOWN), MAP_NUM(MAP_OLDALE_TOWN), HEAL_LOCATION_OLDALE_TOWN},
     [MAPSEC_DEWFORD_TOWN] = {MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN), HEAL_LOCATION_DEWFORD_TOWN},
@@ -2766,6 +2768,7 @@ static const struct FlyLocation sFlyLocations[] =
     { .regionMapType = REGION_MAP_JOHTO, .mapsec = MAPSEC_BLACKTHORN_CITY, .flag = FLAG_SE_VISITED_BLACKTHORN_CITY },
     { .regionMapType = REGION_MAP_JOHTO, .mapsec = MAPSEC_MT_SILVER, .flag = FLAG_SE_VISITED_MT_SILVER },
     { .regionMapType = REGION_MAP_JOHTO, .mapsec = MAPSEC_ROUTE_26, .flag = FLAG_SE_VISITED_ROUTE_26 },
+    { .regionMapType = REGION_MAP_JOHTO, .mapsec = MAPSEC_ROUTE_32, .flag = FLAG_SE_VISITED_ROUTE_32 },
     {
         .regionMapType = REGION_MAP_HOENN,
         .mapsec = MAPSEC_LITTLEROOT_TOWN,
@@ -2978,6 +2981,13 @@ static void CreateFlyDestIcons(void)
         // the League Reception Gate covers the first two tiles.
         if (IsRegionMapJoint() && mapSecId == MAPSEC_ROUTE_26)
             height = 2;
+        // Route 32's Pokemon Center is at the southern end of the route,
+        // immediately north of Union Cave. Keep the existing map sections.
+        if (mapSecId == MAPSEC_ROUTE_32)
+        {
+            y += height - 1;
+            height = 1;
+        }
 
         x = (x + MAPCURSOR_X_MIN) * 8 + 4;
         y = (y + MAPCURSOR_Y_MIN) * 8 + 4;
@@ -3189,10 +3199,22 @@ void SetFlyDestination(struct RegionMap* regionMap)
         SetWarpDestinationToMapWarp(sMapHealLocations[regionMap->mapSecId][0], sMapHealLocations[regionMap->mapSecId][1], WARP_ID_NONE);
 }
 
+// Existing saves had no Route 32 visit flag; the nearby Azalea visit or a
+// saved Route 32 healing point is enough to enable the new destination.
+static bool32 SE_HasVisitedRoute32(void)
+{
+    return FlagGet(FLAG_SE_VISITED_ROUTE_32)
+        || FlagGet(FLAG_SE_VISITED_AZALEA_TOWN)
+        || VarGet(VAR_SE_HEAL_JOHTO) == HEAL_LOCATION_ROUTE_32_HNS
+        || GetHealLocationIndexByWarpData(&gSaveBlock1Ptr->lastHealLocation) == HEAL_LOCATION_ROUTE_32_HNS;
+}
+
 // Super Emerald: Johto towns become Fly destinations the first time the player enters them
 void SE_SetJohtoVisitedFlag(void)
 {
     u32 i;
+    if (SE_HasVisitedRoute32())
+        FlagSet(FLAG_SE_VISITED_ROUTE_32);
     for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
     {
         if (sFlyLocations[i].regionMapType == REGION_MAP_JOHTO && sFlyLocations[i].mapsec == gMapHeader.regionMapSectionId)
@@ -3204,6 +3226,8 @@ void SE_SetJohtoVisitedFlag(void)
 static u8 SE_GetJohtoMapsecType(mapsec_u16_t mapSecId)
 {
     u32 i;
+    if (mapSecId == MAPSEC_ROUTE_32 && SE_HasVisitedRoute32())
+        return MAPSECTYPE_CITY_CANFLY;
     for (i = 0; i < ARRAY_COUNT(sFlyLocations); i++)
     {
         if ((sFlyLocations[i].regionMapType == REGION_MAP_JOHTO || sFlyLocations[i].regionMapType == REGION_MAP_SINNOH)

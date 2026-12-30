@@ -72,7 +72,6 @@ enum WindowIds
 {
     WINDOW_INFO,
     WINDOW_REGISTERED,
-    WINDOW_WATER_LABEL, // Super Emerald: "FISHING" over the water row's label
     WINDOW_COUNT,
 };
 
@@ -223,22 +222,12 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
     [WINDOW_REGISTERED] =
     {
         .bg = 0,
-        .tilemapLeft = 4,
+        .tilemapLeft = 1,
         .tilemapTop = 0,
-        .width = 26,
-        .height = 2,
+        .width = 29,
+        .height = 3,
         .paletteNum = 15,
         .baseBlock = 200,
-    },
-    [WINDOW_WATER_LABEL] =
-    {
-        .bg = 0,
-        .tilemapLeft = 1,
-        .tilemapTop = 1,
-        .width = 16,
-        .height = 2,
-        .paletteNum = 15,
-        .baseBlock = 252,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -2070,14 +2059,14 @@ static void PrintWaterRowLabel(void)
 
     const u8 *hint;
 
-    FillWindowPixelBuffer(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, 12, 128, 12);
     if (sDexNavFishingMode)
     {
         const u8 *label = COMPOUND_STRING("FISHING");
         if (sDexNavUiDataPtr->numFish > COL_WATER_COUNT)
             label = sDexNavUiDataPtr->fishPage == 0 ? COMPOUND_STRING("FISHING 1/2") : COMPOUND_STRING("FISHING 2/2");
-        FillWindowPixelRect(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 3, 5, 56, 9);
-        AddTextPrinterParameterized3(WINDOW_WATER_LABEL, FONT_SMALL, 4, 4, sLabelColors, 0, label);
+        FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 3, 13, 56, 9);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 4, 12, sLabelColors, 0, label);
         hint = COMPOUND_STRING("{START_BUTTON}SURF");
     }
     else
@@ -2088,11 +2077,11 @@ static void PrintWaterRowLabel(void)
     if (sDexNavUiDataPtr->numFish != 0)
     {
         u32 width = GetStringWidth(FONT_SMALL, hint, 0);
-        FillWindowPixelRect(WINDOW_WATER_LABEL, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 124 - width - 2, 5, width + 3, 9);
-        AddTextPrinterParameterized3(WINDOW_WATER_LABEL, FONT_SMALL, 124 - width, 4, sLabelColors, 0, hint);
+        FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 124 - width - 2, 13, width + 3, 9);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 124 - width, 12, sLabelColors, 0, hint);
     }
-    PutWindowTilemap(WINDOW_WATER_LABEL);
-    CopyWindowToVram(WINDOW_WATER_LABEL, COPYWIN_FULL);
+    PutWindowTilemap(WINDOW_REGISTERED);
+    CopyWindowToVram(WINDOW_REGISTERED, COPYWIN_FULL);
 }
 
 static bool32 CapturedAllFishMons(void)
@@ -2321,9 +2310,7 @@ static void PrintCurrentSpeciesInfo(void)
 static void PrintMapName(void)
 {
     GetMapName(gStringVar3, GetCurrentRegionMapSectionId(), 0);
-    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 108 +
-                                 GetStringRightAlignXOffset(1, gStringVar3, MAP_NAME_LENGTH * GetFontAttribute(1, FONTATTR_MAX_LETTER_WIDTH)),
-                                 0, sFontColor_White, 0, gStringVar3);
+    AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, GetStringRightAlignXOffset(FONT_SMALL, gStringVar3, 232), 0, sFontColor_White, 0, gStringVar3);
     CopyWindowToVram(WINDOW_REGISTERED, 3);
 }
 
@@ -2338,11 +2325,11 @@ static void PrintRegisteredLine(void)
 {
     if (sDexNavFishingMode && IsFishingTargetOnThisMap())
     {
-        FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+        FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, 0, 232, 12);
         PutWindowTilemap(WINDOW_REGISTERED);
         StringCopy(gStringVar1, GetSpeciesName(VarGet(VAR_SE_DEXNAV_FISH_SPECIES)));
         StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Fish {STR_VAR_1}"));
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 24, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
         PrintMapName();
         return;
     }
@@ -2351,17 +2338,17 @@ static void PrintRegisteredLine(void)
 
 static void PrintSearchableSpecies(enum Species species)
 {
-    FillWindowPixelBuffer(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT));
+    FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, 0, 232, 12);
     PutWindowTilemap(WINDOW_REGISTERED);
     if (species == SPECIES_NONE)
     {
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PressRToRegister);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 24, 0, sFontColor_White, TEXT_SKIP_DRAW, sText_DexNav_PressRToRegister);
     }
     else
     {
         StringCopy(gStringVar1, GetSpeciesName(species));
         StringExpandPlaceholders(gStringVar4, sText_DexNav_SearchForRegisteredSpecies);
-        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_NORMAL, 0, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
+        AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 24, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
     }
 
     PrintMapName();

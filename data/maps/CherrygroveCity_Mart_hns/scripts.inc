@@ -3,6 +3,7 @@ CherrygroveCity_Mart_hns_MapScripts::
 
 
 SE_J_CherrygroveCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
+	setvar VAR_0x8004, 0 @ Cherrygrove stock
 	goto SE_EventScript_JohtoMartClerk
 
 Cherrygrove_Pokemart_EventScript_Youngster::

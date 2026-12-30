@@ -12,7 +12,7 @@
 #include "constants/songs.h"
 
 // Super Emerald: Rydel's errands (one per bike, in any order, swapping bikes in between)
-// and the Combined Bike, which rides in Mach or Acro mode and switches with A.
+// and the Combined Bike, which rides in Mach or Acro mode and switches with L+R.
 
 static bool32 HasState(u16 bit)
 {
@@ -39,7 +39,14 @@ u8 SE_GetBikeToForceOn(void)
     return PLAYER_AVATAR_FLAG_ACRO_BIKE;
 }
 
-// A with nothing in front, riding the Combined Bike: Mach <-> Acro
+bool8 SE_IsRidingCombinedBike(void)
+{
+    u8 flags = gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE);
+    return (flags == PLAYER_AVATAR_FLAG_MACH_BIKE || flags == PLAYER_AVATAR_FLAG_ACRO_BIKE)
+        && CheckBagHasItem(ITEM_COMBINED_BIKE, 1);
+}
+
+// L+R while stationary, riding the Combined Bike: Mach <-> Acro
 bool8 SE_TrySwitchCombinedBikeMode(void)
 {
     u8 flags = gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE);

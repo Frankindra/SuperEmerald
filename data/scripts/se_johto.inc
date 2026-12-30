@@ -2174,13 +2174,21 @@ SE_Movement_TrainLeftStop:
 	walk_slow_left
 	step_end
 
-@ Everyday supplies; Johto badges unlock the larger stock.
+@ The player normally arrives as Hoenn's champion; don't reset their shop access.
+@ The original Johto badge tiers still work for saves visiting earlier than usual.
+@ Each full-stock mart offers a local specialty ball as well as common supplies.
 SE_EventScript_JohtoMartClerk::
 	lock
 	faceplayer
 	message gText_HowMayIServeYou
 	waitmessage
+	goto_if_set FLAG_SYS_GAME_CLEAR, SE_EventScript_JohtoMartFull
+	goto_if_set FLAG_JOHTO_BADGE8_GET, SE_EventScript_JohtoMartFull
+	goto_if_set FLAG_JOHTO_BADGE7_GET, SE_EventScript_JohtoMartFull
 	goto_if_set FLAG_JOHTO_BADGE6_GET, SE_EventScript_JohtoMartFull
+	goto_if_set FLAG_JOHTO_BADGE5_GET, SE_EventScript_JohtoMartExpanded
+	goto_if_set FLAG_JOHTO_BADGE4_GET, SE_EventScript_JohtoMartExpanded
+	goto_if_set FLAG_JOHTO_BADGE3_GET, SE_EventScript_JohtoMartExpanded
 	goto_if_set FLAG_JOHTO_BADGE2_GET, SE_EventScript_JohtoMartExpanded
 	pokemart SE_JohtoMartBasicStock
 	goto SE_EventScript_JohtoMartClose
@@ -2190,22 +2198,90 @@ SE_EventScript_JohtoMartExpanded::
 	goto SE_EventScript_JohtoMartClose
 
 SE_EventScript_JohtoMartFull::
-	pokemart SE_JohtoMartFullStock
+	goto_if_eq VAR_0x8004, 1, SE_EventScript_JohtoMartViolet
+	goto_if_eq VAR_0x8004, 2, SE_EventScript_JohtoMartAzalea
+	goto_if_eq VAR_0x8004, 3, SE_EventScript_JohtoMartEcruteak
+	goto_if_eq VAR_0x8004, 4, SE_EventScript_JohtoMartOlivine
+	goto_if_eq VAR_0x8004, 5, SE_EventScript_JohtoMartBlackthorn
+	pokemart SE_JohtoMartCherrygroveStock
+	goto SE_EventScript_JohtoMartClose
+
+SE_EventScript_JohtoMartViolet::
+	pokemart SE_JohtoMartVioletStock
+	goto SE_EventScript_JohtoMartClose
+
+SE_EventScript_JohtoMartAzalea::
+	pokemart SE_JohtoMartAzaleaStock
+	goto SE_EventScript_JohtoMartClose
+
+SE_EventScript_JohtoMartEcruteak::
+	pokemart SE_JohtoMartEcruteakStock
+	goto SE_EventScript_JohtoMartClose
+
+SE_EventScript_JohtoMartOlivine::
+	pokemart SE_JohtoMartOlivineStock
+	goto SE_EventScript_JohtoMartClose
+
+SE_EventScript_JohtoMartBlackthorn::
+	pokemart SE_JohtoMartBlackthornStock
+	goto SE_EventScript_JohtoMartClose
+
 SE_EventScript_JohtoMartClose::
 	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
 
-	.align 2
-SE_JohtoMartFullStock:
+	.macro johto_full_mart_stock specialty:req
+	.2byte ITEM_POKE_BALL
+	.2byte ITEM_GREAT_BALL
 	.2byte ITEM_ULTRA_BALL
+	.2byte \specialty
+	.2byte ITEM_POTION
+	.2byte ITEM_SUPER_POTION
 	.2byte ITEM_HYPER_POTION
+	.2byte ITEM_MAX_POTION
+	.2byte ITEM_FULL_RESTORE
+	.2byte ITEM_REVIVE
 	.2byte ITEM_FULL_HEAL
+	.2byte ITEM_ANTIDOTE
+	.2byte ITEM_PARALYZE_HEAL
+	.2byte ITEM_AWAKENING
+	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_ICE_HEAL
+	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_REPEL
+	.2byte ITEM_SUPER_REPEL
 	.2byte ITEM_MAX_REPEL
+	pokemartlistend
+	.endm
+
+	.align 2
+SE_JohtoMartCherrygroveStock:
+	johto_full_mart_stock ITEM_HEAL_BALL
+	.align 2
+SE_JohtoMartVioletStock:
+	johto_full_mart_stock ITEM_NEST_BALL
+	.align 2
+SE_JohtoMartAzaleaStock:
+	johto_full_mart_stock ITEM_NET_BALL
+	.align 2
+SE_JohtoMartEcruteakStock:
+	johto_full_mart_stock ITEM_DUSK_BALL
+	.align 2
+SE_JohtoMartOlivineStock:
+	johto_full_mart_stock ITEM_DIVE_BALL
+	.align 2
+SE_JohtoMartBlackthornStock:
+	johto_full_mart_stock ITEM_TIMER_BALL
+
+	.align 2
 SE_JohtoMartExpandedStock:
 	.2byte ITEM_GREAT_BALL
 	.2byte ITEM_SUPER_POTION
 	.2byte ITEM_REVIVE
+	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_ICE_HEAL
+	.2byte ITEM_SUPER_REPEL
 SE_JohtoMartBasicStock:
 	.2byte ITEM_POKE_BALL
 	.2byte ITEM_POTION

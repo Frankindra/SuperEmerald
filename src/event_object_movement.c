@@ -159,6 +159,7 @@ static u8 ObjectEventGetNearbyReflectionType(struct ObjectEvent *);
 static u8 GetReflectionTypeByMetatileBehavior(u32);
 static void InitObjectPriorityByElevation(struct Sprite *, u8);
 static void ObjectEventUpdateSubpriority(struct ObjectEvent *, struct Sprite *);
+static void UpdateObjectEventFrontagePriority(const struct ObjectEvent *, struct Sprite *);
 static void DoTracksGroundEffect_None(struct ObjectEvent *, struct Sprite *, u8);
 static void DoTracksGroundEffect_Unused(struct ObjectEvent *, struct Sprite *, u8);
 static void DoTracksGroundEffect_Footprints(struct ObjectEvent *, struct Sprite *, u8);
@@ -2674,11 +2675,45 @@ void RemoveFollowingPokemon(void)
     RemoveObjectEvent(objectEvent);
 }
 
+static bool32 IsGoldenrodCity(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_GOLDENROD_CITY_HNS)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_GOLDENROD_CITY_HNS);
+}
+
+static bool32 IsGoldenrodTrackPassage(s16 x, s16 y)
+{
+    x -= MAP_OFFSET;
+    y -= MAP_OFFSET;
+    return x >= 32 && x <= 35 && y >= 18 && y <= 20;
+}
+
+// A very tall Pokémon does not fit under this elevated train passage. Reuse
+// the existing follower enter/exit Poké Ball state machine, without setting a
+// flag that could remain stuck after a warp or changing the party.
+static bool32 ShouldRecallLargeFollowerUnderTracks(void)
+{
+    const struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
+    const struct ObjectEvent *follower;
+    const struct ObjectEventGraphicsInfo *graphics;
+    if (!IsGoldenrodCity()
+     || (!IsGoldenrodTrackPassage(player->currentCoords.x, player->currentCoords.y)
+      && !IsGoldenrodTrackPassage(player->previousCoords.x, player->previousCoords.y)))
+        return FALSE;
+    follower = GetFollowerObject();
+    if (follower == NULL)
+        return FALSE;
+    // graphicsId remains the Pokémon even while its sprite temporarily becomes a ball.
+    graphics = GetObjectEventGraphicsInfo(follower->graphicsId);
+    return graphics != NULL && (graphics->width > 32 || graphics->height > 32);
+}
+
 // Determine whether follower *should* be visible
 bool32 IsFollowerVisible(void)
 {
     return !(TestPlayerAvatarFlags(FOLLOWER_INVISIBLE_FLAGS)
             || FlagGet(FLAG_TEMP_HIDE_FOLLOWER)
+            || ShouldRecallLargeFollowerUnderTracks()
             || MetatileBehavior_IsSurfableWaterOrUnderwater(gObjectEvents[gPlayerAvatar.objectEventId].previousMetatileBehavior)
             || MetatileBehavior_IsForcedMovementTile(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior));
 }
@@ -7235,6 +7270,7 @@ void UpdateObjectEventCurrentMovement(struct ObjectEvent *objectEvent, struct Sp
     UpdateObjectEventSpriteAnimPause(objectEvent, sprite);
     UpdateObjectEventVisibility(objectEvent, sprite);
     ObjectEventUpdateSubpriority(objectEvent, sprite);
+    UpdateObjectEventFrontagePriority(objectEvent, sprite);
 }
 
 #define dirn_to_anim(name, table)\
@@ -10429,6 +10465,95 @@ static void ObjectEventUpdateSubpriority(struct ObjectEvent *objEvent, struct Sp
         objEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
     SetObjectSubpriorityByElevation(objEvent->previousElevation, sprite, 1);
+}
+
+#if OW_LARGE_OW_SUPPORT
+// Goldenrod's two-part street signs and three-part lamps use foreground art.
+// A sprite can safely move in front of one of these only if its feet are
+// south of the object's base and the same sprite half overlaps no other
+// foreground art. Unknown scenery is always kept in front.
+static bool32 GoldenrodForegroundIsBehind(s16 left, s16 right, s16 top, s16 bottom, s16 feetY)
+{
+    const struct MapLayout *layout = gMapHeader.mapLayout;
+    u32 primaryCount = GetNumMetatilesInPrimary(layout);
+    bool32 found = FALSE;
+    for (s16 y = top; y <= bottom; y++)
+    {
+        for (s16 x = left; x <= right; x++)
+        {
+            u32 id = MapGridGetMetatileIdAt(x, y);
+            const u16 *tiles;
+            s16 baseY = y;
+            if (id >= NUM_METATILES_TOTAL)
+                return FALSE;
+            if (id < primaryCount)
+                tiles = layout->primaryTileset->metatiles + id * NUM_TILES_PER_METATILE;
+            else
+                tiles = layout->secondaryTileset->metatiles + (id - primaryCount) * NUM_TILES_PER_METATILE;
+            if (!((tiles[8] | tiles[9] | tiles[10] | tiles[11]) & 0x3FF))
+                continue;
+            switch (id)
+            {
+            case 0x3B2: baseY += 2; break; // lamp cap
+            case 0x3B9: baseY += 1; break; // lamp middle
+            case 0x3C1:                    // lamp base
+            case 0x34A: break;             // signboard
+            default: return FALSE;         // roofs, rails, trees, and all unknown top art
+            }
+            if (baseY >= feetY)
+                return FALSE;
+            found = TRUE;
+        }
+    }
+    return found;
+}
+#endif
+
+// Keep standard elevation priority unless a foreground object is actually
+// behind the sprite. Never lift a sprite half through bridge/tunnel scenery.
+static void UpdateObjectEventFrontagePriority(const struct ObjectEvent *objEvent, struct Sprite *sprite)
+{
+#if OW_LARGE_OW_SUPPORT
+    bool32 large = objEvent->localId == OBJ_EVENT_ID_FOLLOWER && sprite->subspriteTables == sOamTables_64x64_Tall;
+    bool32 small = (objEvent->isPlayer || objEvent->localId == OBJ_EVENT_ID_FOLLOWER)
+        && (sprite->subspriteTables == sOamTables_16x32 || sprite->subspriteTables == sOamTables_32x32);
+    bool32 upper = FALSE, lower = FALSE;
+    s16 left, right, top, bottom, feetY, halfHeight, side;
+    if ((!large && !small) || (sprite->subspriteTableNum != 1
+     && (sprite->subspriteTableNum < 6 || sprite->subspriteTableNum > (large ? 8 : 6))))
+        return;
+
+    sprite->subspriteTableNum = 1;
+    if (objEvent->fixedPriority || sprite->subspriteMode != SUBSPRITES_ON || sprite->oam.priority != 2
+     || !IsMapTypeOutdoors(GetCurrentMapType())
+     || MapGridGetElevationAt(objEvent->currentCoords.x, objEvent->currentCoords.y) != ELEVATION_DEFAULT
+     || MapGridGetElevationAt(objEvent->previousCoords.x, objEvent->previousCoords.y) != ELEVATION_DEFAULT)
+        return;
+
+    // Preserve the clear large follower silhouette immediately in front of a doorway.
+    if (large && (MetatileBehavior_IsWarpDoor(MapGridGetMetatileBehaviorAt(objEvent->currentCoords.x, objEvent->currentCoords.y - 1))
+     || MetatileBehavior_IsWarpDoor(MapGridGetMetatileBehaviorAt(objEvent->previousCoords.x, objEvent->previousCoords.y - 1))))
+        upper = TRUE;
+
+    if (IsGoldenrodCity())
+    {
+        // Include both movement endpoints to keep ordering conservative mid-step.
+        feetY = min(objEvent->currentCoords.y, objEvent->previousCoords.y);
+        bottom = max(objEvent->currentCoords.y, objEvent->previousCoords.y);
+        side = large ? 2 : (sprite->subspriteTables == sOamTables_32x32 ? 1 : 0);
+        left = min(objEvent->currentCoords.x, objEvent->previousCoords.x) - side;
+        right = max(objEvent->currentCoords.x, objEvent->previousCoords.x) + side;
+        halfHeight = large ? 2 : 1;
+        top = feetY - 2 * halfHeight + 1;
+        upper |= GoldenrodForegroundIsBehind(left, right, top, bottom - halfHeight, feetY);
+        if (large)
+            lower = GoldenrodForegroundIsBehind(left, right, feetY - halfHeight + 1, bottom, feetY);
+    }
+    if (upper)
+        sprite->subspriteTableNum = lower ? 8 : 6;
+    else if (lower)
+        sprite->subspriteTableNum = 7;
+#endif
 }
 
 bool8 AreElevationsCompatible(u8 a, u8 b)

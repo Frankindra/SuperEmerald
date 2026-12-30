@@ -523,7 +523,7 @@ static void Help_Rydel(struct JournalBuilder *b)
     e->progress = mach + acro;
     if (v & SE_RYDEL_COMBINED_GIVEN)
     {
-        SET(e, "HOENN · MAUVILLE CITY", "Rydel gave you the Combined Bike.\nPress A while riding to switch\nbetween Mach and Acro.");
+        SET(e, "HOENN · MAUVILLE CITY", "Rydel gave you the Combined Bike.\nStop and press L+R to switch\nbetween Mach and Acro.");
         Done(e);
     }
     else if (mach && acro)

@@ -30,4 +30,5 @@ EcruteakMart_Text_SuperNerd::
 	.string "our Eevee in the same way…$"
 
 SE_J_EcruteakCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
+	setvar VAR_0x8004, 3 @ Ecruteak stock
 	goto SE_EventScript_JohtoMartClerk

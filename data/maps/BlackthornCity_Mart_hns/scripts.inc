@@ -23,4 +23,5 @@ BlackthornMart_Text_CooltrainerM::
 	.string "POWER POINTS needed for moves.$"
 
 SE_J_BlackthornCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
+	setvar VAR_0x8004, 5 @ Blackthorn stock
 	goto SE_EventScript_JohtoMartClerk

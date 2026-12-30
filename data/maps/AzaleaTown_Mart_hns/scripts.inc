@@ -34,4 +34,5 @@ AzaleaMart_Text_CooltrainerM::
 	.string "of his custom BALLS.$"
 
 SE_J_AzaleaTown_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
+	setvar VAR_0x8004, 2 @ Azalea stock
 	goto SE_EventScript_JohtoMartClerk

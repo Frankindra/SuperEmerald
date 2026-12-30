@@ -1,6 +1,8 @@
 #include "global.h"
 #include "battle.h"
 #include "config/quickstart.h"
+#include "config/se_version.h"
+#include "text.h"
 #include "quickstart.h"
 #include "title_screen.h"
 #include "sprite.h"
@@ -29,6 +31,7 @@ enum {
     TAG_VERSION = 1000,
     TAG_PRESS_START_COPYRIGHT,
     TAG_LOGO_SHINE,
+    TAG_BUILD_VERSION,
 };
 
 #define VERSION_BANNER_RIGHT_TILEOFFSET 64
@@ -416,6 +419,35 @@ static void SpriteCB_PressStartCopyrightBanner(struct Sprite *sprite)
     }
 }
 
+static EWRAM_DATA u8 sBuildVersionSpriteId = MAX_SPRITES;
+static const u8 sBuildVersionText[] = _(SE_VERSION_TEXT);
+static const u16 sBuildVersionPal[16] = {0, RGB_WHITE, RGB_BLACK};
+static const struct OamData sBuildVersionOam = {
+    .shape = SPRITE_SHAPE(64x32), .size = SPRITE_SIZE(64x32),
+    .bpp = ST_OAM_4BPP, .priority = 0,
+};
+static const struct SpriteTemplate sBuildVersionTemplate = {
+    .tileTag = TAG_BUILD_VERSION, .paletteTag = TAG_BUILD_VERSION,
+    .oam = &sBuildVersionOam, .callback = SpriteCallbackDummy,
+};
+static void CreateBuildVersionText(void)
+{
+    static const u32 blank[256] = {0};
+    const struct SpriteSheet sheet = {blank, sizeof(blank), TAG_BUILD_VERSION};
+    const struct SpritePalette pal = {sBuildVersionPal, TAG_BUILD_VERSION};
+    static const u8 colors[] = {0, 1, 2};
+    LoadSpriteSheet(&sheet);
+    LoadSpritePalette(&pal);
+    sBuildVersionSpriteId = CreateSprite(&sBuildVersionTemplate, 204, 130, 0);
+    if (sBuildVersionSpriteId < MAX_SPRITES)
+    {
+        gSprites[sBuildVersionSpriteId].invisible = TRUE;
+        SetDefaultFontsPointer();
+        AddSpriteTextPrinterParameterized3(sBuildVersionSpriteId, FONT_SMALL,
+            62 - GetStringWidth(FONT_SMALL, sBuildVersionText, 0), 8, colors, 0, sBuildVersionText);
+    }
+}
+
 static void CreatePressStartBanner(s16 x, s16 y)
 {
     u8 i;
@@ -614,6 +646,7 @@ void CB2_InitTitleScreen(void)
         LoadCompressedSpriteSheet(&sPokemonLogoShineSpriteSheet[0]);
         LoadPalette(gTitleScreenEmeraldVersionPal, OBJ_PLTT_ID(0), PLTT_SIZE_4BPP);
         LoadSpritePalette(&sSpritePalette_PressStart[0]);
+        CreateBuildVersionText();
         gMain.state = 2;
         break;
     case 2:
@@ -747,6 +780,8 @@ static void Task_TitleScreenPhase2(u8 taskId)
                                     | DISPCNT_OBJ_ON);
         CreatePressStartBanner(START_BANNER_X, 108);
         CreateCopyrightBanner(START_BANNER_X, 148);
+        if (sBuildVersionSpriteId < MAX_SPRITES)
+            gSprites[sBuildVersionSpriteId].invisible = FALSE;
         if (QUICKSTART && QUICKSTART_HUD)
             CreateQuickstartHud();
         gTasks[taskId].tBg1Y = 0;

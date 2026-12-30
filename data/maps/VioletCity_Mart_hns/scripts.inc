@@ -33,4 +33,5 @@ VioletCity_Mart_Text_CooltrainerM::
 	.string "how to use man-made items.$"
 
 VioletCity_Mart_EventScript_Clerk::
+	setvar VAR_0x8004, 1 @ Violet stock
 	goto SE_EventScript_JohtoMartClerk

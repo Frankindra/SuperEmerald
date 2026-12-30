@@ -32,4 +32,5 @@ OlivineCity_Text_MartLass::
 	.string "secret!$"
 
 SE_J_OlivineCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
+	setvar VAR_0x8004, 4 @ Olivine stock
 	goto SE_EventScript_JohtoMartClerk

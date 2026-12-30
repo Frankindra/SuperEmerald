@@ -405,8 +405,8 @@ MauvilleCity_BikeShop_Text_GotCombinedBike:
 MauvilleCity_BikeShop_Text_HowCombinedBikeWorks:
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Rydel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The COMBINED BIKE has a\n"
 	.string "MACH mode and an ACRO mode.\p"
-	.string "While riding, press A with nothing\n"
-	.string "in front of you to switch modes.\p"
+	.string "Stop and press L+R together\n"
+	.string "to switch modes.\p"
 	.string "Hold B in ACRO mode to hop.\n"
 	.string "Enjoy the ride!$"
 

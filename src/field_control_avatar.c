@@ -27,6 +27,7 @@
 #include "item_menu.h"
 #include "link.h"
 #include "match_call.h"
+#include "main.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "pokemon.h"
@@ -50,6 +51,8 @@
 
 static EWRAM_DATA u8 sWildEncounterImmunitySteps = 0;
 static EWRAM_DATA u16 sPrevMetatileBehavior = 0;
+static EWRAM_DATA u16 sBikeShoulderState = 0;
+static EWRAM_DATA bool8 sBikeShoulderChordUsed = FALSE;
 
 COMMON_DATA u8 gSelectedObjectEvent = 0;
 
@@ -112,11 +115,13 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
     u8 tileTransitionState = gPlayerAvatar.tileTransitionState;
     u8 runningState = gPlayerAvatar.runningState;
     bool8 forcedMove = MetatileBehavior_IsForcedMovementTile(GetPlayerCurMetatileBehavior(runningState));
+    bool8 canReadButtons = FALSE;
 
     if ((tileTransitionState == T_TILE_CENTER && forcedMove == FALSE) || tileTransitionState == T_NOT_MOVING)
     {
         if (GetPlayerSpeed() != PLAYER_SPEED_FASTEST)
         {
+            canReadButtons = TRUE;
             if (newKeys & START_BUTTON)
                 input->pressedStartButton = TRUE;
             if (newKeys & SELECT_BUTTON)
@@ -125,10 +130,6 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
                 input->pressedAButton = TRUE;
             if (newKeys & B_BUTTON)
                 input->pressedBButton = TRUE;
-            if (newKeys & R_BUTTON)
-                input->pressedRButton = TRUE;
-            if ((newKeys & L_BUTTON) && !(heldKeys & R_BUTTON))
-                input->pressedLButton = TRUE;
         }
 
         if (heldKeys & (DPAD_UP | DPAD_DOWN | DPAD_LEFT | DPAD_RIGHT))
@@ -136,6 +137,53 @@ void FieldGetPlayerInput(struct FieldInput *input, u16 newKeys, u16 heldKeys)
             input->heldDirection = TRUE;
             input->heldDirection2 = TRUE;
         }
+    }
+
+    if (SE_IsRidingCombinedBike())
+    {
+        u16 shoulders = heldKeys & (L_BUTTON | R_BUTTON);
+        // Defer both single-shoulder actions until release, so either shoulder
+        // can start the chord. In L=A mode defer the remapped A as well.
+        if (gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A
+         && !(gMain.newKeysRaw & A_BUTTON) && (newKeys & L_BUTTON))
+            input->pressedAButton = FALSE;
+        if (shoulders == (L_BUTTON | R_BUTTON))
+        {
+            sBikeShoulderState = shoulders;
+            if (!sBikeShoulderChordUsed && canReadButtons && tileTransitionState == T_NOT_MOVING)
+            {
+                input->pressedRButton = TRUE;
+                input->pressedLButton = TRUE;
+                sBikeShoulderChordUsed = TRUE;
+            }
+        }
+        else if (shoulders == 0)
+        {
+            if (canReadButtons && sBikeShoulderState == R_BUTTON)
+                input->pressedRButton = TRUE;
+            if (canReadButtons && sBikeShoulderState == L_BUTTON)
+            {
+                if (gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A)
+                    input->pressedAButton = TRUE;
+                else
+                    input->pressedLButton = TRUE;
+            }
+            sBikeShoulderState = 0;
+            sBikeShoulderChordUsed = FALSE;
+        }
+        else if (sBikeShoulderState != (L_BUTTON | R_BUTTON) && canReadButtons && (newKeys & shoulders))
+        {
+            sBikeShoulderState = shoulders;
+        }
+    }
+    else
+    {
+        sBikeShoulderState = 0;
+        sBikeShoulderChordUsed = FALSE;
+        if (canReadButtons && (newKeys & R_BUTTON))
+            input->pressedRButton = TRUE;
+        if (canReadButtons && (newKeys & L_BUTTON) && !(heldKeys & R_BUTTON))
+            input->pressedLButton = TRUE;
     }
 
     if (forcedMove == FALSE)
@@ -231,9 +279,9 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     }
     if (input->pressedAButton && TrySetupDiveDownScript() == TRUE)
         return TRUE;
-    // Super Emerald: A with nothing in front switches the Combined Bike's mode.
+    // Super Emerald: L+R while stationary switches the Combined Bike's mode.
     // No script runs, so the field controls must stay unlocked (FALSE).
-    if (input->pressedAButton && SE_TrySwitchCombinedBikeMode() == TRUE)
+    if (input->pressedLButton && input->pressedRButton && SE_TrySwitchCombinedBikeMode() == TRUE)
         return FALSE;
     if (input->pressedStartButton)
     {

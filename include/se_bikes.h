@@ -5,6 +5,7 @@
 
 u8 SE_CombinedBikeModeFlag(void);
 u8 SE_GetBikeToForceOn(void);
+bool8 SE_IsRidingCombinedBike(void);
 bool8 SE_TrySwitchCombinedBikeMode(void);
 void SE_BikeErrandStep(u16 metatileBehavior);
 void SE_CyclingRoadFinished(u32 numFrames);

@@ -15,8 +15,27 @@ SafariZone_Text_SilentNPC::
 	.string "(I am not a talker.)$"
 
 SE_J_SafariZoneGate_hns_SafariZoneGate_EventScript_IncenseClerk::
-	msgbox gText_HowMayIServeYou, MSGBOX_NPC
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SafariZoneGate_Pokemart_IncenseClerk
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+SafariZoneGate_Pokemart_IncenseClerk:
+	.2byte ITEM_SEA_INCENSE
+	.2byte ITEM_LAX_INCENSE
+	.2byte ITEM_ODD_INCENSE
+	.2byte ITEM_ROCK_INCENSE
+	.2byte ITEM_FULL_INCENSE
+	.2byte ITEM_WAVE_INCENSE
+	.2byte ITEM_ROSE_INCENSE
+	.2byte ITEM_LUCK_INCENSE
+	.2byte ITEM_PURE_INCENSE
+	pokemartlistend
 
 SafariZoneGate_EventScript_VitaminGuru::
 	lock

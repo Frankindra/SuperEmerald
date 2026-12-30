@@ -176,13 +176,20 @@ static const struct Subsprite sOamTable_16x32_4[] = {
     }
 };
 
+// The top half can cover an obstacle that is behind the character's feet.
+static const struct Subsprite sOamTable_16x32_Frontage[] = {
+    { .x = -8, .y = -16, SUBSPRITE_SHAPE(16, 16), .tileOffset = 0, .priority = 1 },
+    { .x = -8, .y = 0, SUBSPRITE_SHAPE(16, 16), .tileOffset = 4, .priority = 2 },
+};
+
 static const struct SubspriteTable sOamTables_16x32[] = {
     {},
     {ARRAY_COUNT(sOamTable_16x32_0), sOamTable_16x32_0},
     {ARRAY_COUNT(sOamTable_16x32_1), sOamTable_16x32_1},
     {ARRAY_COUNT(sOamTable_16x32_2), sOamTable_16x32_2},
     {ARRAY_COUNT(sOamTable_16x32_3), sOamTable_16x32_3},
-    {ARRAY_COUNT(sOamTable_16x32_4), sOamTable_16x32_4}
+    {ARRAY_COUNT(sOamTable_16x32_4), sOamTable_16x32_4},
+    SUBSPRITE_TABLE_ENTRY(sOamTable_16x32_Frontage),
 };
 
 static const struct Subsprite sOamTable_32x32_0[] = {
@@ -272,13 +279,20 @@ static const struct Subsprite sOamTable_32x32_4[] = {
     }
 };
 
+// The top half can cover an obstacle that is behind the character's feet.
+static const struct Subsprite sOamTable_32x32_Frontage[] = {
+    { .x = -16, .y = -16, SUBSPRITE_SHAPE(32, 16), .tileOffset = 0, .priority = 1 },
+    { .x = -16, .y = 0, SUBSPRITE_SHAPE(32, 16), .tileOffset = 8, .priority = 2 },
+};
+
 const struct SubspriteTable sOamTables_32x32[] = {
     {},
     {ARRAY_COUNT(sOamTable_32x32_0), sOamTable_32x32_0},
     {ARRAY_COUNT(sOamTable_32x32_1), sOamTable_32x32_1},
     {ARRAY_COUNT(sOamTable_32x32_2), sOamTable_32x32_2},
     {ARRAY_COUNT(sOamTable_32x32_3), sOamTable_32x32_3},
-    {ARRAY_COUNT(sOamTable_32x32_4), sOamTable_32x32_4}
+    {ARRAY_COUNT(sOamTable_32x32_4), sOamTable_32x32_4},
+    SUBSPRITE_TABLE_ENTRY(sOamTable_32x32_Frontage),
 };
 
 static const struct Subsprite sOamTable_64x32_0[] = {
@@ -2244,7 +2258,7 @@ static const struct Subsprite sOamTable_24x32_4[] = {
     },
 };
 
-static const struct Subsprite sOamTable_64x64_Follower[] = {
+static const struct Subsprite sOamTable_64x64_FollowerAtDoor[] = {
     {
         .x = -32, .y = -32,
         SUBSPRITE_SHAPE(64, 32),
@@ -2257,6 +2271,11 @@ static const struct Subsprite sOamTable_64x64_Follower[] = {
         .tileOffset = 32,
         .priority = 2
     }
+};
+
+static const struct Subsprite sOamTable_64x64_FrontageBottom[] = {
+    { .x = -32, .y = -32, SUBSPRITE_SHAPE(64, 32), .tileOffset = 0, .priority = 2 },
+    { .x = -32, .y = 0, SUBSPRITE_SHAPE(64, 32), .tileOffset = 32, .priority = 1 },
 };
 
 static const struct Subsprite sOamTable_64x64_HotSprings[] = {
@@ -2540,24 +2559,26 @@ static const struct SubspriteTable sOamTables_32x24[] = {
 };
 
 
-// For following Pokémon
-// Makes the top 32 pixels priority 1,
-// so that very tall Pokémon's heads
-// will appear on top of buildings, etc.
+// For large overworld Pokémon. Normally both halves use the ground elevation
+// priority so foreground objects (rails, signs, lamp tops, and trees) cover them.
+// Entry 6 is an explicit exception for a follower directly in front of a doorway.
 const struct SubspriteTable sOamTables_64x64_Tall[] = {
     {}, // unused
-    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Follower), // elevation 3
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_0), // elevation 3
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_1), // elevation 4
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_HotSprings), // hot springs
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Grass2), // long grass
-    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Grass1) // long grass priority 1
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Grass1), // long grass priority 1
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_FollowerAtDoor), // upper-half frontage
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_FrontageBottom), // lower-half frontage
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_1), // both halves at frontage
 };
 
 // Like sOamTables_64x64_Tall, but fewer pixels visible in long grass
 // Meant for Pokémon that are more long than tall like Wailord
 static const struct SubspriteTable sOamTables_64x64_Long[] = {
     {}, // unused
-    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Follower), // elevation 3
+    SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_0), // elevation 3
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_1), // elevation 4
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_HotSprings), // hot springs
     SUBSPRITE_TABLE_ENTRY(sOamTable_64x64_Grass3), // long grass

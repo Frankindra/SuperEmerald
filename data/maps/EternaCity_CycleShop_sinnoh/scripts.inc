@@ -67,7 +67,7 @@ EternaCity_CycleShop_Text_OwnerNoBike::
 
 EternaCity_CycleShop_Text_OwnerCombined::
 	.string "Welcome to the CYCLE SHOP!\p"
-	.string "A COMBINED BIKE by RYDEL? Press A\n"
+	.string "A COMBINED BIKE by RYDEL? L+R\n"
 	.string "to switch MACH and ACRO, right?\p"
 	.string "Even I haven't built one of those.\n"
 	.string "What a machine!$"
