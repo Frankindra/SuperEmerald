@@ -419,7 +419,7 @@ static void SpriteCB_PressStartCopyrightBanner(struct Sprite *sprite)
     }
 }
 
-static EWRAM_DATA u8 sBuildVersionSpriteId = MAX_SPRITES;
+static EWRAM_DATA u8 sBuildVersionSpriteId = 0;
 static const u8 sBuildVersionText[] = _(SE_VERSION_TEXT);
 static const u16 sBuildVersionPal[16] = {0, RGB_WHITE, RGB_BLACK};
 static const struct OamData sBuildVersionOam = {
