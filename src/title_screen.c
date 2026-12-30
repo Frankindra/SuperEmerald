@@ -2,7 +2,6 @@
 #include "battle.h"
 #include "config/quickstart.h"
 #include "config/se_version.h"
-#include "text.h"
 #include "quickstart.h"
 #include "title_screen.h"
 #include "sprite.h"
@@ -420,32 +419,110 @@ static void SpriteCB_PressStartCopyrightBanner(struct Sprite *sprite)
 }
 
 static EWRAM_DATA u8 sBuildVersionSpriteId = 0;
-static const u8 sBuildVersionText[] = _(SE_VERSION_TEXT);
-static const u16 sBuildVersionPal[16] = {0, RGB_WHITE, RGB_BLACK};
+static const char sBuildVersionText[] = SE_VERSION_TEXT;
+
+// Match the original PRESS START / copyright banner: wide 7-pixel
+// lettering, a dark outline and the same three-tone vertical fill.
+// Keep the digits data-driven so SE_VERSION_TEXT alone controls releases.
+static const u8 sBuildVersionDigits[10][5] =
+{
+    {0x7F, 0x63, 0x63, 0x63, 0x7F}, // 0
+    {0x0C, 0x1C, 0x0C, 0x0C, 0x3F}, // 1
+    {0x7F, 0x03, 0x7F, 0x60, 0x7F}, // 2
+    {0x7F, 0x03, 0x3F, 0x03, 0x7F}, // 3
+    {0x63, 0x63, 0x7F, 0x03, 0x03}, // 4
+    {0x7F, 0x60, 0x7F, 0x03, 0x7F}, // 5
+    {0x7F, 0x60, 0x7F, 0x63, 0x7F}, // 6
+    {0x7F, 0x03, 0x06, 0x0C, 0x18}, // 7
+    {0x7F, 0x63, 0x7F, 0x63, 0x7F}, // 8
+    {0x7F, 0x63, 0x7F, 0x03, 0x7F}, // 9
+};
+static const u8 sBuildVersionLetterV[5] = {0x63, 0x63, 0x63, 0x36, 0x1C};
+static const u8 sBuildVersionDot[5] = {0, 0, 0, 0, 1};
 static const struct OamData sBuildVersionOam = {
     .shape = SPRITE_SHAPE(64x32), .size = SPRITE_SIZE(64x32),
     .bpp = ST_OAM_4BPP, .priority = 0,
 };
 static const struct SpriteTemplate sBuildVersionTemplate = {
-    .tileTag = TAG_BUILD_VERSION, .paletteTag = TAG_BUILD_VERSION,
+    .tileTag = TAG_BUILD_VERSION, .paletteTag = TAG_PRESS_START_COPYRIGHT,
     .oam = &sBuildVersionOam, .callback = SpriteCallbackDummy,
 };
+
+static void SetBuildVersionPixel(u8 *tiles, u32 x, u32 y, u8 color)
+{
+    u32 offset = ((y / 8) * 8 + x / 8) * 32 + (y % 8) * 4 + (x % 8) / 2;
+    u32 shift = (x & 1) * 4;
+    tiles[offset] = (tiles[offset] & ~(15 << shift)) | (color << shift);
+}
+
+static u32 GetBuildVersionGlyphWidth(char ch)
+{
+    return ch == '.' ? 3 : 9;
+}
+
+static void DrawBuildVersionGlyph(u8 *tiles, u32 left, char ch)
+{
+    const u8 *rows;
+    static const u8 fillColors[] = {5, 5, 4, 3, 3};
+    u32 width = GetBuildVersionGlyphWidth(ch) - 2;
+    u32 pass, x, y;
+
+    if (ch >= '0' && ch <= '9')
+        rows = sBuildVersionDigits[ch - '0'];
+    else if (ch == 'V' || ch == 'v')
+        rows = sBuildVersionLetterV;
+    else if (ch == '.')
+        rows = sBuildVersionDot;
+    else
+        return;
+
+    // First draw the black outline, then the original title palette's fill.
+    for (pass = 0; pass < 2; pass++)
+    {
+        for (y = 0; y < 5; y++)
+        {
+            for (x = 0; x < width; x++)
+            {
+                if (!(rows[y] & (1 << (width - 1 - x))))
+                    continue;
+                if (pass == 0)
+                {
+                    SetBuildVersionPixel(tiles, left + x, 13 + y, 1);
+                    SetBuildVersionPixel(tiles, left + x + 2, 13 + y, 1);
+                    SetBuildVersionPixel(tiles, left + x + 1, 12 + y, 1);
+                    SetBuildVersionPixel(tiles, left + x + 1, 14 + y, 1);
+                }
+                else
+                    SetBuildVersionPixel(tiles, left + x + 1, 13 + y, fillColors[y]);
+            }
+        }
+    }
+}
+
 static void CreateBuildVersionText(void)
 {
-    static const u32 blank[256] = {0};
-    const struct SpriteSheet sheet = {blank, sizeof(blank), TAG_BUILD_VERSION};
-    const struct SpritePalette pal = {sBuildVersionPal, TAG_BUILD_VERSION};
-    static const u8 colors[] = {0, 1, 2};
-    LoadSpriteSheet(&sheet);
-    LoadSpritePalette(&pal);
-    sBuildVersionSpriteId = CreateSprite(&sBuildVersionTemplate, 204, 130, 0);
-    if (sBuildVersionSpriteId < MAX_SPRITES)
+    u32 tiles[256] = {0};
+    const struct SpriteSheet sheet = {tiles, sizeof(tiles), TAG_BUILD_VERSION};
+    u32 width = 0, x;
+    const char *ch;
+
+    for (ch = sBuildVersionText; *ch; ch++)
+        width += GetBuildVersionGlyphWidth(*ch);
+    sBuildVersionSpriteId = MAX_SPRITES;
+    if (width > 64)
+        return;
+
+    x = (64 - width) / 2;
+    for (ch = sBuildVersionText; *ch; ch++)
     {
-        gSprites[sBuildVersionSpriteId].invisible = TRUE;
-        SetDefaultFontsPointer();
-        AddSpriteTextPrinterParameterized3(sBuildVersionSpriteId, FONT_SMALL,
-            62 - GetStringWidth(FONT_SMALL, sBuildVersionText, 0), 8, colors, 0, sBuildVersionText);
+        DrawBuildVersionGlyph((u8 *)tiles, x, *ch);
+        x += GetBuildVersionGlyphWidth(*ch);
     }
+    LoadSpriteSheet(&sheet);
+    // Center on the copyright lettering, one line above GAME FREAK.
+    sBuildVersionSpriteId = CreateSprite(&sBuildVersionTemplate, DISPLAY_WIDTH / 2, 134, 0);
+    if (sBuildVersionSpriteId < MAX_SPRITES)
+        gSprites[sBuildVersionSpriteId].invisible = TRUE;
 }
 
 static void CreatePressStartBanner(s16 x, s16 y)
