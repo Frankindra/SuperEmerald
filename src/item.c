@@ -282,8 +282,11 @@ void SE_UnpackGearPocket(void)
     }
 }
 
-// Saves from before the pocket existed: Battle Gear in the Items or Key Items pocket moves there.
-// Anything over the pocket's limit goes to the PC.
+// Saves from before the pocket existed: move only items accepted by the new
+// pocket or PC. If both are full, keep the remainder in its old slot so a
+// subsequent Continue can retry without losing or duplicating anything.
+static bool32 NONNULL BagPocket_AddItem(struct BagPocket *pocket, enum Item itemId, u16 count);
+
 void SE_MoveGearItems(void)
 {
     static const u8 sPockets[] = {POCKET_ITEMS, POCKET_KEY_ITEMS};
@@ -295,17 +298,21 @@ void SE_MoveGearItems(void)
         for (u32 i = 0; i < pocket->capacity; i++)
         {
             struct ItemSlot slot = BagPocket_GetSlotData(pocket, i);
-            s32 index = SE_GearIndex(slot.itemId);
-            if (slot.itemId == ITEM_NONE || index < 0)
+            if (slot.itemId == ITEM_NONE || SE_GearIndex(slot.itemId) < 0)
                 continue;
-            BagPocket_SetSlotItemIdAndCount(pocket, i, ITEM_NONE, 0);
-            moved = TRUE;
-            u32 space = GetFreeSpaceForItemInBag(slot.itemId);
-            u32 add = min(space, slot.quantity);
-            if (add != 0)
-                AddBagItem(slot.itemId, add);
-            if (slot.quantity > add)
-                AddPCItem(slot.itemId, slot.quantity - add);
+
+            u32 add = min(GetFreeSpaceForItemInBag(slot.itemId), slot.quantity);
+            u32 remaining = slot.quantity;
+            // Do not redirect migration to the temporary Battle Pyramid Bag.
+            if (add != 0 && BagPocket_AddItem(&gBagPockets[POCKET_SE_GEAR], slot.itemId, add))
+                remaining -= add;
+            if (remaining != 0 && AddPCItem(slot.itemId, remaining))
+                remaining = 0;
+            if (remaining != slot.quantity)
+            {
+                BagPocket_SetSlotItemIdAndCount(pocket, i, slot.itemId, remaining);
+                moved = TRUE;
+            }
         }
         if (moved)
             CompactItemsInBagPocket(sPockets[p]);
@@ -370,6 +377,8 @@ bool32 CheckBagHasItem(enum Item itemId, u16 count)
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG) == TRUE)
         return CheckPyramidBagHasItem(itemId, count);
 
+    if (GetItemPocket(itemId) == POCKET_SE_GEAR)
+        return CountTotalItemQuantityInBag(itemId) >= count;
     return BagPocket_CheckHasItem(&gBagPockets[GetItemPocket(itemId)], itemId, count);
 }
 
@@ -472,18 +481,23 @@ u32 GetFreeSpaceForItemInBag(enum Item itemId)
     return BagPocket_GetFreeSpaceForItem(&gBagPockets[id], itemId);
 }
 
-// All items in the bundle are distinct, with one of each in the Items pocket.
+// The rewards are distinct Items/Battle Gear. Gear has its own per-item
+// cap and one physical slot per type; only Items compete for empty slots.
 bool32 CheckBagHasSpaceForItemBundle(const enum Item *items, u32 count)
 {
     u32 emptySlots = 0;
     for (u32 slot = 0; slot < gBagPockets[POCKET_ITEMS].capacity; slot++)
         emptySlots += GetBagItemId(POCKET_ITEMS, slot) == ITEM_NONE;
 
-    // Each item sees the same empty slots. Only count items that cannot
-    // be added to an existing stack.
     u32 neededSlots = 0;
     for (u32 i = 0; i < count; i++)
-        neededSlots += GetFreeSpaceForItemInBag(items[i]) == emptySlots * MAX_BAG_ITEM_CAPACITY;
+    {
+        u32 space = GetFreeSpaceForItemInBag(items[i]);
+        if (space == 0)
+            return FALSE;
+        if (GetItemPocket(items[i]) == POCKET_ITEMS)
+            neededSlots += space == emptySlots * MAX_BAG_ITEM_CAPACITY;
+    }
 
     return emptySlots >= neededSlots;
 }
@@ -625,7 +639,31 @@ bool32 RemoveBagItem(enum Item itemId, u16 count)
     if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE || FlagGet(FLAG_STORING_ITEMS_IN_PYRAMID_BAG) == TRUE)
         return RemovePyramidBagItem(itemId, count);
 
-    return BagPocket_RemoveItem(&gBagPockets[GetItemPocket(itemId)], itemId, count);
+    enum Pocket id = GetItemPocket(itemId);
+    if (id == POCKET_SE_GEAR)
+    {
+        static const u8 sPockets[] = {POCKET_SE_GEAR, POCKET_ITEMS, POCKET_KEY_ITEMS};
+        // Legacy overflow may still be in the old pockets. Check the combined
+        // quantity first, then consume each available part without duplication.
+        if (CountTotalItemQuantityInBag(itemId) < count)
+            return FALSE;
+        for (u32 p = 0; p < ARRAY_COUNT(sPockets) && count != 0; p++)
+        {
+            struct BagPocket *pocket = &gBagPockets[sPockets[p]];
+            u32 available = 0;
+            for (u32 i = 0; i < pocket->capacity; i++)
+            {
+                struct ItemSlot slot = BagPocket_GetSlotData(pocket, i);
+                if (slot.itemId == itemId)
+                    available += slot.quantity;
+            }
+            u32 take = min(available, count);
+            if (take != 0 && BagPocket_RemoveItem(pocket, itemId, take))
+                count -= take;
+        }
+        return count == 0;
+    }
+    return BagPocket_RemoveItem(&gBagPockets[id], itemId, count);
 }
 
 // Unsafe function: Only use with functions that already check the slot and count are valid
@@ -791,7 +829,14 @@ static inline u16 NONNULL BagPocket_CountTotalItemQuantity(struct BagPocket *poc
 
 u16 CountTotalItemQuantityInBag(enum Item itemId)
 {
-    return BagPocket_CountTotalItemQuantity(&gBagPockets[GetItemPocket(itemId)], itemId);
+    enum Pocket id = GetItemPocket(itemId);
+    u32 count = BagPocket_CountTotalItemQuantity(&gBagPockets[id], itemId);
+    if (id == POCKET_SE_GEAR)
+    {
+        count += BagPocket_CountTotalItemQuantity(&gBagPockets[POCKET_ITEMS], itemId);
+        count += BagPocket_CountTotalItemQuantity(&gBagPockets[POCKET_KEY_ITEMS], itemId);
+    }
+    return min(count, 0xFFFFu);
 }
 
 static bool32 CheckPyramidBagHasItem(enum Item itemId, u16 count)

@@ -5,6 +5,7 @@
 #include "regions.h"
 #include "item.h"
 #include "pokemon.h"
+#include "pokemon_storage_system.h"
 #include "battle.h"
 #include "battle_main.h"
 #include "move.h"
@@ -379,22 +380,30 @@ static const u8 *const sSignatureGiverNames[] =
 
 static bool32 PlayerOwnsItem(u16 item)
 {
-    if (CheckBagHasItem(item, 1))
+    if (CheckBagHasItem(item, 1) || CheckPCHasItem(item, 1))
         return TRUE;
     for (u32 i = 0; i < PARTY_SIZE; i++)
     {
-        if (GetMonData(&gPlayerParty[i], MON_DATA_HELD_ITEM) == item)
+        if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_HELD_ITEM) == item)
             return TRUE;
     }
-    return FALSE;
+    for (u32 box = 0; box < TOTAL_BOXES_COUNT; box++)
+        for (u32 pos = 0; pos < IN_BOX_COUNT; pos++)
+            if (GetBoxMonDataAt(box, pos, MON_DATA_SPECIES) != SPECIES_NONE
+             && GetBoxMonDataAt(box, pos, MON_DATA_HELD_ITEM) == item)
+                return TRUE;
+    for (u32 i = 0; i < DAYCARE_MON_COUNT; i++)
+        if (GetBoxMonData(&gSaveBlock1Ptr->daycare.mons[i].mon, MON_DATA_HELD_ITEM) == item)
+            return TRUE;
+    return GetBoxMonData(&gSaveBlock1Ptr->route5DayCareMon.mon, MON_DATA_HELD_ITEM) == item;
 }
 
 static s32 FindPartyMonOfSpecies(const u16 *list)
 {
     for (u32 i = 0; i < PARTY_SIZE; i++)
     {
-        u32 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES);
-        if (species == SPECIES_NONE || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG))
+        u32 species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES);
+        if (species == SPECIES_NONE || GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_EGG))
             continue;
         for (u32 j = 0; j < 4 && list[j] != SPECIES_NONE; j++)
         {
@@ -415,12 +424,12 @@ void SE_ZQ_SignatureCrystal(void)
     {
         const struct SignatureGift *gift = &sSignatureGifts[i];
         s32 slot;
-        if (gift->giver != gSpecialVar_0x8004 || PlayerOwnsItem(gift->item))
+        if (gift->giver != gSpecialVar_0x8004)
             continue;
         slot = FindPartyMonOfSpecies(gift->species);
-        if (slot < 0)
+        if (slot < 0 || PlayerOwnsItem(gift->item))
             continue;
-        GetMonNickname(&gPlayerParty[slot], gStringVar2);
+        GetMonNickname(&gParties[B_TRAINER_PLAYER][slot], gStringVar2);
         gSpecialVar_Result = gift->item;
         return;
     }

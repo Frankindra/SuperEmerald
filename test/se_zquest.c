@@ -7,6 +7,7 @@
 #include "item.h"
 #include "overworld.h"
 #include "pokemon.h"
+#include "pokemon_storage_system.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
 #include "constants/items.h"
@@ -417,4 +418,40 @@ TEST("SE Z-quest: Sophocles' sensors, Kahili after the introduction, the new cap
     VarSet(VAR_SE_ZQ_STATE, 3);
     EXPECT(!SE_ZQ_IsObjectHidden(FLAG_SE_ZOBJ_KAHILI));
     VarSet(VAR_SE_ZQ_STATE, 0);
+}
+
+TEST("SE Z-quest: signature crystals already in the item PC or a Pokemon box are not granted again")
+{
+    extern void SE_ZQ_SignatureCrystal(void);
+    struct Pokemon *party = gParties[B_TRAINER_PLAYER];
+    struct Pokemon saved[PARTY_SIZE];
+    struct BoxPokemon savedBox = *GetBoxedMonPtr(0, 0);
+    struct ItemSlot savedPc[PC_ITEMS_COUNT];
+    struct Pokemon holder = {0};
+    const u16 crystal = ITEM_DECIDIUM_Z;
+
+    memcpy(saved, party, sizeof(saved));
+    memcpy(savedPc, gSaveBlock1Ptr->pcItems, sizeof(savedPc));
+    memset(party, 0, sizeof(saved));
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(savedPc));
+    ClearBag();
+
+    CreateMonWithIVs(&party[0], SPECIES_DECIDUEYE, 50, 0, OTID_STRUCT_PRESET(0), 0);
+    gSpecialVar_0x8004 = 0; // Mallow, the first signature-crystal giver
+    SE_ZQ_SignatureCrystal();
+    EXPECT_EQ(gSpecialVar_Result, ITEM_DECIDIUM_Z);
+    EXPECT(AddPCItem(ITEM_DECIDIUM_Z, 1));
+    SE_ZQ_SignatureCrystal();
+    EXPECT_EQ(gSpecialVar_Result, ITEM_NONE);
+
+    memset(gSaveBlock1Ptr->pcItems, 0, sizeof(savedPc));
+    CreateMonWithIVs(&holder, SPECIES_PIKACHU, 30, 0, OTID_STRUCT_PRESET(0), 0);
+    SetMonData(&holder, MON_DATA_HELD_ITEM, &crystal);
+    SetBoxMonAt(0, 0, &holder.box);
+    SE_ZQ_SignatureCrystal();
+    EXPECT_EQ(gSpecialVar_Result, ITEM_NONE);
+
+    SetBoxMonAt(0, 0, &savedBox);
+    memcpy(gSaveBlock1Ptr->pcItems, savedPc, sizeof(savedPc));
+    memcpy(party, saved, sizeof(saved));
 }

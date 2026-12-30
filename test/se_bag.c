@@ -109,3 +109,64 @@ TEST("SE bag: removing a cost across two stacks only removes the requested amoun
     EXPECT(!CheckBagHasItem(ITEM_RED_SHARD, 5));
     ClearBag();
 }
+
+TEST("SE bag: Battle Gear migration conserves items when PC is full and retries once")
+{
+    struct ItemSlot savedPc[PC_ITEMS_COUNT];
+    struct BagPocket *oldPocket = &gBagPockets[POCKET_ITEMS];
+    struct BagPocket *gear = &gBagPockets[POCKET_SE_GEAR];
+    memcpy(savedPc, gSaveBlock1Ptr->pcItems, sizeof(savedPc));
+    ClearBag();
+    for (u32 i = 0; i < PC_ITEMS_COUNT; i++)
+        gSaveBlock1Ptr->pcItems[i] = (struct ItemSlot){ITEM_POTION, MAX_BAG_ITEM_CAPACITY};
+
+    BagPocket_SetSlotItemIdAndCount(oldPocket, 0, ITEM_ABOMASITE, 4);
+    SE_MoveGearItems();
+    EXPECT_EQ(BagPocket_GetSlotData(gear, 0).quantity, 3);
+    EXPECT_EQ(BagPocket_GetSlotData(oldPocket, 0).quantity, 1);
+    EXPECT_EQ(CountTotalItemQuantityInBag(ITEM_ABOMASITE), 4);
+    EXPECT(CheckBagHasItem(ITEM_ABOMASITE, 4));
+    EXPECT(!CheckBagHasItem(ITEM_ABOMASITE, 5));
+    EXPECT(!RemoveBagItem(ITEM_ABOMASITE, 5));
+
+    SE_PackGearPocket();
+    SE_UnpackGearPocket();
+    SE_MoveGearItems(); // still full; neither duplicates nor destroys
+    EXPECT_EQ(CountTotalItemQuantityInBag(ITEM_ABOMASITE), 4);
+    gSaveBlock1Ptr->pcItems[0] = (struct ItemSlot){ITEM_NONE, 0};
+    SE_MoveGearItems();
+    EXPECT_EQ(CountTotalItemQuantityInBag(ITEM_ABOMASITE), 3);
+    EXPECT(CheckPCHasItem(ITEM_ABOMASITE, 1));
+    SE_MoveGearItems();
+    EXPECT_EQ(gSaveBlock1Ptr->pcItems[0].quantity, 1);
+    ClearBag();
+    memcpy(gSaveBlock1Ptr->pcItems, savedPc, sizeof(savedPc));
+}
+
+TEST("SE bag: legacy Battle Gear overflow can be consumed without duplication")
+{
+    ClearBag();
+    EXPECT(AddBagItem(ITEM_ABOMASITE, 3));
+    BagPocket_SetSlotItemIdAndCount(&gBagPockets[POCKET_ITEMS], 0, ITEM_ABOMASITE, 2);
+    EXPECT(RemoveBagItem(ITEM_ABOMASITE, 4));
+    EXPECT_EQ(CountTotalItemQuantityInBag(ITEM_ABOMASITE), 1);
+    EXPECT(!RemoveBagItem(ITEM_ABOMASITE, 2));
+    EXPECT(RemoveBagItem(ITEM_ABOMASITE, 1));
+    EXPECT(!CheckBagHasItem(ITEM_ABOMASITE, 1));
+    ClearBag();
+}
+
+TEST("SE bag: bundles reject a capped Battle Gear item even with free Items slots")
+{
+    static const enum Item stones[] = {ITEM_MEGANIUMITE, ITEM_FERALIGITE};
+    static const enum Item drives[] = {ITEM_DOUSE_DRIVE, ITEM_SHOCK_DRIVE, ITEM_BURN_DRIVE, ITEM_CHILL_DRIVE};
+    ClearBag();
+    EXPECT(CheckBagHasSpaceForItemBundle(stones, ARRAY_COUNT(stones)));
+    EXPECT(AddBagItem(ITEM_MEGANIUMITE, 3));
+    EXPECT(!CheckBagHasSpaceForItemBundle(stones, ARRAY_COUNT(stones)));
+    EXPECT(RemoveBagItem(ITEM_MEGANIUMITE, 1));
+    EXPECT(CheckBagHasSpaceForItemBundle(stones, ARRAY_COUNT(stones)));
+    EXPECT(AddBagItem(ITEM_DOUSE_DRIVE, 3));
+    EXPECT(!CheckBagHasSpaceForItemBundle(drives, ARRAY_COUNT(drives)));
+    ClearBag();
+}

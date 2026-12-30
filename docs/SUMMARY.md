@@ -158,3 +158,6 @@
     - [Release Schedule and Process](team_procedures/schedule.md)
     - [Merge Checklist](team_procedures/merge_checklist.md)
     - [Scope Guidelines](team_procedures/scope.md)
+
+- [Super Emerald: save and PKForge compatibility](se/pkforge.md)
+- [Super Emerald: Mega Stones](se/mega_stones.md)
