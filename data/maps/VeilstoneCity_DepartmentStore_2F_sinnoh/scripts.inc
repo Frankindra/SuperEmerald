@@ -44,14 +44,20 @@ VeilstoneCity_DepartmentStore_2F_Text_PtNpc4::
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc5::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_Vitamins
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc6::
 	lock
 	faceplayer
-	goto Sinnoh_EventScript_GenericMart
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VeilstoneCity_DepartmentStore_2F_Pokemart_XItems
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
 	release
 	end
 
@@ -78,3 +84,25 @@ VeilstoneCity_DepartmentStore_2F_Text_PtSign1::
 	.string "3F: TM Corner\p"
 	.string "4F: Poké Dolls & Goods\p"
 	.string "5F: Rooftop Plaza$"
+
+	.align 2
+VeilstoneCity_DepartmentStore_2F_Pokemart_Vitamins:
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_IRON
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_ZINC
+	.2byte ITEM_CARBOS
+	.2byte ITEM_HP_UP
+	pokemartlistend
+
+	.align 2
+VeilstoneCity_DepartmentStore_2F_Pokemart_XItems:
+	.2byte ITEM_X_ATTACK
+	.2byte ITEM_X_DEFENSE
+	.2byte ITEM_X_SP_ATK
+	.2byte ITEM_X_SP_DEF
+	.2byte ITEM_X_SPEED
+	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_GUARD_SPEC
+	pokemartlistend

@@ -777,6 +777,116 @@ for d, j in _bydir.items():
                 if n and n[0] == _SH and not n[1] and n[2] == 3:
                     err('surf', '%s: shallow water (%d,%d) at elevation 1 next to shallow water at elevation 3' % (d, x, y)); break
 
+# A standard sales greeting should lead to a mart or decoration shop, even
+# when the clerk dispatches to a badge-dependent stock list in another file.
+# Previously Safari Zone Gate greeted the player and simply ended the script.
+_shop_blocks, _shop_next = {}, {}
+for path in glob.glob('data/**/*.inc', recursive=True) + glob.glob('data/*.s'):
+    source = open(path, encoding='utf-8', errors='replace').read()
+    labels = list(re.finditer(r'^([A-Za-z_]\w*)::?\s*(?:@[^\n]*)?$', source, re.M))
+    for i, match in enumerate(labels):
+        name = match[1]
+        stop = labels[i+1].start() if i+1 < len(labels) else len(source)
+        body = source[match.end():stop]
+        _shop_blocks[name] = (path, body)
+        if i+1 < len(labels):
+            _shop_next[name] = labels[i+1][1]
+
+def _reaches_shop(label, seen):
+    if label in seen or label not in _shop_blocks:
+        return False
+    seen.add(label)
+    _, body = _shop_blocks[label]
+    lines = [line.split('@')[0].strip() for line in body.splitlines()]
+    lines = [line for line in lines if line]
+    for line in lines:
+        if re.match(r'^pokemart\w*\s+', line):
+            return True
+        if re.match(r'^(call|goto)\w*\s+', line):
+            if _reaches_shop(line.split()[-1].strip(','), seen):
+                return True
+        if line in ('end', 'return') or line.startswith('goto '):
+            return False
+    if lines and not lines[-1].startswith('.') and label in _shop_next:
+        return _reaches_shop(_shop_next[label], seen)
+    return False
+
+for label, (path, body) in _shop_blocks.items():
+    if ('gText_HowMayIServeYou' in body and not body.lstrip().startswith('.string')
+        and not _reaches_shop(label, set())):
+        err('shop', '%s: %s has a sales greeting but does not open a shop' % (path, label))
+
+# Route 208's gardener offers mulch. Do not silently sell fertilizer with the
+# soil-use feature compiled out (the items then have no field use at all).
+_overworld_config = open('include/config/overworld.h').read()
+if re.search(r'^#define\s+OW_BERRY_MULCH_USAGE\s+FALSE\b', _overworld_config, re.M):
+    for path in glob.glob('data/maps/*/scripts.inc') + glob.glob('data/scripts/*.inc'):
+        if re.search(r'^\s*\.2byte\s+ITEM_(?:GROWTH|DAMP|STABLE|GOOEY)_MULCH\b', open(path).read(), re.M):
+            err('shop', '%s: sells mulch but soil fertilization is disabled' % path)
+
+# Every placed berry tree needs a unique saved slot and an initial berry, apart
+# from the eight deliberately empty Hoenn soil patches. This catches omissions
+# like the Johto/Sinnoh imports, without re-seeding harvested trees at runtime.
+_berry_slots = {name: int(value, 0) for name, value in re.findall(
+    r'^#define\s+(BERRY_TREE_\w+)\s+(\d+|0x[0-9a-fA-F]+)\b',
+    open('include/constants/berry.h').read(), re.M)}
+_berry_seeded = set(re.findall(r'setberrytree\s+(BERRY_TREE_\w+)\s*,',
+    open('data/scripts/new_game.inc').read()))
+_berry_source = open('src/berry.c').read()
+for helper in ('SE_InitJohtoBerryTrees', 'SE_InitSinnohBerryTrees'):
+    body = _berry_source.split('void ' + helper + '(void)', 1)[1].split('\n}\n', 1)[0]
+    _berry_seeded.update(re.findall(r'\b(BERRY_TREE_\w+)\b', body))
+_empty_hoenn_soils = {
+    'BERRY_TREE_ROUTE_104_SOIL_1', 'BERRY_TREE_ROUTE_104_SOIL_2',
+    'BERRY_TREE_ROUTE_104_SOIL_3', 'BERRY_TREE_ROUTE_104_SOIL_4',
+    'BERRY_TREE_ROUTE_118_SOIL', 'BERRY_TREE_ROUTE_121_SOIL_1',
+    'BERRY_TREE_ROUTE_121_SOIL_2', 'BERRY_TREE_ROUTE_123_SOIL',
+}
+_seen_berry_slots = {}
+for d, j in _bydir.items():
+    if _inc is not None and d not in _inc:
+        continue
+    for o in j.get('object_events') or []:
+        if 'BERRY_TREE' not in o.get('graphics_id', ''):
+            continue
+        name = o.get('trainer_sight_or_berry_tree_id')
+        if name not in _berry_slots:
+            err('berry', '%s: unknown berry-tree slot %s' % (d, name))
+            continue
+        slot = _berry_slots[name]
+        if not 1 <= slot <= 240:
+            err('berry', '%s: out-of-range berry tree %s (%d)' % (d, name, slot))
+        previous = _seen_berry_slots.setdefault(slot, (d, o['x'], o['y']))
+        if previous != (d, o['x'], o['y']):
+            err('berry', '%s: berry-tree slot %d also used at %s' % (d, slot, previous))
+        if name not in _berry_seeded and name not in _empty_hoenn_soils:
+            err('berry', '%s: berry-tree slot %s has no initial seed' % (d, name))
+
+# Ordinary field pickups must not sit inside a solid metatile. Special scripted
+# rewards displayed on furniture use different pickup scripts; the invisible
+# duplicate-item templates intentionally remain in the object list for old saves.
+# A blocked field trainer is also worth checking, but Ondrej at Victory Road B1F
+# is intentionally on the ledge edge and has been verified interactable in mGBA.
+_BLOCKED_TRAINER_OK = {('SinnohVictoryRoad_B1F_sinnoh', 10, 6)}
+for d, j in _bydir.items():
+    if _inc is not None and d not in _inc:
+        continue
+    tile = _tilefn(_layouts.get(j['layout']))
+    if not tile:
+        continue
+    for o in j.get('object_events') or []:
+        a = tile(o['x'], o['y'])
+        if a is None or not a[1]:
+            continue  # Some maps intentionally keep adjacent border templates.
+        if ('ITEM_BALL' in o.get('graphics_id', '')
+            and o.get('script') == 'Common_EventScript_FindItem'
+            and o.get('flag') != 'FLAG_SE_DUPLICATE_ITEM_REMOVED'):
+            err('item', '%s: ordinary pickup %s on solid tile (%d,%d)' %
+                (d, o.get('trainer_sight_or_berry_tree_id'), o['x'], o['y']))
+        if (o.get('trainer_type') in ('TRAINER_TYPE_NORMAL', 'TRAINER_TYPE_SEE_ALL_DIRECTIONS')
+            and (d, o['x'], o['y']) not in _BLOCKED_TRAINER_OK):
+            err('trainer', '%s: trainer on solid tile (%d,%d)' % (d, o['x'], o['y']))
+
 # Item balls closed in by solid tiles (hedges, trees, cliffs) with no warp inside: they can't be
 # picked up (Valor Lakefront, Raja's report). Objects (cut trees, rocks) count as passable.
 _POCKET_OK = {

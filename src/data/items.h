@@ -3473,9 +3473,15 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
+        #if OW_BERRY_MOISTURE == TRUE
             "Speeds up Berry\n"
             "growth, but dries\n"
             "the soil faster."),
+        #else
+            "Speeds up Berry\n"
+            "growth in planted\n"
+            "soil."),
+        #endif
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -3499,9 +3505,15 @@ const struct ItemInfo gItemsInfo[] =
         .price = 200,
     #if OW_BERRY_MULCH_USAGE == TRUE
         .description = COMPOUND_STRING(
+        #if OW_BERRY_MOISTURE == TRUE
             "Causes the soil to\n"
             "dry slower, but\n"
             "slows Berry growth."),
+        #else
+            "Slows Berry growth,\n"
+            "giving more time\n"
+            "to water each stage."),
+        #endif
     #else
         .description = COMPOUND_STRING(
             "It appears to be\n"
@@ -16300,8 +16312,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_SSTicket,
-        .iconPalette = gItemIconPalette_SSTicket,
+        .iconPic = gItemIcon_Coupon1,
+        .iconPalette = gItemIconPalette_Coupon1,
     },
 
     [ITEM_COUPON_2] =
@@ -16316,8 +16328,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_SSTicket,
-        .iconPalette = gItemIconPalette_SSTicket,
+        .iconPic = gItemIcon_Coupon2,
+        .iconPalette = gItemIconPalette_Coupon2,
     },
 
     [ITEM_COUPON_3] =
@@ -16332,8 +16344,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_SSTicket,
-        .iconPalette = gItemIconPalette_SSTicket,
+        .iconPic = gItemIcon_Coupon3,
+        .iconPalette = gItemIconPalette_Coupon3,
     },
 
     [ITEM_SECRET_POTION] =
@@ -16348,8 +16360,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_Potion,
-        .iconPalette = gItemIconPalette_Potion,
+        .iconPic = gItemIcon_SecretPotion,
+        .iconPalette = gItemIconPalette_SecretPotion,
     },
 
     [ITEM_LUNAR_WING] =
@@ -16364,8 +16376,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_PrettyFeather,
-        .iconPalette = gItemIconPalette_PrettyFeather,
+        .iconPic = gItemIcon_LunarWing,
+        .iconPalette = gItemIconPalette_LunarWing,
     },
 
     [ITEM_SUITE_KEY] =
@@ -16413,8 +16425,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .iconPic = gItemIcon_RainbowPass,
-        .iconPalette = gItemIconPalette_RainbowPass,
+        .iconPic = gItemIcon_MagnetTrainPass,
+        .iconPalette = gItemIconPalette_MagnetTrainPass,
     },
 
     [ITEM_COMBINED_BIKE] =

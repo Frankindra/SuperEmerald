@@ -1897,6 +1897,20 @@ const u16 gItemIconPalette_SilverWing[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_RainbowWing[] = INCGFX_U32("graphics/items/icons/rainbowwing.png", ".4bpp.smol");
 const u16 gItemIconPalette_RainbowWing[] = INCGFX_U16("graphics/items/icon_palettes/rainbowwing.pal", ".gbapal");
 
+// Super Emerald: distinct regional key-item icons.
+const u32 gItemIcon_LunarWing[] = INCGFX_U32("graphics/items/icons/lunar_wing.png", ".4bpp.smol");
+const u16 gItemIconPalette_LunarWing[] = INCGFX_U16("graphics/items/icon_palettes/lunar_wing.pal", ".gbapal");
+const u32 gItemIcon_Coupon1[] = INCGFX_U32("graphics/items/icons/coupon_1.png", ".4bpp.smol");
+const u16 gItemIconPalette_Coupon1[] = INCGFX_U16("graphics/items/icon_palettes/coupon_1.pal", ".gbapal");
+const u32 gItemIcon_Coupon2[] = INCGFX_U32("graphics/items/icons/coupon_2.png", ".4bpp.smol");
+const u16 gItemIconPalette_Coupon2[] = INCGFX_U16("graphics/items/icon_palettes/coupon_2.pal", ".gbapal");
+const u32 gItemIcon_Coupon3[] = INCGFX_U32("graphics/items/icons/coupon_3.png", ".4bpp.smol");
+const u16 gItemIconPalette_Coupon3[] = INCGFX_U16("graphics/items/icon_palettes/coupon_3.pal", ".gbapal");
+const u32 gItemIcon_SecretPotion[] = INCGFX_U32("graphics/items/icons/secret_potion.png", ".4bpp.smol");
+const u16 gItemIconPalette_SecretPotion[] = INCGFX_U16("graphics/items/icon_palettes/secret_potion.pal", ".gbapal");
+const u32 gItemIcon_MagnetTrainPass[] = INCGFX_U32("graphics/items/icons/magnet_train_pass.png", ".4bpp.smol");
+const u16 gItemIconPalette_MagnetTrainPass[] = INCGFX_U16("graphics/items/icon_palettes/magnet_train_pass.pal", ".gbapal");
+
 const u32 gItemIcon_EonTicket[] = INCGFX_U32("graphics/items/icons/eon_ticket.png", ".4bpp.smol");
 const u16 gItemIconPalette_EonTicket[] = INCGFX_U16("graphics/items/icon_palettes/eon_ticket.pal", ".gbapal");
 

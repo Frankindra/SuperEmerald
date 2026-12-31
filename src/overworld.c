@@ -2597,8 +2597,17 @@ bool32 SE_RefreshSavedMapObjects(void)
     case MAP_STARK_MOUNTAIN_ROOM2_EAST_SINNOH:
         movedObjectFlag = FLAG_ITEM_STARKMOUNTAIN_ROOM2_MAX_ELIXIR;
         break;
+    case MAP_MT_CORONET_2F_SINNOH:
+        movedObjectFlag = FLAG_ITEM_MTCORONET_2F_TM80;
+        break;
+    case MAP_GALACTIC_HQ_3F_SINNOH:
+        movedObjectFlag = FLAG_ITEM_GALACTICHQ_3F_TM21;
+        break;
+    case MAP_GREAT_MARSH_SINNOH:
+        movedObjectFlag = FLAG_ITEM_GREATMARSH_GREEN_SHARD;
+        break;
     }
-    if (movedObjectFlag != 0 || map == MAP_ROUTE206_SINNOH)
+    if (movedObjectFlag != 0 || map == MAP_ROUTE206_SINNOH || map == MAP_ROUTE47_HNS)
     {
         // Refresh the moved objects when Continue loads a save made before the update.
         for (u32 i = 0; i < events->objectEventCount && i < OBJECT_EVENT_TEMPLATES_COUNT; i++)
@@ -2613,6 +2622,11 @@ bool32 SE_RefreshSavedMapObjects(void)
             if (movedObjectFlag != 0)
             {
                 if (rom->flagId != movedObjectFlag)
+                    continue;
+            }
+            else if (map == MAP_ROUTE47_HNS)
+            {
+                if (rom->graphicsId != OBJ_EVENT_GFX_CAMPER_HNS || rom->x != 71 || rom->y != 38)
                     continue;
             }
             else if (rom->graphicsId != OBJ_EVENT_GFX_CYCLING_TRIATHLETE_F || rom->y != 49)

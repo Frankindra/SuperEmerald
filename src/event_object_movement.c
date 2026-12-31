@@ -2681,11 +2681,11 @@ static bool32 IsGoldenrodCity(void)
         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_GOLDENROD_CITY_HNS);
 }
 
-static bool32 IsGoldenrodTrackPassage(s16 x, s16 y)
+static bool32 IsGoldenrodTrackPassage(s16 x, s16 y, u8 clearanceRows)
 {
     x -= MAP_OFFSET;
     y -= MAP_OFFSET;
-    return x >= 32 && x <= 35 && y >= 18 && y <= 20;
+    return x >= 32 && x <= 35 && y >= 18 && y <= 20 + clearanceRows;
 }
 
 // A very tall Pokémon does not fit under this elevated train passage. Reuse
@@ -2696,16 +2696,23 @@ static bool32 ShouldRecallLargeFollowerUnderTracks(void)
     const struct ObjectEvent *player = &gObjectEvents[gPlayerAvatar.objectEventId];
     const struct ObjectEvent *follower;
     const struct ObjectEventGraphicsInfo *graphics;
+    u8 clearanceRows;
     if (!IsGoldenrodCity()
-     || (!IsGoldenrodTrackPassage(player->currentCoords.x, player->currentCoords.y)
-      && !IsGoldenrodTrackPassage(player->previousCoords.x, player->previousCoords.y)))
+     || (!IsGoldenrodTrackPassage(player->currentCoords.x, player->currentCoords.y, 3)
+      && !IsGoldenrodTrackPassage(player->previousCoords.x, player->previousCoords.y, 3)))
         return FALSE;
     follower = GetFollowerObject();
     if (follower == NULL)
         return FALSE;
     // graphicsId remains the Pokémon even while its sprite temporarily becomes a ball.
     graphics = GetObjectEventGraphicsInfo(follower->graphicsId);
-    return graphics != NULL && (graphics->width > 32 || graphics->height > 32);
+    if (graphics == NULL || (graphics->width <= 32 && graphics->height <= 32))
+        return FALSE;
+    // The follower trails the player: its full sprite must clear the lower
+    // rail before it reappears. A 64px follower extends three rows north of its feet.
+    clearanceRows = (graphics->height + 15) / 16 - 1;
+    return IsGoldenrodTrackPassage(player->currentCoords.x, player->currentCoords.y, clearanceRows)
+        || IsGoldenrodTrackPassage(player->previousCoords.x, player->previousCoords.y, clearanceRows);
 }
 
 // Determine whether follower *should* be visible
@@ -10468,11 +10475,138 @@ static void ObjectEventUpdateSubpriority(struct ObjectEvent *objEvent, struct Sp
 }
 
 #if OW_LARGE_OW_SUPPORT
-// Goldenrod's two-part street signs and three-part lamps use foreground art.
-// A sprite can safely move in front of one of these only if its feet are
-// south of the object's base and the same sprite half overlaps no other
-// foreground art. Unknown scenery is always kept in front.
-static bool32 GoldenrodForegroundIsBehind(s16 left, s16 right, s16 top, s16 bottom, s16 feetY)
+// Verified lamp and lantern metatiles from the corresponding secondary
+// tilesets. The offset is measured in map rows from that piece to the base.
+// IDs are tileset-local: identical numbers elsewhere do not match these objects.
+struct FrontagePiece
+{
+    u16 metatileId;
+    u8 baseOffset;
+};
+
+struct FrontageTileset
+{
+    const struct Tileset *tileset;
+    const struct FrontagePiece *pieces;
+    u8 count;
+};
+
+extern const struct Tileset gTileset_BellchimeTrail_Hns;
+extern const struct Tileset gTileset_Blackthorn_Hns;
+extern const struct Tileset gTileset_CeladonCity;
+extern const struct Tileset gTileset_Ecruteak_City_Hns;
+extern const struct Tileset gTileset_Goldenrod_Hns;
+extern const struct Tileset gTileset_Lilycove;
+extern const struct Tileset gTileset_NationalPark_Hns;
+extern const struct Tileset gTileset_OlivineCity_Hns;
+extern const struct Tileset gTileset_RuinsOfAlph_Outside_Hns;
+extern const struct Tileset gTileset_Rustboro;
+extern const struct Tileset gTileset_Rustboro_Sinnoh;
+extern const struct Tileset gTileset_SafariZoneJohto_Hns;
+extern const struct Tileset gTileset_SaffronCity_Hns;
+extern const struct Tileset gTileset_VioletCity_Hns;
+
+static const struct FrontagePiece sFrontage_BellchimeTrail_Hns[] = {
+    { 0x2D2, 1 }, { 0x2F5, 1 }, { 0x386, 1 }, { 0x38B, 1 }, { 0x38E, 1 }, { 0x391, 1 }, { 0x392, 1 }, // cap/middle
+    { 0x2DA, 0 }, { 0x393, 0 }, { 0x396, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Blackthorn_Hns[] = {
+    { 0x298, 1 }, { 0x299, 1 }, { 0x2EA, 1 }, // cap/middle
+    { 0x2A0, 0 }, { 0x2A1, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_CeladonCity[] = {
+    { 0x323, 2 }, { 0x325, 2 }, // cap
+    { 0x32B, 1 }, { 0x32D, 1 }, // cap/middle
+    { 0x333, 0 }, { 0x335, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Ecruteak_City_Hns[] = {
+    { 0x297, 1 }, { 0x2AF, 1 }, { 0x2B7, 1 }, { 0x2BF, 1 }, { 0x2C7, 1 }, { 0x2D2, 1 }, { 0x3BD, 1 }, { 0x3BE, 1 }, // cap/middle
+    { 0x28F, 0 }, { 0x2DA, 0 }, { 0x2E5, 0 }, { 0x3C4, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Goldenrod_Hns[] = {
+    { 0x3B2, 2 }, { 0x3B4, 2 }, // cap
+    { 0x3B9, 1 }, { 0x3BD, 1 }, // cap/middle
+    { 0x34A, 0 }, { 0x3C1, 0 }, { 0x3C5, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Lilycove[] = {
+    { 0x240, 1 }, // cap/middle
+    { 0x2A2, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_NationalPark_Hns[] = {
+    { 0x2DA, 2 }, { 0x2DB, 2 }, { 0x2DD, 2 }, { 0x2DE, 2 }, { 0x2DF, 2 }, // cap
+    { 0x2E3, 1 }, { 0x2E4, 1 }, { 0x2E5, 1 }, // cap/middle
+    { 0x2EB, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_OlivineCity_Hns[] = {
+    { 0x348, 2 }, { 0x34B, 2 }, { 0x3C0, 2 }, // cap
+    { 0x350, 1 }, { 0x353, 1 }, { 0x3C8, 1 }, // cap/middle
+    { 0x358, 0 }, { 0x35B, 0 }, { 0x3D0, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_RuinsOfAlph_Outside_Hns[] = {
+    { 0x330, 1 }, { 0x334, 1 }, { 0x336, 1 }, // cap/middle
+    { 0x331, 0 }, { 0x335, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Rustboro[] = {
+    { 0x212, 1 }, { 0x213, 1 }, // cap/middle
+    { 0x21A, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_Rustboro_Sinnoh[] = {
+    { 0x237, 1 }, { 0x2F6, 1 }, // cap/middle
+    { 0x23F, 0 }, { 0x367, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_SafariZoneJohto_Hns[] = {
+    { 0x2AB, 1 }, { 0x2B3, 1 }, // cap/middle
+    { 0x2BB, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_SaffronCity_Hns[] = {
+    { 0x398, 2 }, { 0x399, 2 }, { 0x39A, 2 }, // cap
+    { 0x3A0, 1 }, { 0x3A1, 1 }, { 0x3A2, 1 }, // cap/middle
+    { 0x3A8, 0 }, { 0x3A9, 0 }, { 0x3AA, 0 }, // base
+};
+static const struct FrontagePiece sFrontage_VioletCity_Hns[] = {
+    { 0x2DF, 1 }, { 0x2EF, 1 }, { 0x2FF, 1 }, { 0x30F, 1 }, { 0x31F, 1 }, { 0x32F, 1 }, { 0x357, 1 }, { 0x377, 1 }, { 0x37E, 1 }, { 0x37F, 1 }, // cap/middle
+    { 0x2E7, 0 }, { 0x2F7, 0 }, { 0x307, 0 }, { 0x317, 0 }, { 0x327, 0 }, { 0x337, 0 }, { 0x347, 0 }, { 0x34F, 0 }, { 0x35F, 0 }, { 0x386, 0 }, { 0x38E, 0 }, // base
+};
+
+#define FRONTAGE_TILESET(name) { &gTileset_##name, sFrontage_##name, ARRAY_COUNT(sFrontage_##name) }
+static const struct FrontageTileset sFrontageTilesets[] = {
+    FRONTAGE_TILESET(BellchimeTrail_Hns),
+    FRONTAGE_TILESET(Blackthorn_Hns),
+    FRONTAGE_TILESET(CeladonCity),
+    FRONTAGE_TILESET(Ecruteak_City_Hns),
+    FRONTAGE_TILESET(Goldenrod_Hns),
+    FRONTAGE_TILESET(Lilycove),
+    FRONTAGE_TILESET(NationalPark_Hns),
+    FRONTAGE_TILESET(OlivineCity_Hns),
+    FRONTAGE_TILESET(RuinsOfAlph_Outside_Hns),
+    FRONTAGE_TILESET(Rustboro),
+    FRONTAGE_TILESET(Rustboro_Sinnoh),
+    FRONTAGE_TILESET(SafariZoneJohto_Hns),
+    FRONTAGE_TILESET(SaffronCity_Hns),
+    FRONTAGE_TILESET(VioletCity_Hns),
+};
+#undef FRONTAGE_TILESET
+
+static const struct FrontageTileset *GetFrontageTileset(void)
+{
+    for (u32 i = 0; i < ARRAY_COUNT(sFrontageTilesets); i++)
+        if (gMapHeader.mapLayout->secondaryTileset == sFrontageTilesets[i].tileset)
+            return &sFrontageTilesets[i];
+    return NULL;
+}
+
+static s16 GetFrontageBaseOffset(const struct FrontageTileset *frontage, u32 id)
+{
+    for (u32 i = 0; i < frontage->count; i++)
+        if (frontage->pieces[i].metatileId == id)
+            return frontage->pieces[i].baseOffset;
+    return -1;
+}
+
+// A sprite half can cover an obstacle only if every foreground piece it
+// overlaps is known and its base is north of the sprite's feet. Unknown
+// scenery (including elevated rails and tunnel roofs) always stays in front.
+static bool32 ForegroundObjectsAreBehind(const struct FrontageTileset *frontage, s16 left, s16 right, s16 top, s16 bottom, s16 feetY)
 {
     const struct MapLayout *layout = gMapHeader.mapLayout;
     u32 primaryCount = GetNumMetatilesInPrimary(layout);
@@ -10483,7 +10617,7 @@ static bool32 GoldenrodForegroundIsBehind(s16 left, s16 right, s16 top, s16 bott
         {
             u32 id = MapGridGetMetatileIdAt(x, y);
             const u16 *tiles;
-            s16 baseY = y;
+            s16 offset;
             if (id >= NUM_METATILES_TOTAL)
                 return FALSE;
             if (id < primaryCount)
@@ -10492,15 +10626,8 @@ static bool32 GoldenrodForegroundIsBehind(s16 left, s16 right, s16 top, s16 bott
                 tiles = layout->secondaryTileset->metatiles + (id - primaryCount) * NUM_TILES_PER_METATILE;
             if (!((tiles[8] | tiles[9] | tiles[10] | tiles[11]) & 0x3FF))
                 continue;
-            switch (id)
-            {
-            case 0x3B2: baseY += 2; break; // lamp cap
-            case 0x3B9: baseY += 1; break; // lamp middle
-            case 0x3C1:                    // lamp base
-            case 0x34A: break;             // signboard
-            default: return FALSE;         // roofs, rails, trees, and all unknown top art
-            }
-            if (baseY >= feetY)
+            offset = GetFrontageBaseOffset(frontage, id);
+            if (offset < 0 || y + offset >= feetY)
                 return FALSE;
             found = TRUE;
         }
@@ -10518,6 +10645,7 @@ static void UpdateObjectEventFrontagePriority(const struct ObjectEvent *objEvent
     bool32 small = (objEvent->isPlayer || objEvent->localId == OBJ_EVENT_ID_FOLLOWER)
         && (sprite->subspriteTables == sOamTables_16x32 || sprite->subspriteTables == sOamTables_32x32);
     bool32 upper = FALSE, lower = FALSE;
+    const struct FrontageTileset *frontage;
     s16 left, right, top, bottom, feetY, halfHeight, side;
     if ((!large && !small) || (sprite->subspriteTableNum != 1
      && (sprite->subspriteTableNum < 6 || sprite->subspriteTableNum > (large ? 8 : 6))))
@@ -10535,7 +10663,8 @@ static void UpdateObjectEventFrontagePriority(const struct ObjectEvent *objEvent
      || MetatileBehavior_IsWarpDoor(MapGridGetMetatileBehaviorAt(objEvent->previousCoords.x, objEvent->previousCoords.y - 1))))
         upper = TRUE;
 
-    if (IsGoldenrodCity())
+    frontage = GetFrontageTileset();
+    if (frontage != NULL)
     {
         // Include both movement endpoints to keep ordering conservative mid-step.
         feetY = min(objEvent->currentCoords.y, objEvent->previousCoords.y);
@@ -10545,9 +10674,9 @@ static void UpdateObjectEventFrontagePriority(const struct ObjectEvent *objEvent
         right = max(objEvent->currentCoords.x, objEvent->previousCoords.x) + side;
         halfHeight = large ? 2 : 1;
         top = feetY - 2 * halfHeight + 1;
-        upper |= GoldenrodForegroundIsBehind(left, right, top, bottom - halfHeight, feetY);
+        upper |= ForegroundObjectsAreBehind(frontage, left, right, top, bottom - halfHeight, feetY);
         if (large)
-            lower = GoldenrodForegroundIsBehind(left, right, feetY - halfHeight + 1, bottom, feetY);
+            lower = ForegroundObjectsAreBehind(frontage, left, right, feetY - halfHeight + 1, bottom, feetY);
     }
     if (upper)
         sprite->subspriteTableNum = lower ? 8 : 6;
