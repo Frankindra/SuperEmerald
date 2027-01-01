@@ -6,10 +6,11 @@ PastoriaCity_EventScript_PtNpc1::
 	end
 
 PastoriaCity_Text_PtNpc1::
-	.string "Some trainers deliberately prevent\n"
-	.string "their Pokémon from evolving.\p"
-	.string "They wait until the Pokémon levels up\n"
-	.string "and learns certain moves.$"
+	.string "Algunos entrenadores impiden a\n"
+	.string "propósito que sus Pokémon\p"
+	.string "evolucionen.\p"
+	.string "Esperan a que suban de nivel y\n"
+	.string "aprendan ciertos movimientos.$"
 
 PastoriaCity_EventScript_PtNpc2::
 	lock
@@ -20,10 +21,10 @@ PastoriaCity_EventScript_PtNpc2::
 	end
 
 PastoriaCity_Text_PtNpc2::
-	.string "Pastoria's gym leader is awesome with\n"
-	.string "his water attacks.\p"
-	.string "You'll know what I mean when you\n"
-	.string "challenge him.$"
+	.string "El Líder del Gimnasio de Pradera es\n"
+	.string "increíble con sus ataques de agua.\p"
+	.string "Ya verás a qué me refiero cuando lo\n"
+	.string "desafíes.$"
 
 PastoriaCity_EventScript_PtNpc2_SNVar0::
 	msgbox PastoriaCity_Text_PtNpc2_SNVar0, MSGBOX_DEFAULT
@@ -31,14 +32,14 @@ PastoriaCity_EventScript_PtNpc2_SNVar0::
 	end
 
 PastoriaCity_Text_PtNpc2_SNVar0::
-	.string "Wasn't the Pastoria Gym leader kind of\n"
-	.string "awesome in all sorts of ways?\p"
-	.string "But don't judge him by the way he looks\n"
-	.string "and acts.\p"
-	.string "I hear he enters professional\n"
-	.string "wrestling matches for prize money.\p"
-	.string "That money goes to help people and\n"
-	.string "Pokémon in trouble.$"
+	.string "¿No era el Líder de Pradera\n"
+	.string "increíble en todos los sentidos?\p"
+	.string "Pero no lo juzgues por su aspecto\n"
+	.string "ni por cómo actúa.\p"
+	.string "He oído que participa en combates\n"
+	.string "de lucha libre por premios.\p"
+	.string "Ese dinero va a ayudar a personas y\n"
+	.string "Pokémon en apuros.$"
 
 PastoriaCity_EventScript_PtNpc3::
 	lock
@@ -51,91 +52,95 @@ PastoriaCity_EventScript_PtNpc3::
 	end
 
 PastoriaCity_Text_PtNpc3::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fiiih?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Fiiih?!$"
 
 PastoriaCity_EventScript_PtNpc4::
 	msgbox PastoriaCity_Text_PtNpc4, MSGBOX_NPC
 	end
 
 PastoriaCity_Text_PtNpc4::
-	.string "Here where I am standing, I'm\n"
-	.string "smack-dab in the middle of town.$"
+	.string "Aquí donde estoy, estoy justo en\n"
+	.string "todo el centro de la ciudad.$"
 
 PastoriaCity_EventScript_PtNpc5::
 	msgbox PastoriaCity_Text_PtNpc5, MSGBOX_NPC
 	end
 
 PastoriaCity_Text_PtNpc5::
-	.string "I'm visiting here to see the GREAT\n"
-	.string "MARSH.\p"
-	.string "I'm staying at the lakeside hotel.$"
+	.string "Estoy de visita para ver el GRAN\n"
+	.string "PANTANO.\p"
+	.string "Me alojo en el hotel del lago.$"
 
 PastoriaCity_EventScript_PtNpc6::
 	msgbox PastoriaCity_Text_PtNpc6, MSGBOX_NPC
 	end
 
 PastoriaCity_Text_PtNpc6::
-	.string "I can't use the hidden move SURF until\n"
-	.string "I beat the local gym leader.$"
+	.string "No puedo usar la MO SURF hasta que\n"
+	.string "venza al Líder de Gimnasio local.$"
 
 PastoriaCity_EventScript_PtNpc7::
 	msgbox PastoriaCity_Text_PtNpc7, MSGBOX_NPC
 	end
 
 PastoriaCity_Text_PtNpc7::
-	.string "Have you been to the Pokémon\n"
-	.string "Mansion? It's on Route 212.\p"
-	.string "The owner, Mr. Backlot, likes to brag\n"
-	.string "about his herd of rare Pokémon.$"
+	.string "¿Has ido a la Mansión Pokémon?\n"
+	.string "Está en la Ruta 212.\p"
+	.string "Al dueño, el Sr. Fortuny, le gusta\n"
+	.string "presumir de su manada de Pokémon\l"
+	.string "raros.$"
 
 PastoriaCity_EventScript_SNPtSCIENTISTM::
 	msgbox PastoriaCity_EventScript_SNPtSCIENTISTM_Text, MSGBOX_NPC
 	end
 
 PastoriaCity_EventScript_SNPtSCIENTISTM_Text::
-	.string "I study rare Pokémon that appear only\n"
-	.string "in the Great Marsh.$"
+	.string "Estudio Pokémon raros que solo\n"
+	.string "aparecen en el Gran Pantano.$"
 
 PastoriaCity_EventScript_SNPtPARASOLLADY::
 	msgbox PastoriaCity_EventScript_SNPtPARASOLLADY_Text, MSGBOX_NPC
 	end
 
 PastoriaCity_EventScript_SNPtPARASOLLADY_Text::
-	.string "Someone gave me a Berry, so I planted\n"
-	.string "it and grew some more.\p"
-	.string "Then, I took the Berries and cooked\n"
-	.string "them into Poffins.\p"
-	.string "All the work is worth it when I see how\n"
-	.string "happy they make my Pokémon!$"
+	.string "Alguien me dio una baya, así que\n"
+	.string "la planté y cultivé más.\p"
+	.string "Luego las cogí y las cociné para\n"
+	.string "hacer Pokochos.\p"
+	.string "¡Todo el esfuerzo merece la pena al\n"
+	.string "ver lo felices que hacen a mis\l"
+	.string "Pokémon!$"
 
 PastoriaCity_EventScript_PtSign1::
 	msgbox PastoriaCity_Text_PtSign1, MSGBOX_SIGN
 	end
 
 PastoriaCity_Text_PtSign1::
-	.string "Pastoria City The Marsh City$"
+	.string "Ciudad Pradera\n"
+	.string "La ciudad del pantano$"
 
 PastoriaCity_EventScript_PtSign2::
 	msgbox PastoriaCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 PastoriaCity_Text_PtSign2::
-	.string "Pastoria City POKéMON GYM LEADER:\n"
-	.string "Crasher Wake The Torrential Masked\l"
-	.string "Master!$"
+	.string "LÍDER DEL GIMNASIO de Ciudad\n"
+	.string "Pradera: Mananti el Destructor\l"
+	.string "¡El maestro enmascarado del\l"
+	.string "torrente!$"
 
 PastoriaCity_EventScript_PtSign3::
 	msgbox PastoriaCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 PastoriaCity_Text_PtSign3::
-	.string "Pastoria Great Marsh Observatory\n"
-	.string "Gate$"
+	.string "Entrada al Observatorio del\n"
+	.string "Gran Pantano de Pradera$"
 
 PastoriaCity_EventScript_PtSign4::
 	msgbox PastoriaCity_Text_PtSign4, MSGBOX_SIGN
 	end
 
 PastoriaCity_Text_PtSign4::
-	.string "Try the Safari Game in Pastoria's\n"
-	.string "Great Marsh!$"
+	.string "¡Prueba el Juego del Safari en el\n"
+	.string "Gran Pantano de Ciudad Pradera!$"

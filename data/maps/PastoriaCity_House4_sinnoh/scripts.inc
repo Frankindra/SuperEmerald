@@ -12,11 +12,12 @@ PastoriaCity_House4_EventScript_SNMoveRelearner::
 	end
 
 PastoriaCity_House4_Text_SNIntro::
-	.string "Everyone calls me the Pokémon Move\n"
-	.string "Maniac. I prefer Move Tutor.\p"
-	.string "I can teach your Pokémon an Egg Move\n"
-	.string "it could learn by breeding.\p"
-	.string "Bring me a HEART SCALE for each move.$"
+	.string "Todos me llaman el Maníaco de los\n"
+	.string "Movimientos. Prefiero Tutor.\p"
+	.string "Puedo enseñar a tu Pokémon un\n"
+	.string "movimiento huevo por crianza.\p"
+	.string "Tráeme una ESCAMA CORAZÓN por cada\n"
+	.string "movimiento.$"
 
 PastoriaCity_House4_EventScript_PtNpc2::
 	lock
@@ -26,7 +27,7 @@ PastoriaCity_House4_EventScript_PtNpc2::
 	end
 
 PastoriaCity_House4_Text_PtNpc2_0::
-	.string "I often go to Solaceon Town for my big\n"
-	.string "brother.\p"
-	.string "The newspaper there gives me Heart\n"
-	.string "Scales for running errands.$"
+	.string "Suelo ir a Pueblo Sosiego por mi\n"
+	.string "hermano mayor.\p"
+	.string "El periódico de allí me da Escamas\n"
+	.string "Corazón por hacer recados.$"

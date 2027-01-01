@@ -8,16 +8,16 @@ Route40_EventScript_Elaine::
 	end
 
 Route40_Text_SwimmerfElaineAfter::
-	.string "I'd say I'm a better swimmer\n"
-	.string "than you. Yeah!$"
+	.string "Diría que nado mejor que tú.\n"
+	.string "¡Claro que sí!$"
 
 Route40_Text_SwimmerfElaineBeaten::
-	.string "I lost that one!$"
+	.string "¡Ese combate lo perdí!$"
 
 Route40_Text_SwimmerfElaineSeen::
-	.string "Are you going to Cianwood?\p"
-	.string "How about a quick battle\n"
-	.string "first?$"
+	.string "¿Vas a Ciudad Orquídea?\p"
+	.string "¿Qué tal un combate rápido\n"
+	.string "antes?$"
 
 Route40_EventScript_Youngster::
 	lock
@@ -28,10 +28,10 @@ Route40_EventScript_Youngster::
 	end
 
 Route40_Text_StandingYoungster::
-	.string "The gate here leads to the Pokémon\n"
+	.string "Esta entrada lleva al Pokémon\n"
 	.string "World Tournament.\p"
-	.string "I like to watch trainers from all\n"
-	.string "over the world battle there!$"
+	.string "¡Me gusta ver combatir allí a\n"
+	.string "Entrenadores de todo el mundo!$"
 
 Route40_EventScript_Woman1::
 	lock
@@ -42,8 +42,9 @@ Route40_EventScript_Woman1::
 	end
 
 Route40_Text_Lass1::
-	.string "Although you can't see it from here,\n"
-	.string "Cianwood is across the sea.$"
+	.string "Aunque desde aquí no se ve,\n"
+	.string "Ciudad Orquídea está al otro\l"
+	.string "lado del mar.$"
 
 Route40_EventScript_Simon::
 	trainerbattle_single TRAINER_SIMON_HNS, Route40_Text_SwimmermSimonSeen, Route40_Text_SwimmermSimonBeaten
@@ -51,16 +52,16 @@ Route40_EventScript_Simon::
 	end
 
 Route40_Text_SwimmermSimonAfter::
-	.string "Cianwood City is a good\n"
-	.string "distance away from here.$"
+	.string "Ciudad Orquídea está bastante\n"
+	.string "lejos de aquí.$"
 
 Route40_Text_SwimmermSimonBeaten::
-	.string "OK! Uncle! I give!$"
+	.string "¡Vale! ¡Basta! ¡Me rindo!$"
 
 Route40_Text_SwimmermSimonSeen::
-	.string "You have to warm up before\n"
-	.string "going into the water.\p"
-	.string "That's basic.$"
+	.string "Hay que calentar antes de\n"
+	.string "meterse en el agua.\p"
+	.string "Es lo básico.$"
 
 Route40_EventScript_Paula::
 	trainerbattle_single TRAINER_PAULA_HNS, Route40_Text_SwimmerfPaulaSeen, Route40_Text_SwimmerfPaulaBeaten
@@ -68,16 +69,16 @@ Route40_EventScript_Paula::
 	end
 
 Route40_Text_SwimmerfPaulaAfter::
-	.string "While I float like this,\n"
-	.string "the waves carry me along.$"
+	.string "Mientras floto así,\n"
+	.string "las olas me llevan.$"
 
 Route40_Text_SwimmerfPaulaBeaten::
-	.string "Ooh, I'm feeling dizzy!$"
+	.string "¡Uy, me estoy mareando!$"
 
 Route40_Text_SwimmerfPaulaSeen::
-	.string "No inner tube for me.\p"
-	.string "I'm hanging on to a sea\n"
-	.string "Pokémon!$"
+	.string "Nada de flotador para mí.\p"
+	.string "¡Me agarro a un Pokémon\n"
+	.string "marino!$"
 
 Route40_EventScript_Randall::
 	trainerbattle_single TRAINER_RANDALL_HNS, Route40_Text_SwimmermRandallSeen, Route40_Text_SwimmermRandallBeaten
@@ -85,22 +86,23 @@ Route40_EventScript_Randall::
 	end
 
 Route40_Text_SwimmermRandallAfter::
-	.string "Swimming exercises your\n"
-	.string "entire body. It's healthy.$"
+	.string "Nadar ejercita todo el\n"
+	.string "cuerpo. Es muy sano.$"
 
 Route40_Text_SwimmermRandallBeaten::
-	.string "Uh-oh. I lost…$"
+	.string "Vaya… He perdido…$"
 
 Route40_Text_SwimmermRandallSeen::
-	.string "Hey, you're young and fit!\p"
-	.string "Don't ride your Pokémon!\n"
-	.string "Swim!$"
+	.string "¡Eh, eres joven y estás en forma!\p"
+	.string "¡No montes en tu Pokémon!\n"
+	.string "¡Nada!$"
 
 Route40_Text_Monica::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Monica:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Glad to meet you.\n"
-	.string "I'm Monica of the WEEKDAY FAMILY.\p"
-	.string "Monday is my favorite day. I like to\n"
-	.string "start the week here by the sea.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mónica:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Encantada de conocerte.\n"
+	.string "Soy Mónica, de la FAMILIA SEMANAL.\p"
+	.string "El lunes es mi día favorito.\n"
+	.string "Me gusta empezar la semana aquí,\l"
+	.string "junto al mar.$"
 
 SE_J_Route40_hns_Rotue40_EventScript_Monica::
 	msgbox Route40_Text_Monica, MSGBOX_NPC

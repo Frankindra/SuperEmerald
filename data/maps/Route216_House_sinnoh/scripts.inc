@@ -7,8 +7,8 @@ Route216_House_EventScript_PtNpc1::
 	end
 
 Route216_House_Text_PtNpc1::
-	.string "Yahoo! This lodge's seen better days,\n"
-	.string "but relax, make yourself at home!$"
+	.string "¡Yuju! Esta cabaña ha visto tiempos\n"
+	.string "mejores, pero ¡como en tu casa!$"
 
 Route216_House_EventScript_PtNpc2::
 	lock
@@ -18,14 +18,13 @@ Route216_House_EventScript_PtNpc2::
 	end
 
 Route216_House_Text_PtNpc2_0::
-	.string "I don't have Thick Fat like some\n"
-	.string "Pokémon.\p"
-	.string "That's why I'm bundled up in layers of\n"
-	.string "thick clothes.\p"
-	.string "Incidentally, do you know what the\n"
-	.string "ability Thick Fat does?\p"
-	.string "It halves the damage taken from Ice-\n"
-	.string "and Fire-type moves.$"
+	.string "No tengo Sebo como algunos Pokémon.\p"
+	.string "Por eso llevo encima tantas capas\n"
+	.string "de ropa gruesa.\p"
+	.string "Por cierto, ¿sabes lo que hace la\n"
+	.string "habilidad Sebo?\p"
+	.string "Reduce a la mitad el daño de los\n"
+	.string "movimientos de tipo Hielo y Fuego.$"
 
 Route216_House_EventScript_SNBedEnd::
 	releaseall
@@ -41,7 +40,8 @@ Route216_House_EventScript_SNBed::
 	goto Route216_House_EventScript_SNBedEnd
 
 Route216_House_Text_SNRested::
-	.string "You and your Pokémon are fully rested!$"
+	.string "¡Tú y tus Pokémon habéis descansado\n"
+	.string "del todo!$"
 
 Route216_House_Text_SNBed::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"

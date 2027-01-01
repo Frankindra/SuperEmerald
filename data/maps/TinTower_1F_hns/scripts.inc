@@ -4,38 +4,40 @@ TinTower_1F_hns_MapScripts::
 
 
 TinTower_1F_Sage2_Text::
-	.string "When the BRASS TOWER burned down,\n"
-	.string "three nameless Pokémon were said\l"
-	.string "to have perished. It was tragic.\p"
-	.string "However…\p"
-	.string "A rainbow-colored Pokémon…\n"
-	.string "In other words…\p"
-	.string "Ho-Oh descended from the sky and\n"
-	.string "gave new life to the three Pokémon.\p"
-	.string "They are…\n"
-	.string "Suicune, Entei and Raikou.\p"
-	.string "That is what they say.$"
+	.string "Cuando ardió la TORRE LATÓN, se\n"
+	.string "dice que perecieron tres Pokémon\l"
+	.string "sin nombre. Fue una tragedia.\p"
+	.string "Sin embargo…\p"
+	.string "Un Pokémon de color arcoíris…\n"
+	.string "En otras palabras…\p"
+	.string "Ho-Oh descendió del cielo y dio\n"
+	.string "nueva vida a esos tres Pokémon.\p"
+	.string "Son…\n"
+	.string "Suicune, Entei y Raikou.\p"
+	.string "Eso es lo que cuentan.$"
 
 SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageB::
 	msgbox TinTower_1F_Sage2_Text, MSGBOX_NPC
 	end
 
 TinTower_1F_Sage4_Text2::
-	.string "The legendary Pokémon are said\n"
-	.string "to embody three powers…\p"
-	.string "The lightning that struck the TOWER.\n"
-	.string "The fire that burned the TOWER.\p"
-	.string "And the rain that put out the fire…$"
+	.string "Se dice que los Pokémon legendarios\n"
+	.string "encarnan tres poderes…\p"
+	.string "El rayo que golpeó la TORRE.\n"
+	.string "El fuego que arrasó la TORRE.\p"
+	.string "Y la lluvia que apagó el fuego…$"
 
 SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageA::
 	msgbox TinTower_1F_Sage4_Text2, MSGBOX_NPC
 	end
 
 TinTower_1F_Sage6_Text2::
-	.string "Of the legendary Pokémon, Suicune\n"
-	.string "is said to be the closest to Ho-Oh.\p"
-	.string "Keep an eye on the path to the tower.\n"
-	.string "Suicune moves like the north wind.$"
+	.string "De los Pokémon legendarios, se\n"
+	.string "dice que Suicune es el más\l"
+	.string "cercano a Ho-Oh.\p"
+	.string "Vigila el camino hacia la torre.\n"
+	.string "Suicune se mueve como el viento\l"
+	.string "del norte.$"
 
 SE_J_TinTower_1F_hns_TinTower_1F_EventScript_SageC::
 	msgbox TinTower_1F_Sage6_Text2, MSGBOX_NPC

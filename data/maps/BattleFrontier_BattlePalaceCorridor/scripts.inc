@@ -120,30 +120,31 @@ BattleFrontier_BattlePalaceCorridor_Movement_AttendantEnterBattleRoom:
 	step_end
 
 BattleFrontier_BattlePalaceCorridor_Text_PeopleAndMonAreSame:
-	.string "People and Pokémon, they are but\n"
-	.string "the same…\p"
-	.string "Their individual nature makes them\n"
-	.string "good at certain things, and not good\l"
-	.string "at others.$"
+	.string "Las personas y los Pokémon somos\n"
+	.string "igual…\p"
+	.string "Nuestra naturaleza nos hace buenos\n"
+	.string "en unas cosas y no tan buenos\l"
+	.string "en otras.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_LetMonDoWhatItLikes:
-	.string "Rather than trying to make a Pokémon\n"
-	.string "do what it dislikes, try to let it do\l"
-	.string "what it likes and is good at doing.\p"
-	.string "Put yourself in the Pokémon's position\n"
-	.string "and consider what moves it would like.$"
+	.string "En lugar de obligar a un Pokémon\n"
+	.string "a hacer lo que detesta, deja que\l"
+	.string "haga lo que le gusta y se le da bien.\p"
+	.string "Ponte en el lugar del Pokémon y\n"
+	.string "piensa qué movimientos preferiría.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_MonDifferentWhenCornered:
-	.string "A Pokémon's nature is a remarkable\n"
-	.string "thing…\p"
-	.string "Some Pokémon behave in a completely\n"
-	.string "different way when they are cornered.$"
+	.string "La naturaleza de un Pokémon es algo\n"
+	.string "asombroso…\p"
+	.string "Algunos se comportan de una forma\n"
+	.string "totalmente distinta al verse\l"
+	.string "contra las cuerdas.$"
 
 BattleFrontier_BattlePalaceCorridor_Text_BeginningToUnderstandNature:
-	.string "Are you beginning to understand how\n"
-	.string "a Pokémon's nature makes it behave?$"
+	.string "¿Empiezas a comprender cómo influye\n"
+	.string "la naturaleza en un Pokémon?$"
 
 BattleFrontier_BattlePalaceCorridor_Text_HeartfeltBondBetweenYouAndMons:
-	.string "Ah… I see a strong, heartfelt bond\n"
-	.string "between you and your Pokémon…$"
+	.string "Ah… Veo un vínculo fuerte y sincero\n"
+	.string "entre tú y tus Pokémon…$"
 

@@ -8,16 +8,16 @@ Route211_East_EventScript_Katherine::
 	end
 
 Route211_East_Text_KatherinePost::
-	.string "Even on cold days, just being with my\n"
-	.string "Noctowl keeps me warm!$"
+	.string "¡Hasta en los días fríos, estar con\n"
+	.string "mi Noctowl me mantiene calentita!$"
 
 Route211_East_Text_KatherineDefeat::
-	.string "We did our best. That's what matters.\n"
-	.string "Right?$"
+	.string "Lo hicimos lo mejor posible. Eso es\n"
+	.string "lo que importa, ¿verdad?$"
 
 Route211_East_Text_KatherineIntro::
-	.string "I go everywhere with my Noctowl. We're\n"
-	.string "gonna show you owl best! Ha!$"
+	.string "Voy a todas partes con mi Noctowl.\n"
+	.string "¡Te daremos una lección nocturna!$"
 
 Route211_East_EventScript_Nick::
 	trainerbattle_single TRAINER_CHAD_SINNOH, Route211_East_Text_NickIntro, Route211_East_Text_NickDefeat
@@ -25,15 +25,15 @@ Route211_East_EventScript_Nick::
 	end
 
 Route211_East_Text_NickPost::
-	.string "I'll wait here for a weaker-looking\n"
-	.string "trainer and then ambush them!$"
+	.string "¡Esperaré aquí a un Entrenador más\n"
+	.string "débil para tenderle una emboscada!$"
 
 Route211_East_Text_NickDefeat::
-	.string "I did a lot to conceal myself, too…$"
+	.string "Y eso que me oculté muy bien…$"
 
 Route211_East_Text_NickIntro::
-	.string "Speed is a ninja's best weapon! Can\n"
-	.string "you keep up?$"
+	.string "¡La velocidad es la mejor arma de un\n"
+	.string "ninja! ¿Podrás seguirme el ritmo?$"
 
 Route211_East_EventScript_Sean::
 	trainerbattle_single TRAINER_HITOSHI_SINNOH, Route211_East_Text_SeanIntro, Route211_East_Text_SeanDefeat
@@ -41,17 +41,17 @@ Route211_East_EventScript_Sean::
 	end
 
 Route211_East_Text_SeanPost::
-	.string "I don't reminisce over yesterday. I\n"
-	.string "don't think about tomorrow.\p"
-	.string "I only live today to the fullest.\p"
-	.string "That's my policy!$"
+	.string "No añoro el ayer ni pienso en el\n"
+	.string "mañana.\p"
+	.string "Solo vivo el presente al máximo.\p"
+	.string "¡Esa es mi filosofía!$"
 
 Route211_East_Text_SeanDefeat::
-	.string "I don't get why we can't win.$"
+	.string "No entiendo por qué no ganamos.$"
 
 Route211_East_Text_SeanIntro::
-	.string "Hah! Hah! I'm psyched for this! Here\n"
-	.string "goes!$"
+	.string "¡Ja, ja! ¡Estoy motivadísimo! ¡Allá\n"
+	.string "vamos!$"
 
 Route211_East_EventScript_Harry::
 	trainerbattle_single TRAINER_KIYO_SINNOH, Route211_East_Text_HarryIntro, Route211_East_Text_HarryDefeat
@@ -61,8 +61,8 @@ Route211_East_EventScript_Harry::
 	end
 
 Route211_East_Text_HarryPost::
-	.string "Celestic Town is an old town. I'm sure\n"
-	.string "to find something cool.$"
+	.string "Pueblo Caelestis es muy antiguo.\n"
+	.string "Seguro que hallo algo interesante.$"
 
 Route211_East_EventScript_Harry_Rematch::
 	trainerbattle_rematch TRAINER_KIYO_SINNOH, Route211_East_Text_HarryIntro, Route211_East_Text_HarryDefeat
@@ -70,51 +70,53 @@ Route211_East_EventScript_Harry_Rematch::
 	end
 
 Route211_East_Text_HarryDefeat::
-	.string "My investigation has revealed the\n"
-	.string "trainer to be tough! Ouch…$"
+	.string "¡Mi investigación revela que eres\n"
+	.string "un Entrenador muy duro! Ay…$"
 
 Route211_East_Text_HarryIntro::
-	.string "Whilst exploring the ruins, I spotted\n"
-	.string "a trainer! I must investigate!$"
+	.string "¡Explorando las ruinas vi a alguien!\n"
+	.string "¡Debo investigarlo de inmediato!$"
 
 Route211_East_EventScript_SNPtACETRAINERM::
 	msgbox Route211_East_EventScript_SNPtACETRAINERM_Text, MSGBOX_NPC
 	end
 
 Route211_East_EventScript_SNPtACETRAINERM_Text::
-	.string "Let me explain how that move works\n"
-	.string "without getting too technical.\p"
-	.string "Let's say your opponent raises its\n"
-	.string "Defense using HARDEN.\p"
-	.string "Your Pokémon can use PSYCH UP to get\n"
-	.string "the same Defense boost as its foe.\p"
-	.string "Basically, your Pokémon gets the same\n"
-	.string "status boosts as its target.$"
+	.string "Te explicaré cómo funciona ese\n"
+	.string "movimiento sin muchos tecnicismos.\p"
+	.string "Digamos que tu rival sube su\n"
+	.string "Defensa usando FORTALEZA.\p"
+	.string "Tu Pokémon puede usar MÁS PSIQUE\n"
+	.string "para copiar esa subida de Defensa.\p"
+	.string "En resumen, tu Pokémon copia las\n"
+	.string "mejoras de estado de su objetivo.$"
 
 Route211_East_EventScript_PtSign1::
 	msgbox Route211_East_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route211_East_Text_PtSign1::
-	.string "TRAINER Tips Even Veterans can get\n"
-	.string "lost inside of Mt. Coronet.\p"
-	.string "TRAINERS should check their supply of\n"
-	.string "medicine and items before trying to\l"
-	.string "venture through.$"
+	.string "PISTAS ENTRENADOR: Hasta los\n"
+	.string "veteranos se pierden en el Monte\l"
+	.string "Corona.\p"
+	.string "Se aconseja revisar las medicinas y\n"
+	.string "objetos antes de adentrarse en él.$"
 
 Route211_East_EventScript_PtSign2::
 	msgbox Route211_East_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route211_East_Text_PtSign2::
-	.string "Rt. 211 Mt. Coronet$"
+	.string "Ruta 211\n"
+	.string "Monte Corona$"
 
 Route211_East_EventScript_PtSign3::
 	msgbox Route211_East_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route211_East_Text_PtSign3::
-	.string "Rt. 211 Celestic Town$"
+	.string "Ruta 211\n"
+	.string "Pueblo Caelestis$"
 
 Route211_East_sinnoh_EventScript_SNHoneyTree::
 	lock

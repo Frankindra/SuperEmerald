@@ -7,9 +7,9 @@ SE_J_GoldenrodCity_GameCorner_hns_GoldenrodCity_GameCorner_PrizeRoom_EventScript
 	end
 
 GoldenrodCity_GameCorner_Text_PrizeVendorIntro::
-    .string "Welcome!\p"
-    .string "We exchange your game coins for\n"
-    .string "fabulous prizes!$"
+	.string "¡Bienvenido!\p"
+	.string "¡Canjeamos tus fichas por premios\n"
+	.string "fabulosos!$"
 
 SE_J_GoldenrodCity_GameCorner_hns_GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTMs::
 	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorIntro, MSGBOX_NPC
@@ -24,9 +24,9 @@ GoldenrodCity_GameCorner_EventScript_PokefanM::
 	end
 
 GoldenrodCity_GameCorner_Text_PokefanM1::
-    .string "I just love this new slot machine.\p"
-    .string "It's more of a challenge than the\n"
-    .string "ones in Celadon.$"
+	.string "Me encanta esta nueva tragaperras.\p"
+	.string "Supone todo un reto comparado con\n"
+	.string "las de Ciudad Azulona.$"
 
 GoldenrodCity_GameCorner_EventScript_PokefanM2::
 	lock
@@ -37,10 +37,10 @@ GoldenrodCity_GameCorner_EventScript_PokefanM2::
 	end
 
 GoldenrodCity_GameCorner_Text_PokefanM2::
-    .string "I couldn't win at the slots, and I\n"
-    .string "blew it on roulette.\p"
-    .string "I got so furious, I tossed out my\n"
-    .string "COIN CASE in the UNDERGROUND.$"
+	.string "No gané en las tragaperras y lo\n"
+	.string "perdí todo en la ruleta.\p"
+	.string "Me dio tanta rabia que tiré mi\n"
+	.string "MONEDERO en el SUBTERRÁNEO.$"
 
 GoldenrodCity_GameCorner_EventScript_Gentleman::
 	lock
@@ -51,9 +51,9 @@ GoldenrodCity_GameCorner_EventScript_Gentleman::
 	end
 
 GoldenrodCity_GameCorner_Text_Gentleman::
-    .string "I taught Psychic to my Pokémon.\p"
-    .string "It was hard to get enough coins for\n"
-    .string "it, but it was worth it.$"
+	.string "Le enseñé Psíquico a mi Pokémon.\p"
+	.string "Costó conseguir tantas fichas,\n"
+	.string "pero mereció la pena.$"
 
 GoldenrodCity_GameCorner_EventScript_Pharmacist::
 	lock
@@ -64,9 +64,9 @@ GoldenrodCity_GameCorner_EventScript_Pharmacist::
 	end
 
 GoldenrodCity_GameCorner_Text_Pharmacist::
-    .string "I always play this slot machine.\n"
-    .string "It pays out more than others,\l"
-    .string "I think.$"
+	.string "Siempre juego en esta tragaperras.\n"
+	.string "Creo que da más premios que las\l"
+	.string "demás.$"
 
 GoldenrodCity_GameCorner_EventScript_CooltrainerM::
 	lock
@@ -77,8 +77,8 @@ GoldenrodCity_GameCorner_EventScript_CooltrainerM::
 	end
 
 GoldenrodCity_GameCorner_Text_CooltrainerM::
-    .string "Life is a gamble. I'm going to pull\n"
-    .string "till I drop!$"
+	.string "La vida es puro azar. ¡Tiraré de\n"
+	.string "la palanca hasta que no pueda más!$"
 
 GoldenrodCity_GameCorner_EventScript_Hiker::
 	lock
@@ -89,7 +89,8 @@ GoldenrodCity_GameCorner_EventScript_Hiker::
 	end
 
 GoldenrodCity_GameCorner_Text_MoveTutorInside::
-    .string "Wahahah! The coins keep rolling in!$"
+	.string "¡Bua, ja, ja! ¡No dejan de caer\n"
+	.string "fichas!$"
 
 GoldenrodCity_GameCorner_EventScript_VFAttendant2::
 	lock
@@ -103,8 +104,8 @@ GoldenrodCity_GameCorner_EventScript_VFAttendant2::
 @ Voltorb Flip Menu Option Strings
 
 GoldenrodCity_GameCorner_Text_VFAttendant2::
-	.string "Try the other side of\n"
-	.string "the table, pal.$"
+	.string "Prueba por el otro lado de\n"
+	.string "la mesa, colega.$"
 
 GoldenrodCity_GameCorner_EventScript_VFAttendant1::
 	lock
@@ -116,12 +117,13 @@ GoldenrodCity_GameCorner_EventScript_VFAttendant1::
 	end
 
 GoldenrodCity_GameCorner_Text_VFAttendant1::
-	.string "You want to play Voltorb FLIP?\p"
-	.string "You need to be on the other\n"
-	.string "side of the table.$"
+	.string "¿Quieres jugar al GIRAVOLTORB?\p"
+	.string "Tienes que ponerte al otro lado\n"
+	.string "de la mesa.$"
 
 GoldenrodCity_GameCorner_Text_VF_Welcome::
-	.string "Welcome to Voltorb FLIP!\p$"
+	.string "¡Bienvenido a GIRAVOLTORB!\p"
+	.string "$"
 
 GoldenrodCity_GameCorner_EventScript_VF_NoCoinCase::
 	msgbox GoldenrodCity_GameCorner_Text_VF_NeedCoinCase, MSGBOX_DEFAULT
@@ -129,7 +131,7 @@ GoldenrodCity_GameCorner_EventScript_VF_NoCoinCase::
 	end
 
 GoldenrodCity_GameCorner_Text_VF_NeedCoinCase::
-	.string "Oh? You don't have a COIN CASE.$"
+	.string "¿Eh? No tienes ningún MONEDERO.$"
 
 GoldenrodCity_GameCorner_EventScript_CoinsClerk::
 	lock
@@ -144,4 +146,5 @@ GoldenrodCity_GameCorner_EventScript_CoinsClerk::
 	goto MauvilleCity_GameCorner_EventScript_ChooseCoinsDefault50
 
 GoldenrodCity_GameCorner_Text_ThisIsGoldenrodGameCorner::
-	.string "This is the Goldenrod Game Corner.$"
+	.string "Este es el Casino de Ciudad\n"
+	.string "Trigal.$"

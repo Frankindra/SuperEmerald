@@ -272,119 +272,116 @@ PokemonWorldTournamentPreBattleRoom_Movement_PlayerEnterDoor:
 	step_end
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound1:
-	.string "Your round-of-16 match is next.\n"
-	.string "Are you ready?$"
+	.string "Tu combate de octavos es ahora.\n"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForRound2:
-	.string "Your quarterfinal match is next.\n"
-	.string "Are you ready?$"
+	.string "Tu combate de cuartos es ahora.\n"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForSemifinals:
-	.string "Your semifinal match is next.\n"
-	.string "Are you ready?$"
+	.string "Tu combate de semifinal es ahora.\n"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForFinals:
-	.string "Your final match is next.\n"
-	.string "Are you ready?$"
+	.string "Tu combate final es ahora.\n"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_RightThisWay:
-	.string "Right this way, please.$"
+	.string "Por aquí, por favor.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "Thank you for competing!\p"
-	.string "I'll restore your Pokémon to\n"
-	.string "full health.$"
+	.string "¡Gracias por competir!\p"
+	.string "Voy a curar por completo a tus\n"
+	.string "Pokémon.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_Round1Complete:
-	.string "All round-of-16 matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todos los combates\n"
+	.string "de octavos de final.\p"
+	.string "¡Estos son los equipos clasificados!$"
 
 PokemonWorldTournamentPreBattleRoom_Text_Round2Complete:
-	.string "All quarterfinal matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todos los combates\n"
+	.string "de cuartos de final.\p"
+	.string "¡Estos son los equipos clasificados!$"
 
 PokemonWorldTournamentPreBattleRoom_Text_SemifinalsComplete:
-	.string "All semifinal matches have been\n"
-	.string "completed.\p"
-	.string "These are the teams that advanced!$"
+	.string "Han terminado todos los combates\n"
+	.string "de semifinales.\p"
+	.string "¡Estos son los equipos clasificados!$"
 
 @ Unused
 PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForRound2:
-	.string "Congratulations for getting through\n"
-	.string "the 1st round.\p"
-	.string "The 2nd round is next.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por superar la\n"
+	.string "primera ronda.\p"
+	.string "Ahora viene la segunda ronda.\n"
+	.string "¿Estás listo?$"
 
 @ Unused
 PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForSemifinals:
-	.string "Congratulations for advancing\n"
-	.string "to the semifinals.\p"
-	.string "The best four teams meet in this round.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por pasar a\n"
+	.string "semifinales.\p"
+	.string "Los cuatro mejores se ven aquí.\n"
+	.string "¿Estás listo?$"
 
 @ Unused
 PokemonWorldTournamentPreBattleRoom_Text_CongratsReadyForFinals:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "You're one win from the championship.\n"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "Estás a una victoria del título.\n"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_PlayersNextOpponentIsTrainer:
-	.string "{PLAYER}'s next opponent\n"
-	.string "is this trainer.$"
+	.string "El próximo rival de {PLAYER}\n"
+	.string "es este entrenador.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound1:
-	.string "The tournament is in the round of 16.$"
+	.string "El torneo está en octavos de final.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInRound2:
-	.string "The tournament is in the quarterfinals.$"
+	.string "El torneo está en cuartos de final.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInSemifinals:
-	.string "The tournament is in the semifinals.$"
+	.string "El torneo está en semifinales.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_TourneyInFinals:
-	.string "The tournament is up to the final.$"
+	.string "El torneo ha llegado a la final.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+	.string "¿Quieres guardar la partida y\n"
+	.string "salir del juego?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_RetireYourChallenge:
-	.string "Would you like to retire from your\n"
-	.string "Battle Tournament challenge?$"
+	.string "¿Quieres retirarte de tu desafío\n"
+	.string "del Torneo de Combate?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_SavingDataPleaseWait:
-	.string "I am saving your data.\n"
-	.string "Please wait.$"
+	.string "Estoy guardando tus datos.\n"
+	.string "Espera un momento, por favor.$"
 
 PokemonWorldTournamentPreBattleRoom_Text_RecordLastMatch:
-	.string "Should I record your last match\n"
-	.string "on your FRONTIER PASS?$"
+	.string "¿Registro tu último combate en el\n"
+	.string "PASE DEL FRENTE?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForTuckerSilver:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "For the final match, you will challenge\n"
-	.string "the DOME ACE Tucker.\p"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "En la final te enfrentarás a Tactio,\n"
+	.string "el ASTRO DE LA CÚPULA.\p"
+	.string "¿Estás listo?$"
 
 @ Identical to ReadyForTuckerSilver
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForTuckerGold:
-	.string "Congratulations for advancing\n"
-	.string "to the final match.\p"
-	.string "For the final match, you will challenge\n"
-	.string "the DOME ACE Tucker.\p"
-	.string "Are you ready?$"
+	.string "Enhorabuena por llegar a la final.\p"
+	.string "En la final te enfrentarás a Tactio,\n"
+	.string "el ASTRO DE LA CÚPULA.\p"
+	.string "¿Estás listo?$"
 
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForTuckerSilverShort:
-	.string "Your final battle against Tucker is\n"
-	.string "next. Are you ready?$"
+	.string "Tu combate final contra Tactio\n"
+	.string "es ahora. ¿Estás listo?$"
 
 @ Identical again
 PokemonWorldTournamentPreBattleRoom_Text_ReadyForTuckerGoldShort:
-	.string "Your final battle against Tucker is\n"
-	.string "next. Are you ready?$"
+	.string "Tu combate final contra Tactio\n"
+	.string "es ahora. ¿Estás listo?$"
 
 

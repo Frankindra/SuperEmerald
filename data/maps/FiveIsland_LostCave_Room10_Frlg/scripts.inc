@@ -62,18 +62,17 @@ FiveIsland_LostCave_Room10_Movement_SelphyApproach::
 	step_end
 
 FiveIsland_LostCave_Room10_Text_SelphyIntro::
-	.string "W-what do you intend to do with\n"
-	.string "me?$"
+	.string "¿Q-qué pretendes hacer conmigo?$"
 
 FiveIsland_LostCave_Room10_Text_SelphyDefeat::
-	.string "Oh… I was afraid that you meant to\n"
-	.string "harm me.$"
+	.string "Oh… Temía que quisieras hacerme\n"
+	.string "daño.$"
 
 FiveIsland_LostCave_Room10_Text_MayIAskYouToTakeMeHome::
-	.string "I am so glad that you happened\n"
-	.string "here.\p"
-	.string "I grew rather bored of walking,\n"
-	.string "and I am feeling fatigued.\p"
-	.string "May I ask you to take me home\n"
-	.string "from here?$"
+	.string "Cuánto me alegro de que hayas\n"
+	.string "aparecido por aquí.\p"
+	.string "Me aburrí bastante de caminar\n"
+	.string "y me encuentro fatigada.\p"
+	.string "¿Puedo pedirte que me lleves\n"
+	.string "a casa desde aquí?$"
 

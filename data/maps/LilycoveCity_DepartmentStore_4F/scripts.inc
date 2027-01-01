@@ -56,19 +56,19 @@ LilycoveCity_DepartmentStore_4F_Pokemart_DefenseTMs:
 	pokemartlistend
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
-	.string "Hmm…\p"
-	.string "An attacking move…\n"
-	.string "Or a defensive move…\p"
-	.string "It's no easy matter to decide which TM\n"
-	.string "moves should be taught to Pokémon…$"
+	.string "Hum…\p"
+	.string "Un movimiento ofensivo…\n"
+	.string "O un movimiento defensivo…\p"
+	.string "No es nada fácil decidir qué MT\n"
+	.string "enseñarle a un Pokémon…$"
 
 LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
-	.string "There are so many different kinds of\n"
-	.string "TM moves.\p"
-	.string "A catalog I read said there are fifty\n"
-	.string "different kinds.$"
+	.string "Hay tantos tipos distintos de\n"
+	.string "movimientos de MT…\p"
+	.string "Un catálogo que leí decía que hay\n"
+	.string "cincuenta clases diferentes.$"
 
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
-	.string "I'd like to get all the different TMs,\n"
-	.string "but a Pokémon learns only four moves.$"
+	.string "Querría tener todas las MT, pero un\n"
+	.string "Pokémon solo aprende 4 movimientos.$"
 

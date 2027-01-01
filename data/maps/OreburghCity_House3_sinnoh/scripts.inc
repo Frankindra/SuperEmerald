@@ -7,7 +7,8 @@ OreburghCity_House3_EventScript_PtNpc1::
 	end
 
 OreburghCity_House3_Text_PtNpc1::
-	.string "You're taking a tour of our coal mine?\p"
-	.string "Wonderful! That's excellent of you.\p"
-	.string "It's always good to learn about new\n"
-	.string "things and broaden your horizons!$"
+	.string "¿Estás haciendo una visita a nuestra\n"
+	.string "mina de carbón?\p"
+	.string "¡Estupendo! Me parece excelente.\p"
+	.string "¡Siempre viene bien aprender cosas\n"
+	.string "nuevas y ampliar horizontes!$"

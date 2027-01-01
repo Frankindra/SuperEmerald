@@ -113,33 +113,33 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 	return
 
 PokemonLeague_BrunosRoom_Text_Intro::
-	.string "Fwahahahaha!\p"
-	.string "I am Koga of the Elite Four.\p"
-	.string "I live in the shadows, a ninja!\p"
-	.string "My intricate style will confound\n"
-	.string "and destroy you!\p"
-	.string "Confusion, sleep, poison…\n"
-	.string "Prepare to be the victim of my\l"
-	.string "sinister technique!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Buajajajaja!\p"
+	.string "Soy Koga, del Alto Mando.\p"
+	.string "¡Vivo en las sombras, como ninja!\p"
+	.string "¡Mi complejo estilo te confundirá\n"
+	.string "y te destruirá!\p"
+	.string "Confusión, sueño, veneno…\n"
+	.string "¡Prepárate para ser víctima de\l"
+	.string "mi siniestra técnica!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_BrunosRoom_Text_RematchIntro::
-	.string "Fwahahahaha!\p"
-	.string "So, you have returned to face\n"
-	.string "Koga of the Elite Four!\p"
-	.string "My daughter Janine told me of\n"
-	.string "your battle in Fuchsia.\p"
-	.string "Now it is my turn.\n"
-	.string "Prepare yourself!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "¡Buajajajaja!\p"
+	.string "¡Así que has vuelto para retar\n"
+	.string "a Koga, del Alto Mando!\p"
+	.string "Mi hija Sachiko me habló de tu\n"
+	.string "combate en Ciudad Fucsia.\p"
+	.string "Ahora es mi turno.\n"
+	.string "¡Prepárate!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_BrunosRoom_Text_Defeat::
-	.string "Ah!\n"
-	.string "You have proven your worth!$"
+	.string "¡Ah!\n"
+	.string "¡Has demostrado tu valía!$"
 
 PokemonLeague_BrunosRoom_Text_PostBattle::
-	.string "I subjected you to everything I\n"
-	.string "could muster.\p"
-	.string "But my efforts failed.\n"
-	.string "I must hone my skills.\p"
-	.string "Go on to the next room, and put\n"
-	.string "your abilities to the test!$"
+	.string "Te sometí a todo lo que pude\n"
+	.string "reunir.\p"
+	.string "Pero mis esfuerzos fallaron.\n"
+	.string "Debo pulir mis habilidades.\p"
+	.string "¡Pasa a la siguiente sala y pon\n"
+	.string "a prueba tu destreza!$"
 

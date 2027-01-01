@@ -118,13 +118,13 @@ Route18_EastEntrance_1F_Movement_WalkRight::
 	step_end
 
 Route18_EastEntrance_1F_Text_NeedBicycleForCyclingRoad::
-	.string "You need a BICYCLE to go out on\n"
-	.string "Cycling Road!$"
+	.string "¡Necesitas una BICICLETA para\n"
+	.string "salir al Camino de Bicis!$"
 
 Route18_EastEntrance_1F_Text_CyclingRoadAllUphillFromHere::
-	.string "Cycling Road is all uphill from\n"
-	.string "here.$"
+	.string "Desde aquí, el Camino de Bicis\n"
+	.string "es todo cuesta arriba.$"
 
 Route18_EastEntrance_1F_Text_ExcuseMe::
-	.string "Excuse me!$"
+	.string "¡Perdona!$"
 

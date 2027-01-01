@@ -11,10 +11,10 @@ AzaleaTown_Mart_EventScriptBugCatcher::
 	end
 
 AzaleaMart_Text_BugCatcher::
-	.string "A Great Ball is better for catch-\n"
-	.string "ing Pokémon than a Poké Ball.\p"
-	.string "But Kurt's might be better some-\n"
-	.string "times.$"
+	.string "Una Superball es mejor que una\n"
+	.string "Poké Ball para atrapar Pokémon.\p"
+	.string "Pero a veces las de César pueden\n"
+	.string "ser mejores.$"
 
 AzaleaTown_Mart_EventScriptCooltrainerM::
 	lock
@@ -25,13 +25,13 @@ AzaleaTown_Mart_EventScriptCooltrainerM::
 	end
 
 AzaleaMart_Text_CooltrainerM::
-	.string "Are you able to buy a Great Ball?\n"
-	.string "All I can buy are Poké Balls.\p"
-	.string "I heard that more items become\n"
-	.string "available to buy when you earn\l"
-	.string "gym badges!\p"
-	.string "I wish Kurt would make me some\n"
-	.string "of his custom BALLS.$"
+	.string "¿Puedes comprar Superballs?\n"
+	.string "Yo solo puedo comprar Poké Balls.\p"
+	.string "¡Oí que salen más objetos a la\n"
+	.string "venta al ganar medallas de\l"
+	.string "gimnasio!\p"
+	.string "Ojalá César me hiciera algunas de\n"
+	.string "sus BALLS artesanales.$"
 
 SE_J_AzaleaTown_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
 	setvar VAR_0x8004, 2 @ Azalea stock

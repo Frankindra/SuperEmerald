@@ -302,192 +302,194 @@ BattleFrontier_Lounge7_EventScript_Gentleman::
 	end
 
 BattleFrontier_Lounge7_Text_LeftTutorIntro:
-	.string "Buhahaha!\p"
-	.string "You couldn't tell it from looking now,\n"
-	.string "but I used to be one tough trainer.\p"
-	.string "I had a reputation as the toughest\n"
-	.string "BEAUTY around, I tell you!\p"
+	.string "¡Buajajaja!\p"
+	.string "Ahora no lo parece, pero antaño\n"
+	.string "era una Entrenadora muy dura.\p"
+	.string "¡Tenía fama de ser la BELLA más\n"
+	.string "fuerte de por aquí, te lo digo yo!\p"
 	.string "… … … … … …\p"
-	.string "What is it now?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that blowhard woman over\n"
-	.string "there. I'm actually talented!\p"
-	.string "Let me prove it to you.\n"
-	.string "I can teach your Pokémon special and\l"
-	.string "yet cute moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "¿Qué pasa ahora?\n"
+	.string "No me crees, ¿eh?\p"
+	.string "Yo no soy como esa fanfarrona de\n"
+	.string "ahí. ¡Yo sí que tengo talento!\p"
+	.string "Deja que te lo demuestre.\n"
+	.string "Puedo enseñar a tus Pokémon\l"
+	.string "movimientos especiales y lindos.\p"
+	.string "Pero mis clases no son gratis.\n"
+	.string "¿Qué te parece pagarme con unos\l"
+	.string "pocos Puntos de Batalla?$"
 
 BattleFrontier_Lounge7_Text_LeftTutorWelcomeBack:
-	.string "Buhahaha!\p"
-	.string "Are you back to learn special and\n"
-	.string "yet cute Pokémon moves?$"
+	.string "¡Buajajaja!\p"
+	.string "¿Has vuelto para aprender\n"
+	.string "movimientos especiales y lindos?$"
 
 BattleFrontier_Lounge7_Text_TeachWhichMove:
-	.string "Fine, fine, look here!\n"
-	.string "Which move should I teach?$"
+	.string "¡Bien, bien, mira aquí!\n"
+	.string "¿Qué movimiento te enseño?$"
 
 BattleFrontier_Lounge7_Text_MoveWillBeXBattlePoints:
-	.string "The move {STR_VAR_1}, is it?\n"
-	.string "That will be {STR_VAR_2} Battle Points, okay?$"
+	.string "¿El movimiento {STR_VAR_1}?\n"
+	.string "Serán {STR_VAR_2} Puntos de Batalla,\l"
+	.string "¿de acuerdo?$"
 
 BattleFrontier_Lounge7_Text_TeachMoveToWhichMon:
-	.string "Fine, fine, now pick the Pokémon\n"
-	.string "I should teach the move to.$"
+	.string "Bien, bien, ahora elige al Pokémon\n"
+	.string "al que debo enseñarle el movimiento.$"
 
 BattleFrontier_Lounge7_Text_HaventGotEnoughPoints:
-	.string "What the…\n"
-	.string "You haven't got enough Battle Points!$"
+	.string "Pero bueno…\n"
+	.string "¡No tienes suficientes\l"
+	.string "Puntos de Batalla!$"
 
 BattleFrontier_Lounge7_Text_IllTakeBattlePoints:
-	.string "Do you see how skilled I am now?\n"
-	.string "I'll take your Battle Points, thanks!$"
+	.string "¿Ves ahora lo habilidosa que soy?\n"
+	.string "¡Me quedo tus Puntos de Batalla!$"
 
 BattleFrontier_Lounge7_Text_YouDontWantTo:
-	.string "What's that?\n"
-	.string "You don't want to…\p"
-	.string "If you want to see how skilled I am,\n"
-	.string "you come see me anytime!$"
+	.string "¿Cómo?\n"
+	.string "Que no quieres…\p"
+	.string "¡Si quieres ver mi destreza,\n"
+	.string "vuelve a verme cuando quieras!$"
 
 BattleFrontier_Lounge7_Text_RightTutorIntro:
-	.string "Ihihihi!\p"
-	.string "I know it's hard to see now, but I used\n"
-	.string "to be one fantastic trainer.\p"
-	.string "I had a reputation as the most\n"
-	.string "invincible SWIMMER around, I tell you!\p"
+	.string "¡Jijijiji!\p"
+	.string "Aunque ahora cueste verlo, antaño\n"
+	.string "fui una Entrenadora fantástica.\p"
+	.string "¡Tenía fama de ser la NADADORA más\n"
+	.string "invencible de la zona, te lo juro!\p"
 	.string "… … … … … …\p"
-	.string "What's wrong?\n"
-	.string "You don't believe me.\p"
-	.string "I'm not like that buffoonish woman over\n"
-	.string "there. I'm actually experienced!\p"
-	.string "I can prove it to you.\n"
-	.string "I can teach your Pokémon hard and\l"
-	.string "yet pretty moves.\p"
-	.string "But my lessons don't come free.\n"
-	.string "How about paying for the moves I teach\l"
-	.string "with a wee bit of Battle Points?$"
+	.string "¿Qué pasa?\n"
+	.string "No me crees, ¿verdad?\p"
+	.string "Yo no soy como esa payasa de ahí.\n"
+	.string "¡Yo sí tengo experiencia de verdad!\p"
+	.string "Puedo demostrártelo.\n"
+	.string "Puedo enseñar a tus Pokémon\l"
+	.string "movimientos duros pero bonitos.\p"
+	.string "Pero mis clases no son gratis.\n"
+	.string "¿Qué tal si me pagas con unos\l"
+	.string "pocos Puntos de Batalla?$"
 
 BattleFrontier_Lounge7_Text_RightTutorWelcomeBack:
-	.string "Ihihihi!\p"
-	.string "Have you come to learn hard and\n"
-	.string "yet pretty Pokémon moves?$"
+	.string "¡Jijijiji!\p"
+	.string "¿Has venido a aprender movimientos\n"
+	.string "Pokémon duros pero bonitos?$"
 
 BattleFrontier_Lounge7_Text_ThinkLadiesDontGetAlong:
-	.string "Those ladies, the way they bad-mouth\n"
-	.string "each other, you probably think that\l"
-	.string "they don't get along.\p"
-	.string "But if that were true, they wouldn't\n"
-	.string "stay out here together, would they?$"
+	.string "Con lo mal que hablan una de otra\n"
+	.string "esas señoras, pensarás que no se\l"
+	.string "llevan bien.\p"
+	.string "Pero si fuera así, no pasarían\n"
+	.string "el rato juntas aquí, ¿verdad?$"
 
 BattleFrontier_Lounge7_Text_LadiesWereStrongAndBeautiful:
-	.string "When I was just a wee YOUNGSTER,\n"
-	.string "those ladies were strong and beautiful.\p"
-	.string "They were idols among us trainers.\p"
-	.string "Even now, age hasn't dulled their\n"
-	.string "abilities.\p"
-	.string "In fact, their Pokémon moves have\n"
-	.string "grown even more polished.\p"
-	.string "But… For some reason, I can't help\n"
-	.string "but feel this…\p"
-	.string "Time is so cruel…$"
+	.string "Cuando yo era solo un JOVEN,\n"
+	.string "esas señoras eran fuertes y guapas.\p"
+	.string "Eran ídolos para los Entrenadores.\p"
+	.string "Incluso ahora, la edad no ha\n"
+	.string "mermado sus habilidades.\p"
+	.string "De hecho, sus movimientos Pokémon\n"
+	.string "son aún más depurados.\p"
+	.string "Pero… por alguna razón, no puedo\n"
+	.string "evitar pensar…\p"
+	.string "Qué cruel es el tiempo…$"
 
 BattleFrontier_Lounge7_Text_SoftboiledDesc::
-	.string "Recovers up to\n"
-	.string "half the user's\n"
-	.string "maximum HP.$"
+	.string "Recupera hasta la\n"
+	.string "mitad de los PS\n"
+	.string "máximos.$"
 
 BattleFrontier_Lounge7_Text_SeismicTossDesc::
-	.string "Inflicts damage\n"
-	.string "identical to the\n"
-	.string "user's level.$"
+	.string "Causa un daño\n"
+	.string "igual al nivel\n"
+	.string "del atacante.$"
 
 BattleFrontier_Lounge7_Text_DreamEaterDesc::
-	.string "Recovers half the\n"
-	.string "damage inflicted\n"
-	.string "on a sleeping foe.$"
+	.string "Absorbe la mitad\n"
+	.string "del daño causado\n"
+	.string "a un rival dormido.$"
 
 BattleFrontier_Lounge7_Text_MegaPunchDesc::
-	.string "A strong punch\n"
-	.string "thrown with\n"
-	.string "incredible power.$"
+	.string "Puñetazo muy\n"
+	.string "fuerte lanzado con\n"
+	.string "increíble poder.$"
 
 BattleFrontier_Lounge7_Text_MegaKickDesc::
-	.string "An extremely\n"
-	.string "powerful kick with\n"
-	.string "intense force.$"
+	.string "Patada sumamente\n"
+	.string "fuerte de gran\n"
+	.string "intensidad.$"
 
 BattleFrontier_Lounge7_Text_BodySlamDesc::
-	.string "A full-body slam\n"
-	.string "that may cause\n"
-	.string "paralysis.$"
+	.string "Placaje con todo\n"
+	.string "el cuerpo que\n"
+	.string "puede paralizar.$"
 
 BattleFrontier_Lounge7_Text_RockSlideDesc::
-	.string "Large boulders\n"
-	.string "are hurled. May\n"
-	.string "cause flinching.$"
+	.string "Lanza grandes\n"
+	.string "rocas. Puede\n"
+	.string "hacer retroceder.$"
 
 BattleFrontier_Lounge7_Text_CounterDesc::
-	.string "Retaliates any\n"
-	.string "physical hit with\n"
-	.string "double the power.$"
+	.string "Devuelve un golpe\n"
+	.string "físico con el\n"
+	.string "doble de fuerza.$"
 
 BattleFrontier_Lounge7_Text_ThunderWaveDesc::
-	.string "A weak jolt of\n"
-	.string "electricity that\n"
-	.string "paralyzes the foe.$"
+	.string "Débil descarga\n"
+	.string "eléctrica que\n"
+	.string "paraliza al rival.$"
 
 BattleFrontier_Lounge7_Text_SwordsDanceDesc::
-	.string "A fighting dance\n"
-	.string "that sharply\n"
-	.string "raises ATTACK.$"
+	.string "Baile de combate\n"
+	.string "que sube mucho\n"
+	.string "el ATAQUE.$"
 
 BattleFrontier_Lounge7_Text_DefenseCurlDesc::
-	.string "Curls up to con-\n"
-	.string "ceal weak spots\n"
-	.string "and raise DEFENSE.$"
+	.string "Se encoge para\n"
+	.string "ocultar puntos y\n"
+	.string "subir la DEFENSA.$"
 
 BattleFrontier_Lounge7_Text_SnoreDesc::
-	.string "A loud attack\n"
-	.string "that can be used\n"
-	.string "only while asleep.$"
+	.string "Fuerte ataque que\n"
+	.string "solo puede usarse\n"
+	.string "estando dormido.$"
 
 BattleFrontier_Lounge7_Text_MudSlapDesc::
-	.string "Hurls mud in the\n"
-	.string "foe's face to re-\n"
-	.string "duce its accuracy.$"
+	.string "Echa lodo al rival\n"
+	.string "y reduce su\n"
+	.string "precisión.$"
 
 BattleFrontier_Lounge7_Text_SwiftDesc::
-	.string "Sprays star-\n"
-	.string "shaped rays\n"
-	.string "that never miss.$"
+	.string "Lanza rayos en\n"
+	.string "forma de estrella\n"
+	.string "que nunca fallan.$"
 
 BattleFrontier_Lounge7_Text_IcyWindDesc::
-	.string "A chilling attack\n"
-	.string "that lowers the\n"
-	.string "foe's SPEED.$"
+	.string "Ataque gélido que\n"
+	.string "baja la VELOCIDAD\n"
+	.string "del rival.$"
 
 BattleFrontier_Lounge7_Text_EndureDesc::
-	.string "Endures any at-\n"
-	.string "tack for 1 turn,\n"
-	.string "leaving 1HP.$"
+	.string "Resiste cualquier\n"
+	.string "ataque 1 turno,\n"
+	.string "dejando 1 PS.$"
 
 BattleFrontier_Lounge7_Text_PsychUpDesc::
-	.string "Copies the foe's\n"
-	.string "effect(s) and\n"
-	.string "gives to the user.$"
+	.string "Copia los efectos\n"
+	.string "del rival y se los\n"
+	.string "da al usuario.$"
 
 BattleFrontier_Lounge7_Text_IcePunchDesc::
-	.string "An icy punch\n"
-	.string "that may\n"
-	.string "freeze the foe.$"
+	.string "Puñetazo helado\n"
+	.string "que puede congelar\n"
+	.string "al rival.$"
 
 BattleFrontier_Lounge7_Text_ThunderPunchDesc::
-	.string "An electrified\n"
-	.string "punch that may\n"
-	.string "paralyze the foe.$"
+	.string "Puñetazo eléctrico\n"
+	.string "que puede\n"
+	.string "paralizar.$"
 
 BattleFrontier_Lounge7_Text_FirePunchDesc::
-	.string "A fiery punch\n"
-	.string "that may burn\n"
-	.string "the foe.$"
+	.string "Puñetazo ardiente\n"
+	.string "que puede quemar\n"
+	.string "al rival.$"

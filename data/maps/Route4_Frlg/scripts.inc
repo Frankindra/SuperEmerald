@@ -17,81 +17,81 @@ Route4_EventScript_RouteSign::
 	end
 
 Route4_Text_TrippedOverGeodude::
-	.string "Ouch! I tripped over a rocky\n"
-	.string "Pokémon, Geodude!$"
+	.string "¡Ay! ¡Me he tropezado con un\n"
+	.string "Pokémon roca, Geodude!$"
 
 Route4_Text_CrissyIntro::
-	.string "I came to Mt. Moon in search of\n"
-	.string "mushroom Pokémon.$"
+	.string "Vine al Mt. Moon en busca de\n"
+	.string "Pokémon seta.$"
 
 Route4_Text_CrissyDefeat::
-	.string "After all I did to catch them!$"
+	.string "¡Con lo que me costó atraparlos!$"
 
 Route4_Text_CrissyPostBattle::
-	.string "There might not be any more\n"
-	.string "mushrooms here.\p"
-	.string "I think I got them all.$"
+	.string "Puede que ya no queden más setas\n"
+	.string "por aquí.\p"
+	.string "Creo que los atrapé todos.$"
 
 Route4_Text_MtMoonEntrance::
 	.string "Mt. Moon\n"
-	.string "Tunnel Entrance$"
+	.string "Entrada al túnel$"
 
 Route4_Text_RouteSign::
-	.string "Route 4\n"
-	.string "Mt. Moon - Cerulean City$"
+	.string "Ruta 4\n"
+	.string "Mt. Moon - Ciudad Celeste$"
 
 Text_MegaPunchTeach::
-	.string "A punch of roaring ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When the chips are down,\n"
-	.string "MEGA PUNCH is the ultimate attack!\l"
-	.string "You agree, yes?\p"
-	.string "Now!\n"
-	.string "Let me teach it to your Pokémon!$"
+	.string "¡Un puñetazo de ferocidad rugiente!\p"
+	.string "¡Cargado de poder destructivo!\p"
+	.string "¡En los momentos difíciles,\n"
+	.string "MEGAPUÑO es el ataque definitivo!\l"
+	.string "¿Estás de acuerdo, verdad?\p"
+	.string "¡Venga!\n"
+	.string "¡Se lo enseñaré a tu Pokémon!$"
 
 Text_MegaPunchDeclined::
-	.string "You'll be back when you understand\n"
-	.string "the worth of MEGA PUNCH.$"
+	.string "Volverás cuando comprendas el\n"
+	.string "valor de MEGAPUÑO.$"
 
 Text_MegaPunchWhichMon::
-	.string "Fine!\n"
-	.string "Which Pokémon will learn it?$"
+	.string "¡Bien!\n"
+	.string "¿Qué Pokémon lo aprenderá?$"
 
 Text_MegaPunchTaught::
-	.string "Now, we are comrades in the way of\n"
-	.string "punching!\p"
-	.string "You should go before you're seen\n"
-	.string "by the misguided fool who trains\l"
-	.string "only his silly kicking over there.$"
+	.string "¡Ahora somos camaradas en el arte\n"
+	.string "del puñetazo!\p"
+	.string "Vete antes de que te vea ese\n"
+	.string "insensato que solo entrena\l"
+	.string "sus patadas ridículas ahí al lado.$"
 
 Text_MegaKickTeach::
-	.string "A kick of brutal ferocity!\p"
-	.string "Packed with destructive power!\p"
-	.string "When you get right down to it,\n"
-	.string "MEGA KICK is the ultimate attack!\l"
-	.string "Don't you agree?\p"
-	.string "Okay!\n"
-	.string "I'll teach it to your Pokémon!$"
+	.string "¡Una patada de ferocidad brutal!\p"
+	.string "¡Cargada de poder destructivo!\p"
+	.string "¡A fin de cuentas, MEGAPATADA\n"
+	.string "es el ataque definitivo!\l"
+	.string "¿No estás de acuerdo?\p"
+	.string "¡Vale!\n"
+	.string "¡Se lo enseñaré a tu Pokémon!$"
 
 Text_MegaKickDeclined::
-	.string "You'll come crawling back when you\n"
-	.string "realize the value of MEGA KICK.$"
+	.string "Volverás arrastrándote cuando\n"
+	.string "veas el valor de MEGAPATADA.$"
 
 Text_MegaKickWhichMon::
-	.string "All right!\n"
-	.string "Which Pokémon wants to learn it?$"
+	.string "¡De acuerdo!\n"
+	.string "¿Qué Pokémon quiere aprenderlo?$"
 
 Text_MegaKickTaught::
-	.string "Now, we are soul mates in the way\n"
-	.string "of kicking!\p"
-	.string "You should run before you're seen\n"
-	.string "by the deluded nitwit who trains\l"
-	.string "only simple punching over there.$"
+	.string "¡Ahora somos almas gemelas en el\n"
+	.string "arte de la patada!\p"
+	.string "Corre antes de que te vea ese\n"
+	.string "iluso que solo entrena\l"
+	.string "puros puñetazos ahí al lado.$"
 
 Route4_Text_PeopleLikeAndRespectBrock::
-	.string "Oh, wow, that's the BOULDERBADGE!\n"
-	.string "You got it from Brock, didn't you?\p"
-	.string "Brock is cool. He's not just tough.\n"
-	.string "People like and respect him.\p"
-	.string "I want to become a gym leader\n"
-	.string "like him.$"
+	.string "¡Vaya, es la MEDALLA ROCA!\n"
+	.string "Te la dio Brock, ¿verdad?\p"
+	.string "Brock mola mucho. No es solo duro,\n"
+	.string "la gente lo quiere y lo respeta.\p"
+	.string "Quiero llegar a ser Líder de\n"
+	.string "Gimnasio como él.$"

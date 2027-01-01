@@ -7,13 +7,13 @@ NewBarkTown_PlayersHouse_2F_EventScript_PC::
 	end
 
 NewBarkTown_PlayersHouse_2F_Text_PrivatePC:
-	.string "It's Ethan's personal computer.$"
+	.string "Es el ordenador personal de Ethan.$"
 
 NewBarkTown_PlayersHouse_2F_EventScript_NES::
 	msgbox NewBarkTown_PlayersHouse_2F_Text_NES, MSGBOX_SIGN
 	end
 
 NewBarkTown_PlayersHouse_2F_Text_NES::
-    .string "{PLAYER} played with the NES.\p"
-    .string "…Okay!\n"
-    .string "It's time to go!$"
+	.string "{PLAYER} jugó a la NES.\p"
+	.string "¡Vale!\n"
+	.string "¡Es hora de irse!$"

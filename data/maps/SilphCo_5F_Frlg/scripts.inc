@@ -38,37 +38,37 @@ SilphCo_5F_EventScript_FloorSign::
 	end
 
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-	.string "Team Rocket is in an uproar over\n"
-	.string "some intruder.\p"
-	.string "That's you, right?$"
+	.string "El Team Rocket está revolucionado\n"
+	.string "por un intruso.\p"
+	.string "Eres tú, ¿verdad?$"
 
 SilphCo_5F_Text_SilphSecurity::
-	.string "We tightened security after the\n"
-	.string "break-in. Staff use a CARD KEY.$"
+	.string "Reforzamos la seguridad tras el\n"
+	.string "asalto. Usamos LLAVE MAGNÉTICA.$"
 
 SilphCo_5F_Text_PorygonFirstVRMon::
-	.string "It's a POKéMON REPORT!\p"
-	.string "POKéMON LAB created Porygon,\n"
-	.string "the first virtual-reality POKéMON.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "El LABORATORIO POKéMON creó a\n"
+	.string "Porygon, el primer Pokémon virtual.$"
 
 SilphCo_5F_Text_Over350TechniquesConfirmed::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Over 350 POKéMON techniques have\n"
-	.string "been confirmed.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "Se han confirmado más de 350\n"
+	.string "técnicas Pokémon.$"
 
 SilphCo_5F_Text_SomeMonsEvolveWhenTraded::
-	.string "It's a POKéMON REPORT!\p"
-	.string "Some POKéMON have been confirmed\n"
-	.string "to evolve when they are traded.$"
+	.string "¡Es un INFORME POKéMON!\p"
+	.string "Se ha confirmado que algunos\n"
+	.string "Pokémon evolucionan al cambiarse.$"
 
 SilphCo_5F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "5F$"
+	.string "Sede Central de Silph S.A.\n"
+	.string "Planta 5$"
 
 SilphCo_5F_Text_RocketBossLookingForStrongMons::
-	.string "Those thugs that took over our\n"
-	.string "building…\p"
-	.string "Their BOSS said he was looking for\n"
-	.string "strong Pokémon.\p"
-	.string "I'm glad our PRESIDENT came through\n"
-	.string "it all safely.$"
+	.string "Esos matones que tomaron nuestro\n"
+	.string "edificio…\p"
+	.string "Su JEFE dijo que buscaba\n"
+	.string "Pokémon fuertes.\p"
+	.string "Me alegro de que el PRESIDENTE\n"
+	.string "haya salido sano y salvo.$"

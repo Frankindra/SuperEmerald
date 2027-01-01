@@ -164,17 +164,17 @@ SunyshoreCity_Gym_EventScript_Tiera::
 	end
 
 SunyshoreCity_Gym_Text_TieraPost::
-	.string "Our GYM's turning walkways are sure to\n"
-	.string "give you a spin! Think before you\l"
-	.string "step on a button.$"
+	.string "¡Las pasarelas giratorias de nuestro\n"
+	.string "GIMNASIO dan muchas vueltas! Piensa\l"
+	.string "antes de pisar un botón.$"
 
 SunyshoreCity_Gym_Text_TieraDefeat::
-	.string "The gears spin round and round… And\n"
-	.string "I'm spun right out…$"
+	.string "Los engranajes giran sin parar…\n"
+	.string "Y yo me he quedado mareada…$"
 
 SunyshoreCity_Gym_Text_TieraIntro::
-	.string "Can you make it to the gym leader? You\n"
-	.string "sure now?$"
+	.string "¿Podrás llegar hasta el Líder?\n"
+	.string "¿De verdad crees que sí?$"
 
 SunyshoreCity_Gym_EventScript_Forrest::
 	trainerbattle_single TRAINER_MIGUEL_4_SINNOH, SunyshoreCity_Gym_Text_ForrestIntro, SunyshoreCity_Gym_Text_ForrestDefeat
@@ -182,17 +182,18 @@ SunyshoreCity_Gym_EventScript_Forrest::
 	end
 
 SunyshoreCity_Gym_Text_ForrestPost::
-	.string "You just showed me that there's still\n"
-	.string "lots I need to learn.\p"
-	.string "The world of Pokémon is deep!$"
+	.string "Acabas de demostrarme que aún me\n"
+	.string "queda mucho por aprender.\p"
+	.string "¡El mundo Pokémon es muy profundo!$"
 
 SunyshoreCity_Gym_Text_ForrestDefeat::
-	.string "…You're tough.$"
+	.string "…Eres muy fuerte.$"
 
 SunyshoreCity_Gym_Text_ForrestIntro::
-	.string "This is the toughest gym in Sinnoh.\p"
-	.string "That's why I'm here--to learn the best\n"
-	.string "battle techniques around!$"
+	.string "Este es el Gimnasio más duro de\n"
+	.string "Sinnoh.\p"
+	.string "¡Por eso estoy aquí, para aprender\n"
+	.string "las mejores técnicas de combate!$"
 
 SunyshoreCity_Gym_EventScript_Jerry::
 	trainerbattle_single TRAINER_MIGUEL_5_SINNOH, SunyshoreCity_Gym_Text_JerryIntro, SunyshoreCity_Gym_Text_JerryDefeat
@@ -200,18 +201,19 @@ SunyshoreCity_Gym_EventScript_Jerry::
 	end
 
 SunyshoreCity_Gym_Text_JerryPost::
-	.string "The TRAINER's desire to win!\p"
-	.string "If you don't lose that, there's no limit\n"
-	.string "on what you can become!$"
+	.string "¡El deseo de ganar de un ENTRENADOR!\p"
+	.string "¡Mientras no lo pierdas, no habrá\n"
+	.string "límite para lo que puedas lograr!$"
 
 SunyshoreCity_Gym_Text_JerryDefeat::
-	.string "We couldn't win… No encores for us…$"
+	.string "No pudimos ganar… Sin bis para\n"
+	.string "nosotros…$"
 
 SunyshoreCity_Gym_Text_JerryIntro::
-	.string "I want to win! That desire I pour into\n"
-	.string "my guitar!\p"
-	.string "I want to win! That passion compels my\n"
-	.string "Pokémon!$"
+	.string "¡Quiero ganar! ¡Vuelco ese deseo en\n"
+	.string "mi guitarra!\p"
+	.string "¡Quiero ganar! ¡Esa pasión impulsa a\n"
+	.string "mis Pokémon!$"
 
 SunyshoreCity_Gym_EventScript_Meghan::
 	trainerbattle_single TRAINER_ISABEL_1_SINNOH, SunyshoreCity_Gym_Text_MeghanIntro, SunyshoreCity_Gym_Text_MeghanDefeat
@@ -219,17 +221,17 @@ SunyshoreCity_Gym_EventScript_Meghan::
 	end
 
 SunyshoreCity_Gym_Text_MeghanPost::
-	.string "I dress this way so I can get a feel for\n"
-	.string "how electric Pokémon think.\p"
-	.string "Would you like to try, too?$"
+	.string "Visto así para hacerme una idea de\n"
+	.string "cómo piensan los Pokémon eléctricos.\p"
+	.string "¿Te gustaría probarlo a ti también?$"
 
 SunyshoreCity_Gym_Text_MeghanDefeat::
-	.string "I was being serious! Don't laugh at me!\n"
-	.string "I mean it!$"
+	.string "¡Iba en serio! ¡No te rías de mí!\n"
+	.string "¡Lo digo de verdad!$"
 
 SunyshoreCity_Gym_Text_MeghanIntro::
-	.string "Look at the way I'm dressed. Can't you\n"
-	.string "see that I'm hardcore?$"
+	.string "Mira cómo voy vestida. ¿No ves que\n"
+	.string "soy de lo más cañera?$"
 
 SunyshoreCity_Gym_EventScript_Destiny::
 	trainerbattle_single TRAINER_ISABEL_2_SINNOH, SunyshoreCity_Gym_Text_DestinyIntro, SunyshoreCity_Gym_Text_DestinyDefeat
@@ -237,19 +239,19 @@ SunyshoreCity_Gym_EventScript_Destiny::
 	end
 
 SunyshoreCity_Gym_Text_DestinyPost::
-	.string "I'm so glad that there are Pokémon!\p"
-	.string "There isn't much else that gives me the\n"
-	.string "thrill that Pokémon do!$"
+	.string "¡Qué alegría que existan los Pokémon!\p"
+	.string "¡Pocas cosas me hacen sentir tanta\n"
+	.string "emoción como ellos!$"
 
 SunyshoreCity_Gym_Text_DestinyDefeat::
-	.string "Your power is thrilling… I'm thrilled\n"
-	.string "down to my toes!$"
+	.string "Tu fuerza es electrizante… ¡Estoy\n"
+	.string "emocionada de pies a cabeza!$"
 
 SunyshoreCity_Gym_Text_DestinyIntro::
-	.string "I'm not just looking for tough trainers\n"
-	.string "to battle.\p"
-	.string "I've been battling here because I want\n"
-	.string "to feel the rush!$"
+	.string "No solo busco rivales fuertes contra\n"
+	.string "los que combatir.\p"
+	.string "¡Lucho aquí porque quiero sentir el\n"
+	.string "subidón!$"
 
 SunyshoreCity_Gym_EventScript_Preston::
 	trainerbattle_single TRAINER_ISABEL_3_SINNOH, SunyshoreCity_Gym_Text_PrestonIntro, SunyshoreCity_Gym_Text_PrestonDefeat
@@ -257,17 +259,17 @@ SunyshoreCity_Gym_EventScript_Preston::
 	end
 
 SunyshoreCity_Gym_Text_PrestonPost::
-	.string "We were lacking energy…\p"
-	.string "No, we lacked more than that. We didn't\n"
-	.string "want the win enough.$"
+	.string "Nos faltó energía…\p"
+	.string "No, fue más que eso. No deseábamos\n"
+	.string "lo suficiente la victoria.$"
 
 SunyshoreCity_Gym_Text_PrestonDefeat::
-	.string "Spark…$"
+	.string "Chispas…$"
 
 SunyshoreCity_Gym_Text_PrestonIntro::
-	.string "Spark!\p"
-	.string "This is what our gym leader did to the\n"
-	.string "gym out of boredom!$"
+	.string "¡Chispas!\p"
+	.string "¡Esto es lo que nuestro Líder hizo\n"
+	.string "con el Gimnasio por aburrimiento!$"
 
 SunyshoreCity_Gym_EventScript_Lonnie::
 	trainerbattle_single TRAINER_ISABEL_4_SINNOH, SunyshoreCity_Gym_Text_LonnieIntro, SunyshoreCity_Gym_Text_LonnieDefeat
@@ -275,19 +277,18 @@ SunyshoreCity_Gym_EventScript_Lonnie::
 	end
 
 SunyshoreCity_Gym_Text_LonniePost::
-	.string "The way you battle, I can feel the very\n"
-	.string "heart of rock and roll.\p"
-	.string "Tell me, are you maybe a fan of rocking\n"
-	.string "out?$"
+	.string "Por tu forma de luchar, siento el\n"
+	.string "puro corazón del rock and roll.\p"
+	.string "Dime, ¿acaso te va la marcha?$"
 
 SunyshoreCity_Gym_Text_LonnieDefeat::
-	.string "My skills seem to have let me down. I\n"
-	.string "must have been out of tune!$"
+	.string "Mi técnica me ha fallado. ¡Debía de\n"
+	.string "estar desafinado!$"
 
 SunyshoreCity_Gym_Text_LonnieIntro::
-	.string "Whether you're a trainer or a Guitarist,\n"
-	.string "it takes dedication to\p"
-	.string "improve your mad skills!$"
+	.string "Tanto en los combates como con la\n"
+	.string "guitarra, hace falta entrega\p"
+	.string "para perfeccionar el arte.$"
 
 SunyshoreCity_Gym_EventScript_Zachery::
 	trainerbattle_single TRAINER_ISABEL_5_SINNOH, SunyshoreCity_Gym_Text_ZacheryIntro, SunyshoreCity_Gym_Text_ZacheryDefeat
@@ -295,17 +296,18 @@ SunyshoreCity_Gym_EventScript_Zachery::
 	end
 
 SunyshoreCity_Gym_Text_ZacheryPost::
-	.string "As a challenger, you're one tough\n"
-	.string "trainer.$"
+	.string "Como aspirante, eres de lo más\n"
+	.string "fuerte.$"
 
 SunyshoreCity_Gym_Text_ZacheryDefeat::
-	.string "What makes your Pokémon so special?$"
+	.string "¿Qué hace tan especiales a tus\n"
+	.string "Pokémon?$"
 
 SunyshoreCity_Gym_Text_ZacheryIntro::
-	.string "Wow! I'm surprised you've come this far,\n"
-	.string "but you'll have to turn back.\p"
-	.string "There isn't any chance that you could\n"
-	.string "ever beat me!$"
+	.string "¡Vaya! Sorprende que hayas llegado\n"
+	.string "tan lejos, pero tendrás que volverte.\p"
+	.string "¡No hay ninguna posibilidad de que\n"
+	.string "puedas vencerme!$"
 
 SunyshoreCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, SunyshoreCity_Gym_EventScript_SNRematch
@@ -316,15 +318,16 @@ SunyshoreCity_Gym_EventScript_Leader::
 	end
 
 SunyshoreCity_Gym_Text_LeaderPostBattle::
-	.string "Your next step is the Pokémon League\n"
-	.string "challenge.\p"
-	.string "It's time for you to cross the sea and\n"
-	.string "win your way through the\p"
-	.string "gauntlet that is Victory Road.\p"
-	.string "Demonstrate to the Pokémon League\n"
-	.string "your mastery of your team.\p"
-	.string "Against you, even the Elite Four will be\n"
-	.string "pushed to fend off your challenge!$"
+	.string "Tu siguiente paso es el desafío de\n"
+	.string "la Liga Pokémon.\p"
+	.string "Es hora de cruzar el mar y abrirte\n"
+	.string "camino a través de esa\p"
+	.string "prueba tan dura que es la Calle\n"
+	.string "Victoria.\p"
+	.string "Demuestra a la Liga Pokémon lo bien\n"
+	.string "que dominas a tu equipo.\p"
+	.string "¡Contigo delante, hasta el Alto\n"
+	.string "Mando tendrá que esforzarse!$"
 
 SunyshoreCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM57
@@ -335,10 +338,10 @@ SunyshoreCity_Gym_EventScript_GiveTM::
 	end
 
 SunyshoreCity_Gym_Text_ExplainTM::
-	.string "What's inside that TM57 is the move\n"
-	.string "CHARGE BEAM.\p"
-	.string "It may raise Special Attack if it lands.\n"
-	.string "It's electrifying!$"
+	.string "Lo que contiene esa MT57 es el\n"
+	.string "movimiento RAYO CARGA.\p"
+	.string "Si acierta, puede subir el Ataque\n"
+	.string "Especial. ¡Es electrizante!$"
 
 SunyshoreCity_Gym_EventScript_LeaderDefeated::
 	setflag FLAG_SN_DEFEATED_MAUVILLE_GYM
@@ -361,41 +364,41 @@ SunyshoreCity_Gym_EventScript_LeaderDefeated::
 	goto SunyshoreCity_Gym_EventScript_GiveTM
 
 SunyshoreCity_Gym_Text_ExplainBadge::
-	.string "That Beacon badge lets you use the\n"
-	.string "hidden move WATERFALL even when\l"
-	.string "you're not in a battle.\p"
-	.string "Waterfall happens to be key if you're\n"
-	.string "going to the Pokémon League.\p"
-	.string "I want you to take this, too.$"
+	.string "Esa Medalla Faro te permite usar el\n"
+	.string "movimiento oculto CASCADA fuera\l"
+	.string "de combate.\p"
+	.string "Cascada es clave si quieres llegar a\n"
+	.string "la Liga Pokémon.\p"
+	.string "Quiero que te lleves esto también.$"
 
 SunyshoreCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Beacon badge\n"
-	.string "from Volkner.$"
+	.string "{PLAYER} recibió la Medalla Faro\n"
+	.string "de manos de Lectro.$"
 
 SunyshoreCity_Gym_Text_LeaderDefeat::
-	.string "…Hehehe.\p"
-	.string "Hahahah!\p"
-	.string "…That was the most fun I've had in a\n"
-	.string "battle since…I don't know when!\p"
-	.string "It's also made me excited to know you\n"
-	.string "and your team will keep battling\p"
-	.string "to greater heights!\p"
-	.string "This gym badge is yours. You've\n"
-	.string "earned it!$"
+	.string "…Je, je, je.\p"
+	.string "¡Ja, ja, ja!\p"
+	.string "…¡Hacía muchísimo tiempo que no me\n"
+	.string "divertía tanto en un combate!\p"
+	.string "¡También me emociona saber que tú y\n"
+	.string "tu equipo seguiréis luchando\p"
+	.string "hasta llegar a lo más alto!\p"
+	.string "Esta Medalla es tuya. ¡Te la has\n"
+	.string "ganado!$"
 
 SunyshoreCity_Gym_Text_LeaderIntro::
-	.string "…All right, challenger.\p"
-	.string "It's not often, but some trainers\n"
-	.string "manage to come and challenge me.\p"
-	.string "But they've all been boring battles. I\n"
-	.string "didn't break a sweat beating them.\p"
-	.string "…Sigh… I'm Volkner, the gym leader.\p"
-	.string "They say I'm the top gym leader in\n"
-	.string "Sinnoh, but…\p"
-	.string "Anyway, I guess we'd better get this\n"
-	.string "done.\p"
-	.string "I hope you're the trainer who'll make me\n"
-	.string "remember how fun it is to battle!$"
+	.string "…Muy bien, aspirante.\p"
+	.string "No ocurre a menudo, pero algunos\n"
+	.string "entrenadores logran retarme.\p"
+	.string "Aunque todos han sido combates\n"
+	.string "aburridos. Ni siquiera sudé.\p"
+	.string "…Ay… Soy Lectro, el Líder.\p"
+	.string "Dicen que soy el mejor Líder de\n"
+	.string "Sinnoh, pero…\p"
+	.string "En fin, será mejor que acabemos con\n"
+	.string "esto de una vez.\p"
+	.string "¡Espero que seas tú quien me haga\n"
+	.string "recordar lo divertido que es luchar!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch::
 	lock
@@ -410,14 +413,16 @@ SunyshoreCity_Gym_EventScript_SNRematch::
 	end
 
 SunyshoreCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate! ¡Vuelve\n"
+	.string "cuando quieras para otro duelo!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad mereces el\n"
+	.string "título de CAMPEÓN!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues esta vez no me\n"
+	.string "contendré!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_No::
 	msgbox SunyshoreCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -425,14 +430,14 @@ SunyshoreCity_Gym_EventScript_SNRematch_No::
 	end
 
 SunyshoreCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando estés a punto!$"
 
 SunyshoreCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has ganado la Liga!\n"
+	.string "¡Me alegro de verte!\p"
+	.string "He estado entrenando aún más duro\n"
+	.string "desde nuestro último combate.\p"
+	.string "¿Quieres volver a luchar conmigo?$"
 
 SunyshoreCity_Gym_EventScript_PtGymGuide::
 	lock
@@ -444,34 +449,35 @@ SunyshoreCity_Gym_EventScript_PtGymGuide::
 	end
 
 SunyshoreCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Volkner, the Shining,\n"
-	.string "Shocking Star and the strongest gym\l"
-	.string "leader in Sinnoh.\p"
-	.string "He uses Electric-type Pokémon like\n"
-	.string "Jolteon, Raichu, Luxray and\l"
+	.string "¡Déjame hablarte de este Gimnasio!\p"
+	.string "Su Líder es Lectro, la estrella más\n"
+	.string "brillante y electrizante, y el Líder\l"
+	.string "más fuerte de Sinnoh.\p"
+	.string "Usa Pokémon de tipo Eléctrico, como\n"
+	.string "Jolteon, Raichu, Luxray y\l"
 	.string "Electivire.\p"
-	.string "Electric types are weak to Ground\n"
-	.string "moves, and Ground types are immune to\l"
-	.string "Electric moves!\p"
-	.string "The walkways meet on big turning\n"
-	.string "gears. Step on a round button and its\l"
-	.string "gear turns a quarter of a circle.\p"
-	.string "The arrow on the gear points at the\n"
-	.string "side that's closed. The orange button\l"
-	.string "here turns the first gear.\p"
-	.string "Up ahead, the blue button turns the\n"
-	.string "second gear, and the one with the\l"
-	.string "backward arrow turns it back!$"
+	.string "Los de tipo Eléctrico son débiles\n"
+	.string "ante el tipo Tierra, ¡y el tipo\l"
+	.string "Tierra es inmune al Eléctrico!\p"
+	.string "Las pasarelas giran sobre grandes\n"
+	.string "engranajes. Pisa un botón redondo y\l"
+	.string "su rueda girará un cuarto de vuelta.\p"
+	.string "La flecha del engranaje apunta al\n"
+	.string "lado cerrado. Este botón naranja\l"
+	.string "gira el primer engranaje.\p"
+	.string "Más adelante, el botón azul gira el\n"
+	.string "segundo, ¡y el de la flecha hacia\l"
+	.string "atrás lo devuelve a su posición!$"
 
 SunyshoreCity_Gym_Text_PtGymGuide::
-	.string "Hey there, champion! How's it going?\p"
-	.string "Let me check out your trainer Case…\n"
-	.string "Whoa! Look at all those badges!\p"
-	.string "The gym leader here is a master of\n"
-	.string "Electric-type Pokémon!\p"
-	.string "That's all I have to say. The rest is\n"
-	.string "up to you!$"
+	.string "¡Muy buenas, aspirante! ¿Cómo va\n"
+	.string "eso?\p"
+	.string "Déjame ver tu Caja de Medallas…\n"
+	.string "¡Vaya! ¡Mira cuántas Medallas!\p"
+	.string "¡El Líder de aquí es un maestro de\n"
+	.string "los Pokémon de tipo Eléctrico!\p"
+	.string "Eso es todo lo que puedo decirte.\n"
+	.string "¡El resto depende de ti!$"
 
 SunyshoreCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox SunyshoreCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -479,17 +485,17 @@ SunyshoreCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 SunyshoreCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! Did you beat the gym\n"
-	.string "leader?\p"
-	.string "Well, of course you did!\p"
-	.string "But, you know what? You haven't made\n"
-	.string "it in my mind yet!\p"
-	.string "Do you know why?\p"
-	.string "Because you and your Pokémon are\n"
-	.string "capable of achieving so much more!\p"
-	.string "But, I am proud of you! You beat\n"
-	.string "Volkner!\p"
-	.string "Way to go, kiddo!$"
+	.string "¡Oh, {PLAYER}! ¿Has vencido al\n"
+	.string "Líder del Gimnasio?\p"
+	.string "¡Pues claro que sí!\p"
+	.string "Pero ¿sabes qué? ¡Para mí todavía\n"
+	.string "no has llegado a lo más alto!\p"
+	.string "¿Sabes por qué?\p"
+	.string "¡Porque tú y tus Pokémon podéis\n"
+	.string "lograr muchísimo más!\p"
+	.string "¡Pero estoy muy orgulloso de ti!\n"
+	.string "¡Has vencido a Lectro!\p"
+	.string "¡Así se hace, joven!$"
 
 SunyshoreCity_Gym_EventScript_PtGymStatue::
 	lockall
@@ -499,10 +505,10 @@ SunyshoreCity_Gym_EventScript_PtGymStatue::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatue::
-	.string "Sunyshore City POKéMON GYM\p"
-	.string "Leader: Volkner\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Marina\p"
+	.string "Líder: Lectro\p"
+	.string "ENTRENADORES autorizados:\n"
+	.string "Israel, León$"
 
 SunyshoreCity_Gym_EventScript_PtGymStatueWon::
 	msgbox SunyshoreCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -510,7 +516,7 @@ SunyshoreCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 SunyshoreCity_Gym_Text_PtGymStatueWon::
-	.string "Sunyshore City POKéMON GYM\p"
-	.string "Leader: Volkner\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Marina\p"
+	.string "Líder: Lectro\p"
+	.string "ENTRENADORES autorizados:\n"
+	.string "Israel, León, {PLAYER}$"

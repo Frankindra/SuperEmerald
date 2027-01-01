@@ -353,81 +353,81 @@ CinnabarIsland_EventScript_GymSign::
 	end
 
 CinnabarIsland_Text_DoorIsLocked::
-	.string "The door is locked…$"
+	.string "La puerta está cerrada…$"
 
 CinnabarIsland_Text_BlaineLivedHereSinceBeforeLab::
-	.string "Cinnabar GYM's Blaine is quite the\n"
-	.string "odd fellow.\p"
-	.string "He's lived on the island since way\n"
-	.string "before the LAB was built.$"
+	.string "Blaine, el Líder de Isla Canela,\n"
+	.string "es un tipo bastante peculiar.\p"
+	.string "Vive en la isla desde mucho antes\n"
+	.string "de que construyeran el LABORATORIO.$"
 
 CinnabarIsland_Text_ScientistsExperimentInMansion::
-	.string "That old burned-out mansion is a\n"
-	.string "fancy hotel now!\p"
-	.string "Trainers from every region stay at\n"
-	.string "the Pokémon Mansion Hotel.\p"
-	.string "They say the manager is Agatha,\n"
-	.string "the old Ghost-type master!$"
+	.string "¡Esa vieja mansión quemada es\n"
+	.string "ahora un hotel de lujo!\p"
+	.string "Entrenadores de cada región se\n"
+	.string "alojan en el Hotel Mansión Pokémon.\p"
+	.string "¡Dicen que la directora es Agatha,\n"
+	.string "la antigua maestra tipo Fantasma!$"
 
 CinnabarIsland_Text_IslandSign::
-	.string "Cinnabar Island\n"
-	.string "The Fiery Town of Burning Desire$"
+	.string "Isla Canela\n"
+	.string "La ciudad del ardiente deseo$"
 
 CinnabarIsland_Text_PokemonLab::
-	.string "POKéMON LAB$"
+	.string "LABORATORIO POKéMON$"
 
 CinnabarIsland_Text_GymSign::
-	.string "Cinnabar Island POKéMON GYM\n"
-	.string "Leader: Blaine\l"
-	.string "The Hotheaded Quiz Master!$"
+	.string "GIMNASIO POKéMON de Isla Canela\n"
+	.string "Líder: Blaine\l"
+	.string "¡El impetuoso rey de los acertijos!$"
 
 CinnabarIsland_Text_HeyIfItIsntPlayer::
-	.string "Huh?\n"
-	.string "Hey, if it isn't {PLAYER}!$"
+	.string "¿Eh?\n"
+	.string "¡Anda, si es {PLAYER}!$"
 
 CinnabarIsland_Text_ComeWithMeToOneIsland::
-	.string "Look, it's me, Bill.\n"
-	.string "Long time no see!\p"
-	.string "I hope you're still using my\n"
-	.string "PC system.\p"
-	.string "Well, listen, since we met up here,\n"
-	.string "how about spending time with me?\p"
-	.string "There's this little island in the far\n"
-	.string "south called One Island.\p"
-	.string "A friend invited me, so I'm on my\n"
-	.string "way out there.\p"
-	.string "How about it?\n"
-	.string "Do you feel like coming with me?$"
+	.string "Mira, soy yo, Bill.\n"
+	.string "¡Cuánto tiempo sin vernos!\p"
+	.string "Espero que sigas usando mi\n"
+	.string "sistema de PC.\p"
+	.string "Oye, ya que nos hemos encontrado,\n"
+	.string "¿qué tal si pasas el rato conmigo?\p"
+	.string "Hay una islita muy al sur que\n"
+	.string "se llama Isla Prima.\p"
+	.string "Me ha invitado un amigo, así que\n"
+	.string "voy para allá.\p"
+	.string "¿Qué me dices?\n"
+	.string "¿Te apetece venirte conmigo?$"
 
 CinnabarIsland_Text_AllRightLetsGo::
-	.string "All right, then.\n"
-	.string "Let's go!$"
+	.string "¡De acuerdo, pues!\n"
+	.string "¡Vámonos!$"
 
 CinnabarIsland_Text_IllBeWaitingInPokeCenter::
-	.string "What, are you too busy?\p"
-	.string "Well, all right.\n"
-	.string "The boat hasn't arrived yet anyway.\p"
-	.string "I'll be waiting at the Pokémon\n"
-	.string "CENTER over there.\p"
-	.string "Come see me when you're done with\n"
-	.string "your business here.$"
+	.string "¿Qué, tienes mucho que hacer?\p"
+	.string "Bueno, vale. De todos modos,\n"
+	.string "el barco aún no ha llegado.\p"
+	.string "Te esperaré en ese CENTRO\n"
+	.string "POKéMON de ahí.\p"
+	.string "Ven a verme cuando termines tus\n"
+	.string "asuntos por aquí.$"
 
 CinnabarIsland_Text_MyPalsBoatArrived::
-	.string "Looks like my pal's boat arrived,\n"
-	.string "too.\p"
-	.string "He sent it specially here to\n"
-	.string "Cinnabar to pick me up.$"
+	.string "Parece que el barco de mi amigo\n"
+	.string "también ha llegado.\p"
+	.string "Lo ha enviado expresamente a\n"
+	.string "Isla Canela para recogerme.$"
 
 CinnabarIsland_Text_IfYouHaveTriPassYouCanGoAgain::
-	.string "Hey, wasn't that a long cruise?\p"
-	.string "My buddy Celio seemed to enjoy\n"
-	.string "your company.\p"
-	.string "I'm sure he'd welcome you if you\n"
-	.string "were to visit him again.\p"
-	.string "If you have a TRI-PASS, you can\n"
-	.string "always take a ferry there from\l"
-	.string "Vermilion PORT.\p"
-	.string "All right, thanks for your company!$"
+	.string "Oye, ¿no fue un viaje largo?\p"
+	.string "Mi colega Celio parecía disfrutar\n"
+	.string "mucho de tu compañía.\p"
+	.string "Seguro que te recibirá encantado\n"
+	.string "si vuelves a visitarlo.\p"
+	.string "Si tienes un TRI-TICKET, siempre\n"
+	.string "puedes coger el ferry desde el\l"
+	.string "PUERTO de Ciudad Carmín.\p"
+	.string "¡Bueno, gracias por la compañía!$"
 
 
 @ Super Emerald: tourists around the island
@@ -472,59 +472,59 @@ CinnabarIsland_EventScript_SE_FatMan::
 	end
 
 CinnabarIsland_Text_SE_Sunbather::
-	.string "Ahh, the sand is warm all year.\n"
-	.string "It's the volcano under the island!\p"
-	.string "I'm not leaving this beach until\n"
-	.string "my vacation is over.$"
+	.string "Aaah, la arena está calentita\n"
+	.string "todo el año. ¡Por el volcán!\p"
+	.string "No pienso irme de esta playa\n"
+	.string "hasta que acaben mis vacaciones.$"
 
 CinnabarIsland_Text_SE_Fisherman::
-	.string "I came for the hotel, but I stay\n"
-	.string "for the fishing.\p"
-	.string "The water around Cinnabar is warm,\n"
-	.string "so the fish bite all day long!$"
+	.string "Vine por el hotel, pero me quedo\n"
+	.string "por la pesca.\p"
+	.string "El agua de Isla Canela es cálida,\n"
+	.string "¡así que pican todo el día!$"
 
 CinnabarIsland_Text_SE_Tuber::
-	.string "Mommy said I can swim after lunch!\n"
-	.string "Is it lunchtime yet?$"
+	.string "¡Mami dijo que puedo bañarme\n"
+	.string "después de comer! ¿Es la hora ya?$"
 
 CinnabarIsland_Text_SE_Camper::
-	.string "I walked all the way around the\n"
-	.string "island this morning.\p"
-	.string "It's small, but you can see the\n"
-	.string "sea from everywhere!$"
+	.string "Esta mañana di la vuelta a toda\n"
+	.string "la isla a pie.\p"
+	.string "Es pequeña, ¡pero se ve el mar\n"
+	.string "desde cualquier parte!$"
 
 CinnabarIsland_Text_SE_OldWoman::
-	.string "My husband and I come back to\n"
-	.string "Cinnabar every year.\p"
-	.string "The hotel beds are so soft…\n"
-	.string "I sleep like a Snorlax!$"
+	.string "Mi marido y yo volvemos a Isla\n"
+	.string "Canela todos los años.\p"
+	.string "Las camas del hotel son tan\n"
+	.string "mullidas… ¡Duermo como un Snorlax!$"
 
 CinnabarIsland_Text_SE_Gentleman::
-	.string "We spent our honeymoon here.\p"
-	.string "The hotel was still a mansion\n"
-	.string "back then. We never went inside!$"
+	.string "Pasamos aquí nuestra luna de miel.\p"
+	.string "Entonces el hotel aún era una\n"
+	.string "mansión. ¡Nunca entramos dentro!$"
 
 CinnabarIsland_Text_SE_HoennTourist::
-	.string "I'm visiting from Hoenn.\p"
-	.string "We have hot springs in Lavaridge,\n"
-	.string "but a volcano island is something\l"
-	.string "else! I'll tell everyone back home.$"
+	.string "Vengo de visita desde Hoenn.\p"
+	.string "Tenemos aguas termales en Pueblo\n"
+	.string "Lavacalda, ¡pero una isla volcán\l"
+	.string "es otro nivel! Se lo diré a todos.$"
 
 CinnabarIsland_Text_SE_Youngster::
-	.string "Trainers from every region stay\n"
-	.string "at the hotel.\p"
-	.string "I'm going to battle all of them,\n"
-	.string "one region at a time!$"
+	.string "Entrenadores de cada región se\n"
+	.string "alojan en el hotel.\p"
+	.string "¡Voy a combatir contra todos,\n"
+	.string "región por región!$"
 
 CinnabarIsland_Text_SE_Lass::
-	.string "Wow, look at that hotel!\p"
-	.string "I can't believe it was a burned-out\n"
-	.string "ruin full of wild Pokémon.$"
+	.string "¡Vaya, mira qué hotel!\p"
+	.string "No me creo que fuera una ruina\n"
+	.string "quemada llena de Pokémon salvajes.$"
 
 CinnabarIsland_Text_SE_FatMan::
-	.string "So many tourists this season!\p"
-	.string "The Pokémon Center and the Mart\n"
-	.string "are always full of people.$"
+	.string "¡Cuántos turistas esta temporada!\p"
+	.string "El Centro Pokémon y la Tienda\n"
+	.string "están siempre hasta arriba.$"
 
 CinnabarIsland_EventScript_SE_BeachWoman::
 	msgbox CinnabarIsland_Text_SE_BeachWoman, MSGBOX_NPC
@@ -535,12 +535,12 @@ CinnabarIsland_EventScript_SE_LittleBoy::
 	end
 
 CinnabarIsland_Text_SE_BeachWoman::
-	.string "The sea breeze on this beach is\n"
-	.string "the best part of my vacation.\p"
-	.string "It's so hot everywhere else on\n"
-	.string "this island!$"
+	.string "La brisa marina de esta playa es\n"
+	.string "lo mejor de mis vacaciones.\p"
+	.string "¡Hace tanto calor en el resto de\n"
+	.string "la isla!$"
 
 CinnabarIsland_Text_SE_LittleBoy::
-	.string "I saw a Tentacool in the waves!\p"
-	.string "Daddy says I can't catch it\n"
-	.string "without a Poké Ball…$"
+	.string "¡Vi un Tentacool entre las olas!\p"
+	.string "Papá dice que no puedo atraparlo\n"
+	.string "sin una Poké Ball…$"

@@ -16,12 +16,13 @@ AzaleaPokeCenter_EventScript_PokefanF::
 	end
 
 AzaleaPokecenter_Text_PokefanF::
-	.string "Do you know about berries?\p"
-	.string "Crack one open, hollow it out and\n"
-	.string "fit it with a special device.\p"
-	.string "Then you can catch Pokémon with it.\p"
-	.string "Before Poké Balls were invented,\n"
-	.string "everyone used berries.$"
+	.string "¿Sabes lo de las bayas?\p"
+	.string "La partes, la vacías y le pones\n"
+	.string "un mecanismo especial.\p"
+	.string "Así puedes atrapar Pokémon con\n"
+	.string "ella.\p"
+	.string "Antes de inventar las Poké Balls,\n"
+	.string "todo el mundo usaba bayas.$"
 
 AzaleaPokeCenter_EventScript_Fisher::
 	lock
@@ -32,8 +33,8 @@ AzaleaPokeCenter_EventScript_Fisher::
 	end
 
 AzaleaPokecenter_Text_FishingGuru::
-	.string "Bill's PC can store up to 30\n"
-	.string "Pokémon per BOX.$"
+	.string "El PC de Bill puede guardar hasta\n"
+	.string "30 Pokémon por CAJA.$"
 
 AzaleaPokeCenter_EventScript_Gentleman::
 	lock
@@ -44,6 +45,6 @@ AzaleaPokeCenter_EventScript_Gentleman::
 	end
 
 AzaleaPokecenter_Text_Gentleman::
-	.string "Do your Pokémon know HM moves?\p"
-	.string "Those moves can be used even if\n"
-	.string "your Pokémon has fainted.$"
+	.string "¿Tus Pokémon saben movimientos MO?\p"
+	.string "Esos movimientos se pueden usar\n"
+	.string "aunque el Pokémon esté debilitado.$"

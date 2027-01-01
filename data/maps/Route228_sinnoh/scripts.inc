@@ -11,17 +11,17 @@ Route228_EventScript_Jose::
 	end
 
 Route228_Text_JosePost::
-	.string "Pokémon and numbers… Who cares\n"
-	.string "about that stuff?\p"
-	.string "Winning is what's important. Numbers\n"
-	.string "aren't everything.$"
+	.string "Los Pokémon y los números… ¿A quién\n"
+	.string "le importa todo eso?\p"
+	.string "Lo importante es ganar. Los números\n"
+	.string "no lo son todo.$"
 
 Route228_Text_JoseDefeat::
-	.string "Hmm. I like how you attack.$"
+	.string "Mmm. Me gusta cómo atacas.$"
 
 Route228_Text_JoseIntro::
-	.string "Have you any knowledge of levels or\n"
-	.string "the stats of Pokémon? Well, I do!$"
+	.string "¿Sabes algo sobre niveles o\n"
+	.string "estadísticas Pokémon? ¡Yo sí!$"
 
 Route228_EventScript_Moira::
 	trainerbattle_single TRAINER_MAY_ROUTE_103_TORCHIC_SINNOH, Route228_Text_MoiraIntro, Route228_Text_MoiraDefeat
@@ -31,10 +31,9 @@ Route228_EventScript_Moira::
 	end
 
 Route228_Text_MoiraPost::
-	.string "I feel invigorated from that battle,\n"
-	.string "even though we lost.\p"
-	.string "After all, we gave it everything we\n"
-	.string "had.$"
+	.string "Me siento llena de energía tras el\n"
+	.string "combate, aunque hayamos perdido.\p"
+	.string "Al fin y al cabo, lo hemos dado todo.$"
 
 Route228_EventScript_Moira_Rematch::
 	trainerbattle_rematch TRAINER_MAY_ROUTE_103_TORCHIC_SINNOH, Route228_Text_MoiraIntro, Route228_Text_MoiraDefeat
@@ -42,10 +41,10 @@ Route228_EventScript_Moira_Rematch::
 	end
 
 Route228_Text_MoiraDefeat::
-	.string "Hmm…$"
+	.string "Mmm…$"
 
 Route228_Text_MoiraIntro::
-	.string "Please don't hold anything back.$"
+	.string "Por favor, no te contengas.$"
 
 Route228_EventScript_Kyler::
 	trainerbattle_single TRAINER_MAY_ROUTE_110_TORCHIC_SINNOH, Route228_Text_KylerIntro, Route228_Text_KylerDefeat
@@ -55,8 +54,8 @@ Route228_EventScript_Kyler::
 	end
 
 Route228_Text_KylerPost::
-	.string "Protecting Pokémon and nature. Think\n"
-	.string "of what that means.$"
+	.string "Proteger a los Pokémon y la\n"
+	.string "naturaleza. Piensa en lo que implica.$"
 
 Route228_EventScript_Kyler_Rematch::
 	trainerbattle_rematch TRAINER_MAY_ROUTE_110_TORCHIC_SINNOH, Route228_Text_KylerIntro, Route228_Text_KylerDefeat
@@ -64,11 +63,11 @@ Route228_EventScript_Kyler_Rematch::
 	end
 
 Route228_Text_KylerDefeat::
-	.string "You're A-OK!$"
+	.string "¡Eres genial!$"
 
 Route228_Text_KylerIntro::
-	.string "People! Nature! Pokémon! Harmony is\n"
-	.string "essential!$"
+	.string "¡Gente! ¡Naturaleza! ¡Pokémon!\n"
+	.string "¡La armonía es esencial!$"
 
 Route228_EventScript_Krista::
 	trainerbattle_single TRAINER_MAY_ROUTE_119_TORCHIC_SINNOH, Route228_Text_KristaIntro, Route228_Text_KristaDefeat
@@ -76,15 +75,15 @@ Route228_EventScript_Krista::
 	end
 
 Route228_Text_KristaPost::
-	.string "The world is full of Pokémon and all\n"
-	.string "sorts of trainers.$"
+	.string "El mundo está lleno de Pokémon y de\n"
+	.string "todo tipo de Entrenadores.$"
 
 Route228_Text_KristaDefeat::
-	.string "You're not tired at all?!$"
+	.string "¡¿No estás nada cansado?!$"
 
 Route228_Text_KristaIntro::
-	.string "Are you getting worn out from all the\n"
-	.string "running you've done?$"
+	.string "¿Estás agotado de tanto correr de un\n"
+	.string "lado para otro?$"
 
 Route228_EventScript_Keegan::
 	trainerbattle_single TRAINER_DAVIS_SINNOH, Route228_Text_KeeganIntro, Route228_Text_KeeganDefeat
@@ -92,20 +91,20 @@ Route228_EventScript_Keegan::
 	end
 
 Route228_Text_KeeganPost::
-	.string "It's not good enough for a Pokémon to\n"
-	.string "just be tough.\p"
-	.string "It's not good enough for a trainer to\n"
-	.string "just work hard.\p"
-	.string "Both have to grow together!$"
+	.string "No basta con que un Pokémon sea\n"
+	.string "fuerte.\p"
+	.string "Tampoco basta con que un Entrenador\n"
+	.string "se esfuerce.\p"
+	.string "¡Ambos tienen que crecer juntos!$"
 
 Route228_Text_KeeganDefeat::
-	.string "Not good enough! We're still not\n"
-	.string "strong enough!$"
+	.string "¡No es suficiente! ¡Aún no somos lo\n"
+	.string "bastante fuertes!$"
 
 Route228_Text_KeeganIntro::
-	.string "Dragon Pokémon are sacred beings…\n"
-	.string "That's what my master taught me.\p"
-	.string "And now I'll prove it to you!$"
+	.string "Los Pokémon Dragón son seres\n"
+	.string "sagrados… Eso me enseñó mi maestro.\p"
+	.string "¡Y ahora te lo demostraré!$"
 
 Route228_EventScript_Corbin::
 	trainerbattle_single TRAINER_MITCHELL_SINNOH, Route228_Text_CorbinIntro, Route228_Text_CorbinDefeat
@@ -115,8 +114,8 @@ Route228_EventScript_Corbin::
 	end
 
 Route228_Text_CorbinPost::
-	.string "I lost, but my vision of the future\n"
-	.string "came true…$"
+	.string "He perdido, pero mi visión del\n"
+	.string "futuro se ha cumplido…$"
 
 Route228_EventScript_Corbin_Rematch::
 	trainerbattle_rematch TRAINER_MITCHELL_SINNOH, Route228_Text_CorbinIntro, Route228_Text_CorbinDefeat
@@ -124,12 +123,12 @@ Route228_EventScript_Corbin_Rematch::
 	end
 
 Route228_Text_CorbinDefeat::
-	.string "What I saw in the future turned out to\n"
-	.string "be true…$"
+	.string "Lo que vi en el futuro resultó ser\n"
+	.string "cierto…$"
 
 Route228_Text_CorbinIntro::
-	.string "You're going to win! That's the future\n"
-	.string "I saw!$"
+	.string "¡Vas a ganar! ¡Ese es el futuro que\n"
+	.string "he visto!$"
 
 Route228_EventScript_Meagan::
 	trainerbattle_single TRAINER_HALLE_SINNOH, Route228_Text_MeaganIntro, Route228_Text_MeaganDefeat
@@ -137,15 +136,15 @@ Route228_EventScript_Meagan::
 	end
 
 Route228_Text_MeaganPost::
-	.string "I heard that somewhere there's\n"
-	.string "someone who teaches Pokémon moves.$"
+	.string "He oído que por algún sitio hay\n"
+	.string "alguien que enseña movimientos.$"
 
 Route228_Text_MeaganDefeat::
-	.string "Yowch!$"
+	.string "¡Ay!$"
 
 Route228_Text_MeaganIntro::
-	.string "What sort of moves have you taught?\n"
-	.string "That tells me how good you are!$"
+	.string "¿Qué movimientos les has enseñado?\n"
+	.string "¡Eso me dirá lo bueno que eres!$"
 
 Route228_EventScript_Davon::
 	trainerbattle_single TRAINER_GARRISON_SINNOH, Route228_Text_DavonIntro, Route228_Text_DavonDefeat
@@ -155,11 +154,11 @@ Route228_EventScript_Davon::
 	end
 
 Route228_Text_DavonPost::
-	.string "I thought I couldn't win before it\n"
-	.string "became a fact…\p"
-	.string "I've let down my Pokémon…\p"
-	.string "They go to battle with faith in their\n"
-	.string "trainer…$"
+	.string "Pensé que no podía ganar antes de\n"
+	.string "que ocurriera…\p"
+	.string "He decepcionado a mis Pokémon…\p"
+	.string "Salen a combatir confiando en su\n"
+	.string "Entrenador…$"
 
 Route228_EventScript_Davon_Rematch::
 	trainerbattle_rematch TRAINER_GARRISON_SINNOH, Route228_Text_DavonIntro, Route228_Text_DavonDefeat
@@ -167,24 +166,24 @@ Route228_EventScript_Davon_Rematch::
 	end
 
 Route228_Text_DavonDefeat::
-	.string "My spirit is broken…$"
+	.string "Mi espíritu está destrozado…$"
 
 Route228_Text_DavonIntro::
-	.string "My quest for power brought me here.\p"
-	.string "It was beneath the desert sand that I\n"
-	.string "toughened my body and soul.\p"
-	.string "Accept my challenge! Uraah!$"
+	.string "Mi búsqueda de poder me trajo aquí.\p"
+	.string "Fue bajo la arena del desierto donde\n"
+	.string "endurecí mi cuerpo y mi alma.\p"
+	.string "¡Acepta mi desafío! ¡Uraaa!$"
 
 Route228_EventScript_PtSign1::
 	msgbox Route228_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route228_Text_PtSign1::
-	.string "Rt. 228 Rt. 226$"
+	.string "Ruta 228  Ruta 226$"
 
 Route228_EventScript_PtSign2::
 	msgbox Route228_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route228_Text_PtSign2::
-	.string "Rt. 228 Rt. 229$"
+	.string "Ruta 228  Ruta 229$"

@@ -3,17 +3,18 @@ NewBarkTown_hns_MapScripts::
 	.byte 0
 
 NewBarkTown_Text_FatManState3::
-	.string "Yo! Welcome to New Bark Town!\p"
-	.string "I hear Prof. Elm discovered some\n"
-	.string "new Pokémon.$"
+	.string "¡Eh! ¡Te doy la bienvenida a\n"
+	.string "Pueblo Primavera!\p"
+	.string "Dicen que el Prof. Elm descubrió\n"
+	.string "nuevos Pokémon.$"
 
 SE_J_NewBarkTown_hns_NewBarkTown_EventScript_FatMan::
 	msgbox NewBarkTown_Text_FatManState3, MSGBOX_NPC
 	end
 
 NewBarkTown_Text_LassState5::
-	.string "You came all the way from Hoenn?\n"
-	.string "Your family must miss you!$"
+	.string "¿Vienes desde Hoenn?\n"
+	.string "¡Tu familia te echará de menos!$"
 
 SE_J_NewBarkTown_hns_NewBarkTown_EventScript_Lass::
 	msgbox NewBarkTown_Text_LassState5, MSGBOX_NPC
@@ -38,34 +39,34 @@ NewBarkTown_EventScript_TownSign::
 	end
 
 NewBarkTown_Text_Sign::
-	.string "New Bark Town\p"
-	.string "The Town Where the Winds of\n"
-	.string "a New Beginning Blow$"
+	.string "Pueblo Primavera\p"
+	.string "El pueblo donde soplan los vientos\n"
+	.string "de un nuevo comienzo$"
 
 NewBarkTown_EventScript_Door::
 	msgbox NewBarkTown_Text_Door, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_Door::
-	.string "The door is locked.$"
+	.string "La puerta está cerrada con llave.$"
 
 NewBarkTown_EventScript_PlayersHouseMailbox::
 	msgbox NewBarkTown_Text_PlayersHouse, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_PlayersHouse::
-	.string "Gold's HOUSE$"
+	.string "CASA de Gold$"
 
 NewBarkTown_EventScript_ElmsHouseMailbox::
 	msgbox NewBarkTown_Text_ElmsHouse, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_ElmsHouse::
-	.string "Prof. Elm's HOUSE$"
+	.string "CASA del Prof. Elm$"
 
 NewBarkTown_EventScript_LabSign::
 	msgbox NewBarkTown_Text_LabSign, MSGBOX_SIGN
 	end
 
 NewBarkTown_Text_LabSign::
-	.string "Prof. Elm's LAB$"
+	.string "LAB. del Prof. Elm$"

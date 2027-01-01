@@ -8,10 +8,10 @@ GoldenrodCity_RadioTower_3F_OnLoad::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_CooltrainerFPleaseSave::
-	.string "Archer of Team Rocket went up to\n"
-	.string "the fifth floor!\p"
-	.string "He's taken over the broadcast\n"
-	.string "room. Please hurry!$"
+	.string "¡Atlas, del Team Rocket, ha subido\n"
+	.string "a la quinta planta!\p"
+	.string "Ha tomado el estudio de emisión.\n"
+	.string "¡Date prisa, por favor!$"
 
 SE_J_GoldenrodCity_RadioTower_3F_hns_GoldenrodCity_RadioTower_3F_EventScript_Cooltrainer::
 	goto_if_ne VAR_SE_ROCKET_QUEST, 3, SE_RadioTower3F_Calm_Script
@@ -27,9 +27,10 @@ GoldenrodCity_RadioTower_3F_EventScript_Nerd::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_SuperNerd::
-	.string "We have recordings of the cries of\n"
-	.string "all Pokémon that have been found.\p"
-	.string "We must have over a thousand kinds.$"
+	.string "Tenemos grabados los gritos de\n"
+	.string "todos los Pokémon descubiertos.\p"
+	.string "Seguro que hay más de mil\n"
+	.string "especies.$"
 
 GoldenrodCity_RadioTower_3F_EventScript_Sign2::
 	lock
@@ -39,7 +40,7 @@ GoldenrodCity_RadioTower_3F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign::
-	.string "POKéMON MUSIC with Host DJ Ben$"
+	.string "MÚSICA POKéMON con DJ Beni$"
 
 GoldenrodCity_RadioTower_3F_EventScript_Sign1::
 	lock
@@ -49,7 +50,7 @@ GoldenrodCity_RadioTower_3F_EventScript_Sign1::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_PersonnelSign::
-	.string "3F PERSONNEL$"
+	.string "P3 PERSONAL$"
 
 GoldenrodCity_RadioTower_3F_EventScript_Gate::
 	lock
@@ -73,7 +74,7 @@ GoldenrodCity_RadioTower_3F_EventScript_OpenGate::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_Open::
-	.string "The gate is open.$"
+	.string "La puerta está abierta.$"
 
 GoldenrodCity_RadioTower_3F_HideGate::
 	setmetatile 25, 8, 0x335, FALSE
@@ -99,7 +100,7 @@ GoldenrodCity_RadioTower_3F_HideGate::
 	return
 
 GoldenrodCity_RadioTower_3F_Text_InsertedCardKey::
-	.string "{PLAYER} inserted the CARD KEY.$"
+	.string "{PLAYER} insertó la LLAVE MAGNÉTICA.$"
 
 GoldenrodCity_RadioTower_3F_EventScript_GateOpened::
 	msgbox GoldenrodCity_RadioTower_3F_Text_Open, MSGBOX_SIGN
@@ -108,13 +109,14 @@ GoldenrodCity_RadioTower_3F_EventScript_GateOpened::
 	end
 
 GoldenrodCity_RadioTower_3F_Text_CardKeySlot::
-	.string "It's the CARD KEY slot.$"
+	.string "Es la ranura de la LLAVE MAGNÉTICA.$"
 
 SE_RadioTower3F_Calm_Script::
 	msgbox SE_RadioTower3F_Calm_Text, MSGBOX_NPC
 	end
 
 SE_RadioTower3F_Calm_Text::
-	.string "Team Rocket took over this tower\n"
-	.string "once. What a scare that was!\p"
-	.string "Now it's back to business as usual.$"
+	.string "El Team Rocket ocupó esta torre una\n"
+	.string "vez. ¡Qué susto nos llevamos!\p"
+	.string "Ahora todo ha vuelto a la\n"
+	.string "normalidad.$"

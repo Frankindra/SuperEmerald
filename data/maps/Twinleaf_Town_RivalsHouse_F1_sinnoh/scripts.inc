@@ -14,12 +14,12 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1::
 	end
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNTookOff::
-	.string "{RIVAL}'s mom: My {RIVAL} took\n"
-	.string "off like a rocket as usual.\p"
-	.string "He was shouting something about\n"
-	.string "becoming the greatest trainer ever…\p"
-	.string "He just can't sit still, that boy. I\n"
-	.string "wonder who he takes after?$"
+	.string "Madre de {RIVAL}: Mi {RIVAL} salió\n"
+	.string "disparado como un cohete, ya ves.\p"
+	.string "Iba gritando algo sobre ser el\n"
+	.string "mejor Entrenador de la historia…\p"
+	.string "No sabe estarse quieto ese chico.\n"
+	.string "¿A quién habrá salido?$"
 
 Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S2::
 	msgbox Twinleaf_Town_RivalsHouse_F1_Text_SNFriends, MSGBOX_DEFAULT
@@ -27,8 +27,8 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S2::
 	end
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNFriends::
-	.string "{RIVAL}'s mom: Oh, you've become\n"
-	.string "friends with a Pokémon, too.$"
+	.string "Madre de {RIVAL}: Oh, tú también\n"
+	.string "te has hecho amigo de un Pokémon.$"
 
 Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S1::
 	msgbox Twinleaf_Town_RivalsHouse_F1_Text_SNRocketed, MSGBOX_DEFAULT
@@ -36,12 +36,12 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S1::
 	end
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNRocketed::
-	.string "{RIVAL}'s mom: That kid rocketed off\n"
-	.string "again like usual.\p"
-	.string "I'd guess he would be out on Route 201\n"
-	.string "by now?\p"
-	.string "He just can't sit still, that boy. I\n"
-	.string "wonder who he takes after?$"
+	.string "Madre de {RIVAL}: Ese chico salió\n"
+	.string "disparado otra vez, como siempre.\p"
+	.string "¿Supongo que ya estará por la\n"
+	.string "Ruta 201?\p"
+	.string "No sabe estarse quieto ese chico.\n"
+	.string "¿A quién habrá salido?$"
 
 Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S0::
 	msgbox Twinleaf_Town_RivalsHouse_F1_Text_SNLooking, MSGBOX_DEFAULT
@@ -49,10 +49,10 @@ Twinleaf_Town_RivalsHouse_F1_EventScript_PtNpc1_S0::
 	end
 
 Twinleaf_Town_RivalsHouse_F1_Text_SNLooking::
-	.string "{RIVAL}'s mom: Oh, hello! You're the\n"
-	.string "trainer from Hoenn, aren't you?\p"
-	.string "Are you looking for {RIVAL}?\p"
-	.string "He was gone for a second, but then he\n"
-	.string "came running right back home.\p"
-	.string "He just can't sit still, that boy. I\n"
-	.string "wonder who he takes after?$"
+	.string "Madre de {RIVAL}: ¡Hola! Tú eres el\n"
+	.string "Entrenador de Hoenn, ¿verdad?\p"
+	.string "¿Buscas a {RIVAL}?\p"
+	.string "Salió un momento, pero enseguida\n"
+	.string "volvió corriendo a casa.\p"
+	.string "No sabe estarse quieto ese chico.\n"
+	.string "¿A quién habrá salido?$"

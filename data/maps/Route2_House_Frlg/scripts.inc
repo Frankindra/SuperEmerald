@@ -40,8 +40,8 @@ Route2_House_EventScript_AlreadyTraded::
 	end
 
 Route2_House_Text_FaintedMonsCanUseFieldMoves::
-	.string "A fainted Pokémon just has no\n"
-	.string "energy left to battle.\p"
-	.string "It can still use moves like CUT\n"
-	.string "outside of battle.$"
+	.string "Un Pokémon debilitado solo se ha\n"
+	.string "quedado sin fuerzas para luchar.\p"
+	.string "Aún puede usar movimientos como\n"
+	.string "CORTE fuera de combate.$"
 

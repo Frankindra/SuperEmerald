@@ -219,114 +219,114 @@ LilycoveCity_LilycoveMuseum_2F_EventScript_ShowToughPainting::
 	end
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThisIsExhibitHall:
-	.string "This is our special exhibit hall.$"
+	.string "Esta es nuestra sala de\n"
+	.string "exposiciones especiales.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ExplainExhibitHall:
-	.string "As you can plainly see, there is not\n"
-	.string "a single painting on exhibit.\p"
-	.string "Here, I don't wish to exhibit works of\n"
-	.string "so-called classical art.\p"
-	.string "Such classical works you can see on\n"
-	.string "our ground floor.\p"
-	.string "I wish to exhibit work that is far\n"
-	.string "different from the classics.\p"
-	.string "Art, after all, is not restricted to old,\n"
-	.string "famous works!\p"
-	.string "This exhibit hall, I wish to fill it with…\p"
-	.string "Modern and vibrant artworks of\n"
-	.string "POKéMON seemingly ready to spring\l"
-	.string "forth into glorious life!$"
+	.string "Como ves perfectamente, no hay\n"
+	.string "ni un solo cuadro expuesto.\p"
+	.string "Aquí no quiero exponer obras del\n"
+	.string "llamado arte clásico.\p"
+	.string "Esas obras clásicas ya pueden\n"
+	.string "verse en la planta baja.\p"
+	.string "Quiero exponer obras muy distintas\n"
+	.string "a los clásicos.\p"
+	.string "¡Al fin y al cabo, el arte no se\n"
+	.string "limita a obras viejas y famosas!\p"
+	.string "Esta sala quiero llenarla con…\p"
+	.string "¡Obras modernas y vibrantes de\n"
+	.string "POKéMON que parezcan a punto de\l"
+	.string "cobrar vida propia!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_PleaseObtainPaintingsForExhibit:
-	.string "I beg your pardon. I didn't intend\n"
-	.string "to monopolize the conversation.\p"
-	.string "Now, as you are young, and yet\n"
-	.string "obviously well traveled…\p"
-	.string "You must encounter lively POKéMON\n"
-	.string "and works of art depicting them.\p"
-	.string "If you were to come across such\n"
-	.string "a painting, may we ask you to obtain\l"
-	.string "the artist's permission to exhibit\l"
-	.string "it here?$"
+	.string "Disculpa, no pretendía monopolizar\n"
+	.string "la conversación.\p"
+	.string "Ahora bien, siendo tan joven y\n"
+	.string "con tanto mundo recorrido…\p"
+	.string "Seguro que te topas con POKéMON\n"
+	.string "vibrantes y obras que los retratan.\p"
+	.string "Si dieras con un cuadro así, ¿te\n"
+	.string "importaría pedir permiso al artista\l"
+	.string "para exponerlo aquí?$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_WishToFillExhibit:
-	.string "I wish to fill this exhibit hall with\n"
-	.string "modern and vibrant paintings of\l"
-	.string "Pokémon.$"
+	.string "Deseo llenar esta sala con cuadros\n"
+	.string "modernos y vibrantes de Pokémon.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThanksAddedNewPainting:
-	.string "Thanks to you, we've added a new\n"
-	.string "painting to our collection!\p"
-	.string "I've heard it depicts your Pokémon.\n"
-	.string "Truly magnificent!\p"
-	.string "Thank you so very, very much!$"
+	.string "¡Gracias a ti, hemos añadido un\n"
+	.string "nuevo cuadro a la colección!\p"
+	.string "Me han dicho que retrata a tu\n"
+	.string "Pokémon. ¡Es magnífico!\p"
+	.string "¡Muchísimas gracias de corazón!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsYouPlayer:
-	.string "Ah! It's you!\n"
-	.string "{PLAYER}!$"
+	.string "¡Ah! ¡Eres tú!\n"
+	.string "¡{PLAYER}!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_PaintingsAttractedMoreGuests:
-	.string "Isn't this marvelous?\n"
-	.string "This collection of paintings!\p"
-	.string "Each one of them flawless!\n"
-	.string "None better than another!\p"
-	.string "These paintings have attracted\n"
-	.string "more guests to our ART MUSEUM.\p"
-	.string "Sincerely, I thank you, {PLAYER}.\n"
-	.string "This is my dream come true!$"
+	.string "¿No es maravilloso?\n"
+	.string "¡Esta colección de cuadros!\p"
+	.string "¡Cada uno es impecable!\n"
+	.string "¡Ninguno desmerece al resto!\p"
+	.string "Estos cuadros han atraído a más\n"
+	.string "visitantes al MUSEO DE ARTE.\p"
+	.string "Te doy las gracias, {PLAYER}.\n"
+	.string "¡Es mi sueño hecho realidad!$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_TokenOfGratitude:
-	.string "This is merely a token of my gratitude.$"
+	.string "Esto es solo una muestra de mi\n"
+	.string "gratitud.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_KeepThisForYou:
-	.string "I will keep this for you until we\n"
-	.string "meet again.$"
+	.string "Te lo guardaré hasta que volvamos\n"
+	.string "a vernos.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_HonorToHaveYouVisit:
-	.string "Ah, so good to see you, {PLAYER}!\p"
-	.string "It's an honor to have you visit us\n"
-	.string "on your busy journeys.\p"
-	.string "Please, relax and do enjoy your\n"
-	.string "visit with us.$"
+	.string "¡Ah, qué alegría verte, {PLAYER}!\p"
+	.string "Es un honor recibir tu visita\n"
+	.string "en medio de tus viajes.\p"
+	.string "Relájate y disfruta de tu estancia\n"
+	.string "con nosotros.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsPinkPictureFrame:
-	.string "It's a picture frame with pink-colored\n"
-	.string "adornments.$"
+	.string "Es un marco con adornos de color\n"
+	.string "rosa.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsYellowPictureFrame:
-	.string "It's a picture frame with\n"
-	.string "yellow-colored adornments.$"
+	.string "Es un marco con adornos de color\n"
+	.string "amarillo.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsBluePictureFrame:
-	.string "It's a picture frame with\n"
-	.string "blue-colored adornments.$"
+	.string "Es un marco con adornos de color\n"
+	.string "azul.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsRedPictureFrame:
-	.string "It's a picture frame with\n"
-	.string "red-colored adornments.$"
+	.string "Es un marco con adornos de color\n"
+	.string "rojo.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsGreenPictureFrame:
-	.string "It's a picture frame with\n"
-	.string "green-colored adornments.$"
+	.string "Es un marco con adornos de color\n"
+	.string "verde.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ItsPaintingOfPokemon:
-	.string "It's a painting of POKéMON.$"
+	.string "Es un cuadro de POKéMON.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsSurprisedMe:
-	.string "I've been away awhile, so the new\n"
-	.string "paintings up here surprised me.\p"
-	.string "I wish someone would paint my Pokémon\n"
-	.string "this pretty.$"
+	.string "He estado fuera un tiempo, así que\n"
+	.string "los cuadros nuevos me sorprendieron.\p"
+	.string "Ojalá alguien pintara a mi Pokémon\n"
+	.string "así de bonito.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_NewPaintingsRatherAmusing:
-	.string "Well… So this is where they show\n"
-	.string "the topical Pokémon paintings.\p"
-	.string "I see, these new paintings are indeed\n"
-	.string "rather amusing.$"
+	.string "Vaya… Así que aquí exponen los\n"
+	.string "cuadros de Pokémon más actuales.\p"
+	.string "Ya veo, estas obras nuevas son\n"
+	.string "ciertamente curiosas.$"
 
 LilycoveCity_LilycoveMuseum_2F_Text_ThesePaintingsOfYourPokemon:
-	.string "Wow, is that right?\n"
-	.string "These paintings are of your Pokémon.\p"
-	.string "Isn't that just the ultimate joy for\n"
-	.string "a trainer?$"
+	.string "Vaya, ¿en serio?\n"
+	.string "Estos cuadros son de tus Pokémon.\p"
+	.string "¿No es esa la mayor alegría para\n"
+	.string "cualquier entrenador?$"
 

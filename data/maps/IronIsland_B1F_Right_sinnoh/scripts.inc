@@ -8,13 +8,14 @@ IronIsland_B1F_Right_EventScript_Summer::
 	end
 
 IronIsland_B1F_Right_Text_SummerPost::
-	.string "I'm going home to play with my Pokémon!$"
+	.string "¡Me voy a casa a jugar con mis\n"
+	.string "Pokémon!$"
 
 IronIsland_B1F_Right_Text_SummerDefeat::
-	.string "We're not going to win if we play around\n"
-	.string "like that…$"
+	.string "No vamos a ganar si nos ponemos a\n"
+	.string "jugar así…$"
 
 IronIsland_B1F_Right_Text_SummerIntro::
-	.string "May we have a battle, please?\p"
-	.string "It will be something to lighten up this\n"
-	.string "boring picnic with.$"
+	.string "¿Nos echamos un combate, por favor?\p"
+	.string "Así animamos un poco este pícnic\n"
+	.string "tan aburrido.$"

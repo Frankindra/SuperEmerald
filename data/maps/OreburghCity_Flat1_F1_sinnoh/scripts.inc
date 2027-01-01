@@ -7,28 +7,29 @@ OreburghCity_Flat1_F1_EventScript_PtNpc1::
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc1::
-	.string "There are eight gym leaders in the\n"
-	.string "Sinnoh region.\p"
-	.string "The objective for trainers is to get\n"
-	.string "gym badges from them all.\p"
-	.string "That means you have to defeat all of\n"
-	.string "them in battles at their gyms!$"
+	.string "En la región de Sinnoh hay ocho\n"
+	.string "Líderes de Gimnasio.\p"
+	.string "El objetivo de los Entrenadores es\n"
+	.string "conseguir todas sus medallas.\p"
+	.string "¡Eso significa derrotarlos a todos\n"
+	.string "en combates en sus gimnasios!$"
 
 OreburghCity_Flat1_F1_EventScript_PtNpc2::
 	msgbox OreburghCity_Flat1_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc2::
-	.string "A gym leader isn't like just any\n"
-	.string "trainer you meet.\p"
-	.string "Obviously, they're a lot tougher. A lot.\p"
-	.string "I'd take as many Pokémon as possible\n"
-	.string "if I were you.$"
+	.string "Un Líder de Gimnasio no es un\n"
+	.string "Entrenador cualquiera.\p"
+	.string "Obviamente, son mucho más duros.\n"
+	.string "Mucho más.\p"
+	.string "Yo llevaría tantos Pokémon como\n"
+	.string "pudiera en tu lugar.$"
 
 OreburghCity_Flat1_F1_EventScript_PtNpc3::
 	msgbox OreburghCity_Flat1_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_Flat1_F1_Text_PtNpc3::
-	.string "Roark lets us train our Pokémon in the\n"
-	.string "mine.$"
+	.string "Roco nos deja entrenar a nuestros\n"
+	.string "Pokémon en la mina.$"

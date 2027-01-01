@@ -1,237 +1,238 @@
 MoveTutor_Text_ThisMoveCanOnlyBeLearnedOnce:
-	.string "This move can be learned only\n"
-	.string "once. Is that okay?$"
+	.string "Este movimiento solo se puede\n"
+	.string "aprender una vez. ¿Te parece bien?$"
 
 MoveTutor_Text_SwaggerTeach:
-	.string "Heh! My POKéMON totally rules!\n"
-	.string "It's cooler than any POKéMON!\p"
-	.string "I was lipping off with a swagger in\n"
-	.string "my step like that when the CHAIRMAN\l"
-	.string "chewed me out.\p"
-	.string "That took the swagger out of my step.\p"
-	.string "If you'd like, I'll teach the move\n"
-	.string "SWAGGER to a POKéMON of yours.$"
+	.string "¡Je! ¡Mi POKéMON es lo más!\n"
+	.string "¡Mola más que ningún otro POKéMON!\p"
+	.string "Iba yo presumiendo con mucho\n"
+	.string "contoneo cuando el PRESIDENTE me\l"
+	.string "echó una buena bronca.\p"
+	.string "Eso me quitó el contoneo de golpe.\p"
+	.string "Si quieres, le enseño el movimiento\n"
+	.string "CONTONEO a uno de tus POKéMON.$"
 
 MoveTutor_Text_SwaggerDeclined:
-	.string "What, no? Can't you get into\n"
-	.string "the spirit of things?$"
+	.string "¿Cómo que no? ¿No sabes meterte\n"
+	.string "en situación?$"
 
 MoveTutor_Text_SwaggerWhichMon:
-	.string "All right, which POKéMON wants to\n"
-	.string "learn how to SWAGGER?$"
+	.string "Muy bien, ¿qué POKéMON quiere\n"
+	.string "aprender CONTONEO?$"
 
 MoveTutor_Text_SwaggerTaught:
-	.string "I'll just praise my Pokémon from now\n"
-	.string "on without the swagger.$"
+	.string "A partir de ahora alabaré a mi\n"
+	.string "Pokémon sin tanto contoneo.$"
 
 MoveTutor_Text_RolloutTeach:
-	.string "Did you know that you can go from\n"
-	.string "here a long way in that direction\l"
-	.string "without changing direction?\p"
-	.string "I might even be able to roll\n"
-	.string "that way.\p"
-	.string "Do you think your POKéMON will\n"
-	.string "want to roll, too?\p"
-	.string "I can teach one the move ROLLOUT\n"
-	.string "if you'd like.$"
+	.string "¿Sabías que desde aquí se puede ir\n"
+	.string "muy lejos en esa dirección sin\l"
+	.string "cambiar de rumbo?\p"
+	.string "Igual hasta podría ir rodando\n"
+	.string "hasta allí.\p"
+	.string "¿Crees que tu POKéMON también\n"
+	.string "querrá rodar?\p"
+	.string "Si quieres, puedo enseñar a uno\n"
+	.string "el movimiento DESENROLLAR.$"
 
 MoveTutor_Text_RolloutDeclined:
-	.string "You don't need to be shy about it.\n"
-	.string "Let's roll!$"
+	.string "No hace falta que te dé corte.\n"
+	.string "¡A rodar!$"
 
 MoveTutor_Text_RolloutWhichMon:
-	.string "Ehehe, sure thing! It'd be great if\n"
-	.string "the POKéMON looked like me.$"
+	.string "Je, je, ¡claro! Estaría genial si\n"
+	.string "el POKéMON se pareciera a mí.$"
 
 MoveTutor_Text_RolloutTaught:
-	.string "Rolling around in the grass makes me\n"
-	.string "happy. Come on, let's roll!$"
+	.string "Rodar por la hierba me pone muy\n"
+	.string "contento. ¡Venga, a rodar!$"
 
 MoveTutor_Text_FuryCutterTeach:
-	.string "There's a move that gets stronger\n"
-	.string "when you keep using it in a row.\p"
-	.string "It's a BUG-type move, and it is\n"
-	.string "wickedly cool.\p"
-	.string "It's called FURY CUTTER.\n"
-	.string "Want me to teach it to a POKéMON?$"
+	.string "Hay un movimiento que se vuelve más\n"
+	.string "fuerte si lo usas seguido.\p"
+	.string "Es de tipo BICHO y mola un montón.\p"
+	.string "Se llama CORTEFURIA.\n"
+	.string "¿Se lo enseño a algún POKéMON?$"
 
 MoveTutor_Text_FuryCutterDeclined:
-	.string "We're not on the same wavelength.$"
+	.string "No estamos en la misma onda.$"
 
 MoveTutor_Text_FuryCutterWhichMon:
-	.string "Yay!\n"
-	.string "Show me which POKéMON I should teach.$"
+	.string "¡Bien!\n"
+	.string "Dime a qué POKéMON se lo enseño.$"
 
 MoveTutor_Text_FuryCutterTaught:
-	.string "I get a thrill watching to see if\n"
-	.string "the move keeps hitting in succession!$"
+	.string "¡Me emociona ver si el movimiento\n"
+	.string "sigue acertando uno tras otro!$"
 
 MoveTutor_MimicTeach:
-	.string "Ah, young one!\p"
-	.string "I am also a young one, but I mimic\n"
-	.string "the styles and speech of the elderly\l"
-	.string "folks of this town.\p"
-	.string "What do you say, young one?\n"
-	.string "Would you agree to it if I were to\l"
-	.string "offer to teach the move MIMIC?$"
+	.string "¡Ah, joven!\p"
+	.string "Yo también soy joven, pero imito\n"
+	.string "la forma de ser y hablar de los\l"
+	.string "ancianos de este pueblo.\p"
+	.string "¿Qué me dices, joven?\n"
+	.string "¿Aceptarías si te ofreciera\l"
+	.string "enseñar el movimiento MIMÉTICO?$"
 
 MoveTutor_MimicDeclined:
-	.string "Oh, boo! I wanted to teach MIMIC\n"
-	.string "to your Pokémon!$"
+	.string "¡Vaya, qué pena! ¡Quería enseñar\n"
+	.string "MIMÉTICO a tu Pokémon!$"
 
 MoveTutor_Text_MimicWhichMon:
-	.string "Fwofwo! And so I shall!\n"
-	.string "Let me see the POKéMON\l"
-	.string "you wish me to teach.$"
+	.string "¡Jojó! ¡Pues así será!\n"
+	.string "Déjame ver al POKéMON al que\l"
+	.string "quieres que se lo enseñe.$"
 
 MoveTutor_Text_MimicTaught:
-	.string "MIMIC is a move of great depth.\p"
-	.string "Could you execute it to perfection\n"
-	.string "as well as me…?$"
+	.string "MIMÉTICO es un movimiento muy\n"
+	.string "profundo.\p"
+	.string "¿Sabrás ejecutarlo tan a la\n"
+	.string "perfección como yo…?$"
 
 MoveTutor_Text_MetronomeTeach:
-	.string "I want all sorts of things!\n"
-	.string "But I used up my allowance…\p"
-	.string "Wouldn't it be nice if there were\n"
-	.string "a spell that made money appear when\l"
-	.string "you waggle a finger?\p"
-	.string "If you want, I can teach your POKéMON\n"
-	.string "the move METRONOME.\p"
-	.string "Money won't appear, but your POKéMON\n"
-	.string "will waggle a finger. Yes?$"
+	.string "¡Quiero un montón de cosas!\n"
+	.string "Pero ya me gasté la paga…\p"
+	.string "¿No estaría genial un hechizo que\n"
+	.string "hiciera aparecer dinero al agitar\l"
+	.string "un dedo?\p"
+	.string "Si quieres, puedo enseñar a tu\n"
+	.string "POKéMON el movimiento METRÓNOMO.\p"
+	.string "No saldrá dinero, pero tu POKéMON\n"
+	.string "agitará el dedo. ¿Sí?$"
 
 MoveTutor_Text_MetronomeDeclined:
-	.string "Okay. I'll be here if you change\n"
-	.string "your mind.$"
+	.string "Vale. Estaré aquí si cambias\n"
+	.string "de opinión.$"
 
 MoveTutor_Text_MetronomeWhichMon:
-	.string "Okay! I'll teach it!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "¡Vale! ¡Allá vamos!\n"
+	.string "¿A qué POKéMON se lo enseño?$"
 
 MoveTutor_Text_MetronomeTaught:
-	.string "When a Pokémon waggles its finger\n"
-	.string "like a METRONOME, all sorts of nice\l"
-	.string "things happen.\p"
-	.string "Wouldn't it be nice if we could\n"
-	.string "use it, too?$"
+	.string "Cuando un Pokémon agita el dedo\n"
+	.string "como un METRÓNOMO, pasan todo\l"
+	.string "tipo de cosas buenas.\p"
+	.string "¿No estaría genial que nosotros\n"
+	.string "también pudiéramos usarlo?$"
 
 MoveTutor_Text_SleepTalkTeach:
-	.string "Humph! My wife relies on HIDDEN\n"
-	.string "POWER to stay awake.\p"
-	.string "She should just take a nap like I do,\n"
-	.string "and SLEEP TALK.\p"
-	.string "I can teach your POKéMON how to\n"
-	.string "SLEEP TALK instead. Interested?$"
+	.string "¡Jum! Mi mujer depende del PODER\n"
+	.string "OCULTO para seguir despierta.\p"
+	.string "Debería echarse una siesta como yo\n"
+	.string "y hablar como un SONÁMBULO.\p"
+	.string "Puedo enseñar SONÁMBULO a tu\n"
+	.string "POKéMON en su lugar. ¿Te interesa?$"
 
 MoveTutor_Text_SleepTalkDeclined:
-	.string "Oh, fine, fine. You want to stay awake\n"
-	.string "with HIDDEN POWER, too…$"
+	.string "Bueno, vale, vale. Tú también\n"
+	.string "quieres seguir con PODER OCULTO…$"
 
 MoveTutor_Text_SleepTalkWhichMon:
-	.string "Ah, an appreciative child!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "¡Ah, alguien que sabe apreciarlo!\n"
+	.string "¿A qué POKéMON se lo enseño?$"
 
 MoveTutor_Text_SleepTalkTaught:
-	.string "I've never once gotten my wife's\n"
-	.string "coin trick right.\p"
-	.string "I would be happy if I got it right\n"
-	.string "even as I SLEEP TALK…$"
+	.string "Nunca he acertado ni una vez el\n"
+	.string "truco de la moneda de mi mujer.\p"
+	.string "Me daría por contento si lo\n"
+	.string "acertara aunque fuera SONÁMBULO…$"
 
 MoveTutor_Text_SubstituteTeach:
-	.string "When I see the wide world from up\n"
-	.string "here on the roof…\p"
-	.string "I think about how nice it would be\n"
-	.string "if there were more than just one me\l"
-	.string "so I could enjoy all sorts of lives.\p"
-	.string "Of course it's not possible.\n"
-	.string "Giggle…\p"
-	.string "I know! Would you be interested in\n"
-	.string "having a POKéMON learn SUBSTITUTE?$"
+	.string "Cuando veo el inmenso mundo desde\n"
+	.string "aquí arriba en el tejado…\p"
+	.string "Pienso en lo bonito que sería que\n"
+	.string "hubiera más copias de mí para\l"
+	.string "disfrutar de todo tipo de vidas.\p"
+	.string "Claro que eso es imposible.\n"
+	.string "Je, je…\p"
+	.string "¡Ya sé! ¿Te gustaría que un POKéMON\n"
+	.string "tuyo aprendiera SUSTITUTO?$"
 
 MoveTutor_Text_SubstituteDeclined:
-	.string "Oh, no?\p"
-	.string "A Pokémon can make a copy of\n"
-	.string "itself using it, you know.$"
+	.string "¿Ah, no?\n"
+	.string "Un Pokémon puede hacer una copia\l"
+	.string "de sí mismo con él, ¿sabes?$"
 
 MoveTutor_Text_SubstituteWhichMon:
-	.string "Giggle…\n"
-	.string "Which POKéMON do you want me to\l"
-	.string "teach SUBSTITUTE?$"
+	.string "Je, je…\n"
+	.string "¿A qué POKéMON quieres que le\l"
+	.string "enseñe SUSTITUTO?$"
 
 MoveTutor_Text_SubstituteTaught:
-	.string "We human beings should enjoy our\n"
-	.string "own lives to the utmost!\p"
-	.string "I hope you'll get that way, too!$"
+	.string "¡Los humanos debemos disfrutar al\n"
+	.string "máximo de nuestra propia vida!\p"
+	.string "¡Espero que tú también seas así!$"
 
 MoveTutor_Text_DynamicPunchTeach:
-	.string "I can't do this anymore!\p"
-	.string "It's utterly hopeless!\p"
-	.string "I'm a FIGHTING-type TRAINER,\n"
-	.string "so I can't win at the Mossdeep GYM\l"
-	.string "no matter how hard I try!\p"
-	.string "Argh! Punch! Punch! Punch!\n"
-	.string "Punch! Punch! Punch!\p"
-	.string "What, don't look at me that way!\n"
-	.string "I'm only hitting the ground!\p"
-	.string "Or do you want me to teach your\n"
-	.string "POKéMON DYNAMICPUNCH?$"
+	.string "¡Ya no puedo más!\p"
+	.string "¡Es un caso perdido!\p"
+	.string "¡Soy un ENTRENADOR de tipo LUCHA,\n"
+	.string "así que no gano en el GIMNASIO de\l"
+	.string "Ciudad Algaria por mucho que haga!\p"
+	.string "¡Arg! ¡Puño! ¡Puño! ¡Puño!\n"
+	.string "¡Puño! ¡Puño! ¡Puño!\p"
+	.string "¡Eh, no me mires así!\n"
+	.string "¡Solo le doy puñetazos al suelo!\p"
+	.string "¿O quieres que le enseñe a tu\n"
+	.string "POKéMON PUÑODINÁMICO?$"
 
 MoveTutor_Text_DynamicPunchDeclined:
-	.string "Darn! You're even making fun of me?\n"
-	.string "Punch! Punch! Punch!$"
+	.string "¡Maldición! ¿Encima te ríes de mí?\n"
+	.string "¡Puño! ¡Puño! ¡Puño!$"
 
 MoveTutor_Text_DynamicPunchWhichMon:
-	.string "What? You do? You're a good person!\n"
-	.string "Which POKéMON should I teach?$"
+	.string "¿Qué? ¿Sí? ¡Eres buena gente!\n"
+	.string "¿A qué POKéMON se lo enseño?$"
 
 MoveTutor_Text_DynamicPunchTaught:
-	.string "I want you to win at the Mossdeep Gym\n"
-	.string "using that DYNAMICPUNCH!$"
+	.string "¡Quiero que ganes en el Gimnasio\n"
+	.string "de Ciudad Algaria con ese\l"
+	.string "PUÑODINÁMICO!$"
 
 MoveTutor_Text_DoubleEdgeTeach:
-	.string "Sigh…\p"
-	.string "Sootopolis's GYM LEADER is really\n"
-	.string "lovably admirable.\p"
-	.string "But that also means I have many\n"
-	.string "rivals for his attention.\p"
-	.string "He's got appeal with a DOUBLE-EDGE.\n"
-	.string "I couldn't even catch his eye.\p"
-	.string "Please, let me teach your POKéMON\n"
-	.string "the move DOUBLE-EDGE!$"
+	.string "Ay…\p"
+	.string "El LÍDER DE GIMNASIO de Arrecípolis\n"
+	.string "es verdaderamente adorable.\p"
+	.string "Pero eso también supone que tengo\n"
+	.string "muchos rivales por su atención.\p"
+	.string "Su atractivo es de DOBLE FILO.\n"
+	.string "Ni siquiera pude captar su mirada.\p"
+	.string "¡Por favor, déjame enseñar a tu\n"
+	.string "POKéMON el movimiento DOBLE FILO!$"
 
 MoveTutor_Text_DoubleEdgeDeclined:
 	.string "Oh…\n"
-	.string "Even you rejected me…$"
+	.string "Hasta tú me has rechazado…$"
 
 MoveTutor_Text_DoubleEdgeWhichMon:
-	.string "Okay, which POKéMON should I teach\n"
-	.string "DOUBLE-EDGE?$"
+	.string "Vale, ¿a qué POKéMON le enseño\n"
+	.string "DOBLE FILO?$"
 
 MoveTutor_Text_DoubleEdgeTaught:
-	.string "I won't live for love anymore!\n"
-	.string "I'll become tough!$"
+	.string "¡Ya no viviré más por amor!\n"
+	.string "¡Me volveré fuerte!$"
 
 MoveTutor_Text_ExplosionTeach:
-	.string "I don't intend to be going nowhere\n"
-	.string "fast in the sticks like this forever.\p"
-	.string "You watch me, I'll get out to the city\n"
-	.string "and become a huge hit.\p"
-	.string "Seriously, I'm going to cause\n"
-	.string "a huge EXPLOSION of popularity!\p"
-	.string "If you overheard that, I'll happily\n"
-	.string "teach EXPLOSION to your POKéMON!$"
+	.string "No pienso quedarme estancado en\n"
+	.string "este rincón perdido para siempre.\p"
+	.string "Ya verás, me marcharé a la ciudad\n"
+	.string "y seré todo un éxito.\p"
+	.string "¡En serio, voy a provocar una gran\n"
+	.string "EXPLOSIÓN de popularidad!\p"
+	.string "¡Si lo has oído, enseñaré con gusto\n"
+	.string "EXPLOSIÓN a tu POKéMON!$"
 
 MoveTutor_Text_ExplosionDeclined:
-	.string "Gaah! You're turning me down because\n"
-	.string "I live in the country?$"
+	.string "¡Gaaah! ¿Me rechazas porque vivo\n"
+	.string "en el campo?$"
 
 MoveTutor_Text_ExplosionWhichMon:
-	.string "Fine! An EXPLOSION it is!\n"
-	.string "Which POKéMON wants to blow up?$"
+	.string "¡Bien! ¡Una EXPLOSIÓN entonces!\n"
+	.string "¿Qué POKéMON quiere estallar?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught Pokémon\n"
-	.string "how to use EXPLOSION, but I've yet\l"
-	.string "to ignite my own EXPLOSION…\p"
-	.string "Maybe it's because deep down,\n"
-	.string "I would rather stay here…$"
+	.string "Durante mucho tiempo he enseñado a\n"
+	.string "los Pokémon a usar EXPLOSIÓN, pero\l"
+	.string "aún no he hecho estallar la mía…\p"
+	.string "Quizá sea porque, en el fondo,\n"
+	.string "prefiero quedarme aquí…$"

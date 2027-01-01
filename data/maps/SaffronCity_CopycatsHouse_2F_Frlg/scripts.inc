@@ -46,75 +46,77 @@ SaffronCity_CopycatsHouse_2F_EventScript_Game::
 	end
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyMale::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi!\n"
-	.string "Do you like Pokémon?\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uh, no, I just asked you.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Huh?\n"
-	.string "You're strange!\p"
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copycat:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm? Quit mimicking?\n"
-	.string "But, that's my favorite hobby!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "¿Te gustan los Pokémon?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eh, no, te lo acabo\n"
+	.string "de preguntar a ti.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh?\n"
+	.string "¡Qué rara eres!\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copiona:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué? ¿Dejar de imitar?\n"
+	.string "¡Pero si es mi afición favorita!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimickingFavoriteHobbyFemale::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi.\n"
-	.string "You must like Pokémon.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No, not me.\n"
-	.string "I asked you.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pardon?\n"
-	.string "You're weird!\l"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola.\n"
+	.string "Seguro que te gustan los Pokémon.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No, yo no.\n"
+	.string "Te lo preguntaba a ti.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Perdón?\n"
+	.string "¡Eres muy rara!\l"
 	.string " \l"
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copycat:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hmm? Quit mimicking?\l"
-	.string "But that's my favorite hobby!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copiona:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué? ¿Dejar de imitar?\l"
+	.string "¡Pero si es mi afición favorita!$"
 
 Text_MimicTeach::
-	.string "Oh wow!\n"
-	.string "A POKé DOLL!\p"
-	.string "For me?\n"
-	.string "Thank you!\p"
-	.string "You know what?\n"
-	.string "I can teach the move MIMIC.$"
+	.string "¡Oh, vaya!\n"
+	.string "¡Un POKé MUÑECO!\p"
+	.string "¿Para mí?\n"
+	.string "¡Gracias!\p"
+	.string "¿Sabes qué?\n"
+	.string "Puedo enseñar el movimiento\l"
+	.string "MIMÉTICO.$"
 
 Text_MimicDeclined::
-	.string "Don't you like MIMIC?$"
+	.string "¿No te gusta MIMÉTICO?$"
 
 Text_MimicWhichMon::
-	.string "I really love MIMIC!\n"
-	.string "Who's going to learn it?$"
+	.string "¡Me encanta MIMÉTICO!\n"
+	.string "¿Quién lo va a aprender?$"
 
 Text_MimicTaughtMale::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi!\n"
-	.string "Thanks for earlier!\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pardon?\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is it that fun to mimic my\n"
-	.string "every move?\p"
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copycat:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You bet!\n"
-	.string "It's a scream!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "¡Gracias por lo de antes!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Perdón?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tan divertido es imitar\n"
+	.string "todos mis movimientos?\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copiona:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ya lo creo!\n"
+	.string "¡Es la monda!$"
 
 Text_MimicTaughtFemale::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi!\n"
-	.string "Thanks for what you did for us.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pardon?\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is it really that fun to\n"
-	.string "copy what I say and do?\p"
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copycat:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You bet!\n"
-	.string "It's a scream!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola!\n"
+	.string "Gracias por lo que hiciste.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Perdón?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{PLAYER}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿De verdad es tan divertido\n"
+	.string "copiar lo que digo y hago?\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Copiona:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ya lo creo!\n"
+	.string "¡Es la monda!$"
 
 SaffronCity_CopycatsHouse_2F_Text_Doduo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Giiih!\p"
-	.string "PRETTY MIRROR LOOK AT ME,\n"
-	.string "SEE HOW PRETTY I CAN BE?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Doduo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Giiih!\p"
+	.string "ESPEJITO BONITO, MÍRAME BIEN,\n"
+	.string "¿VES QUÉ GUAPO PUEDO SER?$"
 
 SaffronCity_CopycatsHouse_2F_Text_RareMonOnlyDoll::
-	.string "This is a rare Pokémon!\n"
-	.string "Huh? It's only a doll!$"
+	.string "¡Es un Pokémon muy raro!\n"
+	.string "¿Eh? ¡Si es solo un muñeco!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MarioWearingABucket::
-	.string "A game with Mario wearing a bucket\n"
-	.string "on his head!$"
+	.string "¡Un juego de Mario con un cubo\n"
+	.string "en la cabeza!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MySecrets::
 	.string "…\p"
-	.string "My Secrets!\p"
-	.string "Skill: Mimicry!\n"
-	.string "Hobby: Collecting dolls!\l"
-	.string "Favorite POKéMON: Clefairy!$"
+	.string "¡Mis secretos!\p"
+	.string "Talento: ¡imitar!\n"
+	.string "Afición: ¡coleccionar muñecos!\l"
+	.string "POKéMON favorito: ¡Clefairy!$"
 

@@ -169,20 +169,21 @@ Route121_EventScript_RematchCristin::
 	end
 
 Route121_Text_OkayMoveOutToMtPyre:
-	.string "Okay!\n"
-	.string "We're to move out to Mt. Pyre!$"
+	.string "¡Vale!\n"
+	.string "¡Nos ponemos en marcha hacia el\l"
+	.string "Monte Pírico!$"
 
 Route121_Text_AheadLoomsMtPyre:
-	.string "Ahead looms Mt. Pyre…\p"
-	.string "It is a natural monument to the spirits \n"
-	.string "of departed Pokémon…$"
+	.string "Más adelante se alza el Monte Pírico…\p"
+	.string "Es un monumento natural en honor a\n"
+	.string "los espíritus de los Pokémon caídos…$"
 
 Route121_Text_MtPyrePierSign:
-	.string "Mt. Pyre Pier\p"
-	.string "…The sign is old and worn out.\n"
-	.string "The words are barely legible…$"
+	.string "Embarcadero del Monte Pírico\p"
+	.string "…El cartel está viejo y gastado.\n"
+	.string "Apenas se leen las palabras…$"
 
 Route121_Text_SafariZoneSign:
-	.string "“Filled with rare POKéMON!”\n"
-	.string "Safari Zone$"
+	.string "“¡Llena de POKéMON raros!”\n"
+	.string "Zona Safari$"
 

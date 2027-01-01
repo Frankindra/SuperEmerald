@@ -22,6 +22,7 @@
 #include "item_menu_icons.h"
 #include "item_use.h"
 #include "lilycove_lady.h"
+#include "line_break.h"
 #include "list_menu.h"
 #include "link.h"
 #include "mail.h"
@@ -217,11 +218,22 @@ static void ConfirmSell(u8);
 static void CancelSell(u8);
 static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId);
 
-static const u8 sText_Var1CantBeHeldHere[] = _("The {STR_VAR_1} can't be held\nhere.");
-static const u8 sText_DepositHowManyVar1[] = _("Deposit how many\n{STR_VAR_1}?");
-static const u8 sText_DepositedVar2Var1s[] = _("Deposited {STR_VAR_2}\n{STR_VAR_1}.");
-static const u8 sText_NoRoomForItems[] = _("There's no room to\nstore items.");
-static const u8 sText_CantStoreImportantItems[] = _("Important items\ncan't be stored in\nthe PC!");
+static const u8 sText_Var1CantBeHeldHere[] = _(
+    "Aquí no se puede llevar\n"
+    "{STR_VAR_1}.");
+static const u8 sText_DepositHowManyVar1[] = _(
+    "¿Qué cantidad de\n"
+    "{STR_VAR_1} dejas?");
+static const u8 sText_DepositedVar2Var1s[] = _(
+    "Has dejado {STR_VAR_2}\n"
+    "{STR_VAR_1}.");
+static const u8 sText_NoRoomForItems[] = _(
+    "No queda sitio para\n"
+    "guardar objetos.");
+static const u8 sText_CantStoreImportantItems[] = _(
+    "¡Los objetos importantes\n"
+    "no pueden guardarse en\n"
+    "el PC!");
 
 static void Task_LoadBagSortOptions(u8 taskId);
 static void ItemMenu_SortByName(u8 taskId);
@@ -289,7 +301,7 @@ static const struct ListMenuTemplate sItemListMenu =
     .cursorKind = CURSOR_BLACK_ARROW
 };
 
-static const u8 sText_NothingToSort[] = _("There's nothing to sort!");
+static const u8 sText_NothingToSort[] = _("¡No hay nada que ordenar!");
 static const struct MenuAction sItemMenuActions[] = {
     [ACTION_USE]               = {gMenuText_Use,                {ItemMenu_UseOutOfBattle}},
     [ACTION_TOSS]              = {gMenuText_Toss,               {ItemMenu_Toss}},
@@ -297,18 +309,18 @@ static const struct MenuAction sItemMenuActions[] = {
     [ACTION_GIVE]              = {gMenuText_Give,               {ItemMenu_Give}},
     [ACTION_CANCEL]            = {gText_Cancel2,                {ItemMenu_Cancel}},
     [ACTION_BATTLE_USE]        = {gMenuText_Use,                {ItemMenu_UseInBattle}},
-    [ACTION_CHECK]             = {COMPOUND_STRING("CHECK"),     {ItemMenu_UseOutOfBattle}},
-    [ACTION_WALK]              = {COMPOUND_STRING("WALK"),      {ItemMenu_UseOutOfBattle}},
-    [ACTION_DESELECT]          = {COMPOUND_STRING("DESELECT"),  {ItemMenu_Register}},
-    [ACTION_CHECK_TAG]         = {COMPOUND_STRING("CHECK TAG"), {ItemMenu_CheckTag}},
+    [ACTION_CHECK]             = {COMPOUND_STRING("VER"),     {ItemMenu_UseOutOfBattle}},
+    [ACTION_WALK]              = {COMPOUND_STRING("ANDAR"),      {ItemMenu_UseOutOfBattle}},
+    [ACTION_DESELECT]          = {COMPOUND_STRING("QUITAR"),  {ItemMenu_Register}},
+    [ACTION_CHECK_TAG]         = {COMPOUND_STRING("VER FICHA"), {ItemMenu_CheckTag}},
     [ACTION_CONFIRM]           = {gMenuText_Confirm,            {Task_FadeAndCloseBagMenu}},
-    [ACTION_SHOW]              = {COMPOUND_STRING("SHOW"),      {ItemMenu_Show}},
+    [ACTION_SHOW]              = {COMPOUND_STRING("MOSTRAR"),      {ItemMenu_Show}},
     [ACTION_GIVE_FAVOR_LADY]   = {gMenuText_Give2,              {ItemMenu_GiveFavorLady}},
     [ACTION_CONFIRM_QUIZ_LADY] = {gMenuText_Confirm,            {ItemMenu_ConfirmQuizLady}},
-    [ACTION_BY_NAME]           = {COMPOUND_STRING("Name"),      {ItemMenu_SortByName}},
-    [ACTION_BY_TYPE]           = {COMPOUND_STRING("Type"),      {ItemMenu_SortByType}},
-    [ACTION_BY_AMOUNT]         = {COMPOUND_STRING("Amount"),    {ItemMenu_SortByAmount}},
-    [ACTION_BY_INDEX]          = {COMPOUND_STRING("Index"),     {ItemMenu_SortByIndex}},
+    [ACTION_BY_NAME]           = {COMPOUND_STRING("Nombre"),      {ItemMenu_SortByName}},
+    [ACTION_BY_TYPE]           = {COMPOUND_STRING("Tipo"),      {ItemMenu_SortByType}},
+    [ACTION_BY_AMOUNT]         = {COMPOUND_STRING("Cantidad"),    {ItemMenu_SortByAmount}},
+    [ACTION_BY_INDEX]          = {COMPOUND_STRING("Índice"),     {ItemMenu_SortByIndex}},
     [ACTION_DUMMY]             = {gText_EmptyString2, {NULL}}
 };
 
@@ -1047,16 +1059,18 @@ static void PrintItemDescription(int itemIndex)
     if (itemIndex != LIST_CANCEL)
     {
         str = GetItemDescription(GetBagItemId(gBagPosition.pocket, itemIndex));
+        StringCopy(gStringVar4, str);
     }
     else
     {
         // Print 'Cancel' description
         StringCopy(gStringVar1, gBagMenu_ReturnToStrings[gBagPosition.location]);
         StringExpandPlaceholders(gStringVar4, gText_ReturnToVar1);
-        str = gStringVar4;
     }
+    StripLineBreaks(gStringVar4);
+    BreakStringAutomatic(gStringVar4, WindowWidthPx(WIN_DESCRIPTION) - 6, 4, FONT_SMALL, HIDE_SCROLL_PROMPT);
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
-    BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, str, 3, 1, 0, 0, 0, COLORID_NORMAL);
+    BagMenu_Print(WIN_DESCRIPTION, FONT_SMALL, gStringVar4, 3, 0, 0, 0, 0, COLORID_NORMAL);
 }
 
 static void BagMenu_PrintCursor(u8 listTaskId, u8 colorIndex)
@@ -1308,7 +1322,7 @@ static void Task_BagMenu_HandleInput(u8 taskId)
             {
                 if ((gBagMenu->numItemStacks[gBagPosition.pocket] - 1) <= 1) //can't sort with 0 or 1 item in bag
                 {
-                    static const u8 sText_NothingToSort[] = _("There's nothing to sort!");
+                    static const u8 sText_NothingToSort[] = _("¡No hay nada que ordenar!");
                     PlaySE(SE_FAILURE);
                     DisplayItemMessage(taskId, FONT_NORMAL, sText_NothingToSort, HandleErrorMessage);
                     break;
@@ -2089,7 +2103,10 @@ static void ItemMenu_Register(u8 taskId)
     }
     RemoveContextWindow();
     FillWindowPixelBuffer(WIN_DESCRIPTION, PIXEL_FILL(0));
-    BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, COMPOUND_STRING("Register it to\nwhich SELECT slot?\n{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Slot {B_BUTTON} Back"), 3, 1, 0, 0, 0, COLORID_NORMAL);
+    BagMenu_Print(WIN_DESCRIPTION, FONT_NORMAL, COMPOUND_STRING(
+    "¿En qué ranura SELECT\n"
+    "quieres asignarlo?\n"
+    "{UP_ARROW}{LEFT_ARROW}{RIGHT_ARROW}{DOWN_ARROW} Ranura {B_BUTTON} Atrás"), 3, 1, 0, 0, 0, COLORID_NORMAL);
     SE_PrintFavouriteSlots(BagMenu_AddWindow(ITEMWIN_FAVOURITES));
     ScheduleBgCopyTilemapToVram(0);
     gTasks[taskId].func = Task_ChooseFavouriteSlot;
@@ -2811,14 +2828,14 @@ static void PrintTMHMMoveData(enum Item itemId)
     }
 }
 
-static const u8 sText_SortItemsHow[] = _("Sort items how?");
-static const u8 sText_ItemsSorted[] = _("Items sorted by {STR_VAR_1}!");
+static const u8 sText_SortItemsHow[] = _("¿Cómo ordenar\nlos objetos?");
+static const u8 sText_ItemsSorted[] = _("¡Ordenados por\n{STR_VAR_1}!");
 static const u8 *const sSortTypeStrings[] =
 {
-    [SORT_ALPHABETICALLY] = COMPOUND_STRING("name"),
-    [SORT_BY_TYPE] = COMPOUND_STRING("type"),
-    [SORT_BY_AMOUNT] = COMPOUND_STRING("amount"),
-    [SORT_BY_INDEX] = COMPOUND_STRING("index")
+    [SORT_ALPHABETICALLY] = COMPOUND_STRING("nombre"),
+    [SORT_BY_TYPE] = COMPOUND_STRING("tipo"),
+    [SORT_BY_AMOUNT] = COMPOUND_STRING("cantidad"),
+    [SORT_BY_INDEX] = COMPOUND_STRING("índice")
 };
 
 static const u8 sBagMenuSortItems[] =

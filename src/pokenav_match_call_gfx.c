@@ -125,10 +125,12 @@ static const u16 sListWindow_Pal[] = INCGFX_U16("graphics/pokenav/match_call/lis
 static const u16 sPokeball_Pal[] = INCGFX_U16("graphics/pokenav/match_call/pokeball.pal", ".gbapal");
 static const u32 sPokeball_Gfx[] = INCGFX_U32("graphics/pokenav/match_call/pokeball.png", ".4bpp.smol");
 
-static const u8 gText_NumberRegistered[] = _("No. registered");
-static const u8 gText_NumberOfBattles[] = _("No. of battles");
-static const u8 gText_TrainerCloseBy[] = _("That TRAINER is close by.\nTalk to the TRAINER in person!");
-static const u8 gText_Unknown[] = _("UNKNOWN");
+static const u8 gText_NumberRegistered[] = _("N. registrados");
+static const u8 gText_NumberOfBattles[] = _("N. de combates");
+static const u8 gText_TrainerCloseBy[] = _(
+    "Ese ENTRENADOR está cerca.\n"
+    "¡Habla con él en persona!");
+static const u8 gText_Unknown[] = _("DESCONOCIDO");
 
 static const struct BgTemplate sMatchCallBgTemplates[3] =
 {
@@ -206,9 +208,9 @@ static const struct WindowTemplate sMatchCallInfoBoxWindowTemplate =
 
 static const u8 *const sMatchCallOptionTexts[MATCH_CALL_OPTION_COUNT] =
 {
-    [MATCH_CALL_OPTION_CALL]   = COMPOUND_STRING("CALL"),
-    [MATCH_CALL_OPTION_CHECK]  = COMPOUND_STRING("CHECK"),
-    [MATCH_CALL_OPTION_CANCEL] = COMPOUND_STRING("CANCEL")
+    [MATCH_CALL_OPTION_CALL]   = COMPOUND_STRING("LLAMAR"),
+    [MATCH_CALL_OPTION_CHECK]  = COMPOUND_STRING("VER"),
+    [MATCH_CALL_OPTION_CANCEL] = COMPOUND_STRING("SALIR")
 };
 
 // The series of 5 dots that appear when someone is called with Match Call
@@ -874,10 +876,10 @@ static u32 SortMatchCallList(s32 state)
 {
     static const u8 *const sSortModeTexts[MATCH_CALL_SORT_COUNT] =
     {
-        [MATCH_CALL_SORT_DEFAULT]  = COMPOUND_STRING("DEFAULT ORDER"),
-        [MATCH_CALL_SORT_NAME]     = COMPOUND_STRING("SORTED BY NAME"),
-        [MATCH_CALL_SORT_CLASS]    = COMPOUND_STRING("SORTED BY CLASS"),
-        [MATCH_CALL_SORT_LOCATION] = COMPOUND_STRING("SORTED BY AREA"),
+        [MATCH_CALL_SORT_DEFAULT]  = COMPOUND_STRING("ORDEN DEFECTO"),
+        [MATCH_CALL_SORT_NAME]     = COMPOUND_STRING("POR NOMBRE"),
+        [MATCH_CALL_SORT_CLASS]    = COMPOUND_STRING("POR CLASE"),
+        [MATCH_CALL_SORT_LOCATION] = COMPOUND_STRING("POR ÁREA"),
     };
     struct Pokenav_MatchCallGfx *gfx = GetSubstructPtr(POKENAV_SUBSTRUCT_MATCH_CALL_OPEN);
 

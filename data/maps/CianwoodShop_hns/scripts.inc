@@ -3,11 +3,11 @@ CianwoodShop_hns_MapScripts::
 
 
 CianwoodCity_Text_PharmacistGivePotion::
-	.string "The medicine we sent to Olivine\n"
-	.string "worked. Amphy's back on its feet!\p"
-	.string "I can see the lighthouse from here\n"
-	.string "on a clear night.\p"
-	.string "What medicine do you need?$"
+	.string "La medicina que enviamos a Ciudad\n"
+	.string "Olivo funcionó. ¡Amphy está bien!\p"
+	.string "En noches despejadas puedo ver el\n"
+	.string "faro desde aquí.\p"
+	.string "¿Qué medicina necesitas?$"
 
 SE_J_CianwoodShop_hns_CianwoodCity_EventScript_Pharmacist::
 	lock

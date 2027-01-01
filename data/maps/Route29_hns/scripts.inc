@@ -12,8 +12,8 @@ Route29_EventScript_OldMan::
 	end
 
 Route29_Text_OldMan1::
-	.string "Pokémon hide in the grass.\n"
-	.string "Who knows when they'll pop out…$"
+	.string "Los Pokémon se esconden en la\n"
+	.string "hierba. ¡A saber cuándo saldrán…!$"
 
 Route29_EventScript_OldMan2::
 	msgbox Route29_Text_OldMan2, MSGBOX_YESNO
@@ -25,14 +25,14 @@ Route29_EventScript_OldMan2::
 	end
 
 Route29_Text_OldManDeclined::
-	.string "Oh. Fine, then.\p"
-	.string "Check every route to find\n"
-	.string "different types of Pokémon.\p"
-	.string "Your Pokédex shows where you can\n"
-	.string "find them too!\p"
-	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in Violet City!\p"
-	.string "The students know a lot about\n"
+	.string "Oh. Bueno, pues nada.\p"
+	.string "Explora cada ruta para encontrar\n"
+	.string "distintos tipos de Pokémon.\p"
+	.string "¡Tu Pokédex también muestra dónde\n"
+	.string "puedes encontrarlos!\p"
+	.string "¡Si quieres aprender más, ve a la\n"
+	.string "ACADEMIA de Ciudad Malva!\p"
+	.string "Los alumnos saben mucho sobre\n"
 	.string "Pokémon.$"
 
 Route29_EventScript_OldMan_Tutorial::
@@ -42,20 +42,20 @@ Route29_EventScript_OldMan_Tutorial::
 	end
 
 Route29_Text_OldManExplanation::
-	.string "If you weaken them first,\n"
-	.string "Pokémon are easier to catch.\p"
-	.string "Then, throw a ball at them from\n"
-	.string "your bag! Any ball will do.\p"
-	.string "If you want to learn more,\n"
-	.string "go to the ACADEMY in Violet City!\p"
-	.string "The students there know a lot\n"
-	.string "about Pokémon.$"
+	.string "Si los debilitas primero, es más\n"
+	.string "fácil atrapar a los Pokémon.\p"
+	.string "Luego, ¡lánzales una Ball de tu\n"
+	.string "mochila! Cualquier Ball vale.\p"
+	.string "¡Si quieres aprender más, ve a la\n"
+	.string "ACADEMIA de Ciudad Malva!\p"
+	.string "Los alumnos de allí saben mucho\n"
+	.string "sobre Pokémon.$"
 
 Route29_Text_OldMan2::
-	.string "I've seen you a couple times.\n"
-	.string "How many Pokémon have you caught?\p"
-	.string "Would you like me to tell you\n"
-	.string "how to catch Pokémon?$"
+	.string "Te he visto un par de veces.\n"
+	.string "¿Cuántos Pokémon has atrapado?\p"
+	.string "¿Quieres que te explique cómo\n"
+	.string "se atrapan los Pokémon?$"
 
 Route29_EventScript_Youngster::
 	lock
@@ -66,9 +66,9 @@ Route29_EventScript_Youngster::
 	end
 
 Route29_Text_Youngster::
-	.string "Yo. How are your Pokémon?\p"
-	.string "If they're weak and not ready\n"
-	.string "for battle, keep out of the grass.$"
+	.string "Buenas. ¿Cómo están tus Pokémon?\p"
+	.string "Si están débiles y no listos para\n"
+	.string "combatir, no pises la hierba.$"
 
 Route29_EventScript_Boy::
 	lock
@@ -80,8 +80,8 @@ Route29_EventScript_Boy::
 	end
 
 Route29_Text_Boy_WaitingForDay::
-	.string "I'm waiting for Pokémon that\n"
-	.string "appear only later in the day.$"
+	.string "Estoy esperando a Pokémon que\n"
+	.string "solo salen más tarde, de día.$"
 
 Route29_EventScript_Boy2::
 	msgbox Route29_Text_Boy_WaitingForNight, MSGBOX_DEFAULT
@@ -90,13 +90,13 @@ Route29_EventScript_Boy2::
 	end
 
 Route29_Text_Boy_WaitingForNight::
-	.string "I'm waiting for Pokémon that\n"
-	.string "appear only at night.$"
+	.string "Estoy esperando a Pokémon que\n"
+	.string "solo salen de noche.$"
 
 Route29_Text_MeetTuscany::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tuscany:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tuesday is my day!\p"
-    .string "On this route, I get to meet trainers\n"
-    .string "just setting out from New Bark Town.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El martes es mi día!\p"
+	.string "En esta ruta conozco a entrenadores\n"
+	.string "que salen de Pueblo Primavera.$"
 
 SE_J_Route29_hns_Route29_EventScript_Tuscany::
 	msgbox Route29_Text_MeetTuscany, MSGBOX_NPC
@@ -111,8 +111,8 @@ Route29_EventScript_Girl::
 	end
 
 Route29_Text_Girl::
-	.string "I wanted to take a break,\n"
-	.string "so I saved to record my progress.$"
+	.string "Quería tomarme un descanso,\n"
+	.string "así que guardé la partida.$"
 
 Route29_EventScript_Lass::
 	lock
@@ -123,10 +123,10 @@ Route29_EventScript_Lass::
 	end
 
 Route29_Text_Lass::
-	.string "See those ledges?\n"
-	.string "It's scary to jump off them.\p"
-	.string "But you can go to New Bark\n"
-	.string "without walking through the grass.$"
+	.string "¿Ves esos desniveles?\n"
+	.string "Da miedo saltar desde ahí.\p"
+	.string "Pero así vas a Pueblo Primavera\n"
+	.string "sin caminar por la hierba.$"
 
 Route29_EventScript_ItemPotion::
 	finditem ITEM_POTION
@@ -140,5 +140,5 @@ Route29_EventScript_Sign::
 	end
 
 Route29_Text_Sign1::
-	.string "Route 29\p"
-	.string "Cherrygrove City - New Bark Town$"
+	.string "Ruta 29\p"
+	.string "Ciudad Cerezo - Pueblo Primavera$"

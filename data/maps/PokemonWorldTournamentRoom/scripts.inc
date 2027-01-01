@@ -927,255 +927,257 @@ PokemonWorldTournamentRoom_Movement_RefereeExit:
 	step_end
 
 PokemonWorldTournamentRoom_Text_PlayerHasEnteredDome:
-	.string "{PLAYER} has entered the PWT!$"
+	.string "¡{PLAYER} ha entrado en el PWT!$"
 
 PokemonWorldTournamentRoom_Text_PlayerVersusTrainer:
-	.string "{STR_VAR_1}\n"
-	.string "match!\p"
-	.string "{PLAYER} versus {STR_VAR_2}!\p"
-	.string "Let the battle begin!$"
+	.string "¡Combate de\n"
+	.string "{STR_VAR_1}!\p"
+	.string "¡{PLAYER} contra {STR_VAR_2}!\p"
+	.string "¡Que empiece el combate!$"
 
 PokemonWorldTournamentRoom_Text_PlayerIsWinner:
-	.string "{PLAYER} is the winner!\n"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} ha ganado!\n"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_TrainerIsWinner:
-	.string "{STR_VAR_2} is the winner!\n"
-	.string "Congratulations!$"
+	.string "¡{STR_VAR_2} ha ganado!\n"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_PlayerIsLv50Champ:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} ha ganado el Torneo\n"
+	.string "de Combate de Nivel 50!\p"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_PlayerIsLvOpenChamp:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} ha ganado el Torneo\n"
+	.string "de Combate de Nivel Libre!\p"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_RefereeDecisionPleaseWait:
-	.string "What an unbelievable finish!\n"
-	.string "We have a double knockout!\p"
-	.string "In this event, the Battle Tournament\n"
-	.string "rules call for a REFEREE'S decision.\p"
-	.string "Please wait while the judging\n"
-	.string "is under way.$"
+	.string "¡Qué final tan increíble!\n"
+	.string "¡Tenemos un doble K.O.!\p"
+	.string "En este caso, las normas del torneo\n"
+	.string "exigen la decisión de los ÁRBITROS.\p"
+	.string "Esperad mientras se delibera el\n"
+	.string "resultado.$"
 
 PokemonWorldTournamentRoom_Text_RefereesDecidedWinnerTrainer:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {STR_VAR_1}!\l"
-	.string "Congratulations!$"
+	.string "¡Los ÁRBITROS han tomado una\n"
+	.string "decisión!\p"
+	.string "La victoria es para…\n"
+	.string "¡Madre mía!\l"
+	.string "¡La victoria es para {STR_VAR_1}!\l"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_RefereesDecidedWinnerPlayer:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is {PLAYER}!\l"
-	.string "Congratulations!$"
+	.string "¡Los ÁRBITROS han tomado una\n"
+	.string "decisión!\p"
+	.string "La victoria es para…\n"
+	.string "¡Madre mía!\l"
+	.string "¡La victoria es para {PLAYER}!\l"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_BrightNewHope:
-	.string "The bright new hope!\p"
+	.string "¡La nueva promesa brillante!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_RisingStar:
-	.string "The rising star!\p"
+	.string "¡La estrella emergente!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_WillTheyRaceToChampionship:
-	.string "Will this trainer race to\n"
-	.string "the championship?\p"
+	.string "¿Logrará hacerse con el\n"
+	.string "campeonato?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_CanAchieveChampionFirstTry:
-	.string "Can the feat of a championship\n"
-	.string "on the first try be achieved?\p"
+	.string "¿Podrá lograr la hazaña de ganar\n"
+	.string "en su primer intento?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_CanLossBeAvenged:
-	.string "Can the loss of the last match\n"
-	.string "be avenged?\p"
+	.string "¿Podrá vengar la derrota del\n"
+	.string "último combate?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_OnFireForChampionship:
-	.string "The trainer is on fire for\n"
-	.string "the first championship try!\p"
+	.string "¡Viene con todo a por su primer\n"
+	.string "campeonato!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_WinHereAdvancesToFinal:
-	.string "A win here means this trainer\n"
-	.string "advances to the final!\p"
+	.string "¡Una victoria aquí le dará el\n"
+	.string "pase a la final!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_WillLongHeldDreamComeTrue:
-	.string "Will the long-held dream of\n"
-	.string "a championship finally come true?\p"
+	.string "¿Se cumplirá al fin su anhelado\n"
+	.string "sueño de ganar el campeonato?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_TheInvincibleChampion:
-	.string "The invincible champion!\p"
+	.string "¡El campeón invencible!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_CanAnyoneHopeToBeatTrainer:
-	.string "Can anyone hope to beat this\n"
-	.string "trainer?\p"
+	.string "¿Habrá alguien capaz de\n"
+	.string "derrotarle?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_DoBattlesExistSolelyForTrainer:
-	.string "Do battles exist solely for\n"
-	.string "this trainer?\p"
+	.string "¿Acaso existen los combates solo\n"
+	.string "para esta figura?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_CurrentChampAimingToRetainTitle:
-	.string "The current champion aiming to\n"
-	.string "retain the title!\p"
+	.string "¡Defiende el título para seguir\n"
+	.string "siendo campeón!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_FormerChampHasReturned:
-	.string "The former champion has returned!\p"
+	.string "¡Ha vuelto quien ya fue campeón!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_FormerToughnessReturned:
-	.string "The former toughness has returned!\p"
+	.string "¡Ha recuperado su antigua fuerza!\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_WillDoExpectedAdvanceToFinals:
-	.string "Will this trainer do as expected\n"
-	.string "and advance to the finals?\p"
+	.string "¿Cumplirá los pronósticos y\n"
+	.string "pasará a la final?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_WillFormerChampRegainGlory:
-	.string "Will the former champ regain\n"
-	.string "lost glory?\p"
+	.string "¿Recuperará la gloria perdida?\p"
 	.string "$"
 
 PokemonWorldTournamentRoom_Text_FeelGlowOfTrueMaster:
-	.string "Feel the glow of a true master!$"
+	.string "¡Sentid el brillo de un maestro!$"
 
 PokemonWorldTournamentRoom_Text_MakeWayForDomeAceTucker:
-	.string "And now… The trainer standing in\n"
-	.string "{PLAYER}'s record-setting path…\p"
-	.string "Yes! The one and only!\n"
-	.string "The PWT COMMISSIONER!\l"
-	.string "Our very own DOME ACE!\l"
-	.string "Make way for Tucker!$"
+	.string "Y ahora… Quien se interpone en la\n"
+	.string "racha histórica de {PLAYER}…\p"
+	.string "¡Sí! ¡Inigualable!\n"
+	.string "¡El COMISARIO del PWT!\l"
+	.string "¡Nuestro ASTRO DE LA CÚPULA!\l"
+	.string "¡Paso a Tactio!$"
 
 PokemonWorldTournamentRoom_Text_SpectatorTuckerChant:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Spectators:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tucker! Tucker!\n"
-	.string "Tucker! Tucker! Tucker!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Público:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tactio! ¡Tactio!\n"
+	.string "¡Tactio! ¡Tactio! ¡Tactio!$"
 
 PokemonWorldTournamentRoom_Text_TuckerSilverIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahahah!\p"
-	.string "Do you hear it? This crowd!\n"
-	.string "They're all itching to see our match!\p"
-	.string "Ahahah!\p"
-	.string "I bet you're twitching all over from\n"
-	.string "the tension of getting to battle me!\p"
-	.string "But don't you worry about a thing!\p"
-	.string "I'm the no. 1 star of the PWT!\n"
-	.string "I, Tucker the DOME ACE, will bathe you\l"
-	.string "in my brilliant glow!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tactio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja, ja, ja!\p"
+	.string "¿Oyes eso? ¡Es el público!\n"
+	.string "¡Se mueren por ver nuestro combate!\p"
+	.string "¡Ja, ja, ja!\p"
+	.string "¡Seguro que estás temblando de la\n"
+	.string "tensión por luchar contra mí!\p"
+	.string "¡Pero no te preocupes por nada!\p"
+	.string "¡Soy la estrella número 1 del PWT!\n"
+	.string "¡Yo, Tactio, ASTRO DE LA CÚPULA,\l"
+	.string "te bañaré con mi deslumbrante luz!$"
 
 PokemonWorldTournamentRoom_Text_LetsSeeYourStrategy:
-	.string "Your strategy!\n"
-	.string "Let's see it!$"
+	.string "¡Tu estrategia!\n"
+	.string "¡Veámosla!$"
 
 PokemonWorldTournamentRoom_Text_IncredibleVictorIsPlayer:
-	.string "Unbelievable! It's incredible!\n"
-	.string "The victor is {PLAYER}!$"
+	.string "¡Increíble! ¡Es alucinante!\n"
+	.string "¡La victoria es para {PLAYER}!$"
 
 PokemonWorldTournamentRoom_Text_WinnerIsTucker:
-	.string "The winner is Tucker!\n"
-	.string "The DOME ACE has prevailed!\p"
-	.string "Congratulations, Tucker!$"
+	.string "¡Ha ganado Tactio!\n"
+	.string "¡El ASTRO DE LA CÚPULA ha vencido!\p"
+	.string "¡Enhorabuena, Tactio!$"
 
 PokemonWorldTournamentRoom_Text_SeeYourFrontierPass:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rules are rules!\n"
-	.string "Let me see your FRONTIER PASS.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tactio:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Las normas son normas!\n"
+	.string "Déjame ver tu PASE DEL FRENTE.$"
 
 PokemonWorldTournamentRoom_Text_ReceivedTacticsSymbol:
-	.string "The Tactics Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "¡El Símbolo de la Táctica quedó\n"
+	.string "grabado en el PASE DEL FRENTE!$"
 
 PokemonWorldTournamentRoom_Text_WontUnderestimateYouNextTime:
 	.string "… … … … … …\p"
-	.string "I sorely underestimated you. I won't\n"
-	.string "make the same mistake next time…$"
+	.string "Te subestimé demasiado. No volveré\n"
+	.string "a cometer ese error la próxima vez…$"
 
 PokemonWorldTournamentRoom_Text_CanWinStreakBeStretched:
-	.string "Can the win streak be stretched?\n"
-	.string "The confidence is there!$"
+	.string "¿Logrará ampliar su racha?\n"
+	.string "¡Confianza no le falta!$"
 
 PokemonWorldTournamentRoom_Text_LegendHasReturnedDomeAceTucker:
-	.string "Ladies and gentlemen!\n"
-	.string "Boys, girls, and Pokémon!\p"
-	.string "Finally!\n"
-	.string "Finally, the legend has returned!\p"
-	.string "Yes, the name of that legend!\n"
-	.string "Our very own DOME ACE!\l"
-	.string "It's none other than Tucker!$"
+	.string "¡Damas y caballeros!\n"
+	.string "¡Chicos, chicas y Pokémon!\p"
+	.string "¡Por fin!\n"
+	.string "¡Por fin ha vuelto la leyenda!\p"
+	.string "¡Sí, el nombre de esa leyenda!\n"
+	.string "¡Nuestro ASTRO DE LA CÚPULA!\l"
+	.string "¡No es otro que Tacto!$"
 
 PokemonWorldTournamentRoom_Text_TuckerGoldIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah…\n"
-	.string "The pummeling roar of the crowd…\l"
-	.string "Their furnace-like heat of excitement…\l"
-	.string "This is a wonderful place…\p"
-	.string "To the crowd, I am the DOME ACE…\n"
-	.string "I represent their hopes and dreams…\l"
-	.string "I must never fade from their sight…\p"
-	.string "I must burn!\n"
-	.string "Brighter and more brilliant!\l"
-	.string "I must light all that gather here!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tacto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah…\n"
+	.string "El atronador rugido del público…\l"
+	.string "El ardiente calor de su emoción…\l"
+	.string "Este lugar es maravilloso…\p"
+	.string "Soy el ASTRO DE LA CÚPULA para\n"
+	.string "todos…\l"
+	.string "Represento sus sueños e ilusiones…\l"
+	.string "No debo desaparecer de su vista…\p"
+	.string "¡Debo arder!\n"
+	.string "¡Con más brillo y fulgor!\l"
+	.string "¡Debo iluminar a los presentes!$"
 
 PokemonWorldTournamentRoom_Text_UnleashAllPowerIPossess:
-	.string "I will unleash all the power that\n"
-	.string "I possess! Right here and now!$"
+	.string "¡Desataré todo el poder que poseo!\n"
+	.string "¡Aquí y ahora!$"
 
 PokemonWorldTournamentRoom_Text_NeverLostWhenPowerUnleashed:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tucker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're genuinely fantastic!\p"
-	.string "Never before! I haven't ever lost in the\n"
-	.string "times I've had to unleash my power.\p"
-	.string "Yes, quite fantastic!\n"
-	.string "Your FRONTIER PASS, please?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Tacto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eres genial de verdad!\p"
+	.string "¡Nunca antes había perdido cuando\n"
+	.string "tuve que desatar todo mi poder!\p"
+	.string "¡Sí, ha sido fantástico!\n"
+	.string "¿Tu PASE DEL FRENTE, por favor?$"
 
 PokemonWorldTournamentRoom_Text_TacticsSymbolTookGoldenShine:
-	.string "The Tactics Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo de la Táctica adquirió\n"
+	.string "un brillo dorado!$"
 
 PokemonWorldTournamentRoom_Text_LookForwardToNextEncounter:
-	.string "You're strong, but above all,\n"
-	.string "you have a unique charm!\p"
-	.string "In you, I see a definite potential for\n"
-	.string "a superstar like me.\p"
-	.string "I will very much look forward to\n"
-	.string "our next encounter!$"
+	.string "¡Tienes fuerza, pero sobre todo,\n"
+	.string "un encanto único!\p"
+	.string "Veo en ti un gran potencial para ser\n"
+	.string "una superestrella como yo.\p"
+	.string "¡Espero con muchas ganas nuestro\n"
+	.string "próximo encuentro!$"
 
 @ Unused
 PokemonWorldTournamentRoom_Text_PlayerIsLv50Champ2:
-	.string "{PLAYER} is the Level 50\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} gana el Torneo de\n"
+	.string "Combates de Nivel 50!\p"
+	.string "¡Enhorabuena!$"
 
 @ Unused
 PokemonWorldTournamentRoom_Text_PlayerIsLvOpenChamp2:
-	.string "{PLAYER} is the Open Level\n"
-	.string "Battle Tournament champion!\p"
-	.string "Congratulations!$"
+	.string "¡{PLAYER} gana el Torneo de\n"
+	.string "Combates de Nivel Libre!\p"
+	.string "¡Enhorabuena!$"
 
 PokemonWorldTournamentRoom_Text_PlayerVersusTucker:
-	.string "The final match!\p"
-	.string "{PLAYER} versus the DOME ACE, Tucker!\p"
-	.string "Let the battle begin!$"
+	.string "¡El combate final!\p"
+	.string "¡{PLAYER} contra el ASTRO DE LA\n"
+	.string "CÚPULA, Tacto!\p"
+	.string "¡Que empiece el combate!$"
 
 PokemonWorldTournamentRoom_Text_RefereesDecidedWinnerTucker:
-	.string "The REFEREES have reached\n"
-	.string "a decision!\p"
-	.string "The winner is…\n"
-	.string "Oh, my goodness!\l"
-	.string "The winner is our very own DOME ACE!\l"
-	.string "It's Tucker!\p"
-	.string "Congratulations! And thank you!\n"
-	.string "Let's hear it for the DOME ACE, Tucker!$"
+	.string "¡Los ÁRBITROS han tomado\n"
+	.string "una decisión!\p"
+	.string "El ganador es…\n"
+	.string "¡Oh, cielos!\l"
+	.string "¡Gana nuestro ASTRO DE LA CÚPULA!\l"
+	.string "¡Es Tacto!\p"
+	.string "¡Enhorabuena! ¡Y muchas gracias!\n"
+	.string "¡Un fuerte aplauso para Tacto,\l"
+	.string "el ASTRO DE LA CÚPULA!$"

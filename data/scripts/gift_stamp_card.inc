@@ -15,7 +15,7 @@ MysteryGiftScript_StampCard::
 	end
 
 sText_MysteryGiftStampCard:
-	.string "Thank you for using the STAMP CARD\n"
-	.string "System.\p"
-	.string "You have {STR_VAR_1} more to collect to\n"
-	.string "fill your STAMP CARD.$"
+	.string "Gracias por usar el sistema de\n"
+	.string "TARJETA DE SELLOS.\p"
+	.string "Te quedan {STR_VAR_1} por reunir para\n"
+	.string "completar tu TARJETA DE SELLOS.$"

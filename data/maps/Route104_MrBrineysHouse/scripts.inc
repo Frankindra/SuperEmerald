@@ -96,64 +96,64 @@ Route104_MrBrineysHouse_EventScript_Peeko::
 	end
 
 Route104_MrBrineysHouse_Text_WaitUpPeeko:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold on, lass!\n"
-	.string "Wait up, Peeko!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Quieta, muchacha!\n"
+	.string "¡Espera, Peeko!$"
 
 Route104_MrBrineysHouse_Text_ItsYouLetsSailToDewford:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? You're {PLAYER}{KUN}!\n"
-	.string "You saved my darling Peeko!\l"
-	.string "We owe so much to you!\p"
-	.string "What's that?\n"
-	.string "You want to sail with me?\p"
-	.string "Hmhm…\p"
-	.string "You have a LETTER bound for Dewford\n"
-	.string "and a package for Slateport, then?\p"
-	.string "Quite the busy life you must lead!\p"
-	.string "But, certainly, what you're asking is\n"
-	.string "no problem at all.\p"
-	.string "You've come to the right man!\n"
-	.string "We'll set sail for Dewford.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mm? ¡Eres {PLAYER}{KUN}!\n"
+	.string "¡Salvaste a mi querida Peeko!\l"
+	.string "¡Te debemos tanto!\p"
+	.string "¿Cómo dices?\n"
+	.string "¿Que quieres navegar conmigo?\p"
+	.string "Mmmm…\p"
+	.string "¿Llevas una CARTA para Azuliza\n"
+	.string "y un paquete para Portual?\p"
+	.string "¡Menudo ajetreo te traes!\p"
+	.string "Pero, por supuesto, lo que me\n"
+	.string "pides no es problema alguno.\p"
+	.string "¡Has dado con el hombre indicado!\n"
+	.string "Zarparemos hacia Pueblo Azuliza.$"
 
 Route104_MrBrineysHouse_Text_SetSailForDewford:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dewford it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues rumbo a Azuliza!\p"
+	.string "¡Levad anclas!\n"
+	.string "¡Peeko, zarpamos, preciosidad!$"
 
 Route104_MrBrineysHouse_Text_DeclineDeliverySail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that so?\n"
-	.string "Your deliveries can wait?\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ah, sí?\n"
+	.string "¿Pueden esperar tus entregas?\p"
+	.string "¡Pues avísame en cuanto quieras\n"
+	.string "que nos hagamos a la mar!$"
 
 Route104_MrBrineysHouse_Text_NeedToMakeDeliveriesSailToDewford:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a LETTER to Dewford\n"
-	.string "and a package to Slateport.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for Dewford.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Sé perfectamente lo que buscas!\p"
+	.string "Tienes que entregar una CARTA en\n"
+	.string "Azuliza y un paquete en Portual.\p"
+	.string "Eso no es ningún problema para mí,\n"
+	.string "¡soy el hombre perfecto para esto!\p"
+	.string "Primero zarparemos hacia Azuliza.$"
 
 Route104_MrBrineysHouse_Text_NeedToDeliverPackageSailToDewford:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "I know exactly what you want to say!\p"
-	.string "You're to deliver a package to\n"
-	.string "Capt. Stern in Slateport.\p"
-	.string "What you need me to do is no problem\n"
-	.string "at all--I'm the man for the job!\p"
-	.string "First, we'll set sail for Dewford.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Sé perfectamente lo que buscas!\p"
+	.string "Tienes que entregar un paquete al\n"
+	.string "Cap. Babor en Ciudad Portual.\p"
+	.string "Eso no es ningún problema para mí,\n"
+	.string "¡soy el hombre perfecto para esto!\p"
+	.string "Primero zarparemos hacia Azuliza.$"
 
 Route104_MrBrineysHouse_Text_WhereAreWeBound:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Por ti me hago a la mar cuando sea!\p"
+	.string "Y bien, ¿adónde ponemos rumbo?$"
 
 Route104_MrBrineysHouse_Text_TellMeWheneverYouWantToSail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that so?\n"
-	.string "Well, Peeko owes her life to you.\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ah, sí?\n"
+	.string "Bueno, Peeko te debe la vida.\p"
+	.string "¡Avísame en cuanto quieras\n"
+	.string "que zarpemos!$"
 
 Route104_MrBrineysHouse_Text_Peeko:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pii piihyoro!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pii piihyoro!$"
 

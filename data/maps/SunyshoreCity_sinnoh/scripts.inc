@@ -6,69 +6,71 @@ SunyshoreCity_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_Text_PtNpc1::
-	.string "That giant rock… Isn't it really a\n"
-	.string "Pokémon?$"
+	.string "Esa roca gigante… ¿No será en\n"
+	.string "realidad un Pokémon?$"
 
 SunyshoreCity_EventScript_PtNpc2::
 	msgbox SunyshoreCity_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SunyshoreCity_Text_PtNpc2::
-	.string "The city uses a lot of electricity,\n"
-	.string "especially the lighthouse and the gym.\p"
-	.string "They finally decided to turn all the\n"
-	.string "city's roads into giant solar panels.\p"
-	.string "Sunyshore is the Sunshine City, so\n"
-	.string "the system works perfectly.$"
+	.string "La ciudad gasta mucha electricidad,\n"
+	.string "sobre todo el faro y el Gimnasio.\p"
+	.string "Al final decidieron convertir las\n"
+	.string "calles en enormes paneles solares.\p"
+	.string "Ciudad Marina es muy soleada, así\n"
+	.string "que el sistema funciona de maravilla.$"
 
 SunyshoreCity_EventScript_PtNpc3::
 	msgbox SunyshoreCity_Text_PtNpc3, MSGBOX_NPC
 	end
 
 SunyshoreCity_Text_PtNpc3::
-	.string "This is a major port town. And…\p"
-	.string "It's the gateway to the Pokémon\n"
-	.string "LEAGUE.$"
+	.string "Esta es una importante ciudad\n"
+	.string "portuaria. Y…\p"
+	.string "Es la puerta de entrada a la LIGA\n"
+	.string "POKéMON.$"
 
 SunyshoreCity_EventScript_PtNpc4::
 	msgbox SunyshoreCity_Text_PtNpc4, MSGBOX_NPC
 	end
 
 SunyshoreCity_Text_PtNpc4::
-	.string "The gym leader uses too much\n"
-	.string "electricity!\p"
-	.string "He needs to think about the city's\n"
-	.string "power needs, too!$"
+	.string "¡El Líder del Gimnasio consume\n"
+	.string "demasiada electricidad!\p"
+	.string "¡Debería pensar también en las\n"
+	.string "necesidades de la ciudad!$"
 
 SunyshoreCity_EventScript_PtNpc5::
 	msgbox SunyshoreCity_Text_PtNpc5, MSGBOX_NPC
 	end
 
 SunyshoreCity_Text_PtNpc5::
-	.string "Whatever the environment, people and\n"
-	.string "Pokémon adapt to live there.\p"
-	.string "That's what we all do to survive.$"
+	.string "Sea cual sea el entorno, personas y\n"
+	.string "Pokémon se adaptan para vivir allí.\p"
+	.string "Es lo que hacemos para sobrevivir.$"
 
 SunyshoreCity_EventScript_PtSign1::
 	msgbox SunyshoreCity_Text_PtSign1, MSGBOX_SIGN
 	end
 
 SunyshoreCity_Text_PtSign1::
-	.string "Sunyshore Market\n"
-	.string "Seals from around the world$"
+	.string "Mercado de Ciudad Marina\n"
+	.string "Sellos de todo el mundo$"
 
 SunyshoreCity_EventScript_PtSign2::
 	msgbox SunyshoreCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SunyshoreCity_Text_PtSign2::
-	.string "Sunyshore City POKéMON GYM\n"
-	.string "Gym Leader Volkner\p"
-	.string "The Shining, Shocking Star$"
+	.string "GIMNASIO POKéMON de Ciudad Marina\n"
+	.string "Líder de Gimnasio: Lectro\p"
+	.string "La estrella brillante y electrizante$"
 
 SunyshoreCity_EventScript_PtSign3::
 	msgbox SunyshoreCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 SunyshoreCity_Text_PtSign3::
-	.string "It's a blank sign painted white.$"
+	.string "Es un cartel en blanco pintado de\n"
+	.string "blanco.$"

@@ -10,10 +10,10 @@ Route225_Access_EventScript_PtNpc1::
 	end
 
 Route225_Access_Text_PtNpc1_0::
-	.string "To the north is the Survival Area and\n"
-	.string "then Stark Mountain.\p"
-	.string "The road there is too tough for me to\n"
-	.string "travel, though.$"
+	.string "Al norte está la Zona Sobrevivir y\n"
+	.string "luego la Montaña Dura.\p"
+	.string "Aunque el camino hasta allí es\n"
+	.string "demasiado duro para mí.$"
 
 Route225_Access_EventScript_PtNpc2::
 	lock
@@ -23,8 +23,8 @@ Route225_Access_EventScript_PtNpc2::
 	end
 
 Route225_Access_Text_PtNpc2_0::
-	.string "Are you stocked up on Poké Balls?\p"
-	.string "In the tall grass past here, you'll find\n"
-	.string "interesting Pokémon.\p"
-	.string "Like, Pokémon you never see anywhere\n"
-	.string "else in Sinnoh!$"
+	.string "¿Llevas suficientes Poké Balls?\p"
+	.string "En la hierba alta de más allá hay\n"
+	.string "Pokémon muy interesantes.\p"
+	.string "¡De esos que no se ven en ningún\n"
+	.string "otro sitio de Sinnoh!$"

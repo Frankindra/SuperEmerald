@@ -1087,319 +1087,320 @@ PalletTown_ProfessorOaksLab_EventScript_RightSignAlt::
 	end
 
 PalletTown_ProfessorOaksLab_Text_RivalGrampsIsntAround::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What, it's only {PLAYER}?\n"
-	.string "Gramps isn't around.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué, solo eres {PLAYER}?\n"
+	.string "El abuelo no está por aquí.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalFedUpWithWaiting::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gramps!\n"
-	.string "I'm fed up with waiting!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Abuelo!\n"
+	.string "¡Estoy harto de esperar!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalNoFairWhatAboutMe::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! Gramps! No fair!\n"
-	.string "What about me?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oye, abuelo! ¡No es justo!\n"
+	.string "¿Y yo qué?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoChoosePlayer::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Heh, I don't need to be\n"
-	.string "greedy like you. I'm mature!\p"
-	.string "Go ahead and choose, {PLAYER}!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Je, no me hace falta ser un\n"
+	.string "ansioso como tú. ¡Yo soy maduro!\p"
+	.string "¡Venga, elige tú primero, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalMyMonLooksTougher::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Pokémon looks a lot\n"
-	.string "tougher than yours.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi Pokémon parece mucho más\n"
+	.string "fuerte que el tuyo.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalLetsCheckOutMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wait, {PLAYER}!\n"
-	.string "Let's check out our Pokémon!\p"
-	.string "Come on, I'll take you on!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Espera, {PLAYER}!\n"
+	.string "¡Probemos a nuestros Pokémon!\p"
+	.string "¡Venga, te desafío!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalDefeat::
-	.string "WHAT?\n"
-	.string "Unbelievable!\l"
-	.string "I picked the wrong Pokémon!$"
+	.string "¿QUÉ?\n"
+	.string "¡Increíble!\l"
+	.string "¡Elegí el Pokémon equivocado!$"
 
 @ Also used for early Route 22 battle
 Text_RivalVictory::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yeah!\n"
-	.string "Am I great or what?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí!\n"
+	.string "¿Soy genial o no?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGoToughenMyMon::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay! I'll make my\n"
-	.string "Pokémon battle to toughen it up!\p"
-	.string "{PLAYER}! Gramps!\n"
-	.string "Smell you later!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! ¡Haré luchar a mi\n"
+	.string "Pokémon para que se vuelva más duro!\p"
+	.string "¡{PLAYER}! ¡Abuelo!\n"
+	.string "¡Hasta luego!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalGramps::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gramps!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Abuelo!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalWhatDidYouCallMeFor::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I almost forgot!\n"
-	.string "What did you call me for?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Casi se me olvida!\n"
+	.string "¿Para qué me llamaste?$"
 
 PalletTown_ProfessorOaksLab_Text_RivalLeaveItToMeGramps::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All right, Gramps!\n"
-	.string "Leave it all to me!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡De acuerdo, abuelo!\n"
+	.string "¡Déjamelo todo a mí!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalTellSisNotToGiveYouMap::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, I hate to say it, but you\n"
-	.string "won't be necessary for this.\p"
-	.string "I know! I'll borrow a TOWN MAP\n"
-	.string "from my sis!\p"
-	.string "I'll tell her not to lend you one,\n"
-	.string "{PLAYER}! Hahaha!\p"
-	.string "Don't bother coming around to\n"
-	.string "my place after this!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, siento decirte que no\n"
+	.string "nos harás falta para esto.\p"
+	.string "¡Ya sé! ¡Le pediré un MAPA\n"
+	.string "a mi hermana!\p"
+	.string "¡Y le diré que no te preste uno,\n"
+	.string "{PLAYER}! ¡Ja, ja, ja!\p"
+	.string "¡Ni te molestes en pasarte por mi\n"
+	.string "casa después de esto!$"
 
 PalletTown_ProfessorOaksLab_Text_OakThreeMonsChooseOne::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {RIVAL}?\n"
-	.string "Let me think…\p"
-	.string "Oh, that's right, I told you to\n"
-	.string "come! Just wait!\p"
-	.string "Here, {PLAYER}.\p"
-	.string "There are three Pokémon here.\p"
-	.string "Haha!\p"
-	.string "The Pokémon are held inside\n"
-	.string "these Poké Balls.\p"
-	.string "When I was young, I was a serious\n"
-	.string "Pokémon trainer.\p"
-	.string "But now, in my old age, I have\n"
-	.string "only these three left.\p"
-	.string "You can have one.\n"
-	.string "Go on, choose!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿{RIVAL}?\n"
+	.string "Déjame pensar…\p"
+	.string "¡Ah, es verdad, te dije que\n"
+	.string "vinieras! ¡Espera un poco!\p"
+	.string "Mira, {PLAYER}.\p"
+	.string "Aquí hay tres Pokémon.\p"
+	.string "¡Ja, ja!\p"
+	.string "Los Pokémon están dentro de\n"
+	.string "estas Poké Balls.\p"
+	.string "Cuando era joven, fui un serio\n"
+	.string "entrenador de Pokémon.\p"
+	.string "Pero ahora, de viejo, solo me\n"
+	.string "quedan estos tres.\p"
+	.string "Puedes quedarte con uno.\n"
+	.string "¡Vamos, elige!$"
 
 PalletTown_ProfessorOaksLab_Text_OakBePatientRival::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Be patient, {RIVAL}.\n"
-	.string "You can have one, too!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ten paciencia, {RIVAL}.\n"
+	.string "¡Tú también tendrás uno!$"
 
 PalletTown_ProfessorOaksLab_Text_OakWhichOneWillYouChoose::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now, {PLAYER}.\p"
-	.string "Inside those three Poké Balls are\n"
-	.string "Pokémon.\p"
-	.string "Which one will you choose for\n"
-	.string "yourself?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora, {PLAYER}.\p"
+	.string "Dentro de esas tres Poké Balls\n"
+	.string "hay Pokémon.\p"
+	.string "¿Cuál elegirás para ti?$"
 
 PalletTown_ProfessorOaksLab_Text_OakHeyDontGoAwayYet::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey!\n"
-	.string "Don't go away yet!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh!\n"
+	.string "¡No te vayas todavía!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCanReachNextTownWithMon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If a wild Pokémon appears,\n"
-	.string "your Pokémon can battle it.\p"
-	.string "With it at your side, you should be\n"
-	.string "able to reach the next town.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si aparece un Pokémon salvaje,\n"
+	.string "tu Pokémon podrá luchar contra él.\p"
+	.string "Con él a tu lado, deberías poder\n"
+	.string "llegar al siguiente pueblo.$"
 
 PalletTown_ProfessorOaksLab_Text_OakBattleMonForItToGrow::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, raise your young\n"
-	.string "Pokémon by making it battle.\p"
-	.string "It has to battle for it to grow.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, cría a tu joven\n"
+	.string "Pokémon haciéndolo luchar.\p"
+	.string "Tiene que combatir para crecer.$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveSomethingForMe::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}!\n"
-	.string "How is my old Pokémon?\p"
-	.string "Well, it seems to be growing more\n"
-	.string "attached to you.\p"
-	.string "You must be talented as a Pokémon\n"
-	.string "trainer.\p"
-	.string "What's that?\n"
-	.string "You have something for me?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, {PLAYER}!\n"
+	.string "¿Cómo está mi viejo Pokémon?\p"
+	.string "Vaya, parece que te está cogiendo\n"
+	.string "mucho cariño.\p"
+	.string "Debes de tener talento como\n"
+	.string "entrenador de Pokémon.\p"
+	.string "¿Qué es eso?\n"
+	.string "¿Tienes algo para mí?$"
 
 PalletTown_ProfessorOaksLab_Text_DeliveredOaksParcel::
-	.string "{PLAYER} delivered Oak's PARCEL.$"
+	.string "{PLAYER} entregó el CORREO DE OAK.$"
 
 PalletTown_ProfessorOaksLab_Text_OakCustomBallIOrdered::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah! \n"
-	.string "It's the custom Poké Ball!\p"
-	.string "I had it on order.\n"
-	.string "Thank you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah!\n"
+	.string "¡Es la Poké Ball especial!\p"
+	.string "La había encargado.\n"
+	.string "¡Muchas gracias!$"
 
 PalletTown_ProfessorOaksLab_Text_OakHaveRequestForYouTwo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, right!\n"
-	.string "I have a request for you two.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, es verdad!\n"
+	.string "Tengo un encargo para vosotros dos.$"
 
 PalletTown_ProfessorOaksLab_Text_OakPokedexOnDesk::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} On the desk there is my invention,\n"
-	.string "the Pokédex!\p"
-	.string "It automatically records data on\n"
-	.string "Pokémon you've seen or caught.\p"
-	.string "It's a high-tech encyclopedia!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sobre la mesa está mi invento,\n"
+	.string "la Pokédex!\p"
+	.string "Registra automáticamente datos de\n"
+	.string "los Pokémon que ves o atrapas.\p"
+	.string "¡Es una enciclopedia de alta\n"
+	.string "tecnología!$"
 
 PalletTown_ProfessorOaksLab_Text_OakTakeTheseWithYou::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER} and {RIVAL}.\n"
-	.string "Take these with you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER} y {RIVAL}.\n"
+	.string "Llevaos esto con vosotros.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedPokedexFromOak::
-	.string "{PLAYER} received the Pokédex\n"
-	.string "from Prof. Oak.$"
+	.string "{PLAYER} recibió la Pokédex\n"
+	.string "del Prof. Oak.$"
 
 PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can't get detailed data\n"
-	.string "on Pokémon by just seeing them.\p"
-	.string "You must catch them to obtain\n"
-	.string "complete data.\p"
-	.string "So, here are some tools for\n"
-	.string "catching wild Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No basta con ver a los Pokémon\n"
+	.string "para obtener datos detallados.\p"
+	.string "Tenéis que atraparlos para lograr\n"
+	.string "información completa.\p"
+	.string "Así que tomad estas herramientas\n"
+	.string "para atrapar Pokémon salvajes.$"
 
 PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls::
-	.string "{PLAYER} received five Poké Balls.$"
+	.string "{PLAYER} recibió cinco Poké Balls.$"
 
 PalletTown_ProfessorOaksLab_Text_OakExplainCatching::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When a wild Pokémon appears,\n"
-	.string "it's fair game.\p"
-	.string "Just throw a Poké Ball at it and\n"
-	.string "try to catch it!\p"
-	.string "This won't always work, however.\p"
-	.string "A healthy Pokémon can escape.\n"
-	.string "You have to be lucky!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuando aparece un Pokémon\n"
+	.string "salvaje, es presa legítima.\p"
+	.string "¡Lánzale una Poké Ball e intenta\n"
+	.string "atraparlo!\p"
+	.string "Sin embargo, no siempre funciona.\p"
+	.string "Un Pokémon sano puede escapar.\n"
+	.string "¡Hace falta algo de suerte!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} To make a complete guide on all\n"
-	.string "the Pokémon in the world…\p"
-	.string "That was my dream!\p"
-	.string "But, I'm too old.\n"
-	.string "I can't get the job done.\p"
-	.string "So, I want you two to fulfill my\n"
-	.string "dream for me.\p"
-	.string "Get moving, you two.\p"
-	.string "This is a great undertaking in\n"
-	.string "Pokémon history!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hacer una guía completa de todos\n"
+	.string "los Pokémon del mundo…\p"
+	.string "¡Ese era mi sueño!\p"
+	.string "Pero ya soy demasiado mayor.\n"
+	.string "No puedo hacerlo yo solo.\p"
+	.string "Así que quiero que cumpláis mi\n"
+	.string "sueño por mí.\p"
+	.string "¡En marcha, chicos!\p"
+	.string "¡Es una gran empresa en la historia\n"
+	.string "de los Pokémon!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMonsAroundWorldWait::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon around the world wait for\n"
-	.string "you, {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Los Pokémon de todo el mundo te\n"
+	.string "esperan, {PLAYER}!$"
 
 PalletTown_ProfessorOaksLab_Text_OakAddedNothingToPokedex::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}!\n"
-	.string "How is your Pokédex shaping up?\p"
-	.string "{RIVAL} has already caught some\n"
-	.string "Pokémon and added to the data.\p"
-	.string "So, {PLAYER}, let's have a look at\n"
-	.string "your Pokédex.\p"
-	.string "…What's the matter?\n"
-	.string "You've added no new data at all.\p"
-	.string "I'll give you these, so do try a\n"
-	.string "little harder.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, {PLAYER}!\n"
+	.string "¿Cómo va esa Pokédex?\p"
+	.string "{RIVAL} ya ha atrapado algunos\n"
+	.string "Pokémon y ha añadido datos.\p"
+	.string "A ver, {PLAYER}, echemos un vistazo\n"
+	.string "a tu Pokédex.\p"
+	.string "…¿Qué pasa?\n"
+	.string "No has añadido ningún dato nuevo.\p"
+	.string "Te daré esto para que te esfuerces\n"
+	.string "un poco más.$"
 
 PalletTown_ProfessorOaksLab_Text_OakComeSeeMeSometime::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come see me sometime.\p"
-	.string "After all, I want to know how your\n"
-	.string "Pokédex is coming along.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ven a verme de vez en cuando.\p"
+	.string "Al fin y al cabo, quiero saber cómo\n"
+	.string "va esa Pokédex.$"
 
 PalletTown_ProfessorOaksLab_Text_BlankEncyclopedia::
-	.string "It's like an encyclopedia, but the\n"
-	.string "pages are blank.$"
+	.string "Parece una enciclopedia, pero tiene\n"
+	.string "las páginas en blanco.$"
 
 PalletTown_ProfessorOaksLab_Text_PressStartToOpenMenu::
-	.string "Press START to open the MENU!$"
+	.string "¡Pulsa START para abrir el MENÚ!$"
 
 PalletTown_ProfessorOaksLab_Text_SaveOptionInMenu::
-	.string "The SAVE option is on the MENU.\n"
-	.string "Use it regularly.$"
+	.string "La opción GUARDAR está en el MENÚ.\n"
+	.string "Úsala a menudo.$"
 
 PalletTown_ProfessorOaksLab_Text_AllMonTypesHaveStrongAndWeakPoints::
-	.string "All Pokémon types have strong and\n"
-	.string "weak points against others.$"
+	.string "Todos los tipos de Pokémon tienen\n"
+	.string "puntos fuertes y débiles.$"
 
 PalletTown_ProfessorOaksLab_Text_EmailMessage::
-	.string "There's an e-mail message here.\p"
+	.string "Hay un mensaje de correo.\p"
 	.string "…\p"
-	.string "Finally!\n"
-	.string "The ultimate TRAINERS of the\l"
-	.string "Pokémon League are ready to\l"
-	.string "take on all comers!\p"
-	.string "Bring your best POKéMON and see\n"
-	.string "how you rate as a TRAINER!\p"
-	.string "Pokémon League HQ\n"
-	.string "Indigo Plateau\p"
-	.string "Prof. Oak, please visit us!\n"
+	.string "¡Por fin!\n"
+	.string "¡Los mejores ENTRENADORES de la\l"
+	.string "Liga Pokémon están listos para\l"
+	.string "aceptar cualquier desafío!\p"
+	.string "¡Traed a vuestros mejores POKéMON\n"
+	.string "y demostrad lo que valéis!\p"
+	.string "Sede de la Liga Pokémon\n"
+	.string "Meseta Añil\p"
+	.string "¡Prof. Oak, venga a visitarnos!\n"
 	.string "…$"
 
 PalletTown_ProfessorOaksLab_Text_StudyAsOaksAide::
-	.string "I study Pokémon as Prof. Oak's\n"
-	.string "AIDE.$"
+	.string "Estudio los Pokémon como AYUDANTE\n"
+	.string "del Prof. Oak.$"
 
 PalletTown_ProfessorOaksLab_Text_DaisyWillGroomMons::
-	.string "Hi, {PLAYER}. I bet you've become\n"
-	.string "good friends with your Pokémon.\p"
-	.string "By the way, did you know about\n"
-	.string "Daisy?\p"
-	.string "If you show Daisy your Pokémon,\n"
-	.string "she can tell how much it likes you.\p"
-	.string "Occasionally, she will even groom\n"
-	.string "a Pokémon for you.\p"
-	.string "This is a secret, so please don't\n"
-	.string "tell anyone.$"
+	.string "Hola, {PLAYER}. Seguro que ya te llevas\n"
+	.string "de maravilla con tus Pokémon.\p"
+	.string "Por cierto, ¿conoces a Dalia?\p"
+	.string "Si le enseñas un Pokémon a Dalia,\n"
+	.string "sabrá cuánto cariño te tiene.\p"
+	.string "A veces, hasta lo cepillará y lo\n"
+	.string "dejará bien guapo.\p"
+	.string "Pero es un secreto, así que no se\n"
+	.string "lo digas a nadie.$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsGoingToHaveRadioShow::
-	.string "Prof. Oak has his own radio show\n"
-	.string "in Johto now.\p"
-	.string "It's called Prof. Oak's Pokémon\n"
-	.string "TALK. Have you heard it?$"
+	.string "El Prof. Oak tiene ahora su propio\n"
+	.string "programa de radio en Johto.\p"
+	.string "Se llama La Hora Pokémon del Prof.\n"
+	.string "Oak. ¿Lo has oído alguna vez?$"
 
 PalletTown_ProfessorOaksLab_Text_OakIsAuthorityOnMons::
-	.string "Prof. Oak may not look like much,\n"
-	.string "but he's the authority on Pokémon.\p"
-	.string "Many Pokémon trainers hold him in\n"
-	.string "high regard.$"
+	.string "Puede que no lo parezca, pero el\n"
+	.string "Prof. Oak es una autoridad en Pokémon.\p"
+	.string "Muchos Entrenadores lo tienen en\n"
+	.string "muy alta estima.$"
 
 PalletTown_ProfessorOaksLab_Text_OakFavorToAskYouPlayer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, now this is excellent!\p"
-	.string "{PLAYER}, I have another important\n"
-	.string "favor to ask of you.\p"
-	.string "I need you to listen closely.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, esto es estupendo!\p"
+	.string "{PLAYER}, tengo otro favor muy\n"
+	.string "importante que pedirte.\p"
+	.string "Necesito que me escuches con\n"
+	.string "atención.$"
 
 PalletTown_ProfessorOaksLab_Text_OakSightingsOfRareMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Recently, there have been sightings\n"
-	.string "of many rare Pokémon species.\p"
-	.string "I'm talking about Pokémon that\n"
-	.string "have never been seen in Kanto.\p"
-	.string "I would love to go see things for\n"
-	.string "myself, but I'm much too old.\p"
-	.string "Since I can't do it, {PLAYER}, I'd\n"
-	.string "like you to go in my place.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Últimamente se han avistado muchas\n"
+	.string "especies de Pokémon muy raras.\p"
+	.string "Hablo de Pokémon que jamás se han\n"
+	.string "visto en Kanto.\p"
+	.string "Me encantaría ir a comprobarlo en\n"
+	.string "persona, pero ya estoy muy mayor.\p"
+	.string "Como yo no puedo ir, {PLAYER},\n"
+	.string "me gustaría que fueras en mi lugar.$"
 
 PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, I heard that!\p"
-	.string "Gramps, what's with favoring\n"
-	.string "{PLAYER} over me all the time?\p"
-	.string "I went and collected more Pokémon,\n"
-	.string "and faster, too.\p"
-	.string "You should just let me handle\n"
-	.string "everything.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oye, he oído eso!\p"
+	.string "Abuelo, ¿por qué siempre tienes\n"
+	.string "favoritismo por {PLAYER}?\p"
+	.string "Yo he atrapado más Pokémon, y\n"
+	.string "además mucho más rápido.\p"
+	.string "Deberías dejar que me encargue yo\n"
+	.string "de todo.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I know, I know.\n"
-	.string "Of course I need your help, too.\p"
-	.string "Now, I need to see both your\n"
-	.string "POKéDEXES.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Lo sé, lo sé.\n"
+	.string "Claro que también necesito tu ayuda.\p"
+	.string "Ahora, necesito ver vuestras dos\n"
+	.string "POKéDEX.$"
 
 PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits::
-	.string "Prof. Oak took both Pokédex\n"
-	.string "units.$"
+	.string "El Prof. Oak cogió ambas\n"
+	.string "Pokédex.$"
 
 PalletTown_ProfessorOaksLab_Text_OakNowTheseUnitsCanRecordMoreData::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … …  … … …\p"
 	.string "… … …  … … …\p"
-	.string "…And that's done!\p"
-	.string "Now these units can record data on\n"
-	.string "a lot more Pokémon.$"
+	.string "¡Y ya está!\p"
+	.string "Ahora podrán registrar datos de\n"
+	.string "muchos más Pokémon.$"
 
 PalletTown_ProfessorOaksLab_Text_PlayersPokedexWasUpgraded::
-	.string "{PLAYER}'s Pokédex was upgraded!$"
+	.string "¡La Pokédex de {PLAYER} ha sido\n"
+	.string "actualizada!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMustReallyWorkToFillPokedex::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now, {PLAYER} and {RIVAL}!\p"
-	.string "This time, you really must work\n"
-	.string "towards filling your POKéDEXES.\p"
-	.string "I urge you to make them the best\n"
-	.string "and the most complete of all time!\p"
-	.string "Truly, this is a monumentally great\n"
-	.string "undertaking in Pokémon history!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Oak:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bien, {PLAYER} y {RIVAL}!\p"
+	.string "Esta vez tenéis que esforzaros de\n"
+	.string "verdad por completar la POKéDEX.\p"
+	.string "¡Os animo a conseguir que sean las\n"
+	.string "más completas de todos los tiempos!\p"
+	.string "¡Sin duda, es una gran hazaña en la\n"
+	.string "historia de los Pokémon!$"
 
 PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gramps, calm down.\n"
-	.string "Don't get so excited.\p"
-	.string "I'll get the Pokédex completed,\n"
-	.string "don't you worry about a thing.\p"
-	.string "I think I'll try looking around\n"
-	.string "One Island first…\p"
-	.string "Anyways, I'm outta here!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cálmate, abuelo.\n"
+	.string "No te emociones tanto.\p"
+	.string "Completaré la Pokédex, no te\n"
+	.string "preocupes por nada.\p"
+	.string "Creo que buscaré primero por\n"
+	.string "Isla Prima…\p"
+	.string "En fin, ¡me largo!$"
 

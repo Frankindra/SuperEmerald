@@ -8,15 +8,16 @@ LostTower_4F_EventScript_Rebekah::
 	end
 
 LostTower_4F_Text_RebekahPost::
-	.string "I won't ever forget the Pokémon that\n"
-	.string "I've spent time with, however fleeting.$"
+	.string "Nunca olvidaré a los Pokémon con\n"
+	.string "los que pasé tiempo, aunque fuera\l"
+	.string "poco.$"
 
 LostTower_4F_Text_RebekahDefeat::
-	.string "My sorrow has deepened…$"
+	.string "Mi pena se ha hecho más honda…$"
 
 LostTower_4F_Text_RebekahIntro::
-	.string "I need to shake off my sorrow… Please,\n"
-	.string "battle with me!$"
+	.string "Necesito sacudirme esta pena…\n"
+	.string "¡Por favor, combate conmigo!$"
 
 LostTower_4F_EventScript_MikeNat::
 	trainerbattle_double TRAINER_TIMOTHY_5_SINNOH, LostTower_4F_Text_MikeNatIntro, LostTower_4F_Text_MikeNatDefeat, LostTower_4F_Text_MikeNatNotEnough
@@ -24,16 +25,17 @@ LostTower_4F_EventScript_MikeNat::
 	end
 
 LostTower_4F_Text_MikeNatPost::
-	.string "That was a good battle.$"
+	.string "Ha sido un buen combate.$"
 
 LostTower_4F_Text_MikeNatNotEnough::
-	.string "You need two Pokémon to battle us!$"
+	.string "¡Necesitas dos Pokémon para combatir\n"
+	.string "contra nosotros!$"
 
 LostTower_4F_Text_MikeNatDefeat::
-	.string "I lost!$"
+	.string "¡He perdido!$"
 
 LostTower_4F_Text_MikeNatIntro::
-	.string "Let's battle!$"
+	.string "¡A combatir!$"
 
 LostTower_4F_EventScript_BethBob::
 	trainerbattle_double TRAINER_SHELBY_1_SINNOH, LostTower_4F_Text_BethBobIntro, LostTower_4F_Text_BethBobDefeat, LostTower_4F_Text_BethBobNotEnough
@@ -41,13 +43,14 @@ LostTower_4F_EventScript_BethBob::
 	end
 
 LostTower_4F_Text_BethBobPost::
-	.string "That was a good battle.$"
+	.string "Ha sido un buen combate.$"
 
 LostTower_4F_Text_BethBobNotEnough::
-	.string "You need two Pokémon to battle us!$"
+	.string "¡Necesitas dos Pokémon para combatir\n"
+	.string "contra nosotros!$"
 
 LostTower_4F_Text_BethBobDefeat::
-	.string "I lost!$"
+	.string "¡He perdido!$"
 
 LostTower_4F_Text_BethBobIntro::
-	.string "Let's battle!$"
+	.string "¡A combatir!$"

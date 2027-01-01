@@ -42,84 +42,84 @@ BattleFrontier_Lounge5_EventScript_LittleBoy::
 	end
 
 BattleFrontier_Lounge5_Text_NatureGirlGreeting::
-	.string "Ehehe!\n"
-	.string "I can tell what Pokémon are thinking!\p"
-	.string "Please!\n"
-	.string "Can I see your Pokémon?$"
+	.string "¡Je, je!\n"
+	.string "¡Sé lo que piensan los Pokémon!\p"
+	.string "¡Por favor!\n"
+	.string "¿Puedo ver tus Pokémon?$"
 
 BattleFrontier_Lounge5_Text_NatureGirlNoneShown::
-	.string "Boo!\n"
-	.string "Cheapie!$"
+	.string "¡Buu!\n"
+	.string "¡Qué tacaño!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "It will battle even if it has a lot\l"
-	.string "of ouchies!$"
+	.string "Mm…\p"
+	.string "¡Este dice que le gusta luchar!\n"
+	.string "¡Luchará aunque tenga muchas\l"
+	.string "pupas!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "Mm…\p"
+	.string "¡Este dice que le gusta luchar!\n"
+	.string "¡Pero si se hace bastantes pupas,\l"
+	.string "se preocupará por sí mismo!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlAttackHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to battle!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "Mm…\p"
+	.string "¡Este dice que le gusta luchar!\n"
+	.string "¡Pero si se hace bastantes pupas,\l"
+	.string "se volverá muy astuto!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "Mmm…\p"
+	.string "¡Este dice que sabe cuidarse!\n"
+	.string "Pero si le hacen muchas pupas,\l"
+	.string "¡devolverá el golpe!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "It says it worries about itself whether\l"
-	.string "or not it has a lot of ouchies!$"
+	.string "Mmm…\p"
+	.string "¡Este dice que sabe cuidarse!\n"
+	.string "Dice que se preocupa por sí mismo\l"
+	.string "tenga muchas pupas o no.$"
 
 BattleFrontier_Lounge5_Text_NatureGirlDefenseHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it looks after itself!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will turn sneaky!$"
+	.string "Mmm…\p"
+	.string "¡Este dice que sabe cuidarse!\n"
+	.string "Pero si le hacen muchas pupas,\l"
+	.string "¡se volverá muy astuto!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighAttackLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will hit back!$"
+	.string "Mmm…\p"
+	.string "¡Dice que le gusta ser astuto!\n"
+	.string "Pero si le hacen muchas pupas,\l"
+	.string "¡devolverá el golpe!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighDefenseLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "But if it gets enough ouchies,\l"
-	.string "it will worry about itself!$"
+	.string "Mmm…\p"
+	.string "¡Dice que le gusta ser astuto!\n"
+	.string "Pero si le hacen muchas pupas,\l"
+	.string "¡se preocupará por sí mismo!$"
 
 BattleFrontier_Lounge5_Text_NatureGirlSupportHighSupportLow::
-	.string "Hmhm…\p"
-	.string "This one says it likes to be sneaky!\n"
-	.string "It says it likes to be sneaky even\l"
-	.string "if it has a lot of ouchies!$"
+	.string "Mmm…\p"
+	.string "¡Dice que le gusta ser astuto!\n"
+	.string "Dice que le gusta ser astuto\l"
+	.string "aunque le hagan muchas pupas.$"
 
 BattleFrontier_Lounge5_Text_NatureGirlEgg::
-	.string "That's silly! An egg is asleep!\n"
-	.string "I can't talk to it!$"
+	.string "¡Qué tontería! ¡Si un huevo está\n"
+	.string "dormido! ¡No puedo hablar con él!$"
 
 BattleFrontier_Lounge5_Text_LadyClaimsSheUnderstandsPokemon::
-	.string "How charming!\n"
-	.string "That little lady claims she can\l"
-	.string "understand Pokémon!$"
+	.string "¡Qué encanto!\n"
+	.string "Esa señorita asegura que sabe\l"
+	.string "entender a los Pokémon.$"
 
 BattleFrontier_Lounge5_Text_GirlSayingSomethingProfound::
-	.string "I have this feeling that the little girl\n"
-	.string "is saying something profound.$"
+	.string "Tengo la sensación de que esa niña\n"
+	.string "está diciendo algo muy profundo.$"
 
 BattleFrontier_Lounge5_Text_GirlPlaysAtRedHouseALot::
-	.string "I know something!\p"
-	.string "That little girl plays at the red house\n"
-	.string "a lot!$"
+	.string "¡Yo sé una cosa!\p"
+	.string "¡Esa niña suele jugar mucho\n"
+	.string "en la casa roja!$"
 

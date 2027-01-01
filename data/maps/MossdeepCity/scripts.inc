@@ -305,124 +305,124 @@ MossdeepCity_Movement_ScottExitEast:
 	step_end
 
 MossdeepCity_Text_WantKingsRockStevenGaveMe:
-	.string "I got this from Steven, but I don't\n"
-	.string "know what it's good for.\p"
-	.string "I think it's called KING'S ROCK.\n"
-	.string "Do you want it?$"
+	.string "Máximo me dio esto, pero no sé\n"
+	.string "para qué sirve.\p"
+	.string "Creo que se llama ROCA DEL REY.\n"
+	.string "¿La quieres?$"
 
 MossdeepCity_Text_YouCanKeepIt:
-	.string "Why would you want it?\n"
-	.string "You're weird.\p"
-	.string "You can keep it, but keep it a secret\n"
-	.string "from Steven.$"
+	.string "¿Para qué la quieres?\n"
+	.string "Qué raro eres.\p"
+	.string "Puedes quedártela, pero no se lo\n"
+	.string "digas a Máximo.$"
 
 MossdeepCity_Text_StevensHouseOverThere:
-	.string "Steven's house is right over there!$"
+	.string "¡La casa de Máximo está justo ahí!$"
 
 MossdeepCity_Text_WhatToDoWithWeirdRock:
-	.string "Yeah, you think so, too! What are you\n"
-	.string "supposed to do with some weird rock?$"
+	.string "¡Sí, tú también lo piensas! ¿Qué se\n"
+	.string "supone que haces con una roca rara?$"
 
 MossdeepCity_Text_WailmerWatching:
-	.string "Around Mossdeep, you can see wild\n"
-	.string "Wailmer.\p"
-	.string "It's called, uh…\n"
-	.string "What was it now…\p"
+	.string "Por Algaria se pueden ver Wailmer\n"
+	.string "salvajes.\p"
+	.string "Se llama, eh…\n"
+	.string "¿Cómo era…?\p"
 	.string "Wai, Wai, Wai…\p"
-	.string "Wailmer watching!$"
+	.string "¡Avistamiento de Wailmer!$"
 
 MossdeepCity_Text_SpaceCenterReceivedLetter:
-	.string "The island's Space Center has been\n"
-	.string "launching huge rockets.\p"
-	.string "There's been some kind of an uproar\n"
-	.string "over a letter they received recently.$"
+	.string "El Centro Espacial de la isla ha\n"
+	.string "estado lanzando enormes cohetes.\p"
+	.string "Ha habido bastante revuelo por una\n"
+	.string "carta que recibieron hace poco.$"
 
 MossdeepCity_Text_SpaceCenterLaunchingRockets:
-	.string "The island's Space Center has been\n"
-	.string "launching huge rockets.$"
+	.string "El Centro Espacial de la isla ha\n"
+	.string "estado lanzando enormes cohetes.$"
 
 MossdeepCity_Text_MossdeepTargetedByMagma:
-	.string "I heard from a sailor buddy that\n"
-	.string "Team Aqua set up shop in Lilycove.\p"
-	.string "I also heard that someone came along\n"
-	.string "and wiped the floor with them!\p"
-	.string "But Mossdeep here's been targeted\n"
-	.string "by that Team Magma.\p"
-	.string "If you want to know what they're up to,\n"
-	.string "go visit the Space Center.$"
+	.string "Un colega marinero me contó que el\n"
+	.string "Team Aqua se instaló en Calagua.\p"
+	.string "¡Y también oí que alguien llegó\n"
+	.string "y les dio una buena paliza!\p"
+	.string "Pero aquí en Algaria estamos en el\n"
+	.string "punto de mira de ese Team Magma.\p"
+	.string "Si quieres saber qué traman,\n"
+	.string "pásate por el Centro Espacial.$"
 
 MossdeepCity_Text_FeelReliefOnLand:
-	.string "I'm a sailor, so the sea's obviously\n"
-	.string "more important to me.\p"
-	.string "But you know? When I get back on land\n"
-	.string "after a long voyage, I do feel relief!$"
+	.string "Soy marinero, así que el mar es\n"
+	.string "lo más importante para mí.\p"
+	.string "¡Pero cuando vuelvo a tierra tras\n"
+	.string "un largo viaje, qué alivio siento!$"
 
 MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
-	.string "Wouldn't it be nice?\p"
-	.string "If the whole world was covered in\n"
-	.string "plants and flowers like this island?$"
+	.string "¿No sería maravilloso?\p"
+	.string "¿Que todo el mundo estuviera lleno\n"
+	.string "de plantas y flores como esta isla?$"
 
 MossdeepCity_Text_LifeNeedsSeaToLive:
-	.string "All life needs the sea to live, even\n"
-	.string "though it makes its home on the land.\p"
-	.string "Life, having run its course, becomes\n"
-	.string "soil and returns to the land.\p"
-	.string "And the sea is always connected to\n"
-	.string "the land.\p"
-	.string "Yes, like the very shoreline here.$"
+	.string "Toda vida necesita el mar para\n"
+	.string "vivir, aunque habite en la tierra.\p"
+	.string "La vida, al cumplir su ciclo, se\n"
+	.string "hace tierra y vuelve al suelo.\p"
+	.string "Y el mar siempre está conectado\n"
+	.string "con la tierra firme.\p"
+	.string "Sí, justo como esta misma orilla.$"
 
 MossdeepCity_Text_SurfExhilarating:
-	.string "A voyage on a ship is fine.\p"
-	.string "But crossing the sea with Pokémon\n"
-	.string "using SURF…\p"
-	.string "Now that's an exhilarating trip!\n"
-	.string "Wouldn't you agree, youngster?$"
+	.string "Viajar en barco está muy bien.\p"
+	.string "Pero cruzar el mar con Pokémon\n"
+	.string "usando SURF…\p"
+	.string "¡Eso sí que es toda una aventura!\n"
+	.string "¿No estás de acuerdo, joven?$"
 
 MossdeepCity_Text_SpecialSpaceCenterRock:
-	.string "This rock has a special meaning to\n"
-	.string "the people at the Space Center.\p"
-	.string "They put it here as their wish for\n"
-	.string "their rockets to fly safely.\p"
-	.string "When you make a wish, what do you use?\n"
-	.string "Do you wish upon a star?\p"
-	.string "I use a wish tag to make it happen.\n"
-	.string "That's what I do.$"
+	.string "Esta roca tiene un valor especial\n"
+	.string "para los del Centro Espacial.\p"
+	.string "La pusieron aquí deseando que sus\n"
+	.string "cohetes vuelen sin problemas.\p"
+	.string "Cuando pides un deseo, ¿qué usas?\n"
+	.string "¿Se lo pides a una estrella?\p"
+	.string "Yo uso una etiqueta de los deseos.\n"
+	.string "Así es como lo hago yo.$"
 
 MossdeepCity_Text_ItsAWhiteRock:
-	.string "It's a white rock.$"
+	.string "Es una roca blanca.$"
 
 MossdeepCity_Text_GymSign:
-	.string "Mossdeep City POKéMON GYM\n"
-	.string "Leaders: Liza & Tate\p"
-	.string "“The mystic combination!”$"
+	.string "GIMNASIO POKÉMON de Ciudad Algaria\n"
+	.string "Líderes: Leti y Vito\p"
+	.string "“¡La combinación mística!”$"
 
 MossdeepCity_Text_CitySign:
-	.string "Mossdeep City\n"
-	.string "“Our slogan: Cherish POKéMON!”$"
+	.string "Ciudad Algaria\n"
+	.string "“¡Lema: Cuida a los POKÉMON!”$"
 
 MossdeepCity_Text_SpaceCenterSign:
-	.string "Mossdeep Space Center\n"
-	.string "“The closest place to space.”$"
+	.string "Centro Espacial de Algaria\n"
+	.string "“El lugar más cercano al espacio.”$"
 
 MossdeepCity_Text_ScottSomethingWrongWithTown:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, feeling good?\n"
-	.string "I'm doing great!\p"
-	.string "I'd heard Mossdeep's gym leader is\n"
-	.string "pretty strong, so I decided to come\l"
-	.string "take a look-see for myself.\p"
-	.string "But there's something wrong about\n"
-	.string "this town.\p"
-	.string "People are going on about a warning\n"
-	.string "letter and the Space Center…\p"
-	.string "I don't think it concerns me in any\n"
-	.string "way, though.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Treto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué tal, {PLAYER}{KUN}?\n"
+	.string "¡Yo estoy fenomenal!\p"
+	.string "Me habían dicho que el líder de\n"
+	.string "Algaria era fuerte, así que vine\l"
+	.string "a comprobarlo por mí mismo.\p"
+	.string "Pero pasa algo raro en la ciudad.\p"
+	.string "La gente habla mucho de una carta\n"
+	.string "de amenaza y del Centro Espacial…\p"
+	.string "Aunque no creo que esto tenga\n"
+	.string "nada que ver conmigo.$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:
-	.string "Ahh… It feels great letting the waves\n"
-	.string "wash over my feet…\p"
-	.string "Speaking of the waves, you know that\n"
-	.string "island city Sootopolis?\p"
-	.string "The leader of the gym there is Wallace.\p"
-	.string "People say he's the most elegant\n"
-	.string "trainer in all of Hoenn.$"
+	.string "Aaah… Qué gusto da dejar que las\n"
+	.string "olas me mojen los pies…\p"
+	.string "Hablando de olas, ¿conoces esa\n"
+	.string "ciudad en una isla, Arrecípolis?\p"
+	.string "El líder del gimnasio allí es\n"
+	.string "Plubio.\p"
+	.string "Dicen que es el entrenador más\n"
+	.string "elegante de todo Hoenn.$"
 

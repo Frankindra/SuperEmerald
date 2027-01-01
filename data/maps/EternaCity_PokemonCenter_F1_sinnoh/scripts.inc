@@ -12,28 +12,28 @@ EternaCity_PokemonCenter_F1_EventScript_PtNpc1::
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc1::
-	.string "Team Galactic took my Pokémon away\n"
-	.string "once. They took other people's, too.\p"
-	.string "After they broke up, I finally got\n"
-	.string "it back. Thank goodness!$"
+	.string "El Equipo Galaxia me robó un Pokémon\n"
+	.string "una vez. Y también a más gente.\p"
+	.string "Cuando se disolvieron, por fin lo\n"
+	.string "recuperé. ¡Menos mal!$"
 
 EternaCity_PokemonCenter_F1_EventScript_PtNpc2::
 	msgbox EternaCity_PokemonCenter_F1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc2::
-	.string "When a Pokémon faints, it just means\n"
-	.string "it doesn't have the power to battle.\p"
-	.string "But it can still use hidden moves\n"
-	.string "outside of battle!$"
+	.string "Si un Pokémon se debilita, solo\n"
+	.string "significa que no puede combatir.\p"
+	.string "¡Pero aún puede usar movimientos\n"
+	.string "ocultos fuera de combate!$"
 
 EternaCity_PokemonCenter_F1_EventScript_PtNpc3::
 	msgbox EternaCity_PokemonCenter_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 EternaCity_PokemonCenter_F1_Text_PtNpc3::
-	.string "A Pokémon's friendship grows when\n"
-	.string "you walk together.$"
+	.string "La amistad de un Pokémon crece\n"
+	.string "cuando camináis juntos.$"
 
 EternaCity_PokemonCenter_F1_EventScript_Nurse::
 	setvar VAR_0x800B, LOCALID_ETERNA_NURSE

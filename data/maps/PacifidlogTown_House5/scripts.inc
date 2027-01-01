@@ -20,17 +20,17 @@ PacifidlogTown_House5_EventScript_Gentleman::
 	end
 
 PacifidlogTown_House5_Text_CantSeeMirageIslandToday:
-	.string "I can't see Mirage Island today…$"
+	.string "Hoy no puedo ver la Isla Espejismo…$"
 
 PacifidlogTown_House5_Text_CanSeeMirageIslandToday:
-	.string "Oh! Oh my!\n"
-	.string "I can see Mirage Island today!$"
+	.string "¡Oh! ¡Madre mía!\n"
+	.string "¡Hoy puedo ver la Isla Espejismo!$"
 
 PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
-	.string "Mirage Island…\p"
-	.string "It must become visible and invisible\n"
-	.string "depending on the weather conditions\l"
-	.string "that make mirages appear.\p"
-	.string "Or is it really appearing and\n"
-	.string "disappearing?$"
+	.string "La Isla Espejismo…\p"
+	.string "Seguro que se ve o deja de verse\n"
+	.string "según el tiempo que haga y cómo se\l"
+	.string "formen los espejismos.\p"
+	.string "¿O es que aparece y desaparece de\n"
+	.string "verdad?$"
 

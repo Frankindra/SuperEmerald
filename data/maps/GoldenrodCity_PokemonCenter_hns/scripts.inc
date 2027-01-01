@@ -16,12 +16,12 @@ GoldenrodCity_PokemonCenter_EventScript_Lass::
 	end
 
 GoldenrodCity_PokemonCenter_LassText::
-    .string "A higher level Pokémon doesn't\n"
-    .string "always win.\p"
-    .string "After all, it may have a type\n"
-    .string "disadvantage.\p"
-    .string "I don't think there is a single\n"
-    .string "Pokémon that is the toughest.$"
+	.string "Un Pokémon de mayor nivel no\n"
+	.string "siempre gana.\p"
+	.string "Al fin y al cabo, puede estar en\n"
+	.string "desventaja de tipo.\p"
+	.string "No creo que exista un único\n"
+	.string "Pokémon que sea el más fuerte.$"
 
 GoldenrodCity_PokemonCenter_EventScript_GbaKid1::
 	lock
@@ -32,8 +32,8 @@ GoldenrodCity_PokemonCenter_EventScript_GbaKid1::
 	end
 
 GoldenrodCity_PokemonCenter_GameboyKidText1::
-    .string "This is a special Pokémon CENTER.\n"
-    .string "The roof is made of gold!$"
+	.string "Este es un CENTRO Pokémon especial.\n"
+	.string "¡El tejado es de oro!$"
 
 GoldenrodCity_PokemonCenter_EventScript_Granny::
 	lock
@@ -44,9 +44,9 @@ GoldenrodCity_PokemonCenter_EventScript_Granny::
 	end
 
 GoldenrodCity_PokemonCenter_GrannyText::
-    .string "I just love living in the big city!\n"
-    .string "I moved here when I was a young\l"
-    .string "trainer, like you!$"
+	.string "¡Me encanta vivir en la gran\n"
+	.string "ciudad! Me mudé aquí cuando era una\l"
+	.string "joven entrenadora, ¡como tú!$"
 
 GoldenrodCity_PokemonCenter_EventScript_GbaKid2::
 	lock
@@ -57,13 +57,14 @@ GoldenrodCity_PokemonCenter_EventScript_GbaKid2::
 	end
 
 GoldenrodCity_PokemonCenter_GameboyKidText2::
-    .string "I told my brother that the roof is\n"
-    .string "made of real gold. He'll believe\l"
-	.string "anything!$"
+	.string "Le dije a mi hermano que el tejado\n"
+	.string "es de oro de verdad. ¡Se lo cree\l"
+	.string "todo!$"
 
 GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro::
-	.string "LINK CORNER\p"
-	.string "The link terminal is out of service.$"
+	.string "ZONA DE CONEXIÓN\p"
+	.string "El terminal de conexión está fuera\n"
+	.string "de servicio.$"
 
 SE_J_GoldenrodCity_PokemonCenter_hns_GoldenrodCity_PokemonCenter_EventScript_LinkNpc::
 	msgbox GoldenrodCity_PokemonCenter_LinkNpc_Text_Intro, MSGBOX_NPC
@@ -74,9 +75,10 @@ GoldenrodCity_PokemonCenter_EventScript_LinkExplainerNpc::
 	end
 
 GoldenrodCity_PokemonCenter_Text_LinkExplainer::
-	.string "This terminal used to connect local\n"
-	.string "players for trades and battles.\p"
-	.string "It's out of service these days.$"
+	.string "Este terminal conectaba a jugadores\n"
+	.string "cercanos para intercambios y\l"
+	.string "combates.\p"
+	.string "Últimamente está fuera de servicio.$"
 
 @ Super Emerald: the Psychic changes a party Pokémon's nature (like a mint) or gender. Free.
 GoldenrodCity_PokemonCenter_EventScript_TraitPsychic::
@@ -169,126 +171,130 @@ GoldenrodCity_PokemonCenter_EventScript_TraitBye:
 	end
 
 GoldenrodCity_PokemonCenter_Text_TraitIntro:
-	.string "I can see into a Pokémon's heart…\n"
-	.string "and gently reshape it.\p"
-	.string "I can adjust how its stats grow,\n"
-	.string "just like a mint, or change its\l"
-	.string "gender. It's free of charge.\p"
-	.string "Shall I try with one of yours?$"
+	.string "Puedo ver en el corazón de un\n"
+	.string "Pokémon… y moldearlo con calma.\p"
+	.string "Puedo ajustar cómo crecen sus\n"
+	.string "características, como una menta, o\l"
+	.string "cambiar su sexo. Es gratis.\p"
+	.string "¿Lo pruebo con uno de los tuyos?$"
 
 GoldenrodCity_PokemonCenter_Text_TraitWhichMon:
-	.string "Which Pokémon?$"
+	.string "¿Qué Pokémon?$"
 
 GoldenrodCity_PokemonCenter_Text_TraitWhat:
-	.string "{STR_VAR_1}'s stats grow as if it\n"
-	.string "had a {STR_VAR_2} nature.\p"
-	.string "What should I change?$"
+	.string "Las características de {STR_VAR_1}\n"
+	.string "crecen como si tuviera naturaleza\l"
+	.string "{STR_VAR_2}.\p"
+	.string "¿Qué debo cambiar?$"
 
 GoldenrodCity_PokemonCenter_Text_OptNature:
-	.string "Nature$"
+	.string "Naturaleza$"
 
 GoldenrodCity_PokemonCenter_Text_OptGender:
-	.string "Gender$"
+	.string "Sexo$"
 
 GoldenrodCity_PokemonCenter_Text_TraitWhichNature:
-	.string "Which nature should guide its stats?$"
+	.string "¿Qué naturaleza guiará sus\n"
+	.string "características?$"
 
 GoldenrodCity_PokemonCenter_Text_TraitNatureDone:
-	.string "Hmmm… Haaa!\p"
-	.string "{STR_VAR_1}'s stats now grow as if it\n"
-	.string "had a {STR_VAR_2} nature!$"
+	.string "Mmm… ¡Haaa!\p"
+	.string "¡Las características de {STR_VAR_1}\n"
+	.string "ahora crecen como si tuviera\l"
+	.string "naturaleza {STR_VAR_2}!$"
 
 GoldenrodCity_PokemonCenter_Text_TraitGenderDone:
-	.string "Hmmm… Haaa!\p"
-	.string "{STR_VAR_1} is now {STR_VAR_2}!$"
+	.string "Mmm… ¡Haaa!\p"
+	.string "¡{STR_VAR_1} ahora es {STR_VAR_2}!$"
 
 GoldenrodCity_PokemonCenter_Text_TraitSameNature:
-	.string "{STR_VAR_1}'s stats already grow as\n"
-	.string "if it had a {STR_VAR_2} nature.$"
+	.string "Las características de {STR_VAR_1}\n"
+	.string "ya crecen como si tuviera\l"
+	.string "naturaleza {STR_VAR_2}.$"
 
 GoldenrodCity_PokemonCenter_Text_TraitOneGender:
-	.string "{STR_VAR_1}'s kind has only one\n"
-	.string "gender, or none at all.\p"
-	.string "That's beyond my power.$"
+	.string "La especie de {STR_VAR_1} solo tiene\n"
+	.string "un sexo, o ninguno.\p"
+	.string "Eso supera mi poder.$"
 
 GoldenrodCity_PokemonCenter_Text_TraitEgg:
-	.string "An Egg? Its heart is still asleep.\n"
-	.string "Come back once it hatches.$"
+	.string "¿Un Huevo? Su corazón aún duerme.\n"
+	.string "Vuelve cuando eclosione.$"
 
 GoldenrodCity_PokemonCenter_Text_TraitBye:
-	.string "Come back whenever you like.$"
+	.string "Vuelve cuando quieras.$"
 
 GoldenrodCity_PokemonCenter_Text_Nature0:
-	.string "Hardy$"
+	.string "Fuerte$"
 
 GoldenrodCity_PokemonCenter_Text_Nature1:
-	.string "Lonely +Atk -Def$"
+	.string "Huraña +Atq -Def$"
 
 GoldenrodCity_PokemonCenter_Text_Nature2:
-	.string "Brave +Atk -Spe$"
+	.string "Audaz +Atq -Vel$"
 
 GoldenrodCity_PokemonCenter_Text_Nature3:
-	.string "Adamant +Atk -SpA$"
+	.string "Firme +Atq -AtE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature4:
-	.string "Naughty +Atk -SpD$"
+	.string "Pícara +Atq -DfE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature5:
-	.string "Bold +Def -Atk$"
+	.string "Osada +Def -Atq$"
 
 GoldenrodCity_PokemonCenter_Text_Nature6:
-	.string "Docile$"
+	.string "Dócil$"
 
 GoldenrodCity_PokemonCenter_Text_Nature7:
-	.string "Relaxed +Def -Spe$"
+	.string "Plácida +Def -Vel$"
 
 GoldenrodCity_PokemonCenter_Text_Nature8:
-	.string "Impish +Def -SpA$"
+	.string "Agitada +Def -AtE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature9:
-	.string "Lax +Def -SpD$"
+	.string "Floja +Def -DfE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature10:
-	.string "Timid +Spe -Atk$"
+	.string "Miedosa +Vel -Atq$"
 
 GoldenrodCity_PokemonCenter_Text_Nature11:
-	.string "Hasty +Spe -Def$"
+	.string "Activa +Vel -Def$"
 
 GoldenrodCity_PokemonCenter_Text_Nature12:
-	.string "Serious$"
+	.string "Seria$"
 
 GoldenrodCity_PokemonCenter_Text_Nature13:
-	.string "Jolly +Spe -SpA$"
+	.string "Alegre +Vel -AtE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature14:
-	.string "Naive +Spe -SpD$"
+	.string "Ingenua +Vel -DfE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature15:
-	.string "Modest +SpA -Atk$"
+	.string "Modesta +AtE -Atq$"
 
 GoldenrodCity_PokemonCenter_Text_Nature16:
-	.string "Mild +SpA -Def$"
+	.string "Afable +AtE -Def$"
 
 GoldenrodCity_PokemonCenter_Text_Nature17:
-	.string "Quiet +SpA -Spe$"
+	.string "Mansa +AtE -Vel$"
 
 GoldenrodCity_PokemonCenter_Text_Nature18:
-	.string "Bashful$"
+	.string "Tímida$"
 
 GoldenrodCity_PokemonCenter_Text_Nature19:
-	.string "Rash +SpA -SpD$"
+	.string "Alocada +AtE -DfE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature20:
-	.string "Calm +SpD -Atk$"
+	.string "Serena +DfE -Atq$"
 
 GoldenrodCity_PokemonCenter_Text_Nature21:
-	.string "Gentle +SpD -Def$"
+	.string "Amable +DfE -Def$"
 
 GoldenrodCity_PokemonCenter_Text_Nature22:
-	.string "Sassy +SpD -Spe$"
+	.string "Grosera +DfE -Vel$"
 
 GoldenrodCity_PokemonCenter_Text_Nature23:
-	.string "Careful +SpD -SpA$"
+	.string "Cauta +DfE -AtE$"
 
 GoldenrodCity_PokemonCenter_Text_Nature24:
-	.string "Quirky$"
+	.string "Rara$"

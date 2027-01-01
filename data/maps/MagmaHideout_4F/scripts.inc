@@ -125,99 +125,103 @@ MagmaHideout_4F_EventScript_Tabitha::
 	end
 
 MagmaHideout_4F_Text_Grunt11Intro:
-	.string "I want to see Groudon, too, but they\n"
-	.string "won't let me see even its tail…\p"
-	.string "It's got me feeling really frustrated.\p"
-	.string "Oh, no!\n"
-	.string "I blabbed about Groudon!$"
+	.string "Yo también quiero ver a Groudon,\n"
+	.string "pero ni siquiera me dejan verle\l"
+	.string "la cola…\p"
+	.string "Estoy muy frustrado por eso.\p"
+	.string "¡Oh, no!\n"
+	.string "¡Se me ha escapado lo de Groudon!$"
 
 MagmaHideout_4F_Text_Grunt11Defeat:
-	.string "I guess it's impossible to win if one\n"
-	.string "doesn't have a calm mind…$"
+	.string "Supongo que es imposible ganar si\n"
+	.string "no se tiene la mente tranquila…$"
 
 MagmaHideout_4F_Text_Grunt11PostBattle:
-	.string "I wonder if Groudon even has a tail?$"
+	.string "¿Tendrá cola siquiera Groudon?$"
 
 MagmaHideout_4F_Text_Grunt12Intro:
-	.string "Fuhahaha!\n"
-	.string "Soon! Very soon!\l"
-	.string "Our grand objective will be achieved!$"
+	.string "¡Bwahaha!\n"
+	.string "¡Pronto! ¡Muy pronto!\l"
+	.string "¡Lograremos nuestro gran objetivo!$"
 
 MagmaHideout_4F_Text_Grunt12Defeat:
 	.string "Grrr…\n"
-	.string "I've come so far, but now this?$"
+	.string "¿He llegado tan lejos para esto?$"
 
 MagmaHideout_4F_Text_Grunt12PostBattle:
-	.string "Maxie, sir!\n"
-	.string "An intruder is headed your way!$"
+	.string "¡Señor Magno!\n"
+	.string "¡Un intruso se dirige hacia usted!$"
 
 MagmaHideout_4F_Text_Grunt13Intro:
-	.string "You're not finished yet!\n"
-	.string "You're not getting by me easily!$"
+	.string "¡Aún no has acabado!\n"
+	.string "¡No pasarás por aquí tan fácil!$"
 
 MagmaHideout_4F_Text_Grunt13Defeat:
-	.string "Was I that easy to knock down?$"
+	.string "¿Tan fácil ha sido tumbarme?$"
 
 MagmaHideout_4F_Text_Grunt13PostBattle:
-	.string "C-come on, one more match…$"
+	.string "V-venga, otro combate más…$"
 
 MagmaHideout_4F_Text_TabithaIntro:
-	.string "Hehehe!\n"
-	.string "You made it this far, so I'll tell you!\p"
-	.string "That's right!\n"
-	.string "Up ahead, Groudon is sleeping!\p"
-	.string "Maxie went to Groudon just seconds\n"
-	.string "ago!\p"
-	.string "It's going to awaken real soon!\n"
-	.string "Hehe! Hehehe!$"
+	.string "¡Je, je, je!\n"
+	.string "¡Has llegado hasta aquí, así que\l"
+	.string "te lo diré!\p"
+	.string "¡Así es!\n"
+	.string "¡Ahí delante duerme Groudon!\p"
+	.string "¡Magno fue adonde está Groudon\n"
+	.string "hace apenas unos segundos!\p"
+	.string "¡Va a despertar muy pronto!\n"
+	.string "¡Je, je! ¡Je, je, je!$"
 
 MagmaHideout_4F_Text_TabithaDefeat:
-	.string "Taken down again…\n"
-	.string "Hehe…$"
+	.string "Derrotado otra vez…\n"
+	.string "Je, je…$"
 
 MagmaHideout_4F_Text_TabithaPostBattle:
-	.string "…And while you wasted time with me,\n"
-	.string "Maxie should have awakened Groudon…$"
+	.string "…Y mientras perdías el tiempo\n"
+	.string "conmigo, Magno ya habrá despertado\l"
+	.string "a Groudon…$"
 
 MagmaHideout_4F_Text_MaxieAwakenGroudon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon…\p"
-	.string "Nothing could awaken you from your\n"
-	.string "sleep bathed in magma…\p"
-	.string "This BLUE ORB is what you sought.\n"
-	.string "Wasn't it?\p"
-	.string "I have brought you the BLUE ORB.\n"
-	.string "Let its shine awaken you!\p"
-	.string "And show me…\n"
-	.string "Show me the full extent of your power!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon…\p"
+	.string "Nada lograba despertarte de tu\n"
+	.string "sueño bañado en magma…\p"
+	.string "Esta ESFERA AZUL es lo que\n"
+	.string "buscabas, ¿verdad?\p"
+	.string "Te he traído la ESFERA AZUL.\n"
+	.string "¡Que su brillo te despierte!\p"
+	.string "Y muéstrame…\n"
+	.string "¡Muéstrame todo tu poder!$"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Groudon!\n"
-	.string "What's wrong?\p"
-	.string "Wasn't the BLUE ORB the key?\p"
-	.string "Groudon!\n"
-	.string "Where have you gone…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Groudon!\n"
+	.string "¿Qué ocurre?\p"
+	.string "¿Acaso no era la ESFERA AZUL\n"
+	.string "la clave?\p"
+	.string "¡Groudon!\n"
+	.string "¿Adónde te has ido…?$"
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, so it was you?\p"
-	.string "I've seen you poking around uninvited\n"
-	.string "here and there…\p"
-	.string "I get it now!\n"
-	.string "You must have pulled a cheap stunt!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, ¿así que eras tú?\p"
+	.string "Te he visto husmeando sin permiso\n"
+	.string "por todas partes…\p"
+	.string "¡Ahora lo entiendo!\n"
+	.string "¡Habrás hecho algún truco barato!$"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "What makes you so adept at handling\n"
-	.string "Pokémon?$"
+	.string "¿Qué te hace tan hábil manejando\n"
+	.string "a los Pokémon?$"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maxie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There has to be some reason\n"
-	.string "why Groudon fled…\p"
-	.string "That's what you're trying to say,\n"
-	.string "aren't you?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Debe de haber alguna razón\n"
+	.string "por la que Groudon ha huido…\p"
+	.string "Eso es lo que intentas decir,\n"
+	.string "¿no es cierto?\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Humph…\n"
-	.string "You think I didn't know that?\p"
-	.string "With Groudon gone, there is no longer\n"
-	.string "any need for this blasted volcano.\p"
-	.string "I am going after Groudon, so this\n"
-	.string "is where we part!$"
+	.string "Jum…\n"
+	.string "¿Crees que no lo sabía?\p"
+	.string "Sin Groudon aquí, ya no sirve de\n"
+	.string "nada este maldito volcán.\p"
+	.string "Voy tras Groudon, así que aquí\n"
+	.string "nos separamos.$"

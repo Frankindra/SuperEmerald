@@ -7,16 +7,16 @@ Route217_EventScript_Shawn::
 	end
 
 Route217_Text_ShawnPost::
-	.string "Maybe I should've studied at the\n"
-	.string "trainers' school instead…$"
+	.string "Quizá debería haber estudiado en\n"
+	.string "la Escuela de Entrenadores…$"
 
 Route217_Text_ShawnDefeat::
-	.string "I don't believe it… My techniques\n"
-	.string "were rebuffed…$"
+	.string "No me lo creo… Mis técnicas han\n"
+	.string "sido rechazadas…$"
 
 Route217_Text_ShawnIntro::
-	.string "I'll show you the techniques I had\n"
-	.string "drummed into me at ski school!$"
+	.string "¡Te mostraré las técnicas que\n"
+	.string "aprendí en la escuela de esquí!$"
 
 Route217_EventScript_Lexie::
 	trainerbattle_single TRAINER_BENNY_SINNOH, Route217_Text_LexieIntro, Route217_Text_LexieDefeat
@@ -24,15 +24,15 @@ Route217_EventScript_Lexie::
 	end
 
 Route217_Text_LexiePost::
-	.string "The scenery doesn't change very much\n"
-	.string "around here. Don't go getting lost!$"
+	.string "El paisaje no cambia mucho por\n"
+	.string "aquí. ¡Procura no perderte!$"
 
 Route217_Text_LexieDefeat::
-	.string "Hunh, what…? I repeat, hunh, what…?$"
+	.string "¿Eh, qué…? Repito, ¿eh, qué…?$"
 
 Route217_Text_LexieIntro::
-	.string "I've been skiing with Pokémon since I\n"
-	.string "was just five years old.$"
+	.string "Llevo esquiando con Pokémon desde\n"
+	.string "que tenía solo cinco años.$"
 
 Route217_EventScript_Bjorn::
 	trainerbattle_single TRAINER_CHESTER_SINNOH, Route217_Text_BjornIntro, Route217_Text_BjornDefeat
@@ -42,8 +42,8 @@ Route217_EventScript_Bjorn::
 	end
 
 Route217_Text_BjornPost::
-	.string "Trainers get an appreciation of life\n"
-	.string "through Pokémon. At least I think so.$"
+	.string "Los Entrenadores valoran la vida\n"
+	.string "gracias a los Pokémon. O eso creo.$"
 
 Route217_EventScript_Bjorn_Rematch::
 	trainerbattle_rematch TRAINER_CHESTER_SINNOH, Route217_Text_BjornIntro, Route217_Text_BjornDefeat
@@ -51,11 +51,11 @@ Route217_EventScript_Bjorn_Rematch::
 	end
 
 Route217_Text_BjornDefeat::
-	.string "I got a good taste of your power!$"
+	.string "¡He probado bien tu poder!$"
 
 Route217_Text_BjornIntro::
-	.string "We Skiers feel Mother Nature through\n"
-	.string "the soles of our feet!$"
+	.string "¡Los Esquiadores sentimos a la\n"
+	.string "madre naturaleza bajo los pies!$"
 
 Route217_EventScript_Madison::
 	trainerbattle_single TRAINER_ALEX_SINNOH, Route217_Text_MadisonIntro, Route217_Text_MadisonDefeat
@@ -65,8 +65,8 @@ Route217_EventScript_Madison::
 	end
 
 Route217_Text_MadisonPost::
-	.string "Can any of your Pokémon use that\n"
-	.string "hidden move to climb cliffs?$"
+	.string "¿Alguno de tus Pokémon sabe usar\n"
+	.string "ese movimiento para trepar riscos?$"
 
 Route217_EventScript_Madison_Rematch::
 	trainerbattle_rematch TRAINER_ALEX_SINNOH, Route217_Text_MadisonIntro, Route217_Text_MadisonDefeat
@@ -74,12 +74,12 @@ Route217_EventScript_Madison_Rematch::
 	end
 
 Route217_Text_MadisonDefeat::
-	.string "The conditions weren't very good.$"
+	.string "Las condiciones no eran muy buenas.$"
 
 Route217_Text_MadisonIntro::
-	.string "Rainy days make me feel blue…\p"
-	.string "But the instant it starts to snow, I'm\n"
-	.string "as happy as can be!$"
+	.string "Los días de lluvia me entristecen…\p"
+	.string "¡Pero en cuanto empieza a nevar,\n"
+	.string "me pongo la mar de contenta!$"
 
 Route217_EventScript_Matthew::
 	trainerbattle_single TRAINER_BECK_SINNOH, Route217_Text_MatthewIntro, Route217_Text_MatthewDefeat
@@ -87,15 +87,16 @@ Route217_EventScript_Matthew::
 	end
 
 Route217_Text_MatthewPost::
-	.string "I'll play with my Pokémon--even in a\n"
-	.string "blizzard!$"
+	.string "¡Jugaré con mis Pokémon, aunque\n"
+	.string "haya una ventisca!$"
 
 Route217_Text_MatthewDefeat::
-	.string "You also saw through my weak spots…$"
+	.string "También has visto mis puntos\n"
+	.string "débiles…$"
 
 Route217_Text_MatthewIntro::
-	.string "Poof!\p"
-	.string "You've got a good eye spotting me!$"
+	.string "¡Puf!\p"
+	.string "¡Tienes buen ojo para encontrarme!$"
 
 Route217_EventScript_Ethan::
 	trainerbattle_single TRAINER_YASU_SINNOH, Route217_Text_EthanIntro, Route217_Text_EthanDefeat
@@ -103,15 +104,16 @@ Route217_EventScript_Ethan::
 	end
 
 Route217_Text_EthanPost::
-	.string "I wonder why everyone stops being a\n"
-	.string "ninja when they grow up?$"
+	.string "¿Por qué todo el mundo deja de ser\n"
+	.string "ninja cuando crece?$"
 
 Route217_Text_EthanDefeat::
-	.string "I'm not much of a ninja either way…$"
+	.string "De todas formas, no soy muy buen\n"
+	.string "ninja que digamos…$"
 
 Route217_Text_EthanIntro::
-	.string "There are several clans of ninjas. Are\n"
-	.string "you from the Iga clan? Or Kouga?$"
+	.string "Hay varios clanes ninja. ¿Eres del\n"
+	.string "clan Iga? ¿O del Kouga?$"
 
 Route217_EventScript_Luke::
 	trainerbattle_single TRAINER_TAKASHI_SINNOH, Route217_Text_LukeIntro, Route217_Text_LukeDefeat
@@ -119,14 +121,15 @@ Route217_EventScript_Luke::
 	end
 
 Route217_Text_LukePost::
-	.string "Maybe I'll dress warm and come back.\n"
-	.string "Hiyah!$"
+	.string "Igual me abrigo y vuelvo luego.\n"
+	.string "¡Jiyá!$"
 
 Route217_Text_LukeDefeat::
-	.string "Achoo!$"
+	.string "¡Achís!$"
 
 Route217_Text_LukeIntro::
-	.string "I dress light wherever I go. Hiyah!$"
+	.string "Siempre voy ligero de ropa.\n"
+	.string "¡Jiyá!$"
 
 Route217_EventScript_Dalton::
 	trainerbattle_single TRAINER_DIANNE_SINNOH, Route217_Text_DaltonIntro, Route217_Text_DaltonDefeat
@@ -136,8 +139,8 @@ Route217_EventScript_Dalton::
 	end
 
 Route217_Text_DaltonPost::
-	.string "The weather clears up sometimes. The\n"
-	.string "view is breathtaking then.$"
+	.string "A veces el tiempo despeja. Entonces\n"
+	.string "la vista quita el aliento.$"
 
 Route217_EventScript_Dalton_Rematch::
 	trainerbattle_rematch TRAINER_DIANNE_SINNOH, Route217_Text_DaltonIntro, Route217_Text_DaltonDefeat
@@ -145,11 +148,11 @@ Route217_EventScript_Dalton_Rematch::
 	end
 
 Route217_Text_DaltonDefeat::
-	.string "Your heart burns as hot as mine!$"
+	.string "¡Tu corazón arde tanto como el mío!$"
 
 Route217_Text_DaltonIntro::
-	.string "This cold is but nothing compared to\n"
-	.string "the fire that burns in my heart!$"
+	.string "¡Este frío no es nada comparado con\n"
+	.string "el fuego que arde en mi corazón!$"
 
 Route217_EventScript_Olivia::
 	trainerbattle_single TRAINER_JANI_SINNOH, Route217_Text_OliviaIntro, Route217_Text_OliviaDefeat
@@ -159,9 +162,9 @@ Route217_EventScript_Olivia::
 	end
 
 Route217_Text_OliviaPost::
-	.string "Around these parts, perhaps because\n"
-	.string "of all the snow, there are many\l"
-	.string "folktales of hauntings…$"
+	.string "Por esta zona, quizá por tanta\n"
+	.string "nieve, hay muchas leyendas de\l"
+	.string "fantasmas y apariciones…$"
 
 Route217_EventScript_Olivia_Rematch::
 	trainerbattle_rematch TRAINER_JANI_SINNOH, Route217_Text_OliviaIntro, Route217_Text_OliviaDefeat
@@ -169,10 +172,11 @@ Route217_EventScript_Olivia_Rematch::
 	end
 
 Route217_Text_OliviaDefeat::
-	.string "Whew… You are alive, aren't you?$"
+	.string "Uf… Estás vivo, ¿verdad?$"
 
 Route217_Text_OliviaIntro::
-	.string "Wh-what is it? P-Pokémon battle?!$"
+	.string "¿Q-qué pasa? ¿¡Un combate\n"
+	.string "Pokémon!?$"
 
 Route217_EventScript_PtNpc1::
 	lock
@@ -182,22 +186,22 @@ Route217_EventScript_PtNpc1::
 	end
 
 Route217_Text_PtNpc1_0::
-	.string "I'm using the DOWSING MACHINE on my\n"
+	.string "Estoy usando el ZAORÍ de mi\n"
 	.string "PokéNav.\p"
-	.string "I'm looking for things buried under the\n"
-	.string "snow.$"
+	.string "Busco cosas enterradas bajo la\n"
+	.string "nieve.$"
 
 Route217_EventScript_SNIceRock::
 	msgbox Route217_EventScript_SNIceRock_Text, MSGBOX_SIGN
 	end
 
 Route217_EventScript_SNIceRock_Text::
-	.string "The boulder is encrusted with ice. It is\n"
-	.string "bone chilling to touch.$"
+	.string "La roca está cubierta de hielo.\n"
+	.string "Hiela hasta los huesos al tocarla.$"
 
 Route217_EventScript_PtSign1::
 	msgbox Route217_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route217_Text_PtSign1::
-	.string "Rt. 217 Lake Acuity$"
+	.string "Ruta 217: Lago Agudeza$"

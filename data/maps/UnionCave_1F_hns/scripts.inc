@@ -12,16 +12,16 @@ UnionCave_1F_EventScript_HikerDaniel::
 	end
 
 UnionCave_1F_Text_HikerDanielAfter::
-	.string "I was conned into buying a\n"
-	.string "SLOWPOKETAIL.\p"
-	.string "I feel sorry for the poor Pokémon.$"
+	.string "Me timaron para que comprase una\n"
+	.string "COLA SLOWPOKE.\p"
+	.string "Qué pena me da el pobre Pokémon.$"
 
 UnionCave_1F_Text_HikerDanielBeaten::
-	.string "Whoa! I'm beaten big time!$"
+	.string "¡Caramba! ¡Menuda paliza!$"
 
 UnionCave_1F_Text_HikerDanielSeen::
-	.string "Whoa! What a surprise!\p"
-	.string "I didn't expect to see anyone here!$"
+	.string "¡Vaya! ¡Menuda sorpresa!\p"
+	.string "¡No esperaba ver a nadie por aquí!$"
 
 UnionCave_1F_EventScript_HikerRussell::
 	trainerbattle_single TRAINER_RUSSELL_HNS, UnionCave_1F_Text_HikerRussellSeen, UnionCave_1F_Text_HikerRussellBeaten
@@ -29,17 +29,17 @@ UnionCave_1F_EventScript_HikerRussell::
 	end
 
 UnionCave_1F_Text_HikerRussellAfter::
-	.string "All right, then! I've decided.\p"
-	.string "I'm not leaving until my Pokémon\n"
-	.string "get tougher!$"
+	.string "¡Muy bien! Lo he decidido.\p"
+	.string "¡No me iré de aquí hasta que mis\n"
+	.string "Pokémon se hagan más fuertes!$"
 
 UnionCave_1F_Text_HikerRussellBeaten::
-	.string "Oh, oh, oh!$"
+	.string "¡Oh, oh, oh!$"
 
 UnionCave_1F_Text_HikerRussellSeen::
-	.string "Taking the path through UNION CAVE?\p"
-	.string "Let's see how your Pokémon handle\n"
-	.string "a battle down here!$"
+	.string "¿Vas a cruzar la CUEVA UNIÓN?\p"
+	.string "¡Veamos cómo se defienden tus\n"
+	.string "Pokémon en un combate aquí abajo!$"
 
 UnionCave_1F_EventScript_Item_Awakening::
 	finditem ITEM_AWAKENING
@@ -51,16 +51,16 @@ UnionCave_1F_EventScript_FirebreatherBill::
 	end
 
 UnionCave_1F_Text_FirebreatherBillAfter::
-	.string "On weekends, you can hear strange\n"
-	.string "roars from deep in the cave.$"
+	.string "Los fines de semana se oyen raros\n"
+	.string "rugidos en lo hondo de la cueva.$"
 
 UnionCave_1F_Text_FirebreatherBillBeaten::
-	.string "I flamed out!$"
+	.string "¡Me quedé sin llama!$"
 
 UnionCave_1F_Text_FirebreatherBillSeen::
-	.string "Zubat's SUPERSONIC keeps confusing\n"
-	.string "my Pokémon.\p"
-	.string "I'm seriously upset about that!$"
+	.string "El SUPERSÓNICO de Zubat confunde\n"
+	.string "sin parar a mis Pokémon.\p"
+	.string "¡Me tiene muy enfadado!$"
 
 UnionCave_1F_EventScript_Item_GreatBall::
 	finditem ITEM_GREAT_BALL
@@ -72,17 +72,17 @@ UnionCave_1F_EventScript_PokemaniacLarry::
 	end
 
 UnionCave_1F_Text_PokemaniacLarryAfter::
-	.string "Sometimes, you can hear Pokémon\n"
-	.string "roars from deep inside the cave.$"
+	.string "A veces se oyen rugidos de Pokémon\n"
+	.string "desde el fondo de la cueva.$"
 
 UnionCave_1F_Text_PokemaniacLarryBeaten::
-	.string "Ugh. My poor Pokémon…$"
+	.string "Uff. Pobres Pokémon míos…$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen::
-	.string "I roam far and wide in search of\n"
+	.string "Recorro todas partes en busca de\n"
 	.string "Pokémon.\p"
-	.string "Are you looking for Pokémon too?\p"
-	.string "Then you're my collecting rival!$"
+	.string "¿Tú también buscas Pokémon?\p"
+	.string "¡Pues somos rivales de colección!$"
 
 UnionCave_1F_EventScript_FirebreatherRay::
 	trainerbattle_single TRAINER_RAY_HNS, UnionCave_1F_Text_FirebreatherRaySeen, UnionCave_1F_Text_FirebreatherRayBeaten
@@ -90,16 +90,16 @@ UnionCave_1F_EventScript_FirebreatherRay::
 	end	
 
 UnionCave_1F_Text_FirebreatherRayAfter::
-	.string "It's my Pokémon's fire that lights\n"
-	.string "up this cave.$"
+	.string "El fuego de mis Pokémon es lo que\n"
+	.string "ilumina esta cueva.$"
 
 UnionCave_1F_Text_FirebreatherRayBeaten::
-	.string "FLASH!$"
+	.string "¡DESTELLO!$"
 
 UnionCave_1F_Text_FirebreatherRaySeen::
-	.string "If it's light, a cave isn't scary.\p"
-	.string "If you're strong, Pokémon aren't\n"
-	.string "scary.$"
+	.string "Si hay luz, una cueva no da miedo.\p"
+	.string "Si eres fuerte, los Pokémon no\n"
+	.string "dan miedo.$"
 
 UnionCave_1F_EventScript_Item_Xattack::
 	finditem ITEM_X_ATTACK

@@ -8,15 +8,16 @@ Route210_North_EventScript_Ernest::
 	end
 
 Route210_North_Text_ErnestPost::
-	.string "You seem to have an abundance of\n"
-	.string "talent. It's pretty amazing.$"
+	.string "Parece que tienes muchísimo talento.\n"
+	.string "Es increíble.$"
 
 Route210_North_Text_ErnestDefeat::
-	.string "Haha! A total loss for me!$"
+	.string "¡Ja, ja! ¡Derrota total por mi\n"
+	.string "parte!$"
 
 Route210_North_Text_ErnestIntro::
-	.string "You seem to have a lot of confidence.\n"
-	.string "Let's see if it's justified!$"
+	.string "Se te ve muy seguro de ti mismo.\n"
+	.string "¡Veamos si tienes motivos!$"
 
 Route210_North_EventScript_Alyssa::
 	trainerbattle_single TRAINER_DARRIN_SINNOH, Route210_North_Text_AlyssaIntro, Route210_North_Text_AlyssaDefeat
@@ -24,16 +25,17 @@ Route210_North_EventScript_Alyssa::
 	end
 
 Route210_North_Text_AlyssaPost::
-	.string "How dare you beat us! Go away! Go!$"
+	.string "¡Cómo te atreves a ganarnos! ¡Vete!\n"
+	.string "¡Fuera!$"
 
 Route210_North_Text_AlyssaDefeat::
-	.string "Aiyeeeeh! We lost!$"
+	.string "¡Aaaay! ¡Hemos perdido!$"
 
 Route210_North_Text_AlyssaIntro::
-	.string "As an Ace trainer, I have to take\n"
-	.string "battles in stride.\p"
-	.string "I need to stay cool and calm whether I\n"
-	.string "win or lose.$"
+	.string "Como Entrenadora Guay, debo tomarme\n"
+	.string "los combates con filosofía.\p"
+	.string "Debo mantener la calma, tanto si\n"
+	.string "gano como si pierdo.$"
 
 Route210_North_EventScript_Joel::
 	trainerbattle_single TRAINER_JEROME_SINNOH, Route210_North_Text_JoelIntro, Route210_North_Text_JoelDefeat
@@ -41,17 +43,17 @@ Route210_North_EventScript_Joel::
 	end
 
 Route210_North_Text_JoelPost::
-	.string "I wanted a better reaction from you.\n"
-	.string "Now I feel silly for hiding!$"
+	.string "Esperaba una reacción más fuerte.\n"
+	.string "¡Ahora me siento tonto por ocultarme!$"
 
 Route210_North_Text_JoelDefeat::
-	.string "Oh, what's that? You're supposed to be\n"
-	.string "fumbling more.$"
+	.string "¿Qué es esto? Se supone que debías\n"
+	.string "pillar un buen susto.$"
 
 Route210_North_Text_JoelIntro::
-	.string "I just startled you!\p"
-	.string "While you're still struggling to\n"
-	.string "recover, I'll already be the winner!$"
+	.string "¡Te he dado un susto de muerte!\p"
+	.string "¡Antes de que te recuperes del todo,\n"
+	.string "ya seré el ganador!$"
 
 Route210_North_EventScript_Nathan::
 	trainerbattle_single TRAINER_MATTHEW_SINNOH, Route210_North_Text_NathanIntro, Route210_North_Text_NathanDefeat
@@ -59,16 +61,16 @@ Route210_North_EventScript_Nathan::
 	end
 
 Route210_North_Text_NathanPost::
-	.string "While hiding, I think about what\n"
-	.string "Pokémon must be thinking inside their\l"
+	.string "Cuando me escondo, pienso en qué\n"
+	.string "sentirán los Pokémon dentro de sus\l"
 	.string "Poké Balls.$"
 
 Route210_North_Text_NathanDefeat::
-	.string "I didn't expect to lose…$"
+	.string "No me esperaba perder…$"
 
 Route210_North_Text_NathanIntro::
-	.string "We ninjas appear where you least\n"
-	.string "expect us!$"
+	.string "¡Los ninjas aparecemos donde menos\n"
+	.string "te lo esperas!$"
 
 Route210_North_EventScript_Davido::
 	trainerbattle_single TRAINER_DAVID_SINNOH, Route210_North_Text_DavidoIntro, Route210_North_Text_DavidoDefeat
@@ -76,17 +78,17 @@ Route210_North_EventScript_Davido::
 	end
 
 Route210_North_Text_DavidoPost::
-	.string "There's a ninja gym leader somewhere\n"
-	.string "far away.\p"
-	.string "I should become a devotee of theirs.$"
+	.string "Hay un Líder de Gimnasio ninja muy\n"
+	.string "lejos de aquí.\p"
+	.string "Debería hacerme discípulo suyo.$"
 
 Route210_North_Text_DavidoDefeat::
-	.string "Hmm… My ninja techniques failed to\n"
-	.string "work…$"
+	.string "Mmm… Mis técnicas ninja han\n"
+	.string "fallado…$"
 
 Route210_North_Text_DavidoIntro::
-	.string "A ninja can use all kinds of skills.\n"
-	.string "Like this and like that!$"
+	.string "Un ninja domina todo tipo de artes.\n"
+	.string "¡Como esto y aquello!$"
 
 Route210_North_EventScript_Patrick::
 	trainerbattle_single TRAINER_SPENCER_SINNOH, Route210_North_Text_PatrickIntro, Route210_North_Text_PatrickDefeat
@@ -96,8 +98,8 @@ Route210_North_EventScript_Patrick::
 	end
 
 Route210_North_Text_PatrickPost::
-	.string "A dragon Pokémon's real power is\n"
-	.string "nothing like mine!$"
+	.string "¡El auténtico poder de un Pokémon\n"
+	.string "dragón no se parece en nada al mío!$"
 
 Route210_North_EventScript_Patrick_Rematch::
 	trainerbattle_rematch TRAINER_SPENCER_SINNOH, Route210_North_Text_PatrickIntro, Route210_North_Text_PatrickDefeat
@@ -105,11 +107,11 @@ Route210_North_EventScript_Patrick_Rematch::
 	end
 
 Route210_North_Text_PatrickDefeat::
-	.string "Oh, my… Good golly 'n' gosh…$"
+	.string "Ay, madre… Qué barbaridad…$"
 
 Route210_North_Text_PatrickIntro::
-	.string "Try not to be shocked when you lay\n"
-	.string "your eyes on my Pokémon!$"
+	.string "¡Intenta no quedarte helado cuando\n"
+	.string "veas a mi Pokémon!$"
 
 Route210_North_EventScript_Brianna::
 	trainerbattle_single TRAINER_ROLAND_SINNOH, Route210_North_Text_BriannaIntro, Route210_North_Text_BriannaDefeat
@@ -119,8 +121,8 @@ Route210_North_EventScript_Brianna::
 	end
 
 Route210_North_Text_BriannaPost::
-	.string "The sight of you battling… It was\n"
-	.string "simply a wonder to watch!$"
+	.string "Verte combatir… ¡Ha sido una\n"
+	.string "auténtica maravilla!$"
 
 Route210_North_EventScript_Brianna_Rematch::
 	trainerbattle_rematch TRAINER_ROLAND_SINNOH, Route210_North_Text_BriannaIntro, Route210_North_Text_BriannaDefeat
@@ -128,11 +130,11 @@ Route210_North_EventScript_Brianna_Rematch::
 	end
 
 Route210_North_Text_BriannaDefeat::
-	.string "Well, that was surprising!$"
+	.string "¡Vaya, qué sorpresa!$"
 
 Route210_North_Text_BriannaIntro::
-	.string "I'll teach you about the charms of\n"
-	.string "bird Pokémon!$"
+	.string "¡Te enseñaré el encanto de los\n"
+	.string "Pokémon pájaro!$"
 
 Route210_North_EventScript_ZacJen::
 	trainerbattle_double TRAINER_NOLEN_SINNOH, Route210_North_Text_ZacJenIntro, Route210_North_Text_ZacJenDefeat, Route210_North_Text_ZacJenNotEnough
@@ -140,24 +142,23 @@ Route210_North_EventScript_ZacJen::
 	end
 
 Route210_North_Text_ZacJenPost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't care if I get to meet the\n"
-	.string "greatest trainer in the region…\p"
-	.string "I'd still rather learn from Jen.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me da igual conocer al mejor\n"
+	.string "Entrenador de toda la región…\p"
+	.string "Prefiero seguir aprendiendo de Jen.$"
 
 Route210_North_Text_ZacJenNotEnough::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Would you be interested in\n"
-	.string "battling the two of us at the same\l"
-	.string "time?\p"
-	.string "What I mean is, do you have two or more\n"
-	.string "Pokémon with you?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te apetecería combatir\n"
+	.string "contra los dos a la vez?\p"
+	.string "Es decir, ¿llevas contigo al menos\n"
+	.string "dos Pokémon?$"
 
 Route210_North_Text_ZacJenDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wow. Someone that's even better\n"
-	.string "than Jen…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guau. Alguien incluso mejor\n"
+	.string "que Jen…$"
 
 Route210_North_Text_ZacJenIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jen, watch this! I'm going to use\n"
-	.string "everything you've taught me!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zac:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jen, mira esto! ¡Voy a usar\n"
+	.string "todo lo que me has enseñado!$"
 
 Route210_North_EventScript_Brian::
 	trainerbattle_single TRAINER_STAN_SINNOH, Route210_North_Text_BrianIntro, Route210_North_Text_BrianDefeat
@@ -167,10 +168,11 @@ Route210_North_EventScript_Brian::
 	end
 
 Route210_North_Text_BrianPost::
-	.string "Yes! This is fun! Pokémon are fun!\p"
-	.string "Retire? Perish that thought!\p"
-	.string "I'll become a lot tougher. Next time,\n"
-	.string "victory is mine!$"
+	.string "¡Sí! ¡Es divertidísimo! ¡Los Pokémon\n"
+	.string "son geniales!\p"
+	.string "¿Retirarme? ¡Ni pensarlo!\p"
+	.string "Me haré mucho más fuerte. ¡La\n"
+	.string "próxima vez ganaré yo!$"
 
 Route210_North_EventScript_Brian_Rematch::
 	trainerbattle_rematch TRAINER_STAN_SINNOH, Route210_North_Text_BrianIntro, Route210_North_Text_BrianDefeat
@@ -178,13 +180,13 @@ Route210_North_EventScript_Brian_Rematch::
 	end
 
 Route210_North_Text_BrianDefeat::
-	.string "I've lost, but… What is this rush I\n"
-	.string "feel?!$"
+	.string "He perdido, pero… ¡¿Qué es esta\n"
+	.string "emoción que siento?!$"
 
 Route210_North_Text_BrianIntro::
-	.string "Very well. I've decided.\p"
-	.string "I'll battle one last time, with you,\n"
-	.string "then I'm retiring as a trainer.$"
+	.string "Muy bien. Ya está decidido.\p"
+	.string "Combatiré contigo por última vez y\n"
+	.string "luego me retiraré como Entrenador.$"
 
 Route210_North_EventScript_Adam::
 	trainerbattle_single TRAINER_BARRY_SINNOH, Route210_North_Text_AdamIntro, Route210_North_Text_AdamDefeat
@@ -192,40 +194,40 @@ Route210_North_EventScript_Adam::
 	end
 
 Route210_North_Text_AdamPost::
-	.string "Why? Is it because my training isn't\n"
-	.string "enough?!$"
+	.string "¿Por qué? ¡¿Acaso no entreno lo\n"
+	.string "suficiente?!$"
 
 Route210_North_Text_AdamDefeat::
-	.string "B-but! My buff physique!$"
+	.string "¡P-pero si estoy hecho un toro!$"
 
 Route210_North_Text_AdamIntro::
-	.string "This buff physique isn't just for\n"
-	.string "show!$"
+	.string "¡Estos músculos no son solo para\n"
+	.string "presumir!$"
 
 Route210_North_EventScript_PtNpc1::
 	msgbox Route210_North_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route210_North_Text_PtNpc1::
-	.string "If I could use the hidden move DEFOG,\n"
-	.string "I'd clear up the fog so I can see.\p"
-	.string "How does DEFOG work?\p"
-	.string "Don't bird and bug Pokémon flap their\n"
-	.string "wings to blow the fog away?$"
+	.string "Si pudiera usar el movimiento oculto\n"
+	.string "DESPEJAR, quitaría esta niebla.\p"
+	.string "¿Cómo funciona DESPEJAR?\p"
+	.string "¿Los Pokémon pájaro y bicho baten\n"
+	.string "las alas para disipar la niebla?$"
 
 Route210_North_EventScript_PtSign1::
 	msgbox Route210_North_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route210_North_Text_PtSign1::
-	.string "Rt. 210 Celestic Town$"
+	.string "Ruta 210 - Pueblo Caelestis$"
 
 Route210_North_EventScript_PtSign2::
 	msgbox Route210_North_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route210_North_Text_PtSign2::
-	.string "Grandma Wilma's House$"
+	.string "Casa de la Abuela Wilma$"
 
 Route210_North_sinnoh_EventScript_SNHoneyTree::
 	lock

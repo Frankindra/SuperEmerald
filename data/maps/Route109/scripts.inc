@@ -478,88 +478,87 @@ Route109_EventScript_Elijah::
 	end
 
 DewfordTown_Text_BrineyLandedInSlateportDeliverGoods:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "We've made land in Slateport!\p"
-	.string "I suppose you're going to visit CAPT.\n"
-	.string "Stern and deliver the DEVON GOODS?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Hemos llegado a Ciudad Portual!\p"
+	.string "Supongo que vas a ver al CAP.\n"
+	.string "Babor a entregar las PIEZAS DEVON.$"
 
 Route109_Text_BrineySailToDewfordQuestion:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I thought you're supposed\n"
-	.string "to deliver the DEVON GOODS.\p"
-	.string "Would you like to sail back to\n"
-	.string "Dewford, then?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creía que tenías que\n"
+	.string "entregar las PIEZAS DEVON.\p"
+	.string "¿Quieres que volvamos navegando\n"
+	.string "a Pueblo Azuliza, entonces?$"
 
 Route109_Text_BrineyDewfordItIs:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dewford it is, then!\p"
-	.string "Anchors aweigh!\n"
-	.string "Peeko, we're setting sail, my darling!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues rumbo a Azuliza!\p"
+	.string "¡Levad anclas!\n"
+	.string "¡Peeko, zarpamos, preciosidad!$"
 
 Route109_Text_BrineyDeliverDevonGoods:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then you go on and deliver\n"
-	.string "the DEVON GOODS. I'll be waiting.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pues ve a entregar las\n"
+	.string "PIEZAS DEVON. Yo te espero aquí.$"
 
 DewfordTown_Text_BrineyLandedInSlateport:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy! We've made land in\n"
-	.string "Slateport!\p"
-	.string "You just go on and tell me whenever\n"
-	.string "you want to set sail again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco! ¡Hemos llegado\n"
+	.string "a Ciudad Portual!\p"
+	.string "¡Avísame en cuanto quieras\n"
+	.string "volver a zarpar!$"
 
 Route109_Text_BrineyWhereAreWeBound:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahoy!\n"
-	.string "For you, I'll go out to sea anytime!\p"
-	.string "Now, my friend, where are we bound?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah del barco!\n"
+	.string "¡Por ti me hago a la mar cuando sea!\p"
+	.string "Y bien, ¿adónde ponemos rumbo?$"
 
 Route109_Text_BrineyTellMeWhenYouNeedToSail:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You just tell me whenever\n"
-	.string "you need to set sail again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Avísame en cuanto necesites\n"
+	.string "volver a zarpar!$"
 
 Route109_Text_ChillAtMyPapasSpot:
-	.string "Yo, trainers!\n"
-	.string "Whether you're hot to trot,\l"
-	.string "or cool cat not,\l"
-	.string "chill at my papa's spot!$"
+	.string "¡Eh, Entrenadores!\n"
+	.string "Tanto si ardéis de emoción\l"
+	.string "como si buscáis relajación,\l"
+	.string "¡venid al local de mi padre!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "Little kids can dart around so quickly…\p"
-	.string "You don't dare take your eyes off them\n"
-	.string "for an instant. It's very taxing.\p"
-	.string "Mine are with my Pokémon, so they\n"
-	.string "should be okay, but…$"
+	.string "Los niños pequeños corretean tan\n"
+	.string "rápido que no puedes quitarles\l"
+	.string "el ojo de encima. Es agotador.\p"
+	.string "Los míos están con mis Pokémon,\n"
+	.string "así que deberían estar bien, pero…$"
 
 Route109_Text_SandCastleTakingLongTime:
-	.string "Our sand castle's taking a long time\n"
-	.string "to make.$"
+	.string "Nos está costando un montón hacer\n"
+	.string "nuestro castillo de arena.$"
 
 Route109_Text_YouCanHaveThis:
-	.string "You can have this!$"
+	.string "¡Toma, quédate esto!$"
 
 Route109_Text_WereGoingToMakeBigCastle:
-	.string "We're going to get all the sand from\n"
-	.string "the beach and make a big castle!\p"
-	.string "And then we're going to be a king and\n"
-	.string "queen.\p"
-	.string "We'll let you be a servant.$"
+	.string "¡Vamos a juntar toda la arena de\n"
+	.string "la playa y hacer un gran castillo!\p"
+	.string "Luego seremos el rey y la reina.\p"
+	.string "Te dejaremos hacer de sirviente.$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "The water around these parts is clean.\p"
-	.string "But, I get my Zigzagoon to pick up\n"
-	.string "litter from the shoreline at times.\p"
-	.string "Dirty water becomes rain and joins our\n"
-	.string "rivers, which we drink from…\p"
-	.string "If we pollute the sea, it all comes\n"
-	.string "back to haunt us eventually.$"
+	.string "El agua por aquí está muy limpia.\p"
+	.string "Pero a veces hago que mi Zigzagoon\n"
+	.string "recoja basura de la orilla.\p"
+	.string "El agua sucia se hace lluvia y\n"
+	.string "acaba en los ríos que bebemos…\p"
+	.string "Si ensuciamos el mar, al final nos\n"
+	.string "acabará pasando factura.$"
 
 Route109_Text_ZigzagoonCry:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guguu?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Guguu?$"
 
 Route109_Text_SeashoreHouseSign:
-	.string "SEASHORE HOUSE\p"
-	.string "“May hot battles rage on hot sands!\n"
-	.string "The place for hot TRAINERS!”$"
+	.string "CASA DE LA PLAYA\p"
+	.string "“¡Combates ardientes en la arena!\n"
+	.string "¡El lugar de los ENTRENADORES!”$"
 
 Route109_Text_TrainerTipsSign:
-	.string "TRAINER TIPS\p"
-	.string "POKéMON at the same level may not\n"
-	.string "always have identical stats.\p"
-	.string "POKéMON raised by TRAINERS are said\n"
-	.string "to grow stronger than wild POKéMON.$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "Dos POKéMON del mismo nivel no\n"
+	.string "siempre tienen iguales atributos.\p"
+	.string "Se dice que los POKéMON entrenados\n"
+	.string "son más fuertes que los salvajes.$"

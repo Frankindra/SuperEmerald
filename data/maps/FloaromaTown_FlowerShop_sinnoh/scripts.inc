@@ -14,9 +14,9 @@ FloaromaTown_FlowerShop_EventScript_Florist::
 	end
 
 FloaromaTown_FlowerShop_Text_Florist::
-	.string "Welcome to the PICK A PECK OF\n"
-	.string "COLORS FLOWER SHOP! Here, take\l"
-	.string "some berries as a welcome gift!$"
+	.string "¡Te damos la bienvenida a la\n"
+	.string "FLORISTERÍA ARCO IRIS! ¡Toma unas\l"
+	.string "bayas como regalo de bienvenida!$"
 
 FloaromaTown_FlowerShop_EventScript_FloristAfter::
 	msgbox FloaromaTown_FlowerShop_Text_FloristAfter, MSGBOX_DEFAULT
@@ -24,9 +24,8 @@ FloaromaTown_FlowerShop_EventScript_FloristAfter::
 	end
 
 FloaromaTown_FlowerShop_Text_FloristAfter::
-	.string "Berries grow best in soft,\n"
-	.string "soil-rich ground. Take good care\l"
-	.string "of them!$"
+	.string "Las bayas crecen mejor en tierra\n"
+	.string "blanda y fértil. ¡Cuídalas bien!$"
 
 FloaromaTown_FlowerShop_EventScript_SNSprayduckDone::
 	msgbox FloaromaTown_FlowerShop_Text_SNSpray2, MSGBOX_DEFAULT
@@ -45,11 +44,11 @@ FloaromaTown_FlowerShop_EventScript_SNSprayduck::
 	goto FloaromaTown_FlowerShop_EventScript_SNSprayduckDone
 
 FloaromaTown_FlowerShop_Text_SNSpray1::
-	.string "Trainer, please water Berries using\n"
-	.string "this Sprayduck watering can.$"
+	.string "Entrenador, riega las Bayas con\n"
+	.string "esta regadera Psydugadera.$"
 
 FloaromaTown_FlowerShop_Text_SNSpray2::
-	.string "Use that Sprayduck to water the soil\n"
-	.string "where you've planted Berries.\p"
-	.string "You should also water Berry plants\n"
-	.string "while they are growing.$"
+	.string "Usa esa Psydugadera para regar la\n"
+	.string "tierra donde hayas plantado Bayas.\p"
+	.string "También deberías regar las plantas\n"
+	.string "de Bayas mientras están creciendo.$"

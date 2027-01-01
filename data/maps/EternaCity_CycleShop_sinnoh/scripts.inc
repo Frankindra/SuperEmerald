@@ -8,19 +8,19 @@ EternaCity_CycleShop_EventScript_Clerk::
 	end
 
 EternaCity_CycleShop_Text_Clerk::
-	.string "Sorry, we're closed! Our boss went\n"
-	.string "to talk to those Galactic people\l"
-	.string "and hasn't come back…\p"
-	.string "Without him, I can't sell any\n"
-	.string "bikes. I'm so worried!$"
+	.string "¡Lo siento, está cerrado! El jefe\n"
+	.string "fue a hablar con esa gente del\l"
+	.string "Equipo Galaxia y no ha vuelto…\p"
+	.string "Sin él, no puedo vender ninguna\n"
+	.string "bici. ¡Estoy muy preocupado!$"
 
 EternaCity_CycleShop_EventScript_ClerkAfter::
 	msgbox EternaCity_CycleShop_Text_ClerkAfter, MSGBOX_NPC
 	end
 
 EternaCity_CycleShop_Text_ClerkAfter::
-	.string "What was Team Galactic trying to do\n"
-	.string "with other people's Pokémon?$"
+	.string "¿Qué pretendía hacer el Equipo\n"
+	.string "Galaxia con los Pokémon de otros?$"
 
 EternaCity_CycleShop_EventScript_PtNpc1::
 	goto_if_set FLAG_HIDE_ETERNA_GALACTIC, EternaCity_CycleShop_EventScript_PtNpc1After
@@ -28,19 +28,19 @@ EternaCity_CycleShop_EventScript_PtNpc1::
 	end
 
 EternaCity_CycleShop_Text_PtNpc1::
-	.string "The manager's gone off to the TEAM\n"
-	.string "Galactic building and hasn't\l"
-	.string "returned.\p"
-	.string "I wonder what's holding him up?$"
+	.string "El encargado se ha ido al edificio\n"
+	.string "del EQUIPO Galaxia y aún no ha\l"
+	.string "vuelto.\p"
+	.string "¿Qué le estará reteniendo?$"
 
 EternaCity_CycleShop_EventScript_PtNpc1After::
 	msgbox EternaCity_CycleShop_Text_PtNpc1After, MSGBOX_NPC
 	end
 
 EternaCity_CycleShop_Text_PtNpc1After::
-	.string "The manager's back!\p"
-	.string "I was worried he wouldn't make it\n"
-	.string "out of the Galactic building.$"
+	.string "¡El encargado ha vuelto!\p"
+	.string "Me temía que no lograra salir del\n"
+	.string "edificio Galaxia.$"
 
 @ Super Emerald: the owner no longer gives a BICYCLE; he talks about the player's own bike
 EternaCity_CycleShop_EventScript_Owner::
@@ -59,18 +59,22 @@ EternaCity_CycleShop_EventScript_OwnerCombined::
 	end
 
 EternaCity_CycleShop_Text_OwnerNoBike::
-	.string "Welcome to the CYCLE SHOP!\p"
-	.string "No BIKE? They say RYDEL of\n"
-	.string "MAUVILLE in HOENN gives them away.\p"
-	.string "You'll want one for CYCLING ROAD\n"
-	.string "on ROUTE 206.$"
+	.string "¡Te doy la bienvenida a la\n"
+	.string "TIENDA DE BICIS!\p"
+	.string "¿Sin BICI? Dicen que ANACLETO, en\n"
+	.string "CIUDAD MALVALONA (HOENN), las\l"
+	.string "regala.\p"
+	.string "Te vendrá bien una para el CAMINO\n"
+	.string "DE BICIS de la RUTA 206.$"
 
 EternaCity_CycleShop_Text_OwnerCombined::
-	.string "Welcome to the CYCLE SHOP!\p"
-	.string "A COMBINED BIKE by RYDEL? L+R\n"
-	.string "to switch MACH and ACRO, right?\p"
-	.string "Even I haven't built one of those.\n"
-	.string "What a machine!$"
+	.string "¡Te doy la bienvenida a la\n"
+	.string "TIENDA DE BICIS!\p"
+	.string "¿Una BICI COMBINADA de ANACLETO?\n"
+	.string "Párate y pulsa L+R para cambiar\l"
+	.string "entre CARRERAS y ACROBÁTICA.\p"
+	.string "Ni yo he fabricado una así.\n"
+	.string "¡Menuda máquina!$"
 
 EternaCity_CycleShop_EventScript_OwnerBagFull::
 	call Common_EventScript_BagIsFull
@@ -78,16 +82,18 @@ EternaCity_CycleShop_EventScript_OwnerBagFull::
 	end
 
 EternaCity_CycleShop_Text_OwnerManual::
-	.string "Welcome to the CYCLE SHOP!\p"
-	.string "That's a fine BIKE you have.\n"
-	.string "Ride it on roads and paths.\p"
-	.string "Register it from your Bag to use\n"
-	.string "it without opening the menu.$"
+	.string "¡Te doy la bienvenida a la\n"
+	.string "TIENDA DE BICIS!\p"
+	.string "Tienes una BICI estupenda.\n"
+	.string "Úsala por caminos y senderos.\p"
+	.string "Regístrala en la Mochila para\n"
+	.string "usarla sin abrir el menú.$"
 
 EternaCity_CycleShop_Text_OwnerThanks::
-	.string "Welcome to the CYCLE SHOP!\p"
-	.string "A BIKE is a good way to see Sinnoh.\n"
-	.string "Here, I'd like you to have one.$"
+	.string "¡Te doy la bienvenida a la\n"
+	.string "TIENDA DE BICIS!\p"
+	.string "Una BICI es ideal para ver Sinnoh.\n"
+	.string "Toma, quiero regalarte una.$"
 
 EternaCity_CycleShop_EventScript_OwnerManual::
 	msgbox EternaCity_CycleShop_Text_OwnerManual, MSGBOX_DEFAULT
@@ -105,4 +111,4 @@ EternaCity_CycleShop_EventScript_Clefairy::
 	end
 
 EternaCity_CycleShop_Text_Clefairy::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pip piih!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pip piih!$"

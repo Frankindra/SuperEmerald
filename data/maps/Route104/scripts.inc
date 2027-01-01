@@ -998,173 +998,173 @@ Route104_EventScript_Darian::
 	end
 
 Route104_Text_BrineyLivesInSeasideCottage:
-	.string "That seaside cottage is where\n"
-	.string "Mr. Briney lives.\p"
-	.string "He was once a mighty sailor who never\n"
-	.string "feared the sea, however stormy.$"
+	.string "En aquella cabaña junto al mar\n"
+	.string "vive el Sr. Arenque.\p"
+	.string "Antaño fue un gran marinero que\n"
+	.string "no temía al mar ni en tormenta.$"
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
-	.string "The sea, huh?\p"
-	.string "I wonder what it's like at the bottom\n"
-	.string "of the sea?$"
+	.string "El mar, ¿eh?\p"
+	.string "¿Cómo será el fondo del mar?$"
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
-	.string "If you're going to throw a Poké Ball,\n"
-	.string "weaken the wild Pokémon first.\p"
-	.string "It will be easier to catch if it's been\n"
-	.string "poisoned, burned, or lulled to sleep.$"
+	.string "Antes de lanzar una Poké Ball,\n"
+	.string "debilita al Pokémon salvaje.\p"
+	.string "Será más fácil atraparlo si está\n"
+	.string "envenenado, quemado o dormido.$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
-	.string "You're a thief if you try to steal\n"
-	.string "someone else's Pokémon.\p"
-	.string "You should throw Poké Balls only at\n"
-	.string "wild Pokémon.$"
+	.string "Robar el Pokémon de otra persona\n"
+	.string "es propio de un ladrón.\p"
+	.string "Solo debes lanzar Poké Balls a los\n"
+	.string "Pokémon salvajes.$"
 
 Route104_Text_ImNotATrainer:
-	.string "Oh, no, I'm not a trainer.\p"
-	.string "But that's right, if trainers lock eyes,\n"
-	.string "it's a challenge to battle.\p"
-	.string "If you don't want to battle, stay out\n"
-	.string "of their sight.$"
+	.string "Oh, no, yo no soy Entrenador.\p"
+	.string "Pero es verdad: si dos Entrenadores\n"
+	.string "cruzan la mirada, toca combatir.\p"
+	.string "Si no quieres luchar, procura que\n"
+	.string "no te vean.$"
 
 Route104_Text_LikeFillingMouthWithSeedsTakeThis:
-	.string "I like filling my mouth with seeds,\n"
-	.string "then spitting them out fast!\p"
-	.string "You can have this, so you try it out!\p"
-	.string "Use it on a Pokémon, and it will learn\n"
-	.string "a move for firing seeds rapidly.$"
+	.string "¡Me encanta llenarme la boca de\n"
+	.string "semillas y escupirlas rápido!\p"
+	.string "¡Toma esto para que lo pruebes!\p"
+	.string "Úsalo en un Pokémon y aprenderá\n"
+	.string "un movimiento para lanzar semillas.$"
 
 Route104_Text_TMsAreOneTimeUse:
-	.string "A word of advice!\p"
-	.string "A TM teaches a move to a Pokémon.\p"
-	.string "You can use the same TM again to\n"
-	.string "teach it to other Pokémon!$"
+	.string "¡Un consejo!\p"
+	.string "Una MT enseña un movimiento a un\n"
+	.string "Pokémon.\p"
+	.string "¡Puedes volver a usar la misma MT\n"
+	.string "para enseñárselo a otros Pokémon!$"
 
 Route104_Text_DontNeedThisTakeIt:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping.\p"
-	.string "I don't need this WHITE HERB anymore.\n"
-	.string "Would you take it, please?$"
+	.string "Esta FLORISTERÍA empezó a vender\n"
+	.string "brotes hace poco.\p"
+	.string "Me hizo tanta ilusión que compré\n"
+	.string "demasiado.\p"
+	.string "Ya no necesito esta HIERBA BLANCA.\n"
+	.string "¿Te la quedas, por favor?$"
 
 Route104_Text_FlowerShopSellingSaplings:
-	.string "This FLOWER SHOP started selling\n"
-	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?$"
+	.string "Esta FLORISTERÍA empezó a vender\n"
+	.string "brotes hace poco.\p"
+	.string "Me alegró tanto que me pasé\n"
+	.string "comprando. ¿Dónde los pongo ahora?$"
 
 Route104_Text_MrBrineysCottage:
-	.string "Mr. Briney's COTTAGE$"
+	.string "CABAÑA del Sr. Arenque$"
 
 Route104_Text_RouteSignPetalburg:
-	.string "ROUTE 1O4\n"
-	.string "{RIGHT_ARROW} Petalburg City$"
+	.string "RUTA 104\n"
+	.string "{RIGHT_ARROW} Ciudad Petalia$"
 
 Route104_Text_RouteSignRustboro:
-	.string "ROUTE 1O4\n"
-	.string "{UP_ARROW} Rustboro City$"
+	.string "RUTA 104\n"
+	.string "{UP_ARROW} Ciudad Férrica$"
 
 Route104_Text_PrettyPetalFlowShop:
-	.string "PRETTY PETAL FLOWER SHOP$"
+	.string "FLORISTERÍA PITIMINÍ$"
 
 Route104_Text_TrainerTipsDoubleBattles:
-	.string "TRAINER TIPS\p"
-	.string "In the Hoenn region there are pairs\n"
-	.string "of TRAINERS who challenge others\l"
-	.string "for 2-on-2 POKéMON battles called\l"
-	.string "DOUBLE BATTLES.\p"
-	.string "In a DOUBLE BATTLE, the TRAINER must\n"
-	.string "send out two POKéMON, the one at the\l"
-	.string "left of the list and the top one.\l"
-	.string "Watch how POKéMON are lined up.$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "En la región de Hoenn hay parejas\n"
+	.string "de ENTRENADORES que desafían a\l"
+	.string "combates 2 contra 2 llamados\l"
+	.string "COMBATES DOBLES.\p"
+	.string "En un COMBATE DOBLE debes sacar\n"
+	.string "dos POKéMON: el de la izquierda\l"
+	.string "y el primero de la lista.\l"
+	.string "Fíjate bien en cómo los ordenas.$"
 
 Route104_Text_MayWeShouldRegister:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}{KUN}!\p"
-	.string "Devon upgraded your PokéNav with\n"
-	.string "the MATCH CALL system, huh?\p"
-	.string "We should register each other so we\n"
-	.string "can get in contact anytime.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}{KUN}!\p"
+	.string "Devon te ha instalado el sistema\n"
+	.string "de llamadas en el PokéNav, ¿no?\p"
+	.string "Deberíamos registrarnos para poder\n"
+	.string "hablar en cualquier momento.$"
 
 Route104_Text_RegisteredMay:
-	.string "{PLAYER} registered May\n"
-	.string "in the PokéNav.$"
+	.string "{PLAYER} registró a Aura\n"
+	.string "en el PokéNav.$"
 
 Route104_Text_MayHowsYourPokedex:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, by the way, {PLAYER}{KUN},\n"
-	.string "how's your Pokédex coming along?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por cierto, {PLAYER}{KUN},\n"
+	.string "¿cómo llevas la Pokédex?$"
 
 Route104_Text_MayMinesDecentLetsBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mine's looking pretty decent.\n"
-	.string "So…\l"
-	.string "How about a little battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La mía va bastante bien.\n"
+	.string "Así que…\l"
+	.string "¿Qué tal un pequeño combate?$"
 
 Route104_Text_MayHaventRaisedPokemon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, what's the matter?\p"
-	.string "Haven't you caught or raised your\n"
-	.string "Pokémon very much?\p"
-	.string "That's not very good for a trainer!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué pasa?\p"
+	.string "¿No has atrapado ni entrenado\n"
+	.string "mucho a tus Pokémon?\p"
+	.string "¡Eso no está bien en un Entrenador!$"
 
 Route104_Text_MayLetsBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, what do you think?\n"
-	.string "How about a little battle here?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, ¿qué me dices?\n"
+	.string "¿Echamos aquí un combatillo?$"
 
 Route104_Text_MayIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You just became a trainer,\n"
-	.string "{PLAYER}{KUN}. I'm not going to lose!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Acabas de empezar como Entrenador,\n"
+	.string "{PLAYER}{KUN}. ¡No pienso perder!$"
 
 Route104_Text_MayDefeat:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "¡Caramba!\n"
+	.string "¡Eres mejor de lo que esperaba!$"
 
 Route104_Text_MayPostBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can tell you've gotten pretty\n"
-	.string "good with the way you handle Pokémon.\p"
-	.string "But instead of only making them\n"
-	.string "battle, you should be like Mr. Briney.\p"
-	.string "It's important to become friends with\n"
-	.string "Pokémon, too.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Se nota que se te da muy bien\n"
+	.string "tratar con los Pokémon.\p"
+	.string "Pero, además de hacerles combatir,\n"
+	.string "deberías ser como el Sr. Arenque.\p"
+	.string "También es importante hacerse\n"
+	.string "amigo de los Pokémon.$"
 
 Route104_Text_BrendanWeShouldRegister:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hey, {PLAYER}!\p"
-	.string "Cool, you had Devon install the MATCH\n"
-	.string "CALL system on your PokéNav!\p"
-	.string "Let's register each other in our\n"
-	.string "PokéNavs so we can keep in touch.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, {PLAYER}!\p"
+	.string "¡Qué guay, Devon te ha puesto el\n"
+	.string "sistema de llamadas en el PokéNav!\p"
+	.string "Registrémonos en nuestros PokéNav\n"
+	.string "para seguir en contacto.$"
 
 Route104_Text_RegisteredBrendan:
-	.string "{PLAYER} registered Brendan\n"
-	.string "in the PokéNav.$"
+	.string "{PLAYER} registró a Bruno\n"
+	.string "en el PokéNav.$"
 
 Route104_Text_BrendanHowsYourPokedex:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, how's your Pokédex?\n"
-	.string "Have you filled in any pages yet?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, ¿qué tal tu Pokédex?\n"
+	.string "¿Has completado ya alguna página?$"
 
 Route104_Text_BrendanDoingGreatLetsBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me, I'm doing great!\p"
-	.string "Want to check out how good I am with\n"
-	.string "a battle?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡A mí me va genial!\p"
+	.string "¿Quieres comprobar lo bueno que soy\n"
+	.string "en un combate?$"
 
 Route104_Text_BrendanNoConfidence:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What's the matter? Don't have\n"
-	.string "any confidence in your Pokémon?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué pasa? ¿No confías\n"
+	.string "en tus Pokémon?$"
 
 Route104_Text_BrendanLetsBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What's up?\n"
-	.string "Want to have a battle with me?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué hay?\n"
+	.string "¿Quieres combatir conmigo?$"
 
 Route104_Text_BrendanIntro:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I know you just became\n"
-	.string "a trainer, but I won't go easy!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sé que acabas de empezar,\n"
+	.string "¡pero no me contendré!$"
 
 Route104_Text_BrendanDefeat:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "Mmm…\n"
+	.string "Se te da bastante bien.$"
 
 Route104_Text_BrendanPostBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've gotten pretty decent\n"
-	.string "at handling Pokémon.\p"
-	.string "But, you know, you shouldn't just be\n"
-	.string "making Pokémon battle.\p"
-	.string "Like Mr. Briney, it's important to\n"
-	.string "become friends with your Pokémon.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Se te da bastante bien\n"
+	.string "manejar a los Pokémon.\p"
+	.string "Pero no deberías limitarte solo\n"
+	.string "a hacerlos combatir.\p"
+	.string "Como dice el Sr. Arenque, hay que\n"
+	.string "hacerse amigo de los Pokémon.$"

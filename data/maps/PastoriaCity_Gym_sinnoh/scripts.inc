@@ -52,20 +52,20 @@ PastoriaCity_Gym_EventScript_AlreadyHigh::
 	.include "data/maps/PastoriaCity_Gym_sinnoh/water_levels.inc"
 
 PastoriaCity_Gym_Text_Drained::
-	.string "Glug glug glug…\n"
-	.string "The water drained away!$"
+	.string "Glug, glug, glug…\n"
+	.string "¡El agua se ha vaciado!$"
 
 PastoriaCity_Gym_Text_Filled::
-	.string "Whoosh!\n"
-	.string "The water rushed back in!$"
+	.string "¡Fiuuu!\n"
+	.string "¡El agua ha vuelto a subir!$"
 
 PastoriaCity_Gym_Text_AlreadyLow::
-	.string "Click!\n"
-	.string "The water is already low.$"
+	.string "¡Clic!\n"
+	.string "El agua ya está baja.$"
 
 PastoriaCity_Gym_Text_AlreadyHigh::
-	.string "Click!\n"
-	.string "The water is already high.$"
+	.string "¡Clic!\n"
+	.string "El agua ya está alta.$"
 
 PastoriaCity_Gym_EventScript_Jacky::
 	trainerbattle_single TRAINER_WALTER_1_SINNOH, PastoriaCity_Gym_Text_JackyIntro, PastoriaCity_Gym_Text_JackyDefeat
@@ -73,19 +73,19 @@ PastoriaCity_Gym_EventScript_Jacky::
 	end
 
 PastoriaCity_Gym_Text_JackyPost::
-	.string "Maybe I'll do like Wake,\p"
-	.string "I mean, Crasher Wake, and wear the same\n"
-	.string "kind of mask.$"
+	.string "Igual hago como Mananti,\p"
+	.string "quiero decir, Mananti el Destructor,\n"
+	.string "y me pongo una máscara igual.$"
 
 PastoriaCity_Gym_Text_JackyDefeat::
-	.string "Wow, trainer! You just might be tougher\n"
-	.string "than our gym leader!$"
+	.string "¡Vaya, entrenador! ¡Puede que seas\n"
+	.string "más duro que nuestro Líder!$"
 
 PastoriaCity_Gym_Text_JackyIntro::
-	.string "My body isn't the only thing I work on\n"
-	.string "toughening up here.\p"
-	.string "I also work on my Pokémon and my\n"
-	.string "spirit!$"
+	.string "Aquí no solo entreno para\n"
+	.string "endurecer mi cuerpo.\p"
+	.string "¡También entreno a mis Pokémon\n"
+	.string "y mi espíritu!$"
 
 PastoriaCity_Gym_EventScript_Damian::
 	trainerbattle_single TRAINER_WALTER_2_SINNOH, PastoriaCity_Gym_Text_DamianIntro, PastoriaCity_Gym_Text_DamianDefeat
@@ -93,18 +93,18 @@ PastoriaCity_Gym_EventScript_Damian::
 	end
 
 PastoriaCity_Gym_Text_DamianPost::
-	.string "If you were to go around the world, I'm\n"
-	.string "sure you'd meet tougher Pokémon.$"
+	.string "Si dieras la vuelta al mundo, seguro\n"
+	.string "que verías Pokémon más fuertes.$"
 
 PastoriaCity_Gym_Text_DamianDefeat::
-	.string "You! You're truly top-class tough!$"
+	.string "¡Tú! ¡Eres fuerte de verdad!$"
 
 PastoriaCity_Gym_Text_DamianIntro::
-	.string "I've been around the world, going from\n"
-	.string "place to place training Pokémon.\p"
-	.string "It's this gym I've chosen to make my\n"
-	.string "home!\p"
-	.string "You can bet it's tough!$"
+	.string "He recorrido el mundo entrenando\n"
+	.string "Pokémon de un lugar a otro.\p"
+	.string "¡He elegido este Gimnasio como\n"
+	.string "mi hogar!\p"
+	.string "¡Te aseguro que aquí son duros!$"
 
 PastoriaCity_Gym_EventScript_Caitlyn::
 	trainerbattle_single TRAINER_WALTER_3_SINNOH, PastoriaCity_Gym_Text_CaitlynIntro, PastoriaCity_Gym_Text_CaitlynDefeat
@@ -112,16 +112,16 @@ PastoriaCity_Gym_EventScript_Caitlyn::
 	end
 
 PastoriaCity_Gym_Text_CaitlynPost::
-	.string "Maybe I'll do like Wake…\p"
-	.string "I mean, Crasher Wake, and use the same\n"
-	.string "kinds of Pokémon.$"
+	.string "Igual hago como Mananti…\p"
+	.string "quiero decir, Mananti el Destructor,\n"
+	.string "y uso los mismos Pokémon que él.$"
 
 PastoriaCity_Gym_Text_CaitlynDefeat::
-	.string "Groan… You're too much.$"
+	.string "Uf… Eres demasiado fuerte.$"
 
 PastoriaCity_Gym_Text_CaitlynIntro::
-	.string "I want to become a strong trainer like\n"
-	.string "Crasher Wake!$"
+	.string "¡Quiero llegar a ser una entrenadora\n"
+	.string "fuerte como Mananti el Destructor!$"
 
 PastoriaCity_Gym_EventScript_Samson::
 	trainerbattle_single TRAINER_WALTER_4_SINNOH, PastoriaCity_Gym_Text_SamsonIntro, PastoriaCity_Gym_Text_SamsonDefeat
@@ -129,15 +129,17 @@ PastoriaCity_Gym_EventScript_Samson::
 	end
 
 PastoriaCity_Gym_Text_SamsonPost::
-	.string "I'm now becalmed like a waveless sea…$"
+	.string "Ahora estoy en calma como un mar\n"
+	.string "sin olas…$"
 
 PastoriaCity_Gym_Text_SamsonDefeat::
-	.string "That wave didn't even wash my hands…$"
+	.string "Esa ola ni siquiera me mojó las\n"
+	.string "manos…$"
 
 PastoriaCity_Gym_Text_SamsonIntro::
-	.string "Like the raging sea, I crash down and\n"
-	.string "wash away everything before me!\p"
-	.string "That's just how I roll!$"
+	.string "¡Como un mar embravecido, rompo\n"
+	.string "y arraso con todo ante mí!\p"
+	.string "¡Así es como me muevo yo!$"
 
 PastoriaCity_Gym_EventScript_Erick::
 	trainerbattle_single TRAINER_WALTER_5_SINNOH, PastoriaCity_Gym_Text_ErickIntro, PastoriaCity_Gym_Text_ErickDefeat
@@ -145,16 +147,16 @@ PastoriaCity_Gym_EventScript_Erick::
 	end
 
 PastoriaCity_Gym_Text_ErickPost::
-	.string "I figure I got too wrapped up in\n"
-	.string "fishing and neglected training.$"
+	.string "Supongo que me enfrasqué tanto en\n"
+	.string "la pesca que descuidé el entreno.$"
 
 PastoriaCity_Gym_Text_ErickDefeat::
-	.string "Being number one in the world doesn't\n"
-	.string "mean a thing…$"
+	.string "Ser el número uno del mundo no\n"
+	.string "sirve de nada…$"
 
 PastoriaCity_Gym_Text_ErickIntro::
-	.string "I've landed the most fish Pokémon in\n"
-	.string "the world. I'm next!$"
+	.string "He pescado más Pokémon pez que\n"
+	.string "nadie en el mundo. ¡Ahora voy yo!$"
 
 PastoriaCity_Gym_EventScript_Walter::
 	trainerbattle_single TRAINER_JERRY_1_SINNOH, PastoriaCity_Gym_Text_WalterIntro, PastoriaCity_Gym_Text_WalterDefeat
@@ -162,18 +164,18 @@ PastoriaCity_Gym_EventScript_Walter::
 	end
 
 PastoriaCity_Gym_Text_WalterPost::
-	.string "Yellow drains the water, blue fills\n"
-	.string "it back up. Watch what each one does!\p"
-	.string "If you lose sight of yourself, that's\n"
-	.string "when you're set to lose.$"
+	.string "El amarillo vacía el agua y el azul\n"
+	.string "la vuelve a llenar. ¡Fíjate bien!\p"
+	.string "Si te pierdes a ti mismo, es cuando\n"
+	.string "estás destinado a perder.$"
 
 PastoriaCity_Gym_Text_WalterDefeat::
-	.string "But the kid wins anyway! I'm just\n"
-	.string "bowled over!$"
+	.string "¡Pero el chaval gana igual! ¡Me he\n"
+	.string "quedado de piedra!$"
 
 PastoriaCity_Gym_Text_WalterIntro::
-	.string "I wield the stupendous power of water!\n"
-	.string "Don't think you can win!$"
+	.string "¡Domino el gran poder del agua!\n"
+	.string "¡No creas que podrás ganar!$"
 
 PastoriaCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, PastoriaCity_Gym_EventScript_SNRematch
@@ -184,11 +186,12 @@ PastoriaCity_Gym_EventScript_Leader::
 	end
 
 PastoriaCity_Gym_Text_LeaderPostBattle::
-	.string "The styles of battling and winning are\n"
-	.string "as widely varied as trainers are.\p"
-	.string "Do you want to know how I battle? I\n"
-	.string "battle so I can say I had fun at\p"
-	.string "the end, whether I win or lose!$"
+	.string "Los estilos de combate y victoria\n"
+	.string "son tan variados como entrenadores.\p"
+	.string "¿Quieres saber cómo combato yo?\n"
+	.string "¡Combato para poder decir que me\p"
+	.string "he divertido al final,\n"
+	.string "gane o pierda!$"
 
 PastoriaCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM55
@@ -199,11 +202,11 @@ PastoriaCity_Gym_EventScript_GiveTM::
 	end
 
 PastoriaCity_Gym_Text_ExplainTM::
-	.string "That TM55 contains the move BRINE.\p"
-	.string "It inflicts double the damage on\n"
-	.string "targets with less than half their\p"
-	.string "HP left.\p"
-	.string "Use it to end battles decisively!$"
+	.string "Esa MT55 contiene el movimiento\n"
+	.string "SALMUERA.\p"
+	.string "Inflige el doble de daño a rivales\n"
+	.string "con menos de la mitad de PS.\p"
+	.string "¡Úsala para decidir combates!$"
 
 PastoriaCity_Gym_EventScript_LeaderDefeated::
 	message PastoriaCity_Gym_Text_ReceivedBadge
@@ -220,34 +223,34 @@ PastoriaCity_Gym_EventScript_LeaderDefeated::
 	goto PastoriaCity_Gym_EventScript_GiveTM
 
 PastoriaCity_Gym_Text_ExplainBadge::
-	.string "You need that Fen badge to use the\n"
-	.string "hidden move SURF outside of battle.\p"
-	.string "This is a special reward from me in\n"
-	.string "recognition of your team's power.$"
+	.string "Necesitas la Medalla Ciénaga para\n"
+	.string "usar la MO SURF fuera de combate.\p"
+	.string "Es una recompensa especial mía en\n"
+	.string "reconocimiento a tu equipo.$"
 
 PastoriaCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Fen badge from\n"
-	.string "Wake!$"
+	.string "¡{PLAYER} recibió la Medalla Ciénaga\n"
+	.string "de manos de Mananti!$"
 
 PastoriaCity_Gym_Text_LeaderDefeat::
-	.string "It seems the undertow pulled me\n"
-	.string "under…\p"
-	.string "But I had a great time battling with\n"
-	.string "you!\p"
-	.string "You've earned this!$"
+	.string "Parece que la resaca me ha\n"
+	.string "arrastrado…\p"
+	.string "¡Pero me lo he pasado genial\n"
+	.string "combatiendo contigo!\p"
+	.string "¡Te has ganado esto!$"
 
 PastoriaCity_Gym_Text_LeaderIntro::
-	.string "Welcome! I don't get challenged very\n"
-	.string "often!\p"
-	.string "The glory you are now beholding is the\n"
-	.string "Pastoria Gym leader!\p"
-	.string "That's right, I'm Crasher Wake!\p"
-	.string "My Pokémon were toughened up by\n"
-	.string "stormy white waters!\p"
-	.string "They'll take everything you can throw\n"
-	.string "at them and then pull you under!\p"
-	.string "Victory will be ours! Come on, let's get\n"
-	.string "it done!$"
+	.string "¡Bienvenido! ¡No me retan muy\n"
+	.string "a menudo!\p"
+	.string "¡La gloria que contemplas es el\n"
+	.string "Líder del Gimnasio de Pradera!\p"
+	.string "¡Así es, soy Mananti el Destructor!\p"
+	.string "¡Mis Pokémon se endurecieron en\n"
+	.string "aguas bravas y tormentosas!\p"
+	.string "¡Aguantarán todo lo que les lances\n"
+	.string "y te arrastrarán al fondo!\p"
+	.string "¡La victoria será nuestra! ¡Vamos,\n"
+	.string "acabemos con esto!$"
 
 PastoriaCity_Gym_EventScript_SNRematch::
 	lock
@@ -262,14 +265,14 @@ PastoriaCity_Gym_EventScript_SNRematch::
 	end
 
 PastoriaCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate! ¡Vuelve\n"
+	.string "cuando quieras para otra revancha!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡Eres todo un CAMPEÓN!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues esta vez no me contendré!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_No::
 	msgbox PastoriaCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -277,14 +280,14 @@ PastoriaCity_Gym_EventScript_SNRematch_No::
 	end
 
 PastoriaCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando estés listo!$"
 
 PastoriaCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion! Welcome\n"
-	.string "back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te convertiste en Campeón!\n"
+	.string "¡Bienvenido de nuevo!\p"
+	.string "He estado entrenando aún más duro\n"
+	.string "desde nuestro último combate.\p"
+	.string "¿Volverás a combatir conmigo?$"
 
 PastoriaCity_Gym_EventScript_PtGymGuide::
 	lock
@@ -296,32 +299,32 @@ PastoriaCity_Gym_EventScript_PtGymGuide::
 	end
 
 PastoriaCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Crasher Wake, the\n"
-	.string "masked wrestler who is a master of\l"
-	.string "Water-type Pokémon.\p"
-	.string "He uses Gyarados, Quagsire and\n"
-	.string "Floatzel.\p"
-	.string "Water types are weak to Electric and\n"
-	.string "Grass moves!\p"
-	.string "This gym is a water plant. The yellow\n"
-	.string "buttons drain the tanks and the blue\l"
-	.string "ones fill them back up.\p"
-	.string "When the water is high, the orange\n"
-	.string "floats rise and you can cross them.\l"
-	.string "When it's low, the paths below dry out.\p"
-	.string "The gauges on the walls show the\n"
-	.string "level. Switch it to reach Wake!$"
+	.string "¡Déjame hablarte de este Gimnasio!\p"
+	.string "El Líder es Mananti el Destructor,\n"
+	.string "el luchador enmascarado maestro de\l"
+	.string "los Pokémon de tipo Agua.\p"
+	.string "Usa a Gyarados, Quagsire y Floatzel.\p"
+	.string "¡Los de tipo Agua son débiles a los\n"
+	.string "movimientos Eléctrico y Planta!\p"
+	.string "Este Gimnasio es una depuradora.\n"
+	.string "Los botones amarillos vacían los\l"
+	.string "tanques y los azules los llenan.\p"
+	.string "Cuando el agua sube, los flotadores\n"
+	.string "naranjas flotan y puedes cruzarlos.\l"
+	.string "Cuando baja, los caminos se secan.\p"
+	.string "Los medidores de la pared muestran\n"
+	.string "el nivel. ¡Cámbialo para llegar a\l"
+	.string "Mananti!$"
 
 PastoriaCity_Gym_Text_PtGymGuide::
-	.string "The gym leader Wake… Uh, I mean\n"
-	.string "Crasher Wake, is a master of\p"
-	.string "Water-type Pokémon.\p"
-	.string "I'd say you've got guts if you try to\n"
-	.string "face down Water types with Fire-\p"
-	.string "or Ground-type Pokémon!\p"
-	.string "But that part I'll leave up to you! Go\n"
-	.string "and have some good battles!$"
+	.string "El Líder Mananti… Eh, digo, Mananti\n"
+	.string "el Destructor, es un maestro de los\p"
+	.string "Pokémon de tipo Agua.\p"
+	.string "¡Yo diría que tienes agallas si\n"
+	.string "intentas enfrentarte a tipos Agua\p"
+	.string "con Pokémon de tipo Fuego o Tierra!\p"
+	.string "¡Pero eso te lo dejo a ti! ¡Ve y\n"
+	.string "disfruta de buenos combates!$"
 
 PastoriaCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox PastoriaCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -329,15 +332,16 @@ PastoriaCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 PastoriaCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "So, how was it?\p"
-	.string "Did you enjoy your battle against\n"
-	.string "Wake… I mean Crasher Wake?\p"
-	.string "Sure, winning is important, but don't\n"
-	.string "forget to have fun, too!\p"
-	.string "I think Wake… I mean Crasher Wake,\n"
-	.string "showed you what I mean by fun.$"
+	.string "¡Oh! ¡{PLAYER}! ¡Has vencido al\n"
+	.string "Líder del Gimnasio!\p"
+	.string "¿Y bien? ¿Qué tal?\p"
+	.string "¿Disfrutaste de tu combate contra\n"
+	.string "Mananti… digo, Mananti el Destructor?\p"
+	.string "Claro, ganar es importante, ¡pero\n"
+	.string "no te olvides de pasarlo bien!\p"
+	.string "Creo que Mananti… digo, Mananti el\n"
+	.string "Destructor, te enseñó lo que es\l"
+	.string "divertirse.$"
 
 PastoriaCity_Gym_EventScript_PtGymStatue::
 	lockall
@@ -347,10 +351,10 @@ PastoriaCity_Gym_EventScript_PtGymStatue::
 	end
 
 PastoriaCity_Gym_Text_PtGymStatue::
-	.string "Pastoria City POKéMON GYM\n"
-	.string "Leader: Crasher Wake\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Pradera\n"
+	.string "Líder: Mananti el Destructor\p"
+	.string "ENTRENADORES CERTIFICADOS:\n"
+	.string "Israel, León$"
 
 PastoriaCity_Gym_EventScript_PtGymStatueWon::
 	msgbox PastoriaCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -358,7 +362,7 @@ PastoriaCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 PastoriaCity_Gym_Text_PtGymStatueWon::
-	.string "Pastoria City POKéMON GYM\n"
-	.string "Leader: Crasher Wake\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Pradera\n"
+	.string "Líder: Mananti el Destructor\p"
+	.string "ENTRENADORES CERTIFICADOS:\n"
+	.string "Israel, León, {PLAYER}$"

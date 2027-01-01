@@ -270,32 +270,33 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_ClockIsStopped:
-	.string "The clock is stopped…\p"
-	.string "Better set it and start it!$"
+	.string "El reloj está parado…\p"
+	.string "¡Mejor ponerlo en hora y en marcha!$"
 
 PlayersHouse_2F_Text_HowDoYouLikeYourRoom:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, how do you like your\n"
-	.string "new room?\p"
-	.string "Good! Everything's put away neatly!\p"
-	.string "They finished moving everything in\n"
-	.string "downstairs, too.\p"
-	.string "Pokémon movers are so convenient!\p"
-	.string "Oh, you should make sure that\n"
-	.string "everything's all there on your desk.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, ¿qué te parece tu\n"
+	.string "nueva habitación?\p"
+	.string "¡Genial! ¡Está todo bien recogido!\p"
+	.string "Abajo también han terminado de\n"
+	.string "colocarlo todo.\p"
+	.string "¡Qué cómodos son los Pokémon de\n"
+	.string "mudanzas!\p"
+	.string "Ah, asegúrate de que está todo\n"
+	.string "en tu escritorio.$"
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+	.string "{PLAYER} abrió el cuaderno.\p"
+	.string "REGLA DE AVENTURA 1\n"
+	.string "Abre el MENÚ con START.\p"
+	.string "REGLA DE AVENTURA 2\n"
+	.string "Guarda tu partida con GUARDAR.\p"
+	.string "El resto de hojas están en blanco…$"
 
 Common_Text_LookCloserAtMap:
-	.string "{PLAYER} took a closer look at the\n"
-	.string "WORLD MAP.$"
+	.string "{PLAYER} miró de cerca el\n"
+	.string "MAPA DE HOENN.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
-	.string "It's a Nintendo GameCube.\p"
-	.string "A Game Boy Advance is connected to\n"
-	.string "serve as the Controller.$"
+	.string "Es una Nintendo GameCube.\p"
+	.string "Hay una Game Boy Advance conectada\n"
+	.string "que hace de mando.$"

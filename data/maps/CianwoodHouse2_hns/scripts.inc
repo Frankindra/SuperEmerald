@@ -11,10 +11,10 @@ CianwoodHouse2_EventScript_Twin::
 	end
 
 CianwoodCity_Text_LugiaHouseTwin::
-	.string "The currents around those islands\n"
-	.string "are strong.\p"
-	.string "You'll need the GLACIERBADGE to\n"
-	.string "cross the whirlpools safely.$"
+	.string "Las corrientes de esas islas son\n"
+	.string "muy fuertes.\p"
+	.string "Necesitarás la MEDALLA GLACIAR\n"
+	.string "para cruzar los torbellinos.$"
 
 CianwoodHouse2_EventScript_Teacher::
 	lock
@@ -25,11 +25,11 @@ CianwoodHouse2_EventScript_Teacher::
 	end
 
 CianwoodCity_Text_LugiaHouseTeacher::
-	.string "You came from Olivine?\p"
-	.string "Do you remember the four islands\n"
-	.string "along the way?\p"
-	.string "I heard that a mythical sea crea-\n"
-	.string "ture is hiding in them.$"
+	.string "¿Vienes de Ciudad Olivo?\p"
+	.string "¿Recuerdas las cuatro islas que\n"
+	.string "hay por el camino?\p"
+	.string "Dicen que una criatura marina\n"
+	.string "mítica se esconde allí.$"
 
 CianwoodHouse2_EventScript_Lass::
 	lock
@@ -40,7 +40,7 @@ CianwoodHouse2_EventScript_Lass::
 	end
 
 CianwoodCity_Text_LugiaHouseLass::
-	.string "I heard that you can only see it\n"
-	.string "if you have a SILVER WING.\p"
-	.string "It must have the same scent as\n"
-	.string "the creature.$"
+	.string "Oí que solo puedes verla\n"
+	.string "si tienes un ALA PLATEADA.\p"
+	.string "Debe de tener el mismo olor\n"
+	.string "que esa criatura.$"

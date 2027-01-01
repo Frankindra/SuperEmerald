@@ -165,128 +165,122 @@ PalletTown_RivalsHouse_EventScript_Picture::
 	end
 
 PalletTown_RivalsHouse_Text_HiBrothersAtLab::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}!\p"
-	.string "My brother, {RIVAL}, is out at\n"
-	.string "Grandpa's LAB.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\p"
+	.string "Mi hermano {RIVAL} está en el\n"
+	.string "LABORATORIO del abuelo.$"
 
 PalletTown_RivalsHouse_Text_HeardYouBattledRival::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, I heard you had\n"
-	.string "a battle against {RIVAL}.\p"
-	.string "I wish I'd seen that!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, me han dicho que\n"
+	.string "combatiste contra {RIVAL}.\p"
+	.string "¡Ojalá lo hubiera visto!$"
 
 PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
-	.string "Grandpa asked you to run an\n"
-	.string "errand?\p"
-	.string "Gee, that's lazy of him.\n"
-	.string "Here, this will help you.$"
+	.string "¿El abuelo te ha pedido que le\n"
+	.string "hagas un recado?\p"
+	.string "Qué comodón es.\n"
+	.string "Toma, esto te ayudará.$"
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
-	.string "{PLAYER} received a TOWN MAP\n"
-	.string "from Daisy.$"
+	.string "{PLAYER} recibió un MAPA\n"
+	.string "de Dalia.$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
-	.string "You don't have space for this in\n"
-	.string "your Bag.$"
+	.string "No tienes sitio en la Mochila\n"
+	.string "para esto.$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-	.string "You can use the TOWN MAP to find\n"
-	.string "out where you are, or check the\l"
-	.string "names of places.$"
+	.string "Puedes usar el MAPA para saber\n"
+	.string "dónde estás o ver los nombres de\l"
+	.string "los distintos lugares.$"
 
 PalletTown_RivalsHouse_Text_PleaseGiveMonsRest::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Just like people, Pokémon\n"
-	.string "are living things.\p"
-	.string "When they get tired, please give\n"
-	.string "them a rest.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Igual que las personas, los\n"
+	.string "Pokémon son seres vivos.\p"
+	.string "Cuando estén cansados, por favor,\n"
+	.string "déjalos descansar.$"
 
 PalletTown_RivalsHouse_Text_ItsBigMapOfKanto::
-	.string "It's a big map of the Kanto region.\n"
-	.string "Now this would be useful!$"
+	.string "Es un gran mapa de la región de\n"
+	.string "Kanto. ¡Seguro que resulta útil!$"
 
 PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks::
-	.string "The shelves are crammed full of\n"
-	.string "books on POKéMON.$"
+	.string "Las estanterías están repletas de\n"
+	.string "libros sobre POKéMON.$"
 
 PalletTown_RivalsHouse_Text_LikeMeToGroomMon::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}!\n"
-	.string "Good timing.\p"
-	.string "I'm about to have some tea.\n"
-	.string "Would you like to join me?\p"
-	.string "Oh, but look.\n"
-	.string "Your Pokémon are a little dirty.\p"
-	.string "Would you like me to groom one?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\n"
+	.string "Llegas justo a tiempo.\p"
+	.string "Voy a tomar un té.\n"
+	.string "¿Te apetece acompañarme?\p"
+	.string "Anda, pero mira.\n"
+	.string "Tus Pokémon están algo sucios.\p"
+	.string "¿Quieres que cepille a alguno?$"
 
 PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
-	.string "You don't need any grooming done?\n"
-	.string "Okay, we'll just have tea.$"
+	.string "¿No hace falta cepillar a ninguno?\n"
+	.string "Vale, entonces tomaremos solo el té.$"
 
 PalletTown_RivalsHouse_Text_GroomWhichOne::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one should I groom?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿A cuál quieres que cepille?$"
 
 PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, I'll get it looking\n"
-	.string "nice in no time.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, lo dejaré impecable en\n"
+	.string "un santiamén.$"
 
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
-#ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
-	.string "{COLOR DARK_GRAY}{STR_VAR_1} looks dreamily content…\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you go! All done.\n"
-#else @ In the JP games, gender-based text used a different font instead of different colors.
-	.string "{FONT_NORMAL}{STR_VAR_1} looks dreamily content…\p"
-	.string "{FONT_FEMALE}{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you go! All done.\n"
-#endif
-	.string "See? Doesn't it look nice?\p"
-	.string "Giggle…\n"
-	.string "It's such a cute Pokémon.$"
+	.string "{COLOR DARK_GRAY}{STR_VAR_1} parece estar encantado…\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Listo! Ya está.\n"
+	.string "¿Ves qué bonito ha quedado?\p"
+	.string "Ji, ji…\n"
+	.string "Es un Pokémon monísimo.$"
 
 PalletTown_RivalsHouse_Text_CantGroomAnEgg::
-	.string "Oh, sorry. I honestly can't\n"
-	.string "groom an egg.$"
+	.string "Oh, lo siento. La verdad es que no\n"
+	.string "puedo cepillar un Huevo.$"
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Daisy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Pokémon grow to love\n"
-	.string "you if you raise them with love.\p"
-	.string "For example, {PLAYER}, may I see\n"
-	.string "your first Pokémon?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Dalia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tus Pokémon te querrán mucho si\n"
+	.string "los crías con cariño.\p"
+	.string "Por ejemplo, {PLAYER}, ¿me dejas\n"
+	.string "ver a tu primer Pokémon?$"
 
 PalletTown_RivalsHouse_Text_CouldntLoveYouMore::
-	.string "It couldn't possibly love you\n"
-	.string "any more than it does now.\p"
-	.string "Your Pokémon is happy beyond\n"
-	.string "words.$"
+	.string "Es imposible que te quiera más de\n"
+	.string "lo que te quiere ahora.\p"
+	.string "Tu Pokémon está inmensamente\n"
+	.string "feliz.$"
 
 PalletTown_RivalsHouse_Text_ItLooksVeryHappy::
-	.string "It looks very happy.\p"
-	.string "I wish {RIVAL} could see this and\n"
-	.string "learn something from it.$"
+	.string "Parece muy feliz.\p"
+	.string "Ojalá {RIVAL} pudiera verlo y\n"
+	.string "aprendiera un poco.$"
 
 PalletTown_RivalsHouse_Text_ItsQuiteFriendly::
-	.string "It's quite friendly with you.\n"
-	.string "Keep being good to it!$"
+	.string "Se muestra muy cariñoso contigo.\n"
+	.string "¡Sigue tratándolo así de bien!$"
 
 PalletTown_RivalsHouse_Text_ItsWarmingUpToYou::
-	.string "It's warming up to you.\n"
-	.string "Trust must be growing between you.$"
+	.string "Está empezando a cogerte cariño.\n"
+	.string "Seguro que confía cada vez más en ti.$"
 
 PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet::
-	.string "It's not quite familiar with you\n"
-	.string "yet.\p"
-	.string "Pokémon are all quite wary when\n"
-	.string "you first get them.$"
+	.string "Aún no se ha acostumbrado a ti.\p"
+	.string "Todos los Pokémon son algo\n"
+	.string "desconfiados al principio.$"
 
 PalletTown_RivalsHouse_Text_DontLikeWayItGlaresAtYou::
-	.string "{PLAYER}, I don't like the way it\n"
-	.string "glares at you.\p"
-	.string "Could you try being a little nicer\n"
-	.string "to it?$"
+	.string "{PLAYER}, no me gusta cómo te\n"
+	.string "mira.\p"
+	.string "¿Podrías intentar tratarlo un poco\n"
+	.string "mejor?$"
 
 PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
-	.string "…Um, it's not easy for me to say\n"
-	.string "this, but…\p"
-	.string "Is there some reason why your\n"
-	.string "Pokémon would hate you so much?$"
+	.string "… Mmm, no me resulta fácil decirte\n"
+	.string "esto, pero…\p"
+	.string "¿Hay algún motivo por el que tu\n"
+	.string "Pokémon te odie tanto?$"
 
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
-	.string "“The lovely and sweet\n"
+	.string "“El dulce y adorable\n"
 	.string "Clefairy”$"
 

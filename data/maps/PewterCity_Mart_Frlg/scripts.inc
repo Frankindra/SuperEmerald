@@ -34,13 +34,13 @@ PewterCity_Mart_Items::
 	end
 
 PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy::
-	.string "A shady old guy sucked me into\n"
-	.string "buying this weird fish Pokémon!\p"
-	.string "It's totally weak and it cost ¥500!$"
+	.string "¡Un viejo sospechoso me convenció\n"
+	.string "para comprar este pez Pokémon raro!\p"
+	.string "¡Es debilísimo y me costó 500¥!$"
 
 PewterCity_Mart_Text_GoodThingsIfRaiseMonsDiligently::
-	.string "Good things can happen if you raise\n"
-	.string "Pokémon diligently.\p"
-	.string "Even the weak ones can surprise\n"
-	.string "you if you don't give up on them.$"
+	.string "Pueden pasar cosas buenas si crías\n"
+	.string "a tus Pokémon con esmero.\p"
+	.string "Hasta los más débiles pueden darte\n"
+	.string "una sorpresa si no te rindes.$"
 

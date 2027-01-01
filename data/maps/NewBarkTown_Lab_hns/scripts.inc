@@ -15,11 +15,11 @@ NewBarkTown_EventScript_Aide1::
 	end
 
 NewBarkTown_Lab_Text_AideAlwaysBusy::
-	.string "There are only three of us, so\n"
-	.string "we're always busy.$"
+	.string "Solo somos tres, así que siempre\n"
+	.string "estamos ocupados.$"
 
 NewBarkTown_Lab_Text_ShowTogepi1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, you look great!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}, tienes buen aspecto!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_Lab_EventScript_Elm::
 	lock
@@ -54,12 +54,12 @@ NewBarkTown_Lab_EventScript_ElmSafari::
 	return
 
 NewBarkTown_Lab_Text_ElmSafari:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, Baoba from the\n"
-	.string "Safari Zone called me earlier.\p"
-	.string "The construction work there is\n"
-	.string "finally done! There's a new area\l"
-	.string "with Pokémon from the Paldea region.\p"
-	.string "You should go and see them!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, Baoba, de la Zona\n"
+	.string "Safari, me llamó antes.\p"
+	.string "¡Por fin acabaron las obras! Hay\n"
+	.string "una zona nueva con Pokémon de la\l"
+	.string "región de Paldea.\p"
+	.string "¡Deberías ir a verlos!$"
 
 @ Super Emerald: Mega Stones for the Johto starters, once per save
 NewBarkTown_Lab_EventScript_ElmMegaStones::
@@ -77,31 +77,31 @@ NewBarkTown_Lab_EventScript_ElmMegaStonesNoRoom::
 	return
 
 NewBarkTown_Lab_Text_ElmMegaStones:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've been studying Mega\n"
-	.string "Evolution in Johto's first partners.\p"
-	.string "These stones react to Meganium and\n"
-	.string "Feraligatr. I'd like you to have them!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Estudio la Megaevolución\n"
+	.string "de los iniciales de Johto.\p"
+	.string "Estas piedras reaccionan con\n"
+	.string "Meganium y Feraligatr. ¡Tómalas!$"
 
 NewBarkTown_Lab_Text_ElmMegaStonesAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hold one and use your\n"
-	.string "Mega Ring in battle. Tell me how it\l"
-	.string "goes!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Equipa una y usa tu\n"
+	.string "Megapulsera en combate. ¡Ya me\l"
+	.string "contarás!$"
 
 NewBarkTown_Lab_Text_ElmMegaStonesNoRoom:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full! Make\n"
-	.string "some room and come back to see me.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tienes la Mochila llena!\n"
+	.string "Haz sitio y vuelve a verme.$"
 
 NewBarkTown_Lab_Text_ElmRocket:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An officer in Goldenrod\n"
-	.string "is looking into trouble near Azalea.\p"
-	.string "If you want to help, ask him what\n"
-	.string "he knows about Slowpoke Well.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Un agente de Ciudad\n"
+	.string "Trigal investiga un lío en Azalea.\p"
+	.string "Si quieres ayudar, pregúntale qué\n"
+	.string "sabe del Pozo Slowpoke.$"
 
 NewBarkTown_Lab_Text_ElmBirch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Prof. Birch called from Hoenn.\n"
-	.string "He has something for you, champion.\p"
-	.string "Drop by his lab in Littleroot Town\n"
-	.string "when you're back in Hoenn!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llamó el Prof. Abedul de\n"
+	.string "Hoenn. Tiene algo para ti, Campeón.\p"
+	.string "Pásate por su lab. en Villa Raíz\n"
+	.string "cuando vuelvas a Hoenn.$"
 
 NewBarkTown_Lab_EventScript_ElmTalk::
 	msgbox NewBarkTown_Lab_Text_ShowTogepi1, MSGBOX_DEFAULT
@@ -109,33 +109,33 @@ NewBarkTown_Lab_EventScript_ElmTalk::
 	end
 
 NewBarkTown_Lab_Text_ElmPass:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You beat the Johto\n"
-	.string "LEAGUE? Congratulations!\p"
-	.string "Here, this is a little present.\n"
-	.string "It's a PASS for the Magnet Train.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¿Venciste en la\n"
+	.string "LIGA de Johto? ¡Enhorabuena!\p"
+	.string "Toma este detallito. Es un PASE\n"
+	.string "para el Magnetotrén.$"
 
 NewBarkTown_Lab_Text_ElmPassAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Magnet Train leaves from\n"
-	.string "Goldenrod City and goes all the way\l"
-	.string "to Saffron City in Kanto.\p"
-	.string "Go and see what Pokémon live there!\p"
-	.string "Oh, and Prof. Birch called from\n"
-	.string "Hoenn. He has something for you.\p"
-	.string "Drop by his lab in Littleroot Town\n"
-	.string "when you're back in Hoenn!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Elm:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Magnetotrén sale de\n"
+	.string "Ciudad Trigal y llega hasta\l"
+	.string "Ciudad Azafrán, en Kanto.\p"
+	.string "¡Ve a ver qué Pokémon viven allí!\p"
+	.string "Ah, y llamó el Prof. Abedul desde\n"
+	.string "Hoenn. Tiene algo para ti.\p"
+	.string "Pásate por su lab. en Villa Raíz\n"
+	.string "cuando vuelvas a Hoenn.$"
 
 NewBarkTown_Lab_Text_AideSave::
-	.string "Don't forget to save your game\n"
-	.string "regularly!\p"
-	.string "Press the START button, then\n"
-	.string "SAVE the game!$"
+	.string "¡No olvides guardar la partida\n"
+	.string "con frecuencia!\p"
+	.string "¡Pulsa el botón START y luego\n"
+	.string "GUARDAR!$"
 
 SE_J_NewBarkTown_Lab_hns_NewBarkTown_EventScript_Aide2::
 	msgbox NewBarkTown_Lab_Text_AideSave, MSGBOX_NPC
 	end
 
 NewBarkTown_Lab_Text_ShouldntTouch::
-	.string "Probably shouldn't touch!$"
+	.string "¡Mejor no tocar esto!$"
 
 NewBarkTown_Lab_EventScript_HealingMachine1::
 	lock

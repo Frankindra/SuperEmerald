@@ -60,30 +60,30 @@ BXPY_Script_CheckErrors_16:
 
 
 DebugBXPY_Text_0:
-	.string "yes$"
+	.string "sí$"
 
 BXPY_Script_CheckErrors_Text_0:
-	.string "You have too many Pokémon in your\n"
-	.string "party. You cannot have more than\l"
+	.string "Llevas demasiados Pokémon en el\n"
+	.string "equipo. No puedes tener más de\l"
 	.string "{STR_VAR_1}.$"
 
 BXPY_Script_CheckErrors_Text_1:
-	.string "You must have {STR_VAR_1} healthy\n"
-	.string "Pokémon in your party to battle!$"
+	.string "¡Debes tener {STR_VAR_1} Pokémon\n"
+	.string "sanos en tu equipo para combatir!$"
 
 BXPY_Script_CheckErrors_Text_2:
-	.string "All of the Pokémon in your party must be\n"
-	.string "of unique species.\l"
+	.string "Todos los Pokémon de tu equipo\n"
+	.string "deben ser de especies distintas.\l"
 	.string "{STR_VAR_1}\l"
-	.string "appear more than once.$"
+	.string "aparece más de una vez.$"
 
 BXPY_Script_CheckErrors_Text_3:
-	.string "All of the held items in your party must\n"
-	.string "be unique.\l"
+	.string "Todos los objetos equipados\n"
+	.string "deben ser distintos.\l"
 	.string "{STR_VAR_1}\l"
-	.string "appear more than once.$"
+	.string "aparece más de una vez.$"
 
 BXPY_Script_CheckErrors_Text_4:
-	.string "Some Pokémon are restricted from\n"
-	.string "entering. You cannot bring\l"
+	.string "Hay Pokémon que tienen restringida\n"
+	.string "la entrada. No puedes llevar a\l"
 	.string "{STR_VAR_1}.$"

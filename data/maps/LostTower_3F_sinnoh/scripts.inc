@@ -8,16 +8,16 @@ LostTower_3F_EventScript_Leonard::
 	end
 
 LostTower_3F_Text_LeonardPost::
-	.string "The desire to do battle lingers on…\p"
-	.string "Do such spirits of Pokémon still roam\n"
-	.string "within these walls?$"
+	.string "Las ganas de combatir perduran…\p"
+	.string "¿Seguirán vagando entre estos muros\n"
+	.string "los espíritus de los Pokémon?$"
 
 LostTower_3F_Text_LeonardDefeat::
-	.string "Hunh?! What was I just doing?!$"
+	.string "¿Eh? ¡¿Qué estaba haciendo?!$"
 
 LostTower_3F_Text_LeonardIntro::
-	.string "I can't explain it… Being here compels\n"
-	.string "me to battle!$"
+	.string "No sé explicarlo… ¡Estar aquí me\n"
+	.string "impulsa a combatir!$"
 
 LostTower_3F_EventScript_Kirby::
 	trainerbattle_single TRAINER_TIMOTHY_3_SINNOH, LostTower_3F_Text_KirbyIntro, LostTower_3F_Text_KirbyDefeat
@@ -25,16 +25,17 @@ LostTower_3F_EventScript_Kirby::
 	end
 
 LostTower_3F_Text_KirbyPost::
-	.string "I'm not doing my Pokémon any favors by\n"
-	.string "ruining its memory like this…\p"
-	.string "I can't be wallowing around forever. I\n"
-	.string "gotta move on and turn the page.$"
+	.string "No le hago ningún favor a mi\n"
+	.string "Pokémon manchando así su recuerdo…\p"
+	.string "No puedo lamentarme para siempre.\n"
+	.string "Tengo que seguir adelante y pasar\l"
+	.string "página.$"
 
 LostTower_3F_Text_KirbyDefeat::
-	.string "Gwaaaaaah!$"
+	.string "¡Guaaaaaah!$"
 
 LostTower_3F_Text_KirbyIntro::
-	.string "My Pokémon were taken from me… Team\n"
-	.string "Galactic did it…\p"
-	.string "Ever since, I've never forgiven their\n"
-	.string "faces…$"
+	.string "Me arrebataron a mis Pokémon… Fue\n"
+	.string "el Equipo Galaxia…\p"
+	.string "Desde entonces, no he podido\n"
+	.string "olvidar sus caras…$"

@@ -699,66 +699,70 @@ PetalburgCity_EventScript_GymBoy::
 	end
 
 PetalburgCity_Text_WhereIsWally:
-	.string "Where has our Wally gone?\p"
-	.string "We have to leave for Verdanturf Town\n"
-	.string "very soon…$"
+	.string "¿Adónde habrá ido nuestro Blasco?\p"
+	.string "Tenemos que salir hacia Pueblo\n"
+	.string "Verdegal muy pronto…$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
-	.string "Hiya! Are you maybe…\n"
-	.string "A rookie trainer?\p"
-	.string "Do you know what Pokémon trainers\n"
-	.string "do when they reach a new town?\p"
-	.string "They first check what kind of gym\n"
-	.string "is in the town.$"
+	.string "¡Hola! ¿Eres acaso…\n"
+	.string "un Entrenador novato?\p"
+	.string "¿Sabes qué hacen los Entrenadores\n"
+	.string "Pokémon al llegar a un nuevo pueblo?\p"
+	.string "Lo primero es comprobar qué clase\n"
+	.string "de Gimnasio hay en él.$"
 
 PetalburgCity_Text_ThisIsPetalburgGym:
-	.string "See? This is Petalburg City's gym.$"
+	.string "¿Ves? Este es el Gimnasio de\n"
+	.string "Ciudad Petalia.$"
 
 PetalburgCity_Text_ThisIsGymSign:
-	.string "This is the GYM's sign. Look for it\n"
-	.string "whenever you're looking for a GYM.$"
+	.string "Este es el cartel del GIMNASIO.\n"
+	.string "Búscalo siempre que quieras dar\l"
+	.string "con un GIMNASIO.$"
 
 PetalburgCity_Text_WaterReflection:
-	.string "My face is reflected in the water.\p"
-	.string "It's a shining grin full of hope…\p"
-	.string "Or it could be a look of somber silence\n"
-	.string "struggling with fear…\p"
-	.string "What do you see reflected in your face?$"
+	.string "Mi cara se refleja en el agua.\p"
+	.string "Es una sonrisa radiante llena de\n"
+	.string "esperanza…\p"
+	.string "O podría ser una mirada sombría\n"
+	.string "que lucha contra el miedo…\p"
+	.string "¿Qué ves reflejado en tu cara?$"
 
 PetalburgCity_Text_FullPartyExplanation:
-	.string "Let's say you have six Pokémon.\n"
-	.string "If you catch another one…\p"
-	.string "It is automatically sent to a STORAGE\n"
-	.string "BOX over a PC connection.$"
+	.string "Pongamos que tienes seis Pokémon.\n"
+	.string "Si atrapas otro más…\p"
+	.string "Se envía automáticamente a una CAJA\n"
+	.string "mediante conexión con un PC.$"
 
 PetalburgCity_Text_GymSign:
-	.string "Petalburg City POKéMON GYM\n"
-	.string "Leader: Norman\l"
-	.string "“A man in pursuit of power!”$"
+	.string "GIMNASIO POKéMON de Ciudad Petalia\n"
+	.string "Líder: Norman\l"
+	.string "“¡Un hombre en busca del poder!”$"
 
 PetalburgCity_Text_CitySign:
-	.string "Petalburg City\n"
-	.string "“Where people mingle with nature.”$"
+	.string "Ciudad Petalia\n"
+	.string "“Donde la gente convive con la\l"
+	.string "naturaleza.”$"
 
 PetalburgCity_Text_WallyHouseSign:
-	.string "Wally's HOUSE$"
+	.string "CASA de Blasco$"
 
 PetalburgCity_Text_AreYouATrainer:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Excuse me!\p"
-	.string "Let me guess, from the way you're\n"
-	.string "dressed, are you a Pokémon trainer?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Treto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Disculpa!\p"
+	.string "A ver si acierto por cómo vistes…\n"
+	.string "¿Eres Entrenador Pokémon?$"
 
 PetalburgCity_Text_WellMaybeNot:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … …\p"
-	.string "Well, maybe not.\n"
-	.string "Your clothes aren't all that dirty.\p"
-	.string "You're either a rookie trainer,\n"
-	.string "or maybe you're just an ordinary kid.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Treto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … … … … … …\p"
+	.string "Bueno, quizá no.\n"
+	.string "Tu ropa no está nada sucia.\p"
+	.string "O eres un Entrenador novato, o\n"
+	.string "tal vez solo un chaval normal.$"
 
 PetalburgCity_Text_ImLookingForTalentedTrainers:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm roaming the land in search of\n"
-	.string "talented trainers.\p"
-	.string "I'm sorry to have taken your time.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Treto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Recorro la región en busca de\n"
+	.string "Entrenadores con talento.\p"
+	.string "Disculpa que te haya robado tiempo.$"
 
 @ Super Emerald: as in ORAS, Steven gives the Mega Ring after Norman's Gym
 @ Super Emerald: Steven comes to the door the player walks out of. After Norman, Wally's dad
@@ -828,35 +832,36 @@ PetalburgCity_Movement_StevenLeave:
 	step_end
 
 PetalburgCity_Text_StevenMegaRing:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, {PLAYER}{KUN}.\n"
-	.string "So you beat your father, Norman!\p"
-	.string "I had a feeling you would.\n"
-	.string "That's why I came all this way.\p"
-	.string "There's a power that only Pokémon\n"
-	.string "and trainers who trust each other\l"
-	.string "can awaken. MEGA EVOLUTION.\p"
-	.string "I want you to have this.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola, {PLAYER}{KUN}.\n"
+	.string "¡Venciste a tu padre, Norman!\p"
+	.string "Presentía que lo lograrías.\n"
+	.string "Por eso he venido hasta aquí.\p"
+	.string "Hay un poder que solo los Pokémon y\n"
+	.string "Entrenadores que se tienen confianza\l"
+	.string "pueden despertar: la MEGAEVOLUCIÓN.\p"
+	.string "Quiero que te quedes esto.$"
 
 PetalburgCity_Text_StevenExplainMegaRing:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That MEGA RING holds a KEY\n"
-	.string "STONE.\p"
-	.string "Remember the stones I found in\n"
-	.string "Granite Cave? The ones that fell\l"
-	.string "from the sky?\p"
-	.string "I studied them. They're MEGA STONES!\n"
-	.string "Each one works with a particular\l"
-	.string "kind of Pokémon.\p"
-	.string "Give a Pokémon its MEGA STONE.\n"
-	.string "With your KEY STONE, you can make\l"
-	.string "it MEGA EVOLVE once per battle.\p"
-	.string "Choose FIGHT and press START on\n"
-	.string "the move selection screen.\p"
-	.string "When the MEGA symbol lights up,\n"
-	.string "choose a move to MEGA EVOLVE!\p"
-	.string "The shower scattered them all over\n"
-	.string "Hoenn. Keep your eyes open!\p"
-	.string "A few fell on Route 114, past\n"
-	.string "Fallarbor Town. The stone for your\l"
-	.string "first partner might be there!\p"
-	.string "Well, I'm off to look for rare\n"
-	.string "stones. See you around, {PLAYER}{KUN}!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ese MEGA-ARO lleva una\n"
+	.string "PIEDRA ACTIVADORA.\p"
+	.string "¿Recuerdas las piedras que hallé en\n"
+	.string "la Cueva Granito? ¿Las que cayeron\l"
+	.string "del cielo?\p"
+	.string "Las estudié. ¡Son MEGAPIEDRAS!\n"
+	.string "Cada una funciona con una especie\l"
+	.string "de Pokémon concreta.\p"
+	.string "Equipa a un Pokémon su MEGAPIEDRA.\n"
+	.string "Con tu PIEDRA ACTIVADORA podrás\l"
+	.string "hacerlo MEGAEVOLUCIONAR\l"
+	.string "una vez por combate.\p"
+	.string "Elige LUCHA y pulsa START en la\n"
+	.string "pantalla de movimientos.\p"
+	.string "Cuando brille el símbolo MEGA,\n"
+	.string "elige un ataque y MEGAEVOLUCIONA.\p"
+	.string "La lluvia las esparció por todo\n"
+	.string "Hoenn. ¡No pierdas detalle!\p"
+	.string "Algunas cayeron en la Ruta 114,\n"
+	.string "pasado Pueblo Pardal. ¡La de tu\l"
+	.string "primer compañero puede estar allí!\p"
+	.string "En fin, me voy a buscar piedras\n"
+	.string "raras. ¡Nos vemos, {PLAYER}{KUN}!$"

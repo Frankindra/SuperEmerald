@@ -21,11 +21,13 @@ SE_EventScript_Starters_UNOVA::
 	end
 
 SE_Text_Starters_UNOVA:
-	.string "I study Pokémon from the Unova region.\p"
-	.string "These three were born at our lab,\n"
-	.string "but they need a trainer to grow up.\p"
-	.string "Snivy, Tepig and Oshawott…\n"
-	.string "Please take care of all three!$"
+	.string "Estudio los Pokémon de la región\n"
+	.string "de Teselia.\p"
+	.string "Estos tres nacieron en nuestro\n"
+	.string "laboratorio, pero necesitan un\l"
+	.string "Entrenador para crecer.\p"
+	.string "Snivy, Tepig y Oshawott…\n"
+	.string "¡Por favor, cuida de los tres!$"
 
 SE_EventScript_Starters_KALOS::
 	lock
@@ -49,11 +51,13 @@ SE_EventScript_Starters_KALOS::
 	end
 
 SE_Text_Starters_KALOS:
-	.string "I study Pokémon from the Kalos region.\p"
-	.string "These three were born at our lab,\n"
-	.string "but they need a trainer to grow up.\p"
-	.string "Chespin, Fennekin and Froakie…\n"
-	.string "Please take care of all three!$"
+	.string "Estudio los Pokémon de la región\n"
+	.string "de Kalos.\p"
+	.string "Estos tres nacieron en nuestro\n"
+	.string "laboratorio, pero necesitan un\l"
+	.string "Entrenador para crecer.\p"
+	.string "Chespin, Fennekin y Froakie…\n"
+	.string "¡Por favor, cuida de los tres!$"
 
 SE_EventScript_Starters_PALDEA::
 	lock
@@ -77,11 +81,13 @@ SE_EventScript_Starters_PALDEA::
 	end
 
 SE_Text_Starters_PALDEA:
-	.string "I study Pokémon from the Paldea region.\p"
-	.string "These three were born at our lab,\n"
-	.string "but they need a trainer to grow up.\p"
-	.string "Sprigatito, Fuecoco and Quaxly…\n"
-	.string "Please take care of all three!$"
+	.string "Estudio los Pokémon de la región\n"
+	.string "de Paldea.\p"
+	.string "Estos tres nacieron en nuestro\n"
+	.string "laboratorio, pero necesitan un\l"
+	.string "Entrenador para crecer.\p"
+	.string "Sprigatito, Fuecoco y Quaxly…\n"
+	.string "¡Por favor, cuida de los tres!$"
 
 SE_EventScript_Starters_GALAR::
 	lock
@@ -105,11 +111,13 @@ SE_EventScript_Starters_GALAR::
 	end
 
 SE_Text_Starters_GALAR:
-	.string "I study Pokémon from the Galar region.\p"
-	.string "These three were born at our lab,\n"
-	.string "but they need a trainer to grow up.\p"
-	.string "Grookey, Scorbunny and Sobble…\n"
-	.string "Please take care of all three!$"
+	.string "Estudio los Pokémon de la región\n"
+	.string "de Galar.\p"
+	.string "Estos tres nacieron en nuestro\n"
+	.string "laboratorio, pero necesitan un\l"
+	.string "Entrenador para crecer.\p"
+	.string "Grookey, Scorbunny y Sobble…\n"
+	.string "¡Por favor, cuida de los tres!$"
 
 SE_EventScript_Starters_ALOLA::
 	lock
@@ -133,11 +141,13 @@ SE_EventScript_Starters_ALOLA::
 	end
 
 SE_Text_Starters_ALOLA:
-	.string "I study Pokémon from the Alola region.\p"
-	.string "These three were born at our lab,\n"
-	.string "but they need a trainer to grow up.\p"
-	.string "Rowlet, Litten and Popplio…\n"
-	.string "Please take care of all three!$"
+	.string "Estudio Pokémon de la región\n"
+	.string "de Alola.\p"
+	.string "Estos tres nacieron en nuestro\n"
+	.string "laboratorio, pero necesitan un\l"
+	.string "Entrenador para crecer.\p"
+	.string "Rowlet, Litten y Popplio…\n"
+	.string "¡Cuida bien de los tres!$"
 
 SE_EventScript_StarterReceived::
 	goto_if_eq VAR_RESULT, MON_CANT_GIVE, SE_EventScript_StarterNoRoom
@@ -159,20 +169,20 @@ SE_EventScript_StartersAfter::
 	end
 
 SE_Text_StarterReceived:
-	.string "{PLAYER} received {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió a {STR_VAR_1}!$"
 
 SE_Text_StarterNoRoom:
-	.string "Oh, you'll need room for three\n"
-	.string "Pokémon in your party or PC boxes.\p"
-	.string "Come back when you've made room!$"
+	.string "Necesitarás sitio para tres\n"
+	.string "Pokémon en tu equipo o en el PC.\p"
+	.string "¡Vuelve cuando tengas espacio!$"
 
 SE_Text_StartersGiven:
-	.string "They grow strong with a trainer\n"
-	.string "who travels as much as you do!$"
+	.string "¡Se fortalecen con un Entrenador\n"
+	.string "que viaja tanto como tú!$"
 
 SE_Text_StartersAfter:
-	.string "How are the three Pokémon doing?\n"
-	.string "I'm sure they're in good hands.$"
+	.string "¿Cómo están los tres Pokémon?\n"
+	.string "Seguro que en buenas manos.$"
 
 SE_EventScript_LegendFled::
 	fadescreenswapbuffers FADE_TO_BLACK
@@ -185,8 +195,8 @@ SE_EventScript_LegendFled::
 	end
 
 SE_Text_LegendFled:
-	.string "{STR_VAR_1} vanished…\n"
-	.string "It might come back here later.$"
+	.string "{STR_VAR_1} desapareció…\n"
+	.string "Quizá vuelva aquí más tarde.$"
 
 SE_EventScript_Leg_VICTINI::
 	lock
@@ -1450,11 +1460,11 @@ SE_EventScript_GiveZygardeCube::
 	end
 
 SE_Text_ZygardeCubeFound:
-	.string "Something was left where Zygarde\n"
-	.string "was standing…$"
+	.string "Había algo donde estaba\n"
+	.string "Zygarde…$"
 
 SE_Text_ZygardeCubeExplain:
-	.string "Use the Zygarde Cube on Zygarde to\n"
-	.string "change its Form or its Ability.\p"
-	.string "With Power Construct, it becomes\n"
-	.string "its Complete Forme in battle!$"
+	.string "Usa el Cubo de Zygarde en Zygarde\n"
+	.string "para cambiar su forma o habilidad.\p"
+	.string "¡Con Agrupamiento adopta su\n"
+	.string "Forma Completa en combate!$"

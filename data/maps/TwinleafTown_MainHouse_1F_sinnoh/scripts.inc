@@ -13,15 +13,15 @@ TwinleafTown_MainHouse_1F_EventScript_Mom::
 	end
 
 TwinleafTown_MainHouse_1F_Text_SNMomRest::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! You must be the champion\n"
-	.string "from Hoenn everyone is talking about!\p"
-	.string "My son is out traveling with his\n"
-	.string "friend Barry, so the house is so\l"
-	.string "quiet…\p"
-	.string "Please, take a quick rest here.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mujer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh! ¡Debes de ser el Campeón\n"
+	.string "de Hoenn del que todos hablan!\p"
+	.string "Mi hijo está de viaje con su amigo\n"
+	.string "Israel, así que la casa está muy\l"
+	.string "tranquila…\p"
+	.string "Por favor, descansa un rato aquí.$"
 
 TwinleafTown_MainHouse_1F_Text_MomTalk::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Woman:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Always treat your Pokémon\n"
-	.string "with kindness.\p"
-	.string "Your Pokémon work hard, not for\n"
-	.string "themselves, but for you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mujer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trata siempre a tus Pokémon\n"
+	.string "con cariño.\p"
+	.string "¡Tus Pokémon se esfuerzan por ti,\n"
+	.string "no por ellos mismos!$"

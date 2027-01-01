@@ -10,11 +10,11 @@ SootopolisCity_House5_EventScript_Girl::
 	end
 
 SootopolisCity_House5_Text_SootopolisMtPyreConnection:
-	.string "There appears to be some connection\n"
-	.string "between Sootopolis and Mt. Pyre.\p"
-	.string "My friends and I did some research on\n"
-	.string "it at the lab where I used to work.$"
+	.string "Parece haber alguna conexión entre\n"
+	.string "Arrecípolis y el Monte Pírico.\p"
+	.string "Mis colegas y yo lo investigamos en\n"
+	.string "el laboratorio donde trabajaba.$"
 
 SootopolisCity_House5_Text_BrotherUsedToStudySea:
-	.string "My big brother used to study the sea.$"
+	.string "Mi hermano mayor estudiaba el mar.$"
 

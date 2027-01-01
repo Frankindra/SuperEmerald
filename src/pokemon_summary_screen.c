@@ -757,7 +757,7 @@ static const TaskFunc sTextPrinterTasks[] =
     [PSS_PAGE_CONTEST_MOVES] = Task_PrintContestMoves
 };
 
-static const u8 sText_Relearn[] = _("{START_BUTTON} RELEARN"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
+static const u8 sText_Relearn[] = _("{START_BUTTON} RECORDAR"); // future note: don't decap this, because it mimics the summary screen BG graphics which will not get decapped
 
 static const u8 sMemoNatureTextColor[] = _("{COLOR LIGHT_RED}{SHADOW GREEN}");
 static const u8 sMemoMiscTextColor[] = _("{COLOR WHITE}{SHADOW DARK_GRAY}"); // This is also affected by palettes, apparently
@@ -3872,7 +3872,7 @@ static void PrintHeldItemName(void)
     }
     else if (sMonSummaryScreen->summary.item == ITEM_NONE)
     {
-        StringCopy(gStringVar1, COMPOUND_STRING("NONE"));
+        StringCopy(gStringVar1, COMPOUND_STRING("NINGUNO"));
 
         if (!BXPY_SummaryScreen_ShouldShowFullItem(sMonSummaryScreen->mode))
             StringCopy(gStringVar1, BXPY_ReturnItemText(ITEM_NONE));
@@ -4322,7 +4322,21 @@ static void PrintMoveDetails(enum Move move)
         if (BXPY_ShouldHideEnemyMoves(sMonSummaryScreen->mode))
             PrintTextOnWindow(windowId, COMPOUND_STRING("???"), 6, 1, 0, 0);
         else
-            PrintTextOnWindow(windowId, GetMoveDescription(move), 6, 1, 0, 0);
+        {
+            const u8 *desc = GetMoveDescription(move);
+            u32 lines = 1;
+            for (const u8 *p = desc; *p != EOS; p++)
+                if (*p == CHAR_NEWLINE) lines++;
+            if (lines >= 3)
+            {
+                u32 fitFont = GetFontIdToFit(desc, FONT_SMALL_NARROW, 0, WindowWidthPx(windowId) - 8);
+                AddTextPrinterParameterized4(windowId, fitFont, 6, 3, 0, 0, sTextColors[0], 0, desc);
+            }
+            else
+            {
+                PrintTextOnWindowToFitPx(windowId, desc, 6, 1, 0, 0, WindowWidthPx(windowId) - 8);
+            }
+        }
         }
         else
         {
@@ -4931,8 +4945,8 @@ static inline void ShowUtilityPrompt(s16 mode)
     const u8* promptText = NULL;
     const u8* gText_SkillPageIvs = COMPOUND_STRING("IVs");
     const u8* gText_SkillPageEvs = COMPOUND_STRING("EVs");
-    const u8* gText_SkillPageStats = COMPOUND_STRING("STATS");
-    const u8* gText_Rename = COMPOUND_STRING("RENAME");
+    const u8* gText_SkillPageStats = COMPOUND_STRING("CARACT.");
+    const u8* gText_Rename = COMPOUND_STRING("RENOMBRAR");
 
     if (sMonSummaryScreen->currPageIndex == PSS_PAGE_INFO)
     {

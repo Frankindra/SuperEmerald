@@ -24,12 +24,12 @@ PokemonLeague_HallOfFame_EventScript_LanceCongratulationsAgain::
 	return
 
 PokemonLeague_HallOfFame_Text_LanceCongratulationsAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Once again, {PLAYER}, your name\n"
-	.string "joins the Hall of Fame.\p"
-	.string "This time, you earned all sixteen\n"
-	.string "badges of Johto and Kanto first.\p"
-	.string "You and your Pokémon have truly\n"
-	.string "earned this honor. Congratulations!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu nombre entra de nuevo,\n"
+	.string "{PLAYER}, en el Hall de la Fama.\p"
+	.string "Esta vez reuniste primero las 16\n"
+	.string "medallas de Johto y Kanto.\p"
+	.string "Tus Pokémon y tú os merecéis\n"
+	.string "este honor. ¡Enhorabuena!$"
 
 PokemonLeague_HallOfFame_EventScript_EnterRoom::
 	lockall
@@ -74,14 +74,14 @@ PokemonLeague_HallOfFame_Movement_EnterRoom::
 	step_end
 
 PokemonLeague_HallOfFame_Text_OakCongratulations::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This is the Pokémon\n"
-	.string "Hall of Fame.\p"
-	.string "Here we honor the LEAGUE\n"
-	.string "champions for all eternity.\p"
-	.string "Their courageous Pokémon are also\n"
-	.string "inducted here.\p"
-	.string "Today, I am honored to welcome\n"
-	.string "a new champion, {PLAYER}.\p"
-	.string "Congratulations, {PLAYER}, you and\n"
-	.string "your Pokémon are HALL OF FAMERS!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lance:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Este es el Hall de la\n"
+	.string "Fama Pokémon.\p"
+	.string "Aquí honramos para siempre a los\n"
+	.string "campeones de la LIGA.\p"
+	.string "Sus valerosos Pokémon también\n"
+	.string "quedan registrados aquí.\p"
+	.string "Hoy tengo el honor de recibir\n"
+	.string "a un nuevo campeón, {PLAYER}.\p"
+	.string "¡Enhorabuena, {PLAYER}, tú y tus\n"
+	.string "Pokémon sois del HALL DE LA FAMA!$"
 

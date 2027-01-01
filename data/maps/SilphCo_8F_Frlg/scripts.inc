@@ -24,20 +24,20 @@ SilphCo_8F_EventScript_FloorSign::
 	end
 
 SilphCo_8F_Text_WonderIfSilphIsFinished::
-	.string "I wonder if Silph is finished…$"
+	.string "Me pregunto si Silph habrá acabado…$"
 
 SilphCo_8F_Text_BackToWork::
-	.string "It took a while after the Rocket\n"
-	.string "incident, but we're back to work.$"
+	.string "Costó un tiempo tras lo del Team\n"
+	.string "Rocket, pero ya volvemos a trabajar.$"
 
 SilphCo_8F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "8F$"
+	.string "Sede Central de Silph S. A.\n"
+	.string "Planta 8$"
 
 SilphCo_8F_Text_ToRocketBossMonsAreTools::
-	.string "Team Rocket's BOSS was terribly\n"
-	.string "cruel!\p"
-	.string "To him, Pokémon were just tools to\n"
-	.string "be used.\p"
-	.string "I'm glad that tyrant never got to\n"
-	.string "run our company.$"
+	.string "¡El JEFE del Team Rocket era\n"
+	.string "terriblemente cruel!\p"
+	.string "Para él, los Pokémon no eran más\n"
+	.string "que meras herramientas.\p"
+	.string "Me alegro de que ese tirano no\n"
+	.string "llegara a dirigir la empresa.$"

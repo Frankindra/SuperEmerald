@@ -370,284 +370,284 @@ MossdeepCity_Gym_EventScript_RedFloorSwitch::
 	end
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, champion-bound\n"
+	.string "¡Ey! ¿Cómo va eso, futuro campeón\n"
 	.string "{PLAYER}?\p"
-	.string "The gym leaders here use\n"
-	.string "PSYCHIC-type Pokémon.\p"
-	.string "If you go up against them with\n"
-	.string "FIGHTING- or POISON-type Pokémon,\l"
-	.string "they'll inflict horrible damage!\p"
-	.string "Plus, they'll come at you with\n"
-	.string "outstanding combination attacks.\p"
-	.string "If you want to win, you'll need to show\n"
-	.string "them how tight you are with your\l"
-	.string "Pokémon. Go for it!$"
+	.string "Los líderes de este gimnasio usan\n"
+	.string "Pokémon de tipo PSÍQUICO.\p"
+	.string "Si sacas Pokémon de tipo LUCHA o\n"
+	.string "VENENO contra ellos, ¡te harán un\l"
+	.string "daño terrible!\p"
+	.string "Además, atacarán con combinaciones\n"
+	.string "asombrosas.\p"
+	.string "Si quieres ganar, demuéstrales lo\n"
+	.string "unido que estás a tus Pokémon.\l"
+	.string "¡A por todas!$"
 
 MossdeepCity_Gym_Text_GymGuidePostVictory:
-	.string "Wow, you're astounding!\n"
-	.string "You're one great trainer!$"
+	.string "¡Guau, eres alucinante!\n"
+	.string "¡Eres un gran entrenador!$"
 
 MossdeepCity_Gym_Text_PrestonIntro:
-	.string "Battles hinge on the strength of your\n"
-	.string "spirit! The weak-spirited will never win!$"
+	.string "¡Todo depende de la fuerza de tu\n"
+	.string "espíritu! ¡Un débil jamás ganará!$"
 
 MossdeepCity_Gym_Text_PrestonDefeat:
-	.string "I lost!\n"
-	.string "I must temper my spirit again!$"
+	.string "¡He perdido!\n"
+	.string "¡Debo templar mi espíritu otra vez!$"
 
 MossdeepCity_Gym_Text_PrestonPostBattle:
-	.string "The indecisive lose.\n"
-	.string "That's my warning to you.$"
+	.string "Los indecisos pierden.\n"
+	.string "Es mi advertencia para ti.$"
 
 MossdeepCity_Gym_Text_VirgilIntro:
-	.string "Let me see your talent!$"
+	.string "¡Déjame ver tu talento!$"
 
 MossdeepCity_Gym_Text_VirgilDefeat:
-	.string "You possess spectacular talent!$"
+	.string "¡Posees un talento espectacular!$"
 
 MossdeepCity_Gym_Text_VirgilPostBattle:
-	.string "If there are prodigies in the world,\n"
-	.string "then our gym leaders are them!\p"
-	.string "However, you may be even more talented\n"
-	.string "than them…$"
+	.string "¡Si hay prodigios en el mundo,\n"
+	.string "esos son nuestros líderes!\p"
+	.string "Sin embargo, puede que tú tengas\n"
+	.string "incluso más talento que ellos…$"
 
 MossdeepCity_Gym_Text_BlakeIntro:
-	.string "Fufufufu… Watch me levitate a Poké\n"
-	.string "Ball telekinetically!\p"
-	.string "Wrooooooooaaaar!\n"
+	.string "Jujujuju… ¡Mira cómo hago levitar\n"
+	.string "una Poké Ball por telequinesis!\p"
+	.string "¡Uoooooooh!\n"
 	.string "… … … … … … …\p"
-	.string "Sometimes, I'm out of sync…$"
+	.string "A veces no estoy sincronizado…$"
 
 MossdeepCity_Gym_Text_BlakeDefeat:
-	.string "My Pokémon battling skills are out\n"
-	.string "of sync, too!$"
+	.string "¡Mis habilidades de combate también\n"
+	.string "están desincronizadas!$"
 
 MossdeepCity_Gym_Text_BlakePostBattle:
-	.string "A Poké Ball was too heavy to lift\n"
-	.string "psychically. But this dust bunny…\p"
-	.string "Whoooooooooooooooh!\n"
+	.string "Una Poké Ball pesaba demasiado.\n"
+	.string "Pero esta pelusa…\p"
+	.string "¡Fuuuuuuuuuuuuuh!\n"
 	.string "… … … … … …\p"
-	.string "No, I'm not cheating!\n"
-	.string "I didn't blow on it! Honestly!$"
+	.string "¡No, no hago trampas!\n"
+	.string "¡No he soplado! ¡De verdad!$"
 
 MossdeepCity_Gym_Text_HannahIntro:
-	.string "When you lose to me, don't be too hard\n"
-	.string "on yourself.\p"
-	.string "It's not that you're weak--I'm just\n"
-	.string "too strong!$"
+	.string "Cuando pierdas contra mí, no seas\n"
+	.string "duro contigo mismo.\p"
+	.string "No es que tú seas débil, ¡es que yo\n"
+	.string "soy demasiado fuerte!$"
 
 MossdeepCity_Gym_Text_HannahDefeat:
-	.string "You're just too strong!$"
+	.string "¡Eres demasiado fuerte!$"
 
 MossdeepCity_Gym_Text_HannahPostBattle:
-	.string "I'm not going to get down on myself for\n"
-	.string "losing. I just need to train harder.\p"
-	.string "Positive thinking--that's my strong\n"
-	.string "point!$"
+	.string "No voy a venirme abajo por perder.\n"
+	.string "Solo necesito entrenar más duro.\p"
+	.string "Pensar en positivo: ¡ese es mi\n"
+	.string "punto fuerte!$"
 
 MossdeepCity_Gym_Text_SamanthaIntro:
-	.string "I see it…\n"
-	.string "I see your future…\p"
-	.string "If you can beat me, I will tell you\n"
-	.string "your future!$"
+	.string "Lo veo…\n"
+	.string "Veo tu futuro…\p"
+	.string "¡Si logras vencerme, te diré\n"
+	.string "tu futuro!$"
 
 MossdeepCity_Gym_Text_SamanthaDefeat:
-	.string "I surrender!$"
+	.string "¡Me rindo!$"
 
 MossdeepCity_Gym_Text_SamanthaPostBattle:
-	.string "You will wage a terrifically intense\n"
-	.string "battle with our gym leaders…\p"
-	.string "The result…\n"
-	.string "You won't hear it from me!$"
+	.string "Librarás un combate terriblemente\n"
+	.string "intenso contra nuestros líderes…\p"
+	.string "El resultado…\n"
+	.string "¡No saldrá de mi boca!$"
 
 MossdeepCity_Gym_Text_MauraIntro:
-	.string "The roads you have traveled…\n"
-	.string "What you have experienced…\p"
-	.string "Come at me with everything you've\n"
-	.string "learned!$"
+	.string "Los caminos que has recorrido…\n"
+	.string "Todo lo que has vivido…\p"
+	.string "¡Ven a por mí con todo lo que has\n"
+	.string "aprendido!$"
 
 MossdeepCity_Gym_Text_MauraDefeat:
-	.string "You've traveled a path of greatness!$"
+	.string "¡Has recorrido un camino grandioso!$"
 
 MossdeepCity_Gym_Text_MauraPostBattle:
-	.string "A bright future awaits those who have\n"
-	.string "worked diligently.\p"
-	.string "For those who lazed idly, there is\n"
-	.string "only despair at the end.\p"
-	.string "What goes around comes around…$"
+	.string "Un futuro brillante aguarda a\n"
+	.string "quienes trabajan con ahínco.\p"
+	.string "Para quienes holgazanean, solo hay\n"
+	.string "desesperación al final.\p"
+	.string "Quien siembra, recoge…$"
 
 MossdeepCity_Gym_Text_SylviaIntro:
-	.string "Even at the risk of life, I will win\n"
-	.string "this battle!$"
+	.string "¡Aunque me juegue la vida, ganaré\n"
+	.string "este combate!$"
 
 MossdeepCity_Gym_Text_SylviaDefeat:
-	.string "What you do…\n"
-	.string "It horrifies me…$"
+	.string "Lo que haces…\n"
+	.string "Me horroriza…$"
 
 MossdeepCity_Gym_Text_SylviaPostBattle:
-	.string "How dare you beat me…\p"
-	.string "It won't be my fault if something\n"
-	.string "horrible befalls you…$"
+	.string "Cómo te atreves a vencerme…\p"
+	.string "No será culpa mía si te ocurre\n"
+	.string "algo horrible…$"
 
 MossdeepCity_Gym_Text_NateIntro:
-	.string "Hohoho.\p"
-	.string "You need me to show you how tenacious\n"
-	.string "the PSYCHIC type can be.$"
+	.string "Jo, jo, jo.\p"
+	.string "Necesitas que te demuestre lo tenaz\n"
+	.string "que puede ser el tipo PSÍQUICO.$"
 
 MossdeepCity_Gym_Text_NateDefeat:
-	.string "Oh! My, my!\n"
-	.string "Your battle style is fantastic!$"
+	.string "¡Oh, vaya, vaya!\n"
+	.string "¡Tu estilo de combate es increíble!$"
 
 MossdeepCity_Gym_Text_NatePostBattle:
-	.string "I… I don't let defeat rattle m-me,\n"
-	.string "however b-badly.$"
+	.string "Y-yo no dejo que una derrota me\n"
+	.string "afecte, por m-mala que sea.$"
 
 MossdeepCity_Gym_Text_KathleenIntro:
-	.string "Let me show you a perfectly awful,\n"
-	.string "horrifying time!$"
+	.string "¡Déjame hacerte pasar un rato\n"
+	.string "verdaderamente espantoso!$"
 
 MossdeepCity_Gym_Text_KathleenDefeat:
-	.string "N-nooooo!$"
+	.string "¡N-nooooo!$"
 
 MossdeepCity_Gym_Text_KathleenPostBattle:
-	.string "Your vitality is contagious!\n"
-	.string "Get away from me quickly!$"
+	.string "¡Tu vitalidad es contagiosa!\n"
+	.string "¡Aléjate de mí rápido!$"
 
 MossdeepCity_Gym_Text_CliffordIntro:
-	.string "I may be past my prime, but I suggest\n"
-	.string "you not patronize me.$"
+	.string "Puede que ya haya pasado mi mejor\n"
+	.string "momento, pero no me subestimes.$"
 
 MossdeepCity_Gym_Text_CliffordDefeat:
-	.string "Ah, you overflow with the power\n"
-	.string "of youth!$"
+	.string "¡Ah, rebosas la fuerza de la\n"
+	.string "juventud!$"
 
 MossdeepCity_Gym_Text_CliffordPostBattle:
-	.string "It seems that I could not overcome\n"
-	.string "your youthful energy.$"
+	.string "Parece que no he podido superar\n"
+	.string "tu energía juvenil.$"
 
 MossdeepCity_Gym_Text_MaceyIntro:
-	.string "You're not getting through to the end!\n"
-	.string "Not if I can help it!$"
+	.string "¡No vas a llegar hasta el final!\n"
+	.string "¡No mientras yo pueda evitarlo!$"
 
 MossdeepCity_Gym_Text_MaceyDefeat:
-	.string "How could you be so ludicrously\n"
-	.string "strong?$"
+	.string "¿Cómo puedes ser tan absurdamente\n"
+	.string "fuerte?$"
 
 MossdeepCity_Gym_Text_MaceyPostBattle:
-	.string "Humph! You may be strong, but you're\n"
-	.string "not suitable for the PSYCHIC type!\p"
-	.string "The way you battle is somehow brutal!$"
+	.string "¡Jum! ¡Serás fuerte, pero no sirves\n"
+	.string "para el tipo PSÍQUICO!\p"
+	.string "¡Tu forma de combatir es muy bruta!$"
 
 MossdeepCity_Gym_Text_NicholasIntro:
-	.string "Wroooar! Have a taste of my super\n"
-	.string "Pokémon hard-battling power!$"
+	.string "¡Uooooh! ¡Prueba mi superpoder\n"
+	.string "de combate duro con Pokémon!$"
 
 MossdeepCity_Gym_Text_NicholasDefeat:
-	.string "Oh!\n"
-	.string "Done in!$"
+	.string "¡Oh!\n"
+	.string "¡Derrotado!$"
 
 MossdeepCity_Gym_Text_NicholasPostBattle:
-	.string "All right! I think I'll develop a special\n"
-	.string "invincible Pokémon power next.$"
+	.string "¡Vale! Ahora creo que desarrollaré\n"
+	.string "un poder Pokémon invencible.$"
 
 MossdeepCity_Gym_Text_TateAndLizaIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hehehe… Were you surprised?\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu… Were you surprised?\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That there are two gym leaders?\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That there are two gym leaders?\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're twins!\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're twins!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We don't need to talk because…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can each determine what…\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The other is thinking…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} All in our minds!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This combination of ours…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Can you beat it?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Je, je, je… ¿Te sorprendiste?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ju, ju, ju… ¿Te sorprendiste?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿De que haya dos líderes?\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿De que haya dos líderes?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Somos gemelos!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Somos gemelos!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No nos hace falta hablar…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Porque sabemos lo que…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Piensa el otro…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Solo con la mente!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nuestra combinación…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Podrás vencerla?$"
 
 MossdeepCity_Gym_Text_TateAndLizaDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What?! Our combination…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Was shattered!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It can't be helped. You've won…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, in recognition, take this.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué? ¡Nuestra combinación…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha quedado destrozada!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Qué remedio. Has ganado…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Como recompensa, toma esto.$"
 
 MossdeepCity_Gym_Text_ReceivedMindBadge:
-	.string "{PLAYER} received the Mind Badge\n"
-	.string "from Tate and Liza.$"
+	.string "{PLAYER} recibió la Medalla Mente\n"
+	.string "de Vito y Leti.$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Mind Badge enhances the\n"
-	.string "SP. ATK and SP. DEF of Pokémon.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It also lets you use the HM move\n"
-	.string "DIVE outside of battle.\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You should also take this, too.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La Medalla Mente mejora el\n"
+	.string "AT. ESP. y DEF. ESP. de Pokémon.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} También permite usar la MO\n"
+	.string "BUCEO fuera de combate.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Además, llévate esto también.$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That TM04 contains…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} CALM MIND!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It raises SP. ATK and…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It raises SP. DEF!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's a move that's perfect…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} For PSYCHIC Pokémon!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esa MT04 contiene…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡PAZ MENTAL!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sube el AT. ESP. y…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sube la DEF. ESP.!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Es un movimiento ideal…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Para Pokémon PSÍQUICO!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:
-	.string "Registered gym leaders Tate & Liza\n"
-	.string "in the PokéNav.$"
+	.string "Registrados los Líderes Vito y Leti\n"
+	.string "en el PokéNav.$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Looks like the bond between you\n"
-	.string "and your Pokémon is far stronger than\l"
-	.string "the bond that we share as twins.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You will become even stronger!\n"
-	.string "We've battled you, so we know.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parece que el vínculo que\n"
+	.string "te une a tus Pokémon es más fuerte\l"
+	.string "que el nuestro como gemelos.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te harás aún más fuerte!\n"
+	.string "¡Lo sabemos tras combatir contigo!$"
 
 MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hehehe… Were you surprised?\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That there are two gym leaders?\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oops, you have only one…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon that can battle.\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We can't battle that way!\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If you want to challenge us,\n"
-	.string "bring some more Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Je, je, je… ¿Te sorprendió?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Que haya dos Líderes?\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vaya, solo tienes un…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon que pueda combatir.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Así no podemos luchar!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si quieres desafiarnos,\n"
+	.string "trae algún Pokémon más.$"
 
 MossdeepCity_Gym_Text_GymStatue:
-	.string "Mossdeep City POKéMON GYM$"
+	.string "GIMNASIO POKéMON de CIUDAD ALGARIA$"
 
 MossdeepCity_Gym_Text_GymStatueCertified:
-	.string "Mossdeep City POKéMON GYM\p"
-	.string "Liza AND Tate's CERTIFIED TRAINERS:\n"
-	.string "{PLAYER}$"
+	.string "GIMNASIO POKéMON de CIUDAD ALGARIA\p"
+	.string "ENTRENADORES CERTIFICADOS\n"
+	.string "por Leti y Vito: {PLAYER}$"
 
 MossdeepCity_Gym_Text_TateAndLizaPreRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon…\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} By changing the party's mix…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The battle style changes.\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But me…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But me…\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll always be with Liza!\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll always be with Tate!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Our combination…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We'll show you again and again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al cambiar el equipo…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cambia el estilo de lucha.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero yo…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero yo…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Siempre estaré con Leti!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Siempre estaré con Vito!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nuestra combinación…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡La verás una y otra vez!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchDefeat:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You and your Pokémon…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} It's as if you were siblings!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tú y tus Pokémon…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Parece que fuerais hermanos!$"
 
 MossdeepCity_Gym_Text_TateAndLizaPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You can knock us down,\n"
-	.string "but we'll never stay down!\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Because the two of us,\n"
-	.string "we always support each other!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Podrás derribarnos,\n"
+	.string "¡pero siempre nos levantaremos!\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Porque los dos siempre\n"
+	.string "nos apoyamos mutuamente!$"
 
 MossdeepCity_Gym_Text_TateAndLizaRematchNeedTwoMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're back again…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're back again…\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} To give us a rematch.\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} To give us a rematch.\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} For our match…\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You brought just one Pokémon!\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You brought just one Pokémon!\p"
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tate:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We need you to bring at least…\n"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Liza:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Two Pokémon when you come back.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has vuelto…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Has vuelto…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Para pedirnos la revancha.\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Para pedirnos la revancha.\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Para nuestro combate…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Solo has traído un Pokémon!\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Solo has traído un Pokémon!\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Vito:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al menos tienes que traer…\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dos Pokémon cuando vuelvas.$"

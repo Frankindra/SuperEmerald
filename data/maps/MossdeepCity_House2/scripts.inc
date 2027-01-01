@@ -52,17 +52,17 @@ MossdeepCity_House2_Movement_WingullExitEast:
 	step_end
 
 MossdeepCity_House2_Text_SisterMailsBoyfriendInFortree:
-	.string "My little sister exchanges MAIL with\n"
-	.string "her boyfriend in Fortree.\p"
-	.string "I don't envy her one bit at all.$"
+	.string "Mi hermana pequeña se envía CARTAS\n"
+	.string "con su novio de Ciudad Arborada.\p"
+	.string "No me da ni pizca de envidia.$"
 
 MossdeepCity_House2_Text_PokemonCarriesMailBackAndForth:
-	.string "Even though I can't see my friend in\n"
-	.string "Fortree, my Pokémon carries MAIL\l"
-	.string "back and forth for us.\p"
-	.string "I'm not lonesome, even though we're\n"
-	.string "apart.$"
+	.string "Aunque no pueda ver a mi amigo de\n"
+	.string "Ciudad Arborada, mi Pokémon lleva\l"
+	.string "y trae CARTAS entre nosotros.\p"
+	.string "No me siento sola aunque estemos\n"
+	.string "separados.$"
 
 MossdeepCity_House2_Text_Wingull:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wingull:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyoh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wingull:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Piyo!$"
 

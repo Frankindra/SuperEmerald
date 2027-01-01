@@ -6,31 +6,31 @@ FloaromaTown_EventScript_PtNpc1::
 	end
 
 FloaromaTown_Text_PtNpc1::
-	.string "Welcome to Floaroma, the town of\n"
-	.string "flowers, flowers, and more flowers!\p"
-	.string "You should plant some flowers of your\n"
-	.string "own, too. Yay for flowers!$"
+	.string "¡Bienvenidos a Aromaflor, el pueblo\n"
+	.string "de las flores, flores y más flores!\p"
+	.string "Tú también deberías plantar alguna.\n"
+	.string "¡Vivan las flores!$"
 
 FloaromaTown_EventScript_PtNpc2::
 	msgbox FloaromaTown_Text_PtNpc2, MSGBOX_NPC
 	end
 
 FloaromaTown_Text_PtNpc2::
-	.string "I simply love it here… The atmosphere\n"
-	.string "is so uplifting.\p"
-	.string "You came to get emotionally healed\n"
-	.string "too, didn't you?$"
+	.string "Me encanta este sitio… El ambiente\n"
+	.string "es tan reconfortante.\p"
+	.string "Tú también has venido a curar el\n"
+	.string "espíritu, ¿verdad?$"
 
 FloaromaTown_EventScript_PtNpc3::
 	msgbox FloaromaTown_Text_PtNpc3, MSGBOX_NPC
 	end
 
 FloaromaTown_Text_PtNpc3::
-	.string "Some Team Galactic guys in snazzy\n"
-	.string "outfits used to hang around the\l"
-	.string "Floaroma Meadow…\p"
-	.string "They're gone now, so I can go pick\n"
-	.string "flowers there again!$"
+	.string "Unos tipos del Equipo Galaxia con\n"
+	.string "trajes llamativos rondaban antes\l"
+	.string "por el Prado Aromaflor…\p"
+	.string "Ya se han ido, ¡así que puedo\n"
+	.string "volver a recoger flores allí!$"
 
 FloaromaTown_EventScript_SNGracideaDone::
 	msgbox FloaromaTown_Text_SNGracideaLong, MSGBOX_DEFAULT
@@ -51,12 +51,12 @@ FloaromaTown_EventScript_PtNpc4::
 	goto FloaromaTown_EventScript_SNGracideaDone
 
 FloaromaTown_Text_SNHaveGracidea::
-	.string "Oh, a Shaymin?\p"
-	.string "If you have that Pokémon, then you\n"
-	.string "also should have some GRACIDEA\l"
-	.string "flowers.\p"
-	.string "I've got a whole bunch, so you can have\n"
-	.string "some.$"
+	.string "¡Oh, un Shaymin!\p"
+	.string "Si tienes a ese Pokémon, entonces\n"
+	.string "también deberías tener flores de\l"
+	.string "GRACÍDEA.\p"
+	.string "Tengo un montón, así que toma unas\n"
+	.string "cuantas.$"
 
 FloaromaTown_EventScript_SNGracideaAsk::
 	msgbox FloaromaTown_Text_SNGracideaAskT, MSGBOX_DEFAULT
@@ -64,72 +64,71 @@ FloaromaTown_EventScript_SNGracideaAsk::
 	end
 
 FloaromaTown_Text_SNGracideaAskT::
-	.string "Do you know about GRACIDEA flowers?\p"
-	.string "They're given as bouquets to express\n"
-	.string "feelings of gratitude.\p"
-	.string "It's an enduring tradition around\n"
-	.string "these parts.$"
+	.string "¿Conoces las flores de GRACÍDEA?\p"
+	.string "Se regalan en ramos para expresar\n"
+	.string "sentimientos de gratitud.\p"
+	.string "Es una antigua tradición por aquí.$"
 
 FloaromaTown_Text_SNGracideaLong::
-	.string "Gracidea flowers have been around a\n"
-	.string "long time in this region.\p"
-	.string "They're given as bouquets to express\n"
-	.string "feelings of gratitude.\p"
-	.string "Isn't that charming?\p"
-	.string "With these GRACIDEA flowers you don't\n"
-	.string "need to say thanks with words.\p"
-	.string "You can, instead, demonstrate your\n"
-	.string "gratitude with a bouquet. How nice!$"
+	.string "Las flores de Gracídea existen\n"
+	.string "desde hace mucho en esta región.\p"
+	.string "Se regalan en ramos para expresar\n"
+	.string "sentimientos de gratitud.\p"
+	.string "¿No es encantador?\p"
+	.string "Con estas flores de GRACÍDEA no\n"
+	.string "hace falta dar las gracias hablando.\p"
+	.string "En su lugar, demuestras gratitud\n"
+	.string "con un ramo. ¡Qué bonito!$"
 
 FloaromaTown_EventScript_PtNpc5::
 	msgbox FloaromaTown_Text_PtNpc5, MSGBOX_NPC
 	end
 
 FloaromaTown_Text_PtNpc5::
-	.string "The Berries you pick can be used as\n"
-	.string "food for Pokémon.\p"
-	.string "You can also trade them in at the\n"
-	.string "florist's.\p"
-	.string "They'll exchange Berries for\n"
-	.string "Accessories to dress up your Pokémon.$"
+	.string "Las Bayas que recoges sirven de\n"
+	.string "alimento para los Pokémon.\p"
+	.string "También puedes cambiarlas en la\n"
+	.string "floristería.\p"
+	.string "Allí cambian Bayas por Accesorios\n"
+	.string "para adornar a tus Pokémon.$"
 
 FloaromaTown_EventScript_PtNpc6::
 	msgbox FloaromaTown_Text_PtNpc6, MSGBOX_NPC
 	end
 
 FloaromaTown_Text_PtNpc6::
-	.string "I got drawn here by the sweet scent\n"
-	.string "of HONEY…\p"
-	.string "Seriously, what's that? What am I? A\n"
-	.string "Pokémon or something? Mmm… Honey.$"
+	.string "Me atrajo hasta aquí el dulce aroma\n"
+	.string "de la MIEL…\p"
+	.string "¿En serio, qué es esto? ¿Qué soy,\n"
+	.string "un Pokémon o qué? Mmm… Miel.$"
 
 FloaromaTown_EventScript_Sign1::
 	msgbox FloaromaTown_Text_Sign1, MSGBOX_SIGN
 	end
 
 FloaromaTown_Text_Sign1::
-	.string "PICK A PECK OF COLORS FLOWER SHOP$"
+	.string "FLORISTERÍA ARCO IRIS$"
 
 FloaromaTown_EventScript_Sign2::
 	msgbox FloaromaTown_Text_Sign2, MSGBOX_SIGN
 	end
 
 FloaromaTown_Text_Sign2::
-	.string "Floaroma Town\p"
-	.string "The town of flower scents.$"
+	.string "Pueblo Aromaflor\p"
+	.string "El pueblo con aroma a flores.$"
 
 FloaromaTown_EventScript_Sign3::
 	msgbox FloaromaTown_Text_Sign3, MSGBOX_SIGN
 	end
 
 FloaromaTown_Text_Sign3::
-	.string "Floaroma Town\p"
-	.string "The town of flower scents.$"
+	.string "Pueblo Aromaflor\p"
+	.string "El pueblo con aroma a flores.$"
 
 FloaromaTown_EventScript_Sign4::
 	msgbox FloaromaTown_Text_Sign4, MSGBOX_SIGN
 	end
 
 FloaromaTown_Text_Sign4::
-	.string "POKéMON CENTER\p"
-	.string "Heal your POKéMON!$"
+	.string "CENTRO POKéMON\p"
+	.string "¡Cura a tus POKéMON!$"

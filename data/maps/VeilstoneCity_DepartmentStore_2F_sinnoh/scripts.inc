@@ -10,8 +10,8 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc1_0::
-	.string "Where can I find matching dresses for\n"
-	.string "myself and my dear Pokémon?$"
+	.string "¿Dónde puedo encontrar vestidos a\n"
+	.string "juego para mí y mi querido Pokémon?$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc2::
 	lock
@@ -21,25 +21,25 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc2_0::
-	.string "I'm going to give an HP UP to my\n"
+	.string "Voy a darle un MÁS PS a mi\n"
 	.string "Kricketot.\p"
-	.string "This is going to raise its HP, huh?$"
+	.string "Esto le subirá los PS, ¿no?$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc3::
 	msgbox VeilstoneCity_DepartmentStore_2F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc3::
-	.string "Our Battle Collection has everything\n"
-	.string "a trainer needs!$"
+	.string "¡Nuestra Colección Combate tiene\n"
+	.string "todo lo que necesita un Entrenador!$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc4::
 	msgbox VeilstoneCity_DepartmentStore_2F_Text_PtNpc4, MSGBOX_NPC
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc4::
-	.string "Welcome to the Veilstone Department\n"
-	.string "Store! Please enjoy your shopping.$"
+	.string "¡Bienvenido al Centro Comercial de\n"
+	.string "Rocavelo! Disfruta de tus compras.$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc5::
 	lock
@@ -69,21 +69,22 @@ VeilstoneCity_DepartmentStore_2F_EventScript_PtNpc7::
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtNpc7_0::
-	.string "I'm getting the CARBOS! I should get a\n"
-	.string "Protein instead, maybe.\p"
-	.string "But Iron's not bad, either.$"
+	.string "¡Me llevo el CARBURANTE! Aunque\n"
+	.string "quizá debería coger una Proteína.\p"
+	.string "Pero el Hierro tampoco está mal.$"
 
 VeilstoneCity_DepartmentStore_2F_EventScript_PtSign1::
 	msgbox VeilstoneCity_DepartmentStore_2F_Text_PtSign1, MSGBOX_SIGN
 	end
 
 VeilstoneCity_DepartmentStore_2F_Text_PtSign1::
-	.string "B1F: Food & Produce\p"
-	.string "1F: TRAINERS' Zone\p"
-	.string "2F: Battle Collection\p"
-	.string "3F: TM Corner\p"
-	.string "4F: Poké Dolls & Goods\p"
-	.string "5F: Rooftop Plaza$"
+	.string "S1: Alimentación\p"
+	.string "PB: Zona de ENTRENADORES\p"
+	.string "P1: Colección Combate\p"
+	.string "P2: Rincón de las MT\p"
+	.string "P3: Muñecos Poké y artículos\p"
+	.string "P4: Terraza de la azotea$"
+
 
 	.align 2
 VeilstoneCity_DepartmentStore_2F_Pokemart_Vitamins:

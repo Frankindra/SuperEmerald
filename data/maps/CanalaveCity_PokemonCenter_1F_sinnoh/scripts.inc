@@ -19,12 +19,12 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "I was lucky enough to get a STRENGTH\n"
-	.string "HM from Iron Island.\p"
-	.string "But I can't use it for moving boulders\n"
-	.string "until I beat Byron, the gym leader.\p"
-	.string "I'd better train a little more\n"
-	.string "before I challenge him.$"
+	.string "Tuve la suerte de conseguir la MO\n"
+	.string "FUERZA en Isla Hierro.\p"
+	.string "Pero no puedo mover rocas con ella\n"
+	.string "hasta derrotar a Acerón, el Líder.\p"
+	.string "Será mejor que entrene un poco más\n"
+	.string "antes de desafiarlo.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -34,8 +34,8 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "It's easy to get to Iron Island. It's\n"
-	.string "one boat trip from here.$"
+	.string "Es muy fácil llegar a Isla Hierro.\n"
+	.string "Está a un viaje en barco de aquí.$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
 	lock
@@ -45,11 +45,11 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc3::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc3_0::
-	.string "I heard this cool rumor.\p"
-	.string "A ship from this port can take you\n"
-	.string "all the way to Kanto, Johto and\l"
-	.string "even Hoenn!\p"
-	.string "I wonder what Pokémon live there…$"
+	.string "He oído un rumor genial.\p"
+	.string "Un barco de este puerto te puede\n"
+	.string "llevar hasta Kanto, Johto e\l"
+	.string "incluso Hoenn.\p"
+	.string "Me pregunto qué Pokémon habrá allí…$"
 
 CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	lock
@@ -59,9 +59,9 @@ CanalaveCity_PokemonCenter_1F_EventScript_PtNpc4::
 	end
 
 CanalaveCity_PokemonCenter_1F_Text_PtNpc4_0::
-	.string "It's possible for one kind of Pokémon\n"
-	.string "to have different abilities.\p"
-	.string "That's news to me!$"
+	.string "Una misma especie de Pokémon puede\n"
+	.string "tener habilidades distintas.\p"
+	.string "¡Eso sí que es nuevo para mí!$"
 
 SE_CanalaveCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_CANALAVE_CITY_SINNOH

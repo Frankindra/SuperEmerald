@@ -171,45 +171,45 @@ SE_BPShop_EventScript_Pwt_BINDING_BAND:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_POWER_WEIGHT:
-	.string "Power Weight 16BP$"
+	.string "Pesa Recia 16PB$"
 SE_BPShop_Text_Pwt_POWER_BRACER:
-	.string "Power Bracer 16BP$"
+	.string "Brazal Recio 16PB$"
 SE_BPShop_Text_Pwt_POWER_BELT:
-	.string "Power Belt 16BP$"
+	.string "Cinto Recio 16PB$"
 SE_BPShop_Text_Pwt_POWER_LENS:
-	.string "Power Lens 16BP$"
+	.string "Lente Recia 16PB$"
 SE_BPShop_Text_Pwt_POWER_BAND:
-	.string "Power Band 16BP$"
+	.string "Banda Recia 16PB$"
 SE_BPShop_Text_Pwt_POWER_ANKLET:
-	.string "Power Anklet 16BP$"
+	.string "Franja Recia 16PB$"
 SE_BPShop_Text_Pwt_ABILITY_SHIELD:
-	.string "Ability Shield 32BP$"
+	.string "Escudo Habilidad 32PB$"
 SE_BPShop_Text_Pwt_CLEAR_AMULET:
-	.string "Clear Amulet 32BP$"
+	.string "Amuleto Puro 32PB$"
 SE_BPShop_Text_Pwt_COVERT_CLOAK:
-	.string "Covert Cloak 32BP$"
+	.string "Capa Furtiva 32PB$"
 SE_BPShop_Text_Pwt_LOADED_DICE:
-	.string "Loaded Dice 32BP$"
+	.string "Dado Trucado 32PB$"
 SE_BPShop_Text_Pwt_PUNCHING_GLOVE:
-	.string "Punching Glove 32BP$"
+	.string "Guante de Boxeo 32PB$"
 SE_BPShop_Text_Pwt_SAFETY_GOGGLES:
-	.string "Safety Goggles 24BP$"
+	.string "Gafa Protectora 24PB$"
 SE_BPShop_Text_Pwt_PROTECTIVE_PADS:
-	.string "Protective Pads 24BP$"
+	.string "Paracontacto 24PB$"
 SE_BPShop_Text_Pwt_UTILITY_UMBRELLA:
-	.string "Utility Umbrella 24BP$"
+	.string "Parasol Multiuso 24PB$"
 SE_BPShop_Text_Pwt_ROOM_SERVICE:
-	.string "Room Service 24BP$"
+	.string "Servicio Raro 24PB$"
 SE_BPShop_Text_Pwt_EJECT_PACK:
-	.string "Eject Pack 24BP$"
+	.string "Mochila Escape 24PB$"
 SE_BPShop_Text_Pwt_TERRAIN_EXTENDER:
-	.string "Terrain Extender 24BP$"
+	.string "Cubresuelos 24PB$"
 SE_BPShop_Text_Pwt_ADRENALINE_ORB:
-	.string "Adrenaline Orb 24BP$"
+	.string "Nerviosfera 24PB$"
 SE_BPShop_Text_Pwt_BINDING_BAND:
-	.string "Binding Band 24BP$"
+	.string "Banda Atadura 24PB$"
 SE_BPShop_Text_Pwt_TERA_SHARDS:
-	.string "5 Tera Shards 12BP$"
+	.string "5 Teralitos 12PB$"
 
 SE_BPShop_EventScript_Pwt_RING_TARGET:
 	setvar VAR_0x8009, ITEM_RING_TARGET
@@ -217,7 +217,7 @@ SE_BPShop_EventScript_Pwt_RING_TARGET:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_RING_TARGET:
-	.string "Ring Target 16BP$"
+	.string "Blanco 16PB$"
 
 SE_BPShop_EventScript_Pwt_ABILITY_CAPSULE:
 	setvar VAR_0x8009, ITEM_ABILITY_CAPSULE
@@ -225,7 +225,7 @@ SE_BPShop_EventScript_Pwt_ABILITY_CAPSULE:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_ABILITY_CAPSULE:
-	.string "Ability Capsule 24BP$"
+	.string "Cápsula Habilidad 24PB$"
 
 SE_BPShop_EventScript_Pwt_ABILITY_PATCH:
 	setvar VAR_0x8009, ITEM_ABILITY_PATCH
@@ -233,7 +233,7 @@ SE_BPShop_EventScript_Pwt_ABILITY_PATCH:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_ABILITY_PATCH:
-	.string "Ability Patch 48BP$"
+	.string "Parche Habilidad 48PB$"
 
 SE_BPShop_EventScript_Pwt_EMBOARITE:
 	setvar VAR_0x8009, ITEM_EMBOARITE
@@ -241,7 +241,7 @@ SE_BPShop_EventScript_Pwt_EMBOARITE:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_EMBOARITE:
-	.string "Emboarite 48BP$"
+	.string "Emboarita 48PB$"
 
 SE_BPShop_EventScript_Pwt_CHESNAUGHTITE:
 	setvar VAR_0x8009, ITEM_CHESNAUGHTITE
@@ -249,7 +249,7 @@ SE_BPShop_EventScript_Pwt_CHESNAUGHTITE:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_CHESNAUGHTITE:
-	.string "Chesnaughtite 48BP$"
+	.string "Chesnaughtita 48PB$"
 
 SE_BPShop_EventScript_Pwt_DELPHOXITE:
 	setvar VAR_0x8009, ITEM_DELPHOXITE
@@ -257,7 +257,7 @@ SE_BPShop_EventScript_Pwt_DELPHOXITE:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_DELPHOXITE:
-	.string "Delphoxite 48BP$"
+	.string "Delphoxita 48PB$"
 
 SE_BPShop_EventScript_Pwt_GRENINJITE:
 	setvar VAR_0x8009, ITEM_GRENINJITE
@@ -265,7 +265,7 @@ SE_BPShop_EventScript_Pwt_GRENINJITE:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_GRENINJITE:
-	.string "Greninjite 48BP$"
+	.string "Greninjita 48PB$"
 
 SE_BPShop_EventScript_Pwt_LUCARIONITE_Z:
 	setvar VAR_0x8009, ITEM_LUCARIONITE_Z
@@ -273,7 +273,7 @@ SE_BPShop_EventScript_Pwt_LUCARIONITE_Z:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Pwt_LUCARIONITE_Z:
-	.string "Lucarionite Z 48BP$"
+	.string "Lucarita Z 48PB$"
 
 SE_BPShop_EventScript_TowerClerk::
 	lock
@@ -414,39 +414,39 @@ SE_BPShop_EventScript_Tower_ENIGMA_BERRY:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_Tower_EXP_CANDY_S:
-	.string "Exp. Candy S 2BP$"
+	.string "Caramelo Exp. S 2PB$"
 SE_BPShop_Text_Tower_EXP_CANDY_M:
-	.string "Exp. Candy M 4BP$"
+	.string "Caramelo Exp. M 4PB$"
 SE_BPShop_Text_Tower_EXP_CANDY_L:
-	.string "Exp. Candy L 8BP$"
+	.string "Caramelo Exp. L 8PB$"
 SE_BPShop_Text_Tower_EXP_CANDY_XL:
-	.string "Exp. Candy XL 16BP$"
+	.string "Caramelo Exp. XL 16PB$"
 SE_BPShop_Text_Tower_DYNAMAX_CANDY:
-	.string "Dynamax Candy 8BP$"
+	.string "Caramelo Dinamax 8PB$"
 SE_BPShop_Text_Tower_HEALTH_FEATHER:
-	.string "Health Feather 1BP$"
+	.string "Pluma Vigor 1PB$"
 SE_BPShop_Text_Tower_MUSCLE_FEATHER:
-	.string "Muscle Feather 1BP$"
+	.string "Pluma Músculo 1PB$"
 SE_BPShop_Text_Tower_RESIST_FEATHER:
-	.string "Resist Feather 1BP$"
+	.string "Pluma Aguante 1PB$"
 SE_BPShop_Text_Tower_GENIUS_FEATHER:
-	.string "Genius Feather 1BP$"
+	.string "Pluma Intelecto 1PB$"
 SE_BPShop_Text_Tower_CLEVER_FEATHER:
-	.string "Clever Feather 1BP$"
+	.string "Pluma Mente 1PB$"
 SE_BPShop_Text_Tower_SWIFT_FEATHER:
-	.string "Swift Feather 1BP$"
+	.string "Pluma Ímpetu 1PB$"
 SE_BPShop_Text_Tower_POMEG_BERRY:
-	.string "Pomeg Berry 2BP$"
+	.string "Baya Grana 2PB$"
 SE_BPShop_Text_Tower_QUALOT_BERRY:
-	.string "Qualot Berry 2BP$"
+	.string "Baya Ispero 2PB$"
 SE_BPShop_Text_Tower_HONDEW_BERRY:
-	.string "Hondew Berry 2BP$"
+	.string "Baya Meluce 2PB$"
 SE_BPShop_Text_Tower_JABOCA_BERRY:
-	.string "Jaboca Berry 8BP$"
+	.string "Baya Jaboca 8PB$"
 SE_BPShop_Text_Tower_ROWAP_BERRY:
-	.string "Rowap Berry 8BP$"
+	.string "Baya Magua 8PB$"
 SE_BPShop_Text_Tower_ENIGMA_BERRY:
-	.string "Enigma Berry 8BP$"
+	.string "Baya Enigma 8PB$"
 
 @ Bottle Caps for Hyper Training (both clerks)
 SE_BPShop_EventScript_BOTTLE_CAP:
@@ -460,10 +460,10 @@ SE_BPShop_EventScript_GOLD_BOTTLE_CAP:
 	goto SE_BPShop_EventScript_Confirm
 
 SE_BPShop_Text_BOTTLE_CAP:
-	.string "Bottle Cap 25BP$"
+	.string "Chapa Plateada 25PB$"
 
 SE_BPShop_Text_GOLD_BOTTLE_CAP:
-	.string "Gold Bottle Cap 100BP$"
+	.string "Chapa Dorada 100PB$"
 
 SE_BPShop_EventScript_BackToMenu::
 	goto_if_eq VAR_TEMP_2, 1, SE_BPShop_EventScript_TowerMenu
@@ -505,20 +505,20 @@ SE_BPShop_EventScript_Goodbye::
 	end
 
 SE_BPShop_Text_Welcome:
-	.string "Welcome! I trade Battle Points\n"
-	.string "for rare items.\p"
-	.string "You won't find these anywhere\n"
-	.string "else, not even in the shops!$"
+	.string "¡Bienvenido! Cambio Puntos de\n"
+	.string "Batalla por objetos raros.\p"
+	.string "¡No los encontrarás en ningún otro\n"
+	.string "sitio, ni siquiera en las tiendas!$"
 
 SE_BPShop_Text_WhichPrize:
-	.string "Which item would you like?$"
+	.string "¿Qué objeto te gustaría?$"
 
 SE_BPShop_Text_Confirm:
-	.string "The {STR_VAR_1} for {STR_VAR_2} BP.\n"
-	.string "Is that correct?$"
+	.string "{STR_VAR_1} por {STR_VAR_2} PB.\n"
+	.string "¿Es correcto?$"
 
 SE_BPShop_Text_BagFull:
-	.string "Oh, your Bag has no room for it.$"
+	.string "Vaya, no te cabe en la Mochila.$"
 
 
 @ The PWT, the Battle Park and the Battle Frontier belong to the same organization and share Battle
@@ -537,25 +537,26 @@ SE_EventScript_CheckFrontierPassDone::
 	return
 
 SE_Text_IssueFrontierPass:
-	.string "Oh, it's your first visit!\n"
-	.string "Then you'll need a FRONTIER PASS.\p"
-	.string "It keeps your Battle Points and\n"
-	.string "your recorded battles. Here you are!$"
+	.string "¡Ah, es tu primera visita!\n"
+	.string "Necesitarás un PASE DE BATALLA.\p"
+	.string "Guarda tus Puntos de Batalla y\n"
+	.string "combates grabados. ¡Aquí tienes!$"
 
 SE_Text_SameOrganization:
-	.string "The PWT in Johto, the Battle Park\n"
-	.string "in Sinnoh and the Battle Frontier\l"
-	.string "in Hoenn are run by the same group.\p"
-	.string "That's why they all share the same\n"
-	.string "Battle Points. Use them anywhere!$"
+	.string "El PWT de Johto, el Parque Batalla\n"
+	.string "de Sinnoh y el Frente de Batalla\l"
+	.string "de Hoenn los lleva el mismo grupo.\p"
+	.string "Por eso comparten los mismos Puntos\n"
+	.string "de Batalla. ¡Úsalos donde quieras!$"
 
 SE_Text_AlreadyHaveFrontierPass:
-	.string "Oh, I see you already have\n"
-	.string "a FRONTIER PASS!\p"
-	.string "So you've battled at the PWT in\n"
-	.string "Johto or the Battle Park in Sinnoh.\p"
-	.string "We're all part of the same group,\n"
-	.string "so your Battle Points count here too.$"
+	.string "¡Ah, veo que ya tienes\n"
+	.string "un PASE DE BATALLA!\p"
+	.string "Habrás combatido en el PWT de Johto\n"
+	.string "o en el Parque Batalla de Sinnoh.\p"
+	.string "Formamos parte del mismo grupo,\n"
+	.string "por lo que tus Puntos de Batalla\l"
+	.string "también son válidos aquí.$"
 
 SE_HyperTraining_EventScript_Start:
 	msgbox SE_HyperTraining_Text_PickCap
@@ -610,36 +611,38 @@ SE_HyperTraining_EventScript_Return:
 	goto SE_BPShop_EventScript_TowerMenu
 
 SE_HyperTraining_Text_Option:
-	.string "Hyper Training$"
+	.string "Entrenamiento Extremo$"
 SE_HyperTraining_Text_PickCap:
-	.string "A Bottle Cap trains one stat.\n"
-	.string "A Gold Bottle Cap trains them all.$"
+	.string "Una Chapa Plateada entrena una\n"
+	.string "característica; una Dorada, todas.$"
 SE_HyperTraining_Text_Silver:
-	.string "Bottle Cap$"
+	.string "Chapa Plateada$"
 SE_HyperTraining_Text_Gold:
-	.string "Gold Bottle Cap$"
+	.string "Chapa Dorada$"
 SE_HyperTraining_Text_WhichMon:
-	.string "Which Pokémon should I train?$"
+	.string "¿Qué Pokémon quieres entrenar?$"
 SE_HyperTraining_Text_WhichStat:
-	.string "Which stat should I train?$"
+	.string "¿Qué característica entreno?$"
 SE_HyperTraining_Text_HP:
-	.string "HP$"
+	.string "PS$"
 SE_HyperTraining_Text_Attack:
-	.string "Attack$"
+	.string "Ataque$"
 SE_HyperTraining_Text_Defense:
-	.string "Defense$"
+	.string "Defensa$"
 SE_HyperTraining_Text_SpAtk:
-	.string "Sp. Atk$"
+	.string "At. Esp.$"
 SE_HyperTraining_Text_SpDef:
-	.string "Sp. Def$"
+	.string "Def. Esp.$"
 SE_HyperTraining_Text_Speed:
-	.string "Speed$"
+	.string "Velocidad$"
 SE_HyperTraining_Text_Confirm:
-	.string "Trade the cap for Hyper Training?$"
+	.string "¿Entregas la chapa para\n"
+	.string "el Entrenamiento Extremo?$"
 SE_HyperTraining_Text_NoCap:
-	.string "You'll need the right Bottle Cap.$"
+	.string "Necesitas la chapa adecuada.$"
 SE_HyperTraining_Text_Cannot:
-	.string "I can't train those stats on this\n"
-	.string "Pokémon. Keep your Bottle Cap.$"
+	.string "No puedo entrenar esas\n"
+	.string "características en este Pokémon.\l"
+	.string "Quédate con tu chapa.$"
 SE_HyperTraining_Text_Done:
-	.string "Hyper Training is complete!$"
+	.string "¡Entrenamiento Extremo completado!$"

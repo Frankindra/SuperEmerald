@@ -189,16 +189,16 @@ static const u32 sHiddenMonIconGfx[] = INCGFX_U32("graphics/dexnav/hidden.png", 
 
 // strings
 static const u8 sText_DexNav_NoInfo[] = _("--------");
-static const u8 sText_DexNav_CaptureToSee[] = _("Capture first!");
-static const u8 sText_DexNav_PressRToRegister[] = _("{R_BUTTON}REG. {SELECT_BUTTON}ITEMS");
-static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
-static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
+static const u8 sText_DexNav_CaptureToSee[] = _("¡Captúralo!");
+static const u8 sText_DexNav_PressRToRegister[] = _("{R_BUTTON}REG. {SELECT_BUTTON}OBJ.");
+static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Buscar {STR_VAR_1}");
+static const u8 sText_DexNav_NotFoundHere[] = _("¡Este Pokémon no se encuentra aquí!");
 static const u8 sText_ThreeQmarks[] = _("???");
-static const u8 sText_SearchLevel[] = _("SEARCH {LV}. {STR_VAR_1}");
+static const u8 sText_SearchLevel[] = _("BUSCAR {LV}. {STR_VAR_1}");
 static const u8 sText_MonLevel[] = _("{LV}. {STR_VAR_1}");
-static const u8 sText_EggMove[] = _("MOVE: {STR_VAR_1}");
+static const u8 sText_EggMove[] = _("MOV.: {STR_VAR_1}");
 static const u8 sText_HeldItem[] = _("{STR_VAR_1}");
-static const u8 sText_StartExit[] = _("{START_BUTTON} EXIT");
+static const u8 sText_StartExit[] = _("{START_BUTTON} SALIR");
 static const u8 sText_DexNavChain[] = _("{NO} {STR_VAR_1}");
 static const u8 sText_DexNavChainLong[] = _("{NO}{STR_VAR_1}");
 
@@ -2062,16 +2062,16 @@ static void PrintWaterRowLabel(void)
     FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, 12, 128, 12);
     if (sDexNavFishingMode)
     {
-        const u8 *label = COMPOUND_STRING("FISHING");
+        const u8 *label = COMPOUND_STRING("PESCA");
         if (sDexNavUiDataPtr->numFish > COL_WATER_COUNT)
-            label = sDexNavUiDataPtr->fishPage == 0 ? COMPOUND_STRING("FISHING 1/2") : COMPOUND_STRING("FISHING 2/2");
+            label = sDexNavUiDataPtr->fishPage == 0 ? COMPOUND_STRING("PESCA 1/2") : COMPOUND_STRING("PESCA 2/2");
         FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_LIGHT_BLUE), 3, 13, 56, 9);
         AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 4, 12, sLabelColors, 0, label);
         hint = COMPOUND_STRING("{START_BUTTON}SURF");
     }
     else
     {
-        hint = COMPOUND_STRING("{START_BUTTON}FISH");
+        hint = COMPOUND_STRING("{START_BUTTON}PESCA");
     }
     // the START hint, only where there are fishing species
     if (sDexNavUiDataPtr->numFish != 0)
@@ -2274,21 +2274,21 @@ static void PrintCurrentSpeciesInfo(void)
         u32 index = sDexNavUiDataPtr->fishPage * COL_WATER_COUNT + sDexNavUiDataPtr->cursorCol;
         u8 rods = index < sDexNavUiDataPtr->numFish ? sDexNavUiDataPtr->fishRods[index] : 0;
 
-        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("ROD"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("CAÑA"));
         gStringVar1[0] = EOS;
         if (rods & (1 << OLD_ROD))
-            StringAppend(gStringVar1, COMPOUND_STRING("Old"));
+            StringAppend(gStringVar1, COMPOUND_STRING("Vieja"));
         if (rods & (1 << GOOD_ROD))
         {
             if (gStringVar1[0] != EOS)
                 StringAppend(gStringVar1, COMPOUND_STRING("/"));
-            StringAppend(gStringVar1, COMPOUND_STRING("Good"));
+            StringAppend(gStringVar1, COMPOUND_STRING("Buena"));
         }
         if (rods & (1 << SUPER_ROD))
         {
             if (gStringVar1[0] != EOS)
                 StringAppend(gStringVar1, COMPOUND_STRING("/"));
-            StringAppend(gStringVar1, COMPOUND_STRING("Super"));
+            StringAppend(gStringVar1, COMPOUND_STRING("Súper"));
         }
         if (gStringVar1[0] == EOS)
             StringCopy(gStringVar1, sText_DexNav_NoInfo);
@@ -2328,7 +2328,7 @@ static void PrintRegisteredLine(void)
         FillWindowPixelRect(WINDOW_REGISTERED, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, 0, 232, 12);
         PutWindowTilemap(WINDOW_REGISTERED);
         StringCopy(gStringVar1, GetSpeciesName(VarGet(VAR_SE_DEXNAV_FISH_SPECIES)));
-        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Fish {STR_VAR_1}"));
+        StringExpandPlaceholders(gStringVar4, COMPOUND_STRING("Pescar {STR_VAR_1}"));
         AddTextPrinterParameterized3(WINDOW_REGISTERED, FONT_SMALL, 24, 0, sFontColor_White, TEXT_SKIP_DRAW, gStringVar4);
         PrintMapName();
         return;
@@ -2951,13 +2951,13 @@ static void PrintSpeciesHeldItems(enum Species species, bool32 caught)
     FillWindowPixelRect(WINDOW_INFO, PIXEL_FILL(TEXT_COLOR_TRANSPARENT), 0, HA_INFO_Y - 9, 80, CHAIN_BONUS_Y + 14 - (HA_INFO_Y - 9));
     if (common != ITEM_NONE && common == rare)
     {
-        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("ALWAYS HOLDS"));
-        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("ITEMS ON SPECIES"));
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("SIEMPRE LLEVA"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("OBJETOS DE ESPECIE"));
     }
     else
     {
-        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("MAY HOLD (50%)"));
-        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("RARELY (5%)"));
+        PrintItemLabel(HA_INFO_Y, COMPOUND_STRING("PUEDE LLEVAR (50%)"));
+        PrintItemLabel(CHAIN_BONUS_Y, COMPOUND_STRING("RARA VEZ (5%)"));
     }
     if (species == SPECIES_NONE)
     {

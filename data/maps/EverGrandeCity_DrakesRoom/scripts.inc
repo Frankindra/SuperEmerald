@@ -64,33 +64,35 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_DrakesRoom_Text_IntroSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I am the last of the Pokémon League\n"
-	.string "Elite Four, Drake the DRAGON master!\p"
-	.string "In their natural state, Pokémon are\n"
-	.string "wild living things. They are free.\p"
-	.string "At times, they hinder us.\n"
-	.string "At times, they help us.\p"
-	.string "For us to battle with Pokémon as\n"
-	.string "partners, do you know what it takes?\p"
-	.string "Do you know what is needed?\p"
-	.string "If you don't, then you will never\n"
-	.string "prevail over me!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dracón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy el último del Alto Mando\n"
+	.string "de la Liga Pokémon, Dracón, el\l"
+	.string "maestro de tipo DRAGÓN!\p"
+	.string "En su estado natural, los Pokémon\n"
+	.string "son seres salvajes. Son libres.\p"
+	.string "A veces nos estorban.\n"
+	.string "A veces nos ayudan.\p"
+	.string "Para combatir codo con codo con\n"
+	.string "ellos, ¿sabes qué hace falta?\p"
+	.string "¿Sabes qué es necesario?\p"
+	.string "¡Si no lo sabes, jamás lograrás\n"
+	.string "vencerme!$"
 
 EverGrandeCity_DrakesRoom_Text_Defeat:
-	.string "Superb, it should be said.$"
+	.string "Soberbio, hay que reconocerlo.$"
 
 EverGrandeCity_DrakesRoom_Text_PostBattleSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Drake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You deserve every credit for coming\n"
-	.string "this far as a trainer of Pokémon.\p"
-	.string "You do seem to know what is needed.\p"
-	.string "Yes, what a trainer needs is a\n"
-	.string "virtuous heart.\p"
-	.string "Pokémon touch the good hearts of\n"
-	.string "trainers and learn good from wrong.\p"
-	.string "They touch the good hearts of\n"
-	.string "trainers and grow strong.\p"
-	.string "Go! Go onwards!\n"
-	.string "The champion is waiting!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dracón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mereces todo el mérito por\n"
+	.string "haber llegado tan lejos como\l"
+	.string "Entrenador Pokémon.\p"
+	.string "Parece que sí sabes qué hace falta.\p"
+	.string "Sí, lo que un Entrenador necesita\n"
+	.string "es un corazón virtuoso.\p"
+	.string "Los Pokémon perciben el buen corazón\n"
+	.string "y distinguen el bien del mal.\p"
+	.string "Tocan el buen corazón del Entrenador\n"
+	.string "y se vuelven fuertes.\p"
+	.string "¡Ve! ¡Sigue adelante!\n"
+	.string "¡El Campeón te espera!$"
 
 
 EverGrandeCity_DrakesRoom_EventScript_RematchBattle::

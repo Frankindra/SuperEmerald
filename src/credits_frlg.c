@@ -346,92 +346,597 @@ static const struct WindowTemplate sWindowTemplates_Pikachu[] = {
 
 
 
-ALIGNED(4) const u8 gString_PokemonFireRed_Staff[] = _("Pokémon FireRed Version\nStaff");
-ALIGNED(4) const u8 gString_PokemonLeafGreen_Staff[] = _("Pokémon LeafGreen Version\nStaff");
-ALIGNED(4) const u8 gCreditsString_Director[] = _("\n\nDirector\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Junichi_Masuda[] = _("\n\n\nJunichi Masuda\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Art_Director_Battle_Director[] = _("\nArt Director\n\nBattle Director\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Shigeki_Morimoto[] = _("\n\nKen Sugimori\n\nShigeki Morimoto\n\n");
-ALIGNED(4) const u8 gCreditsString_Program_Leader_Planning_Leader_Graphic_Design_Leader[] = _("Program Leader\n\nPlanning Leader\n\nGraphic Design Leader\n\n");
-ALIGNED(4) const u8 gCreditsString_Tetsuya_Watanabe_Koji_Nishino_Takao_Unno[] = _("\nTetsuya Watanabe\n\nKoji Nishino\n\nTakao Unno\n");
-ALIGNED(4) const u8 gCreditsString_Programmers[] = _("Programmers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hiroyuki_Nakamura_Masao_Taya_Satoshi_Nohara_Miyuki_Iwasawa_Daisuke_Goto[] = _("\nHiroyuki Nakamura\nMasao Taya\nSatoshi Nohara\nMiyuki Iwasawa\nDaisuke Goto\n");
-ALIGNED(4) const u8 gCreditsString_System_Programmers[] = _("System Programmers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Tetsuya_Watanabe_Akito_Mori_Hisashi_Sogabe_Sousuke_Tamada[] = _("\nTetsuya Watanabe\nAkito Mori\nHisashi Sogabe\nSousuke Tamada\n\n");
-ALIGNED(4) const u8 gCreditsString_Graphic_Designers[] = _("Graphic Designers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Takao_Unno_Asuka_Iwashita_Kanako_Eo_Hiroki_Fuchino[] = _("\nTakao Unno\nAsuka Iwashita\nKanako Eo\nHiroki Fuchino\n\n");
-ALIGNED(4) const u8 gCreditsString_Graphic_Designers_2[] = _("\nGraphic Designers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Hironobu_Yoshida[] = _("\n\nKen Sugimori\nHironobu Yoshida\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Music_Composition[] = _("\nMusic Composition\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Go_Ichinose_Junichi_Masuda[] = _("\n\nGo Ichinose\nJunichi Masuda\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Sound_Effects[] = _("\n\nSound Effects\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Go_Ichinose[] = _("\n\n\nGo Ichinose\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Game_Designers[] = _("\nGame Designers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Junichi_Masuda_Koji_Nishino_Tetsuji_Ohta[] = _("\n\nJunichi Masuda\nKoji Nishino\nTetsuji Ohta\n\n");
-ALIGNED(4) const u8 gCreditsString_Game_Designers_2[] = _("\nGame Designers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hitomi_Sato_Shigeru_Ohmori_Tadashi_Takahashi[] = _("\n\nHitomi Sato\nShigeru Ohmori\nTadashi Takahashi\n\n");
-ALIGNED(4) const u8 gCreditsString_Game_Scenario[] = _("\nGame Scenario\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hitomi_Sato_Satoshi_Tajiri[] = _("\n\nHitomi Sato\nSatoshi Tajiri\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Script_Designer_Map_Designer[] = _("\nScript Designer\n\nMap Designer\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Satoshi_Nohara_Shigeru_Ohmori[] = _("\n\nSatoshi Nohara\n\nShigeru Ohmori\n\n");
-ALIGNED(4) const u8 gCreditsString_Parametric_Designers[] = _("\nParametric Designers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Koji_Nishino_Tetsuji_Ohta_Shigeki_Morimoto[] = _("\n\nKoji Nishino\nTetsuji Ohta\nShigeki Morimoto\n\n");
-ALIGNED(4) const u8 gCreditsString_POKeDEX_Text[] = _("\n\nPOKéDEX Text\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Kenji_Matsushima[] = _("\n\n\nKenji Matsushima\n\n\n");
-ALIGNED(4) const u8 gCreditsString_POKeMON_Designers[] = _("POKéMON Designers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Motofumi_Fujiwara_Shigeki_Morimoto_Hironobu_Yoshida[] = _("\nKen Sugimori\nMotofumi Fujiwara\nShigeki Morimoto\nHironobu Yoshida\n\n");
-ALIGNED(4) const u8 gCreditsString_POKeMON_Designers_2[] = _("POKéMON Designers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Satoshi_Ohta_Asuka_Iwashita_Takao_Unno_Kanako_Eo_Aimi_Tomita[] = _("\nSatoshi Ohta\nAsuka Iwashita\nTakao Unno\nKanako Eo\nAimi Tomita\n");
-ALIGNED(4) const u8 gCreditsString_POKeMON_Designers_3[] = _("POKéMON Designers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Atsuko_Nishida_Muneo_Saito_Rena_Yoshikawa_Jun_Okutani[] = _("\nAtsuko Nishida\nMuneo Saito\nRena Yoshikawa\nJun Okutani\n\n");
-ALIGNED(4) const u8 gCreditsString_Supporting_Programmers[] = _("Supporting Programmers\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Teruyuki_Yoshioka_Takao_Nakano_Satoshi_Mitsuhara_Daisuke_Hoshino[] = _("\nTeruyuki Yoshioka\nTakao Nakano\n\nSatoshi Mitsuhara\nDaisuke Hoshino\n");
-ALIGNED(4) const u8 gCreditsString_NCL_Product_Testing[] = _("\n\nNCL Product Testing\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_NCL_Super_Mario_Club[] = _("\n\n\nNCL Super Mario Club\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Special_Thanks[] = _("Special Thanks\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hiro_Nakamura_Hiroyuki_Uesugi_Teruki_Murakawa_Kazuya_Suyama[] = _("\nHiro Nakamura\nHiroyuki Uesugi\nTeruki Murakawa\n\nKazuya Suyama\n");
-ALIGNED(4) const u8 gCreditsString_Special_Thanks_2[] = _("Special Thanks\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Kenji_Tominaga_Kenjiro_Ito_Tomotaka_Komura_Michiko_Takizawa[] = _("\nKenji Tominaga\n\nKenjiro Ito\nTomotaka Komura\nMichiko Takizawa\n");
-ALIGNED(4) const u8 gCreditsString_Special_Thanks_3[] = _("Special Thanks\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Makiko_Takada_Mikiko_Ohashi_Shusaku_Egami_Takanao_Kondo_Rui_Kawaguchi[] = _("\nMakiko Takada\nMikiko Ohashi\nShusaku Egami\nTakanao Kondo\nRui Kawaguchi\n");
-ALIGNED(4) const u8 gCreditsString_Braille_Code_Check[] = _("\n\nBraille Code Check\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Japan_Braille_Library[] = _("\n\n\nJapan Braille Library\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Information_Supervisors[] = _("Information Supervisors\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hiroki_Enomoto_Kazuyuki_Terada_Yuri_Sakurai_Yumi_Funasaka_Naoko_Yanase[] = _("\nHiroki Enomoto\nKazuyuki Terada\nYuri Sakurai\nYumi Funasaka\nNaoko Yanase\n");
-ALIGNED(4) const u8 gCreditsString_Coordinators[] = _("Coordinators\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Azusa_Tajima_Akira_Kinashi_Kazuki_Yoshihara_Retsuji_Nomoto[] = _("\nAzusa Tajima\nAkira Kinashi\nKazuki Yoshihara\n\nRetsuji Nomoto\n");
-ALIGNED(4) const u8 gCreditsString_Task_Managers[] = _("\nTask Managers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hitoshi_Yamagami_Gakuji_Nomoto[] = _("\n\nHitoshi Yamagami\nGakuji Nomoto\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Producers[] = _("\nProducers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hiroyuki_Jinnai_Takehiro_Izushi_Hiroaki_Tsuru[] = _("\n\nHiroyuki Jinnai\nTakehiro Izushi\nHiroaki Tsuru\n\n");
-ALIGNED(4) const u8 gCreditsString_Executive_Director[] = _("\n\nExecutive Director\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Satoshi_Tajiri[] = _("\n\n\nSatoshi Tajiri\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Executive_Producer[] = _("\n\nExecutive Producer\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Satoru_Iwata[] = _("\n\n\nSatoru Iwata\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Executive_Producer_2[] = _("\n\nExecutive Producer\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Tsunekaz_Ishihara[] = _("\n\n\nTsunekaz Ishihara\n\n\n");
-ALIGNED(4) const u8 gCreditsString_English_Version_Coordinators[] = _("\nEnglish Version Coordinators\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Hiro_Nakamura_Seth_McMahill[] = _("\n\nHiro Nakamura\nSeth McMahill\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Translator_Text_Editor[] = _("\nTranslator\n\nText Editor\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Nob_Ogasawara_Teresa_Lillygren[] = _("\n\nNob Ogasawara\n\nTeresa Lillygren\n\n");
-ALIGNED(4) const u8 gCreditsString_Programmers_2[] = _("Programmers\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Teruki_Murakawa_Souichi_Yamamoto_Yuichiro_Ito_Akira_Kinashi[] = _("\nTeruki Murakawa\nSouichi Yamamoto\nYuichiro Ito\nAkira Kinashi\n\n");
-ALIGNED(4) const u8 gCreditsString_Environment_Tool_Programmers[] = _("\nEnvironment & Tool Programmers\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Teruki_Murakawa_Souichi_Yamamoto_Kimiko_Nakamichi[] = _("\n\nTeruki Murakawa\nSouichi Yamamoto\nKimiko Nakamichi\n\n");
-ALIGNED(4) const u8 gCreditsString_NOA_Product_Testing[] = _("NOA Product Testing\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Thomas_Hertzog_Kathy_Huguenard_Mika_Kurosawa[] = _("\nThomas Hertzog\nKathy Huguenard\nMika Kurosawa\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_2[] = _("Braille Code Check\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_National_Federation_of_the_Blind_Patricia_A_Maurer_Japan_Braille_Library_European_Blind_Union[] = _("\nNational Federation\n{CLEAR_TO 19}of the Blind\nPatricia A. Maurer\nJapan Braille Library\nEuropean Blind Union\n");
-ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_3[] = _("\nBraille Code Check\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_National_Information_Library_Service_Margaret_Campion[] = _("\n\nNational Information Library\n{CLEAR_TO 45}Service\nMargaret Campion\n\n");
-ALIGNED(4) const u8 gCreditsString_Special_Thanks_4[] = _("Special Thanks\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Takehiro_Izushi_Motoyasu_Tojima_Hitoshi_Yamagami_Hiroyuki_Uesugi[] = _("\nTakehiro Izushi\nMotoyasu Tojima\nHitoshi Yamagami\nHiroyuki Uesugi\n\n");
-ALIGNED(4) const u8 gCreditsString_Special_Thanks_5[] = _("Special Thanks\n\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Nicola_Pratt_Barlow_Shellie_Dow_Anthony_Howitt_Naoko_Saeki_Kyoko_Onishi[] = _("\nNicola Pratt-Barlow\nShellie Dow\nAnthony Howitt\nNaoko Saeki\nKyoko Onishi\n");
-ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_4[] = _("\nBraille Code Check\n\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_The_Royal_New_Zealand_Foundation_of_the_Blind_Greg_Moran[] = _("\n\nThe Royal New Zealand\nFoundation of the Blind\nGreg Moran\n\n");
-ALIGNED(4) const u8 gCreditsString_Graphic_Designer[] = _("\n\nGraphic Designer\n\n\n\n");
-ALIGNED(4) const u8 gCreditsString_Akira_Kinashi[] = _("\n\n\nAkira Kinashi\n\n\n");
+ALIGNED(4) const u8 gString_PokemonFireRed_Staff[] = _(
+    "Pokémon Edición Rojo Fuego\n"
+    "Equipo");
+ALIGNED(4) const u8 gString_PokemonLeafGreen_Staff[] = _(
+    "Pokémon Edición Verde Hoja\n"
+    "Equipo");
+ALIGNED(4) const u8 gCreditsString_Director[] = _(
+    "\n"
+    "\n"
+    "Director\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Junichi_Masuda[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Junichi Masuda\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Art_Director_Battle_Director[] = _(
+    "\n"
+    "Director artístico\n"
+    "\n"
+    "Director de combates\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Shigeki_Morimoto[] = _(
+    "\n"
+    "\n"
+    "Ken Sugimori\n"
+    "\n"
+    "Shigeki Morimoto\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Program_Leader_Planning_Leader_Graphic_Design_Leader[] = _(
+    "Jefe de programación\n"
+    "\n"
+    "Jefe de planificación\n"
+    "\n"
+    "Jefe de diseño gráfico\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Tetsuya_Watanabe_Koji_Nishino_Takao_Unno[] = _(
+    "\n"
+    "Tetsuya Watanabe\n"
+    "\n"
+    "Koji Nishino\n"
+    "\n"
+    "Takao Unno\n");
+ALIGNED(4) const u8 gCreditsString_Programmers[] = _(
+    "Programadores\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hiroyuki_Nakamura_Masao_Taya_Satoshi_Nohara_Miyuki_Iwasawa_Daisuke_Goto[] = _(
+    "\n"
+    "Hiroyuki Nakamura\n"
+    "Masao Taya\n"
+    "Satoshi Nohara\n"
+    "Miyuki Iwasawa\n"
+    "Daisuke Goto\n");
+ALIGNED(4) const u8 gCreditsString_System_Programmers[] = _(
+    "Programadores de sistemas\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Tetsuya_Watanabe_Akito_Mori_Hisashi_Sogabe_Sousuke_Tamada[] = _(
+    "\n"
+    "Tetsuya Watanabe\n"
+    "Akito Mori\n"
+    "Hisashi Sogabe\n"
+    "Sousuke Tamada\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Graphic_Designers[] = _(
+    "Diseñadores gráficos\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Takao_Unno_Asuka_Iwashita_Kanako_Eo_Hiroki_Fuchino[] = _(
+    "\n"
+    "Takao Unno\n"
+    "Asuka Iwashita\n"
+    "Kanako Eo\n"
+    "Hiroki Fuchino\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Graphic_Designers_2[] = _(
+    "\n"
+    "Diseñadores gráficos\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Hironobu_Yoshida[] = _(
+    "\n"
+    "\n"
+    "Ken Sugimori\n"
+    "Hironobu Yoshida\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Music_Composition[] = _(
+    "\n"
+    "Composición musical\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Go_Ichinose_Junichi_Masuda[] = _(
+    "\n"
+    "\n"
+    "Go Ichinose\n"
+    "Junichi Masuda\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Sound_Effects[] = _(
+    "\n"
+    "\n"
+    "Efectos de sonido\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Go_Ichinose[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Go Ichinose\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Game_Designers[] = _(
+    "\n"
+    "Diseñadores del juego\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Junichi_Masuda_Koji_Nishino_Tetsuji_Ohta[] = _(
+    "\n"
+    "\n"
+    "Junichi Masuda\n"
+    "Koji Nishino\n"
+    "Tetsuji Ohta\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Game_Designers_2[] = _(
+    "\n"
+    "Diseñadores del juego\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hitomi_Sato_Shigeru_Ohmori_Tadashi_Takahashi[] = _(
+    "\n"
+    "\n"
+    "Hitomi Sato\n"
+    "Shigeru Ohmori\n"
+    "Tadashi Takahashi\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Game_Scenario[] = _(
+    "\n"
+    "Guion del juego\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hitomi_Sato_Satoshi_Tajiri[] = _(
+    "\n"
+    "\n"
+    "Hitomi Sato\n"
+    "Satoshi Tajiri\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Script_Designer_Map_Designer[] = _(
+    "\n"
+    "Diseño de secuencias\n"
+    "\n"
+    "Diseño de mapas\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Satoshi_Nohara_Shigeru_Ohmori[] = _(
+    "\n"
+    "\n"
+    "Satoshi Nohara\n"
+    "\n"
+    "Shigeru Ohmori\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Parametric_Designers[] = _(
+    "\n"
+    "Diseñadores de parámetros\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Koji_Nishino_Tetsuji_Ohta_Shigeki_Morimoto[] = _(
+    "\n"
+    "\n"
+    "Koji Nishino\n"
+    "Tetsuji Ohta\n"
+    "Shigeki Morimoto\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_POKeDEX_Text[] = _(
+    "\n"
+    "\n"
+    "Textos de la POKéDEX\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Kenji_Matsushima[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Kenji Matsushima\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_POKeMON_Designers[] = _(
+    "Diseñadores de POKéMON\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Ken_Sugimori_Motofumi_Fujiwara_Shigeki_Morimoto_Hironobu_Yoshida[] = _(
+    "\n"
+    "Ken Sugimori\n"
+    "Motofumi Fujiwara\n"
+    "Shigeki Morimoto\n"
+    "Hironobu Yoshida\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_POKeMON_Designers_2[] = _(
+    "Diseñadores de POKéMON\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Satoshi_Ohta_Asuka_Iwashita_Takao_Unno_Kanako_Eo_Aimi_Tomita[] = _(
+    "\n"
+    "Satoshi Ohta\n"
+    "Asuka Iwashita\n"
+    "Takao Unno\n"
+    "Kanako Eo\n"
+    "Aimi Tomita\n");
+ALIGNED(4) const u8 gCreditsString_POKeMON_Designers_3[] = _(
+    "Diseñadores de POKéMON\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Atsuko_Nishida_Muneo_Saito_Rena_Yoshikawa_Jun_Okutani[] = _(
+    "\n"
+    "Atsuko Nishida\n"
+    "Muneo Saito\n"
+    "Rena Yoshikawa\n"
+    "Jun Okutani\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Supporting_Programmers[] = _(
+    "Programadores de apoyo\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Teruyuki_Yoshioka_Takao_Nakano_Satoshi_Mitsuhara_Daisuke_Hoshino[] = _(
+    "\n"
+    "Teruyuki Yoshioka\n"
+    "Takao Nakano\n"
+    "\n"
+    "Satoshi Mitsuhara\n"
+    "Daisuke Hoshino\n");
+ALIGNED(4) const u8 gCreditsString_NCL_Product_Testing[] = _(
+    "\n"
+    "\n"
+    "Pruebas de producto NCL\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_NCL_Super_Mario_Club[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "NCL Super Mario Club\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Special_Thanks[] = _(
+    "Agradecimientos especiales\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hiro_Nakamura_Hiroyuki_Uesugi_Teruki_Murakawa_Kazuya_Suyama[] = _(
+    "\n"
+    "Hiro Nakamura\n"
+    "Hiroyuki Uesugi\n"
+    "Teruki Murakawa\n"
+    "\n"
+    "Kazuya Suyama\n");
+ALIGNED(4) const u8 gCreditsString_Special_Thanks_2[] = _(
+    "Agradecimientos especiales\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Kenji_Tominaga_Kenjiro_Ito_Tomotaka_Komura_Michiko_Takizawa[] = _(
+    "\n"
+    "Kenji Tominaga\n"
+    "\n"
+    "Kenjiro Ito\n"
+    "Tomotaka Komura\n"
+    "Michiko Takizawa\n");
+ALIGNED(4) const u8 gCreditsString_Special_Thanks_3[] = _(
+    "Agradecimientos especiales\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Makiko_Takada_Mikiko_Ohashi_Shusaku_Egami_Takanao_Kondo_Rui_Kawaguchi[] = _(
+    "\n"
+    "Makiko Takada\n"
+    "Mikiko Ohashi\n"
+    "Shusaku Egami\n"
+    "Takanao Kondo\n"
+    "Rui Kawaguchi\n");
+ALIGNED(4) const u8 gCreditsString_Braille_Code_Check[] = _(
+    "\n"
+    "\n"
+    "Revisión código Braille\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Japan_Braille_Library[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Biblioteca Braille de Japón\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Information_Supervisors[] = _(
+    "Supervisores de información\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hiroki_Enomoto_Kazuyuki_Terada_Yuri_Sakurai_Yumi_Funasaka_Naoko_Yanase[] = _(
+    "\n"
+    "Hiroki Enomoto\n"
+    "Kazuyuki Terada\n"
+    "Yuri Sakurai\n"
+    "Yumi Funasaka\n"
+    "Naoko Yanase\n");
+ALIGNED(4) const u8 gCreditsString_Coordinators[] = _(
+    "Coordinadores\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Azusa_Tajima_Akira_Kinashi_Kazuki_Yoshihara_Retsuji_Nomoto[] = _(
+    "\n"
+    "Azusa Tajima\n"
+    "Akira Kinashi\n"
+    "Kazuki Yoshihara\n"
+    "\n"
+    "Retsuji Nomoto\n");
+ALIGNED(4) const u8 gCreditsString_Task_Managers[] = _(
+    "\n"
+    "Gestores de tareas\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hitoshi_Yamagami_Gakuji_Nomoto[] = _(
+    "\n"
+    "\n"
+    "Hitoshi Yamagami\n"
+    "Gakuji Nomoto\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Producers[] = _(
+    "\n"
+    "Productores\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hiroyuki_Jinnai_Takehiro_Izushi_Hiroaki_Tsuru[] = _(
+    "\n"
+    "\n"
+    "Hiroyuki Jinnai\n"
+    "Takehiro Izushi\n"
+    "Hiroaki Tsuru\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Executive_Director[] = _(
+    "\n"
+    "\n"
+    "Director ejecutivo\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Satoshi_Tajiri[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Satoshi Tajiri\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Executive_Producer[] = _(
+    "\n"
+    "\n"
+    "Productor ejecutivo\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Satoru_Iwata[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Satoru Iwata\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Executive_Producer_2[] = _(
+    "\n"
+    "\n"
+    "Productor ejecutivo\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Tsunekaz_Ishihara[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Tsunekaz Ishihara\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_English_Version_Coordinators[] = _(
+    "\n"
+    "Coordinadores versión inglesa\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Hiro_Nakamura_Seth_McMahill[] = _(
+    "\n"
+    "\n"
+    "Hiro Nakamura\n"
+    "Seth McMahill\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Translator_Text_Editor[] = _(
+    "\n"
+    "Traducción\n"
+    "\n"
+    "Edición de texto\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Nob_Ogasawara_Teresa_Lillygren[] = _(
+    "\n"
+    "\n"
+    "Nob Ogasawara\n"
+    "\n"
+    "Teresa Lillygren\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Programmers_2[] = _(
+    "Programadores\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Teruki_Murakawa_Souichi_Yamamoto_Yuichiro_Ito_Akira_Kinashi[] = _(
+    "\n"
+    "Teruki Murakawa\n"
+    "Souichi Yamamoto\n"
+    "Yuichiro Ito\n"
+    "Akira Kinashi\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Environment_Tool_Programmers[] = _(
+    "\n"
+    "Program. entorno y herramientas\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Teruki_Murakawa_Souichi_Yamamoto_Kimiko_Nakamichi[] = _(
+    "\n"
+    "\n"
+    "Teruki Murakawa\n"
+    "Souichi Yamamoto\n"
+    "Kimiko Nakamichi\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_NOA_Product_Testing[] = _(
+    "Pruebas de producto NOA\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Thomas_Hertzog_Kathy_Huguenard_Mika_Kurosawa[] = _(
+    "\n"
+    "Thomas Hertzog\n"
+    "Kathy Huguenard\n"
+    "Mika Kurosawa\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_2[] = _(
+    "Revisión código Braille\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_National_Federation_of_the_Blind_Patricia_A_Maurer_Japan_Braille_Library_European_Blind_Union[] = _(
+    "\n"
+    "Federación Nacional\n"
+    "{CLEAR_TO 19}de Ciegos\n"
+    "Patricia A. Maurer\n"
+    "Biblioteca Braille Japón\n"
+    "Unión Europea de Ciegos\n");
+ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_3[] = _(
+    "\n"
+    "Revisión código Braille\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_National_Information_Library_Service_Margaret_Campion[] = _(
+    "\n"
+    "\n"
+    "Biblioteca Nacional de\n"
+    "{CLEAR_TO 45}Información\n"
+    "Margaret Campion\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Special_Thanks_4[] = _(
+    "Agradecimientos especiales\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Takehiro_Izushi_Motoyasu_Tojima_Hitoshi_Yamagami_Hiroyuki_Uesugi[] = _(
+    "\n"
+    "Takehiro Izushi\n"
+    "Motoyasu Tojima\n"
+    "Hitoshi Yamagami\n"
+    "Hiroyuki Uesugi\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Special_Thanks_5[] = _(
+    "Agradecimientos especiales\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Nicola_Pratt_Barlow_Shellie_Dow_Anthony_Howitt_Naoko_Saeki_Kyoko_Onishi[] = _(
+    "\n"
+    "Nicola Pratt-Barlow\n"
+    "Shellie Dow\n"
+    "Anthony Howitt\n"
+    "Naoko Saeki\n"
+    "Kyoko Onishi\n");
+ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_4[] = _(
+    "\n"
+    "Revisión código Braille\n"
+    "\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_The_Royal_New_Zealand_Foundation_of_the_Blind_Greg_Moran[] = _(
+    "\n"
+    "\n"
+    "Fundación Real de Ciegos\n"
+    "de Nueva Zelanda\n"
+    "Greg Moran\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Graphic_Designer[] = _(
+    "\n"
+    "\n"
+    "Diseñador gráfico\n"
+    "\n"
+    "\n"
+    "\n");
+ALIGNED(4) const u8 gCreditsString_Akira_Kinashi[] = _(
+    "\n"
+    "\n"
+    "\n"
+    "Akira Kinashi\n"
+    "\n"
+    "\n");
 
 static const u16 sCreditsMonCircle_Pal[] = INCGFX_U16("graphics/credits_frlg/white_circle.pal", ".gbapal");
 static const u32 sCreditsMonCircle_Tiles[] = INCGFX_U32("graphics/credits_frlg/white_circle.png", ".8bpp.smol");

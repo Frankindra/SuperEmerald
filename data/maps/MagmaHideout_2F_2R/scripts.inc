@@ -22,57 +22,57 @@ MagmaHideout_2F_2R_EventScript_Grunt8::
 	end
 
 MagmaHideout_2F_2R_Text_Grunt15Intro:
-	.string "I don't have a bone to pick with you.\n"
-	.string "I'm just following orders!$"
+	.string "No tengo nada contra ti.\n"
+	.string "¡Solo cumplo órdenes!$"
 
 MagmaHideout_2F_2R_Text_Grunt15Defeat:
-	.string "I may have lost, but…$"
+	.string "Puede que haya perdido, pero…$"
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
-	.string "We dug up something beyond belief!\n"
-	.string "And, we got the BLUE ORB!\p"
-	.string "All that's left is for our leader to…\n"
-	.string "Fufufu… Fwahahaha!$"
+	.string "¡Desenterramos algo increíble!\n"
+	.string "¡Y tenemos la ESFERA AZUL!\p"
+	.string "Ya solo falta que nuestro jefe…\n"
+	.string "¡Jujuju…! ¡Buajajaja!$"
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
-	.string "I can't stand heat. Maybe I should've\n"
-	.string "joined Team Aqua instead…$"
+	.string "No aguanto el calor. Igual tendría\n"
+	.string "que haberme unido al Team Aqua…$"
 
 MagmaHideout_2F_2R_Text_Grunt6Defeat:
-	.string "Yeah, I really may not be right for\n"
-	.string "Team Magma…$"
+	.string "Sí, puede que no esté hecho para\n"
+	.string "el Team Magma…$"
 
 MagmaHideout_2F_2R_Text_Grunt6PostBattle:
-	.string "Don't you get lonely for the sea\n"
-	.string "being in a place like this?$"
+	.string "¿No echas de menos el mar estando\n"
+	.string "en un sitio como este?$"
 
 MagmaHideout_2F_2R_Text_Grunt7Intro:
-	.string "You can hear tremors here sometimes.\p"
-	.string "Could it be the volcano rattling?\n"
-	.string "Or is it GROU…\p"
-	.string "Whoops!\n"
-	.string "No, no, never mind!$"
+	.string "A veces se notan temblores aquí.\p"
+	.string "¿Será el rugido del volcán?\n"
+	.string "¿O será GROU…?\p"
+	.string "¡Uy!\n"
+	.string "¡Nada, nada, olvídalo!$"
 
 MagmaHideout_2F_2R_Text_Grunt7Defeat:
-	.string "You're a fiery battler.\n"
-	.string "Just like a volcano!$"
+	.string "Luchas con mucha fuerza.\n"
+	.string "¡Igual que un volcán!$"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
-	.string "You just happened to win this time,\n"
-	.string "but that doesn't matter.\p"
-	.string "Team Magma's goal is about to be\n"
-	.string "reached!$"
+	.string "Esta vez has ganado de casualidad,\n"
+	.string "pero da igual.\p"
+	.string "¡El objetivo del Team Magma está\n"
+	.string "a punto de cumplirse!$"
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:
-	.string "One of our guys was freaking out that\n"
-	.string "he lost his MAGMA EMBLEM…\p"
-	.string "Wait a minute!\n"
-	.string "Was it you who found it?$"
+	.string "Uno de los nuestros estaba de los\n"
+	.string "nervios por perder su SIGNO MAGMA…\p"
+	.string "¡Espera un momento!\n"
+	.string "¿Lo encontraste tú?$"
 
 MagmaHideout_2F_2R_Text_Grunt8Defeat:
-	.string "I'm having trouble believing this…$"
+	.string "Me cuesta creer esto…$"
 
 MagmaHideout_2F_2R_Text_Grunt8PostBattle:
-	.string "I'm getting this feeling that our plan\n"
-	.string "is going to end in failure…$"
+	.string "Me da la sensación de que nuestro\n"
+	.string "plan va a acabar en fracaso…$"
 

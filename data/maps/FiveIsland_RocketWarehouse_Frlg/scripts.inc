@@ -41,18 +41,19 @@ FiveIsland_RocketWarehouse_EventScript_Computer::
 	end
 
 FiveIsland_RocketWarehouse_Text_ManyMonsLockedInPen::
-	.string "There are many Pokémon locked\n"
-	.string "away in the pen…$"
+	.string "Hay muchos Pokémon encerrados\n"
+	.string "en el corral…$"
 
 FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
-	.string "The pen door is unlocked.\n"
-	.string "The Pokémon appear to have fled.$"
+	.string "La puerta del corral está abierta.\n"
+	.string "Parece que los Pokémon han huido.$"
 
 FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText::
-	.string "A report with graphs and text is on\n"
-	.string "the PC monitor.\p"
-	.string "“The Influence of Magnetic Waves\n"
-	.string "on POKéMON Evolution”…\p"
+	.string "Hay un informe con texto y\n"
+	.string "gráficos en la pantalla del PC.\p"
+	.string "“La influencia de las ondas\n"
+	.string "magnéticas en la evolución\l"
+	.string "POKéMON”…\p"
 	.string "… … … … … …\p"
-	.string "It's too difficult to understand…$"
+	.string "Es muy difícil de entender…$"
 

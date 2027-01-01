@@ -24,18 +24,20 @@ ViridianCity_House_EventScript_NicknameSign::
 	end
 
 ViridianCity_House_Text_NicknamingIsFun::
-	.string "Coming up with nicknames is fun,\n"
-	.string "but it's not so easy to do.\p"
-	.string "Clever names are nice, but simple\n"
-	.string "names are easier to remember.$"
+	.string "Inventar motes es divertido, pero\n"
+	.string "no es tan fácil de hacer.\p"
+	.string "Los nombres ingeniosos están bien,\n"
+	.string "pero los sencillos se recuerdan\l"
+	.string "mejor.$"
 
 ViridianCity_House_Text_MyDaddyLovesMonsToo::
-	.string "My daddy loves Pokémon, too.$"
+	.string "A mi papá también le encantan los\n"
+	.string "Pokémon.$"
 
 ViridianCity_House_Text_Speary::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Speary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tetweet!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Speary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pío, pío!$"
 
 ViridianCity_House_Text_SpearowNameSpeary::
 	.string "Spearow\n"
-	.string "Name: Speary$"
+	.string "Nombre: Speary$"
 

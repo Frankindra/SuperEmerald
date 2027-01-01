@@ -53,5 +53,6 @@ OldChateau_2F_EventScript_TVOnly::
 	end
 
 OldChateau_2F_Text_TV::
-	.string "The TV has an oddly malevolent feel…\p"
-	.string "It's as if it is staring…$"
+	.string "El televisor desprende un aire\n"
+	.string "extrañamente malévolo…\p"
+	.string "Es como si te estuviera mirando…$"

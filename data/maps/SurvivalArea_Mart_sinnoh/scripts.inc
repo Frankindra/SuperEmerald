@@ -10,8 +10,8 @@ SurvivalArea_Mart_EventScript_PtNpc1::
 	end
 
 SurvivalArea_Mart_Text_PtNpc1_0::
-	.string "I was on a 54-win streak… If only I\n"
-	.string "used that move when…$"
+	.string "Llevaba 54 victorias seguidas…\n"
+	.string "Si hubiera usado aquel movimiento…$"
 
 SurvivalArea_Mart_EventScript_PtNpc2::
 	lock
@@ -21,11 +21,10 @@ SurvivalArea_Mart_EventScript_PtNpc2::
 	end
 
 SurvivalArea_Mart_Text_PtNpc2_0::
-	.string "A word of advice from a grizzled\n"
-	.string "mountain man!\p"
-	.string "Stark Mountain is a harsh, harsh place\n"
-	.string "that's rife with Fire-type Pokémon.\p"
-	.string "Water-type Pokémon and moves should\n"
-	.string "take the edge off.\p"
-	.string "That's my advice. You'd best heed it, no\n"
-	.string "joke!$"
+	.string "¡Un consejo de un montañero curtido!\p"
+	.string "La Montaña Dura es un sitio muy duro\n"
+	.string "lleno de Pokémon de tipo Fuego.\p"
+	.string "Con Pokémon y movimientos de tipo\n"
+	.string "Agua lo llevarás mucho mejor.\p"
+	.string "Ese es mi consejo. ¡Más te vale\n"
+	.string "hacerme caso, que no es broma!$"

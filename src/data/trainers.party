@@ -97,7 +97,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -110,7 +110,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -127,7 +127,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -140,7 +140,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -153,7 +153,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -166,7 +166,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -179,7 +179,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -225,7 +225,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_PETALBURG_WOODS ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -290,7 +290,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -316,7 +316,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_RUSTURF_TUNNEL ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -329,7 +329,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -346,7 +346,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -363,7 +363,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -384,7 +384,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MUSEUM_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -397,7 +397,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MUSEUM_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -414,7 +414,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -427,7 +427,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -440,7 +440,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -453,7 +453,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_PYRE_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -470,7 +470,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -483,7 +483,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -496,7 +496,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_6 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -526,7 +526,7 @@ Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MATT ===
-Name: Matt
+Name: Matías
 Class: Aqua Admin
 Pic: Aqua Admin M
 Gender: Male
@@ -553,7 +553,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SHELLY_WEATHER_INSTITUTE ===
-Name: Shelly
+Name: Silvina
 Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
@@ -566,7 +566,7 @@ Level: 32
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_SHELLY_SEAFLOOR_CAVERN ===
-Name: Shelly
+Name: Silvina
 Class: Aqua Admin
 Pic: Aqua Admin F
 Gender: Female
@@ -587,7 +587,7 @@ Level: 41
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_ARCHIE ===
-Name: Archie
+Name: Aquiles
 Class: Aqua Leader
 Pic: Aqua Leader Archie
 Gender: Male
@@ -626,7 +626,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_DAISY ===
-Name: Daisy
+Name: Dalia
 Class: Aroma Lady
 Pic: Aroma Lady
 Gender: Female
@@ -893,7 +893,7 @@ Level: 46
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 
 === TRAINER_GABBY_AND_TY_1 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -910,7 +910,7 @@ Level: 17
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_GABBY_AND_TY_2 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -927,7 +927,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GABBY_AND_TY_3 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -944,7 +944,7 @@ Level: 30
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_GABBY_AND_TY_4 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -961,7 +961,7 @@ Level: 33
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_GABBY_AND_TY_5 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -978,7 +978,7 @@ Level: 36
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_GABBY_AND_TY_6 ===
-Name: Gabby & Ty
+Name: Gaby y Ty
 Class: Interviewer
 Pic: Interviewer
 Gender: Male
@@ -2073,7 +2073,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Water Pulse
 
 === TRAINER_GRUNT_SPACE_CENTER_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -2094,7 +2094,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_MAY_EVERGRANDE_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -2298,7 +2298,7 @@ Level: 43
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_OLIVIA ===
-Name: Olivia
+Name: Mayla
 Class: Beauty
 Pic: Beauty
 Gender: Female
@@ -2556,7 +2556,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_CHIMNEY_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -2813,7 +2813,7 @@ Level: 39
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BARRY ===
-Name: Barry
+Name: Israel
 Class: Swimmer M
 Pic: Swimmer M
 Gender: Male
@@ -2971,7 +2971,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_PHOEBE_REMATCH ===
-Name: Phoebe
+Name: Fátima
 Class: Elite Four
 Pic: Elite Four Phoebe
 Gender: Female
@@ -3284,7 +3284,7 @@ Level: 16
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -3301,7 +3301,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -3633,7 +3633,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Rock Tomb
 
 === TRAINER_LARRY ===
-Name: Larry
+Name: Laureano
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -4446,7 +4446,7 @@ IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 - Roar
 
 === TRAINER_SIDNEY ===
-Name: Sidney
+Name: Sixto
 Class: Elite Four
 Pic: Elite Four Sidney
 Gender: Male
@@ -4477,7 +4477,7 @@ Level: 52
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_PHOEBE ===
-Name: Phoebe
+Name: Fátima
 Class: Elite Four
 Pic: Elite Four Phoebe
 Gender: Female
@@ -4508,7 +4508,7 @@ Level: 53
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_GLACIA ===
-Name: Glacia
+Name: Nívea
 Class: Elite Four
 Pic: Elite Four Glacia
 Gender: Female
@@ -4539,7 +4539,7 @@ Level: 54
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_DRAKE ===
-Name: Drake
+Name: Dracón
 Class: Elite Four
 Pic: Elite Four Drake
 Gender: Male
@@ -4570,7 +4570,7 @@ Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_ROXANNE_1 ===
-Name: Roxanne
+Name: Petra
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -4588,7 +4588,7 @@ Level: 14
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_BRAWLY_1 ===
-Name: Brawly
+Name: Marcial
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -4606,7 +4606,7 @@ Level: 16
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_WATTSON_1 ===
-Name: Wattson
+Name: Erico
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -4628,7 +4628,7 @@ Level: 21
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_FLANNERY_1 ===
-Name: Flannery
+Name: Candela
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -4672,7 +4672,7 @@ Level: 30
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_WINONA_1 ===
-Name: Winona
+Name: Alana
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -4698,7 +4698,7 @@ Level: 35
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_TATE_AND_LIZA_1 ===
-Name: Tate&Liza
+Name: Vito&Leti
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -4716,7 +4716,7 @@ Level: 45
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_JUAN_1 ===
-Name: Wallace
+Name: Plubio
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -4963,7 +4963,7 @@ Level: 47
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_KATE_AND_JOY ===
-Name: Kate & Joy
+Name: Kate y Joy
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -4980,7 +4980,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANNA_AND_MEG_1 ===
-Name: Anna & Meg
+Name: Ana y Meg
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -4997,7 +4997,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_ANNA_AND_MEG_2 ===
-Name: Anna & Meg
+Name: Ana y Meg
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5014,7 +5014,7 @@ Level: 27
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_ANNA_AND_MEG_3 ===
-Name: Anna & Meg
+Name: Ana y Meg
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5031,7 +5031,7 @@ Level: 29
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_ANNA_AND_MEG_4 ===
-Name: Anna & Meg
+Name: Ana y Meg
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5048,7 +5048,7 @@ Level: 41
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_ANNA_AND_MEG_5 ===
-Name: Anna & Meg
+Name: Ana y Meg
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -5806,7 +5806,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLACE ===
-Name: Steven
+Name: Máximo
 Class: Champion
 Pic: Steven
 Gender: Male
@@ -6212,7 +6212,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_JASMINE ===
-Name: Jasmine
+Name: Yasmina
 Class: Triathlete
 Pic: Cycling Triathlete F
 Gender: Female
@@ -6770,7 +6770,7 @@ Level: 49
 IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
 
 === TRAINER_AARON ===
-Name: Aaron
+Name: Alecrán
 Class: Dragon Tamer
 Pic: Dragon Tamer
 Gender: Male
@@ -7804,7 +7804,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_BLUE_REMATCH ===
-Name: Blue
+Name: Azul
 Class: Leader Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -8156,7 +8156,7 @@ Level: 48
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_AMY_AND_LIV_1 ===
-Name: Amy & Liv
+Name: Amy y Liv
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8173,7 +8173,7 @@ Level: 16
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_AMY_AND_LIV_2 ===
-Name: Amy & Liv
+Name: Amy y Liv
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8190,7 +8190,7 @@ Level: 26
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_GINA_AND_MIA_1 ===
-Name: Gina & Mia
+Name: Gina y Mia
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8207,7 +8207,7 @@ Level: 9
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MIU_AND_YUKI ===
-Name: Miu & Yuki
+Name: Miu y Yuki
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8224,7 +8224,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_BRENDAN_EVERGRANDE_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8254,7 +8254,7 @@ Level: 48
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_SE_BRENDAN_EVERGRANDE_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8284,7 +8284,7 @@ Level: 48
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_AMY_AND_LIV_4 ===
-Name: Amy & Liv
+Name: Amy y Liv
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8301,7 +8301,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_AMY_AND_LIV_5 ===
-Name: Amy & Liv
+Name: Amy y Liv
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8318,7 +8318,7 @@ Level: 40
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_AMY_AND_LIV_6 ===
-Name: Amy & Liv
+Name: Amy y Liv
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -8662,7 +8662,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MARLEY ===
-Name: Marley
+Name: Sémola
 Class: Cooltrainer
 Pic: Cooltrainer F
 Gender: Female
@@ -8761,7 +8761,7 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MOSSDEEP ===
-Name: Tabitha
+Name: Tatiano
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -8851,7 +8851,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_WALLY_VR_1 ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -8881,7 +8881,7 @@ Level: 48
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8896,7 +8896,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Leer
 
 === TRAINER_BRENDAN_ROUTE_110_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8917,7 +8917,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8938,7 +8938,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8953,7 +8953,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_BRENDAN_ROUTE_110_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8974,7 +8974,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -8995,7 +8995,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_BRENDAN_ROUTE_103_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9010,7 +9010,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_BRENDAN_ROUTE_110_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9031,7 +9031,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_BRENDAN_ROUTE_119_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -9052,7 +9052,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9067,7 +9067,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Leer
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9088,7 +9088,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9109,7 +9109,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9124,7 +9124,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_MAY_ROUTE_110_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9145,7 +9145,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9166,7 +9166,7 @@ Level: 33
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAY_ROUTE_103_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9181,7 +9181,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Growl
 
 === TRAINER_MAY_ROUTE_110_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9202,7 +9202,7 @@ Level: 20
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_ROUTE_119_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -9887,7 +9887,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SEAFLOOR_CAVERN_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt M
 Gender: Male
@@ -9904,7 +9904,7 @@ Level: 35
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_SE_SIDNEY_REMATCH ===
-Name: Sidney
+Name: Sixto
 Class: Elite Four
 Pic: Elite Four Sidney
 Gender: Male
@@ -9939,7 +9939,7 @@ Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -9956,7 +9956,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_JAGGED_PASS ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10091,7 +10091,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MT_CHIMNEY_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10117,7 +10117,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_MAY_EVERGRANDE_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -10199,7 +10199,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -10216,7 +10216,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10229,7 +10229,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10242,7 +10242,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_6 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10255,7 +10255,7 @@ Level: 32
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_7 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -10281,7 +10281,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10298,7 +10298,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10345,7 +10345,7 @@ Level: 34
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_WEATHER_INST_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Aqua
 Pic: Aqua Grunt F
 Gender: Female
@@ -10362,7 +10362,7 @@ Level: 27
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MT_CHIMNEY ===
-Name: Tabitha
+Name: Tatiano
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -10397,7 +10397,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_RUSTBORO_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -10414,7 +10414,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAY_RUSTBORO_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -10431,7 +10431,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
-Name: Maxie
+Name: Magno
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -10457,7 +10457,7 @@ Level: 43
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
 === TRAINER_MAXIE_MT_CHIMNEY ===
-Name: Maxie
+Name: Magno
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -10917,7 +10917,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUCAS_1 ===
-Name: Lucas
+Name: León
 Class: Hiker
 Pic: Hiker
 Gender: Male
@@ -10985,7 +10985,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_MAY_EVERGRANDE_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -11015,7 +11015,7 @@ Level: 48
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_SE_BRENDAN_EVERGRANDE_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -11150,7 +11150,7 @@ Level: 48
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 
 === TRAINER_DEZ_AND_LUKE ===
-Name: Dez & Luke
+Name: Dez y Luke
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11167,7 +11167,7 @@ Level: 31
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEA_AND_JED ===
-Name: Lea & Jed
+Name: Lea y Jed
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11184,7 +11184,7 @@ Level: 45
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_1 ===
-Name: Kira & Dan
+Name: Kira y Dan
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11201,7 +11201,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIRA_AND_DAN_2 ===
-Name: Kira & Dan
+Name: Kira y Dan
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11218,7 +11218,7 @@ Level: 30
 IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
 
 === TRAINER_KIRA_AND_DAN_3 ===
-Name: Kira & Dan
+Name: Kira y Dan
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11235,7 +11235,7 @@ Level: 33
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 
 === TRAINER_KIRA_AND_DAN_4 ===
-Name: Kira & Dan
+Name: Kira y Dan
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11252,7 +11252,7 @@ Level: 36
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_KIRA_AND_DAN_5 ===
-Name: Kira & Dan
+Name: Kira y Dan
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11364,7 +11364,7 @@ Level: 30
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RILEY ===
-Name: Riley
+Name: Quino
 Class: Ninja Boy
 Pic: Ninja Boy
 Gender: Male
@@ -11389,7 +11389,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Smokescreen
 
 === TRAINER_FLINT ===
-Name: Flint
+Name: Fausto
 Class: Camper
 Pic: Camper
 Gender: Male
@@ -11427,7 +11427,7 @@ Level: 27
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_WALLY_MAUVILLE ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -11440,7 +11440,7 @@ Level: 17
 IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
 
 === TRAINER_WALLY_VR_2 ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -11470,7 +11470,7 @@ Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_WALLY_VR_3 ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -11500,7 +11500,7 @@ Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_WALLY_VR_4 ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -11530,7 +11530,7 @@ Level: 71
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_WALLY_VR_5 ===
-Name: Wally
+Name: Blasco
 Class: Rival
 Pic: Wally
 Gender: Male
@@ -11560,7 +11560,7 @@ Level: 75
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_MUDKIP ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -11585,7 +11585,7 @@ Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TREECKO ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -11610,7 +11610,7 @@ Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_BRENDAN_LILYCOVE_TORCHIC ===
-Name: Brendan
+Name: Bruno
 Class: Rival
 Pic: Brendan
 Gender: Male
@@ -11635,7 +11635,7 @@ Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_MUDKIP ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -11660,7 +11660,7 @@ Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -11685,7 +11685,7 @@ Level: 39
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_MAY_LILYCOVE_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -11882,7 +11882,7 @@ Level: 36
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TORI_AND_TIA ===
-Name: Tori & Tia
+Name: Tori y Tia
 Class: Twins
 Pic: Twins
 Gender: Male
@@ -11899,7 +11899,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_KIM_AND_IRIS ===
-Name: Kim & Iris
+Name: Kim e Iris
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -11916,7 +11916,7 @@ Level: 39
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TYRA_AND_IVY ===
-Name: Tyra & Ivy
+Name: Tyra e Ivy
 Class: Sr And Jr
 Pic: Sr And Jr
 Gender: Male
@@ -11933,7 +11933,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MEL_AND_PAUL ===
-Name: Mel & Paul
+Name: Mel y Paul
 Class: Young Couple
 Pic: Young Couple
 Gender: Male
@@ -11958,7 +11958,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Stun Spore
 
 === TRAINER_JOHN_AND_JAY_1 ===
-Name: John & Jay
+Name: John y Jay
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -11983,7 +11983,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_2 ===
-Name: John & Jay
+Name: John y Jay
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12008,7 +12008,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_3 ===
-Name: John & Jay
+Name: John y Jay
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12033,7 +12033,7 @@ IVs: 26 HP / 26 Atk / 26 Def / 26 SpA / 26 SpD / 26 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_4 ===
-Name: John & Jay
+Name: John y Jay
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12058,7 +12058,7 @@ IVs: 27 HP / 27 Atk / 27 Def / 27 SpA / 27 SpD / 27 Spe
 - Belly Drum
 
 === TRAINER_JOHN_AND_JAY_5 ===
-Name: John & Jay
+Name: John y Jay
 Class: Old Couple
 Pic: Old Couple
 Gender: Male
@@ -12083,7 +12083,7 @@ IVs: 29 HP / 29 Atk / 29 Def / 29 SpA / 29 SpD / 29 Spe
 - Belly Drum
 
 === TRAINER_RELI_AND_IAN ===
-Name: Reli & Ian
+Name: Reli e Ian
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12100,7 +12100,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_1 ===
-Name: Lila & Roy
+Name: Lila y Roy
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12117,7 +12117,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_2 ===
-Name: Lila & Roy
+Name: Lila y Roy
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12134,7 +12134,7 @@ Level: 40
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_3 ===
-Name: Lila & Roy
+Name: Lila y Roy
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12151,7 +12151,7 @@ Level: 43
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_4 ===
-Name: Lila & Roy
+Name: Lila y Roy
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12168,7 +12168,7 @@ Level: 46
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LILA_AND_ROY_5 ===
-Name: Lila & Roy
+Name: Lila y Roy
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12185,7 +12185,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LISA_AND_RAY ===
-Name: Lisa & Ray
+Name: Lisa y Ray
 Class: Sis And Bro
 Pic: Sis And Bro
 Gender: Male
@@ -12562,7 +12562,7 @@ Level: 14
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12575,7 +12575,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12588,7 +12588,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12601,7 +12601,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12618,7 +12618,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12635,7 +12635,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12648,7 +12648,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12661,7 +12661,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12674,7 +12674,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12687,7 +12687,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12700,7 +12700,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12713,7 +12713,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12726,7 +12726,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt M
 Gender: Male
@@ -12739,7 +12739,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -12752,7 +12752,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -12765,7 +12765,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
-Name: Grunt
+Name: Recluta
 Class: Team Magma
 Pic: Magma Grunt F
 Gender: Female
@@ -12778,7 +12778,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
-Name: Tabitha
+Name: Tatiano
 Class: Magma Admin
 Pic: Magma Admin
 Gender: Male
@@ -12809,7 +12809,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAXIE_MOSSDEEP ===
-Name: Maxie
+Name: Magno
 Class: Magma Leader
 Pic: Magma Leader Maxie
 Gender: Male
@@ -13409,7 +13409,7 @@ Level: 29
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MAY_RUSTBORO_TREECKO ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -13426,7 +13426,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAY_RUSTBORO_TORCHIC ===
-Name: May
+Name: Aura
 Class: Rival
 Pic: May
 Gender: Female
@@ -13443,7 +13443,7 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_ROXANNE_2 ===
-Name: Roxanne
+Name: Petra
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -13498,7 +13498,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 
 === TRAINER_ROXANNE_3 ===
-Name: Roxanne
+Name: Petra
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -13562,7 +13562,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 
 === TRAINER_ROXANNE_4 ===
-Name: Roxanne
+Name: Petra
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -13626,7 +13626,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 
 === TRAINER_ROXANNE_5 ===
-Name: Roxanne
+Name: Petra
 Class: Leader
 Pic: Leader Roxanne
 Gender: Female
@@ -13690,7 +13690,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 
 === TRAINER_BRAWLY_2 ===
-Name: Brawly
+Name: Marcial
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -13745,7 +13745,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 === TRAINER_BRAWLY_3 ===
-Name: Brawly
+Name: Marcial
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -13809,7 +13809,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 === TRAINER_BRAWLY_4 ===
-Name: Brawly
+Name: Marcial
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -13873,7 +13873,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 === TRAINER_BRAWLY_5 ===
-Name: Brawly
+Name: Marcial
 Class: Leader
 Pic: Leader Brawly
 Gender: Male
@@ -13937,7 +13937,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 
 === TRAINER_WATTSON_2 ===
-Name: Wattson
+Name: Erico
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -13992,7 +13992,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 
 === TRAINER_WATTSON_3 ===
-Name: Wattson
+Name: Erico
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14056,7 +14056,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 
 === TRAINER_WATTSON_4 ===
-Name: Wattson
+Name: Erico
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14120,7 +14120,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 
 === TRAINER_WATTSON_5 ===
-Name: Wattson
+Name: Erico
 Class: Leader
 Pic: Leader Wattson
 Gender: Male
@@ -14184,7 +14184,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Snarl
 
 === TRAINER_FLANNERY_2 ===
-Name: Flannery
+Name: Candela
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14239,7 +14239,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_FLANNERY_3 ===
-Name: Flannery
+Name: Candela
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14303,7 +14303,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_FLANNERY_4 ===
-Name: Flannery
+Name: Candela
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14367,7 +14367,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_FLANNERY_5 ===
-Name: Flannery
+Name: Candela
 Class: Leader
 Pic: Leader Flannery
 Gender: Female
@@ -14678,7 +14678,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 === TRAINER_WINONA_2 ===
-Name: Winona
+Name: Alana
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -14733,7 +14733,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_WINONA_3 ===
-Name: Winona
+Name: Alana
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -14797,7 +14797,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_WINONA_4 ===
-Name: Winona
+Name: Alana
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -14861,7 +14861,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_WINONA_5 ===
-Name: Winona
+Name: Alana
 Class: Leader
 Pic: Leader Winona
 Gender: Female
@@ -14925,7 +14925,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_TATE_AND_LIZA_2 ===
-Name: Tate&Liza
+Name: Vito&Leti
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -14980,7 +14980,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_TATE_AND_LIZA_3 ===
-Name: Tate&Liza
+Name: Vito&Leti
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15044,7 +15044,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_TATE_AND_LIZA_4 ===
-Name: Tate&Liza
+Name: Vito&Leti
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15108,7 +15108,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_TATE_AND_LIZA_5 ===
-Name: Tate&Liza
+Name: Vito&Leti
 Class: Leader
 Pic: Leader Tate And Liza
 Gender: Male
@@ -15172,7 +15172,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 
 === TRAINER_JUAN_2 ===
-Name: Wallace
+Name: Plubio
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -15227,7 +15227,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 === TRAINER_JUAN_3 ===
-Name: Wallace
+Name: Plubio
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -15291,7 +15291,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 === TRAINER_JUAN_4 ===
-Name: Wallace
+Name: Plubio
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -15355,7 +15355,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 === TRAINER_JUAN_5 ===
-Name: Wallace
+Name: Plubio
 Class: Leader
 Pic: Champion Wallace
 Gender: Male
@@ -15455,7 +15455,7 @@ Level: 30
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 
 === TRAINER_STEVEN ===
-Name: Steven
+Name: Máximo
 Class: Champion
 Pic: Steven
 Gender: Male
@@ -15490,7 +15490,7 @@ Level: 79
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_ANABEL ===
-Name: Anabel
+Name: Destra
 Class: Salon Maiden
 Pic: Salon Maiden Anabel
 Gender: Female
@@ -15503,7 +15503,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TUCKER ===
-Name: Tucker
+Name: Tactio
 Class: Dome Ace
 Pic: Dome Ace Tucker
 Gender: Male
@@ -15516,7 +15516,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SPENSER ===
-Name: Spenser
+Name: Aniceto
 Class: Palace Maven
 Pic: Palace Maven Spenser
 Gender: Male
@@ -15529,7 +15529,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRETA ===
-Name: Greta
+Name: Coro
 Class: Arena Tycoon
 Pic: Arena Tycoon Greta
 Gender: Female
@@ -15542,7 +15542,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_NOLAND ===
-Name: Noland
+Name: Sabino
 Class: Factory Head
 Pic: Factory Head Noland
 Gender: Male
@@ -15555,7 +15555,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LUCY ===
-Name: Lucy
+Name: Fortunia
 Class: Pike Queen
 Pic: Pike Queen Lucy
 Gender: Female
@@ -15568,7 +15568,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRANDON ===
-Name: Brandon
+Name: Valente
 Class: Pyramid King
 Pic: Pyramid King Brandon
 Gender: Male
@@ -16405,7 +16405,7 @@ Level: 41
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_RED ===
-Name: Red
+Name: Rojo
 Class: Rival
 Pic: Red
 Gender: Male
@@ -16417,7 +16417,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_LEAF ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -16429,7 +16429,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_BRENDAN_PLACEHOLDER ===
-Name: Brendan
+Name: Bruno
 Class: RS Protag
 Pic: RS Brendan
 Gender: Male
@@ -16441,7 +16441,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAY_PLACEHOLDER ===
-Name: May
+Name: Aura
 Class: RS Protag
 Pic: RS May
 Gender: Female
@@ -16453,7 +16453,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_SE_GLACIA_REMATCH ===
-Name: Glacia
+Name: Nívea
 Class: Elite Four
 Pic: Elite Four Glacia
 Gender: Female
@@ -16488,7 +16488,7 @@ Level: 74
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 === TRAINER_SE_DRAKE_REMATCH ===
-Name: Drake
+Name: Dracón
 Class: Elite Four
 Pic: Elite Four Drake
 Gender: Male
@@ -16639,7 +16639,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Sleep Talk
 
 === TRAINER_SFR_LT_SURGE_REMATCH ===
-Name: Lt. Surge
+Name: Tte. Surge
 Class: Leader Frlg
 Pic: Leader Lt Surge Frlg
 Gender: Male
@@ -16755,7 +16755,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stun Spore
 
 === TRAINER_SFR_KOGA_REMATCH ===
-Name: Janine
+Name: Sachiko
 Class: Leader Frlg
 Pic: Leader Janine
 Gender: Female

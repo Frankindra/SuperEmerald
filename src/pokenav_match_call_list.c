@@ -43,7 +43,7 @@ static void SortMatchCallList(struct Pokenav_MatchCallMenu *state);
 // Super Emerald: kept until the game is reset
 static EWRAM_DATA u8 sMatchCallSortMode = MATCH_CALL_SORT_DEFAULT;
 
-static const u8 gText_CallCantBeMadeHere[] = _("A call can't be made from here.");
+static const u8 gText_CallCantBeMadeHere[] = _("No se puede llamar desde aquí.");
 
 #include "data/text/match_call_messages.h"
 

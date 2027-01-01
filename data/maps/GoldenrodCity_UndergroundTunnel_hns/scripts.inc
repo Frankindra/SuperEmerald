@@ -19,34 +19,36 @@ GoldenrodUnderground_EventScript_Issac::
 	end
 
 GoldenrodUnderground_Text_PokemaniacIssacAfterBattle::
-    .string "Your Pokémon will like you more if\n"
-    .string "you give them haircuts.$"
+	.string "Tus Pokémon te querrán más si\n"
+	.string "les cortas el pelo.$"
 
 GoldenrodUnderground_Text_PokemaniacIssacBeaten::
-    .string "Aiyeeee!$"
+	.string "¡Aaaay!$"
 
 GoldenrodUnderground_Text_PokemaniacIssacSeen::
-    .string "My Pokémon just got a haircut!\p"
-    .string "I'll show you how strong it is!$"
+	.string "¡A mi Pokémon le acaban de cortar\n"
+	.string "el pelo!\p"
+	.string "¡Verás lo fuerte que es!$"
 
 GoldenrodUnderground_Text_OlderBrotherOffer::
-	.string "Welcome!\p"
-	.string "I run the Pokémon SALON! I'm the\n"
-	.string "older and better of the two\l"
-	.string "HAIRCUT BROTHERS.\p"
-	.string "Sorry, but I'm fully booked today.\n"
-	.string "My little brother works nights!$"
+	.string "¡Hola!\p"
+	.string "¡Llevo la PELUQUERÍA Pokémon! Soy\n"
+	.string "el mayor y el mejor de los\l"
+	.string "HERMANOS PELUQUEROS.\p"
+	.string "Lo siento, hoy estoy a tope.\n"
+	.string "¡Mi hermano menor trabaja de noche!$"
 
 SE_J_GoldenrodCity_UndergroundTunnel_hns_GoldenrodUnderground_EventScript_Brother_Haircut1::
 	msgbox GoldenrodUnderground_Text_OlderBrotherOffer, MSGBOX_NPC
 	end
 
 GoldenrodUnderground_Text_YoungerBrotherOffer::
-	.string "Welcome to the Pokémon SALON!\p"
-	.string "I'm the younger of the two\n"
-	.string "HAIRCUT BROTHERS.\p"
-	.string "Sorry, I'm all booked up tonight.\n"
-	.string "My big brother works days!$"
+	.string "¡Bienvenido a la PELUQUERÍA\n"
+	.string "Pokémon!\p"
+	.string "Soy el menor de los\l"
+	.string "HERMANOS PELUQUEROS.\p"
+	.string "Lo siento, esta noche estoy a tope.\n"
+	.string "¡Mi hermano mayor trabaja de día!$"
 
 SE_J_GoldenrodCity_UndergroundTunnel_hns_GoldenrodUnderground_EventScript_Brother_Haircut2::
 	msgbox GoldenrodUnderground_Text_YoungerBrotherOffer, MSGBOX_NPC
@@ -58,17 +60,17 @@ GoldenrodUnderground_EventScript_Teru::
 	end
 
 GoldenrodUnderground_Text_SupernerdTeruAfterBattle::
-    .string "I know my Pokémon type alignments.\p"
-    .string "But I only use one type of Pokémon.$"
+	.string "Conozco las afinidades de tipos.\p"
+	.string "Pero solo uso un tipo de Pokémon.$"
 
 GoldenrodUnderground_Text_SupernerdTeruBeaten::
-    .string "Ow, ow, ow!$"
+	.string "¡Ay, ay, ay!$"
 
 GoldenrodUnderground_Text_SupernerdTeruSeen::
-    .string "Do you consider type alignments in\n"
-    .string "battle?\p"
-    .string "If you know your type advantages,\n"
-    .string "you'll do better in battle.$"
+	.string "¿Tienes en cuenta los tipos en\n"
+	.string "combate?\p"
+	.string "Si conoces sus ventajas,\n"
+	.string "lucharás mucho mejor.$"
 
 GoldenrodUnderground_EventScript_Eric::
 	trainerbattle_single TRAINER_ERIC_HNS, GoldenrodUnderground_Text_SupernerdEricSeen, GoldenrodUnderground_Text_SupernerdEricBeaten
@@ -76,16 +78,16 @@ GoldenrodUnderground_EventScript_Eric::
 	end
 
 GoldenrodUnderground_Text_SupernerdEricAfterBattle::
-    .string "I guess I have to do things fair and\n"
-    .string "square…$"
+	.string "Supongo que tendré que jugar\n"
+	.string "limpio…$"
 
 GoldenrodUnderground_Text_SupernerdEricBeaten::
-    .string "…Grumble…$"
+	.string "…Grrr…$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen::
-    .string "I got booted out of the Game Corner.\p"
-    .string "I was trying to cheat using my\n"
-    .string "Pokémon…$"
+	.string "Me echaron del Casino.\p"
+	.string "Estaba intentando hacer trampas\n"
+	.string "con mi Pokémon…$"
 
 GoldenrodUnderground_EventScript_Donald::
 	trainerbattle_single TRAINER_DONALD_HNS, GoldenrodUnderground_Text_PokemaniacDonaldSeen, GoldenrodUnderground_Text_PokemaniacDonaldBeaten
@@ -93,17 +95,16 @@ GoldenrodUnderground_EventScript_Donald::
 	end
 
 GoldenrodUnderground_Text_PokemaniacDonaldAfterBattle::
-	.string "When I was walking near the BIKE\n"
-	.string "SHOP last night, I felt like I was\l"
-	.string "being watched from the rooftops…$"
+	.string "Anoche, al pasar cerca de la TIENDA\n"
+	.string "DE BICIS, sentí que me observaban\l"
+	.string "desde los tejados…$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldBeaten::
-    .string "Gaah! I lost! That makes me mad!$"
+	.string "¡Gaaah! ¡He perdido! ¡Qué rabia!$"
 
 GoldenrodUnderground_Text_PokemaniacDonaldSeen::
-    .string "I think you have some rare Pokémon\n"
-    .string "with you.\p"
-    .string "Let me see them!$"
+	.string "Creo que llevas Pokémon raros.\p"
+	.string "¡Déjame verlos!$"
 
 GoldenrodCity_UndergroundTunnel_EventScript_Item_CoinCase::
 	checkitem ITEM_COIN_CASE
@@ -141,7 +142,7 @@ GoldenrodCity_UndergroundTunnel_EventScript_Door::
 	end
 
 GoldenrodUnderground_Text_DoorsLocked::
-    .string "The door's locked…$"
+	.string "La puerta está cerrada con llave…$"
 
 GoldenrodCity_UndergroundTunnel_EventScript_OpenDoor::
 	msgbox GoldenrodUnderground_Text_KeyOpenedDoor, MSGBOX_DEFAULT
@@ -166,11 +167,12 @@ GoldenrodCity_UndergroundTunnel_EventScript_RocketsLeftItOpen::
 	end
 
 GoldenrodUnderground_Text_RocketsLeftItOpen::
-	.string "The lock is broken. Someone forced\n"
-	.string "this door open…$"
+	.string "La cerradura está rota. Alguien ha\n"
+	.string "forzado esta puerta…$"
 
 GoldenrodUnderground_Text_KeyOpenedDoor::
-    .string "The BASEMENT KEY opened the door.$"
+	.string "La LLAVE SÓTANO ha abierto la\n"
+	.string "puerta.$"
 
 GoldenrodCity_UndergroundTunnel_EventScript_DoorAlreadyOpened::
 	msgbox GoldenrodUnderground_Text_DoorIsOpen, MSGBOX_DEFAULT
@@ -179,4 +181,4 @@ GoldenrodCity_UndergroundTunnel_EventScript_DoorAlreadyOpened::
 	end
 
 GoldenrodUnderground_Text_DoorIsOpen::
-    .string "The door is open.$"
+	.string "La puerta está abierta.$"

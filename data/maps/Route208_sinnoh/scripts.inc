@@ -8,18 +8,18 @@ Route208_EventScript_Robert::
 	end
 
 Route208_Text_RobertPost::
-	.string "Wow, you're sure impressive!\p"
-	.string "I guess it makes no difference if\n"
-	.string "you're young or old in battles.$"
+	.string "¡Vaya, eres impresionante!\p"
+	.string "Supongo que en los combates da\n"
+	.string "igual ser joven o mayor.$"
 
 Route208_Text_RobertDefeat::
-	.string "Oh my, a big man like me got schooled\n"
-	.string "by a little kid like you!$"
+	.string "¡Madre mía, todo un hombrón como yo\n"
+	.string "vencido por alguien tan joven!$"
 
 Route208_Text_RobertIntro::
-	.string "Gahahaha! You're just a little kid!\p"
-	.string "How're you supposed to beat a big man\n"
-	.string "like me?$"
+	.string "¡Gajajaja! ¡Si aún eres muy joven!\p"
+	.string "¿Cómo pretendes vencer a un hombrón\n"
+	.string "como yo?$"
 
 Route208_EventScript_Alexander::
 	trainerbattle_single TRAINER_ALBERT_SINNOH, Route208_Text_AlexanderIntro, Route208_Text_AlexanderDefeat
@@ -27,16 +27,16 @@ Route208_EventScript_Alexander::
 	end
 
 Route208_Text_AlexanderPost::
-	.string "Here's good advice from the Echo Man!\p"
-	.string "If you're at a loss as to where you\n"
-	.string "should be going, check the TOWN MAP!$"
+	.string "¡Un buen consejo del Hombre Eco!\p"
+	.string "Si no sabes adónde ir, ¡consulta\n"
+	.string "el MAPA!$"
 
 Route208_Text_AlexanderDefeat::
 	.string "Ohh… Yo… Yodelay…$"
 
 Route208_Text_AlexanderIntro::
-	.string "They call me the Echo Man! Battle with\n"
-	.string "me! Yahoo!$"
+	.string "¡Me llaman el Hombre Eco! ¡Combate\n"
+	.string "conmigo! ¡Yajuuu!$"
 
 Route208_EventScript_Jonathan::
 	trainerbattle_single TRAINER_KINDRA_SINNOH, Route208_Text_JonathanIntro, Route208_Text_JonathanDefeat
@@ -44,18 +44,18 @@ Route208_EventScript_Jonathan::
 	end
 
 Route208_Text_JonathanPost::
-	.string "Sigh… I feel even hungrier… Maybe\n"
-	.string "I'll chow down some Berries…\p"
-	.string "But that's kind of gross. What am I, a\n"
-	.string "Pokémon?$"
+	.string "Ay… Ahora tengo aún más hambre…\n"
+	.string "Igual me zampo unas Bayas…\p"
+	.string "Qué asco, ¿no? ¿Qué soy yo,\n"
+	.string "un Pokémon?$"
 
 Route208_Text_JonathanDefeat::
-	.string "We were starved for food, and now\n"
-	.string "we're starved for a win…$"
+	.string "Nos moríamos de hambre y ahora\n"
+	.string "también nos morimos por ganar…$"
 
 Route208_Text_JonathanIntro::
-	.string "If I beat you, will you share some food\n"
-	.string "with me?$"
+	.string "Si te gano, ¿compartirás algo de\n"
+	.string "comida conmigo?$"
 
 Route208_EventScript_Kyle::
 	trainerbattle_single TRAINER_TAMMY_SINNOH, Route208_Text_KyleIntro, Route208_Text_KyleDefeat
@@ -63,19 +63,18 @@ Route208_EventScript_Kyle::
 	end
 
 Route208_Text_KylePost::
-	.string "It's obvious I need to train myself\n"
-	.string "and my Pokémon harder.\p"
-	.string "Hey, if you've got a VS. SEEKER, you'd\n"
-	.string "better put it to good use.\p"
-	.string "Nothing beats some repeated battling\n"
-	.string "for toughening up your Pokémon.$"
+	.string "Está claro que mis Pokémon y yo\n"
+	.string "debemos entrenar más duro.\p"
+	.string "Oye, si tienes un BUSCAPELEAS,\n"
+	.string "úsalo bien.\p"
+	.string "No hay nada como repetir combates\n"
+	.string "para fortalecer a tus Pokémon.$"
 
 Route208_Text_KyleDefeat::
-	.string "We got pulverized…$"
+	.string "Nos han pulverizado…$"
 
 Route208_Text_KyleIntro::
-	.string "This karate man's going to pulverize\n"
-	.string "you!$"
+	.string "¡Este karateka te va a pulverizar!$"
 
 Route208_EventScript_Cody::
 	trainerbattle_single TRAINER_TASHA_SINNOH, Route208_Text_CodyIntro, Route208_Text_CodyDefeat
@@ -83,15 +82,15 @@ Route208_EventScript_Cody::
 	end
 
 Route208_Text_CodyPost::
-	.string "You need a GOOD ROD if you want to\n"
-	.string "catch good Pokémon.$"
+	.string "Necesitas una CAÑA BUENA si quieres\n"
+	.string "atrapar buenos Pokémon.$"
 
 Route208_Text_CodyDefeat::
-	.string "Restraint is my favorite word.\n"
-	.string "Like…from crushing my opponents.$"
+	.string "Contenerse es mi palabra favorita.\n"
+	.string "Vamos… evitar aplastar al rival.$"
 
 Route208_Text_CodyIntro::
-	.string "Muhihi… I'll haul you up and out!$"
+	.string "Mujiji… ¡Te voy a pescar de lleno!$"
 
 Route208_EventScript_Hannah::
 	trainerbattle_single TRAINER_NAOMI_SINNOH, Route208_Text_HannahIntro, Route208_Text_HannahDefeat
@@ -99,18 +98,18 @@ Route208_EventScript_Hannah::
 	end
 
 Route208_Text_HannahPost::
-	.string "You and your Pokémon have so much\n"
-	.string "energy.\p"
-	.string "I think you would do well in contests,\n"
-	.string "too.$"
+	.string "Tus Pokémon y tú tenéis muchísima\n"
+	.string "energía.\p"
+	.string "Creo que también se os darían bien\n"
+	.string "los concursos.$"
 
 Route208_Text_HannahDefeat::
-	.string "Oh, you have us beaten.$"
+	.string "Oh, nos habéis superado.$"
 
 Route208_Text_HannahIntro::
-	.string "Oh, you want to have a battle?\p"
-	.string "I was meaning to enter a contest, but\n"
-	.string "beating you won't take long…$"
+	.string "Oh, ¿quieres combatir?\p"
+	.string "Pensaba ir a un concurso, pero\n"
+	.string "vencerte no me llevará nada…$"
 
 Route208_EventScript_William::
 	trainerbattle_single TRAINER_MELISSA_SINNOH, Route208_Text_WilliamIntro, Route208_Text_WilliamDefeat
@@ -120,10 +119,10 @@ Route208_EventScript_William::
 	end
 
 Route208_Text_WilliamPost::
-	.string "That battle will surely become a\n"
-	.string "stupendous masterpiece painting!\p"
-	.string "I shall title it…\p"
-	.string "“My Pokémon Is Fight”!$"
+	.string "¡Ese combate será sin duda una obra\n"
+	.string "maestra de la pintura!\p"
+	.string "Lo titularé…\p"
+	.string "“¡Mi Pokémon es combate”!$"
 
 Route208_EventScript_William_Rematch::
 	trainerbattle_rematch TRAINER_MELISSA_SINNOH, Route208_Text_WilliamIntro, Route208_Text_WilliamDefeat
@@ -131,13 +130,12 @@ Route208_EventScript_William_Rematch::
 	end
 
 Route208_Text_WilliamDefeat::
-	.string "Magnificent! I am aglow with\n"
-	.string "inspiration!$"
+	.string "¡Magnífico! ¡Reboso inspiración!$"
 
 Route208_Text_WilliamIntro::
-	.string "You and I!\p"
-	.string "Let us create a scene! A fantastic\n"
-	.string "tableau of battle!$"
+	.string "¡Tú y yo!\p"
+	.string "¡Creemos una escena! ¡Un fantástico\n"
+	.string "cuadro de combate!$"
 
 Route208_EventScript_PtNpc1::
 	lock
@@ -151,7 +149,7 @@ Route208_EventScript_PtNpc1::
 	end
 
 Route208_Text_PtNpc1::
-	.string "…Don't say a word. Just take it.$"
+	.string "…No digas ni pío. Solo tómala.$"
 
 Route208_EventScript_PtNpc1_Received::
 	msgbox Route208_Text_PtNpc1_Received, MSGBOX_DEFAULT
@@ -159,9 +157,9 @@ Route208_EventScript_PtNpc1_Received::
 	end
 
 Route208_Text_PtNpc1_Received::
-	.string "Go to Route 209!\p"
-	.string "Put that ODD KEYSTONE into the\n"
-	.string "wrecked stone pillar there!$"
+	.string "¡Ve a la Ruta 209!\p"
+	.string "¡Coloca esa PIEDRA ESPÍRITU en el\n"
+	.string "pilar de piedra en ruinas de allí!$"
 
 Route208_EventScript_SNHoneyTree::
 	lock
@@ -205,31 +203,31 @@ Route208_EventScript_PtSign1::
 	end
 
 Route208_Text_PtSign1::
-	.string "Rt. 208 Hearthome City$"
+	.string "Ruta 208 - Ciudad Corazón$"
 
 Route208_EventScript_PtSign2::
 	msgbox Route208_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route208_Text_PtSign2::
-	.string "Berry Master's House Free Berries\n"
-	.string "Available$"
+	.string "Casa del Bayólogo\n"
+	.string "¡Bayas gratis!$"
 
 Route208_EventScript_PtSign3::
 	msgbox Route208_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route208_Text_PtSign3::
-	.string "Rt. 208 Mt. Coronet$"
+	.string "Ruta 208 - Monte Corona$"
 
 Route208_EventScript_PtSign4::
 	msgbox Route208_Text_PtSign4, MSGBOX_SIGN
 	end
 
 Route208_Text_PtSign4::
-	.string "TRAINER Tips After a Berry is planted,\n"
-	.string "watch the color of the soil.\p"
-	.string "If the soil is dark, it means it has\n"
-	.string "plenty of moisture.\p"
-	.string "If the soil is lighter in color, water it\n"
-	.string "with your Sprayduck.$"
+	.string "PISTAS ENTRENADOR Tras plantar una\n"
+	.string "Baya, observa el color del suelo.\p"
+	.string "Si la tierra está oscura, significa\n"
+	.string "que tiene bastante humedad.\p"
+	.string "Si tiene un color más claro, riégala\n"
+	.string "con tu Psyduckregadera.$"

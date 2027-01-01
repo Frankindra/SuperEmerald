@@ -10,11 +10,12 @@ Route212_House_EventScript_PtNpc1::
 	end
 
 Route212_House_Text_PtNpc1_0::
-	.string "My daddy likes Blue Shards.\p"
-	.string "There are other people who like shards\n"
-	.string "in Sinnoh.\p"
-	.string "One person likes Red Shards. Another\n"
-	.string "collects Yellow Shards.$"
+	.string "A mi papá le gustan las Partes\n"
+	.string "Azules.\p"
+	.string "En Sinnoh hay más gente que busca\n"
+	.string "estas Partes.\p"
+	.string "A uno le gustan las Partes Rojas y\n"
+	.string "otro colecciona Partes Amarillas.$"
 
 Route212_House_EventScript_SNShardTutor_Bye::
 	msgbox Route212_House_EventScript_SNShardTutor_ByeT, MSGBOX_DEFAULT
@@ -65,14 +66,14 @@ Route212_House_EventScript_SNShardTutor::
 	goto Route212_House_EventScript_SNShardTutor_Menu
 
 Route212_House_EventScript_SNShardTutor_ByeT::
-	.string "Come back whenever you have Shards to\n"
-	.string "share!$"
+	.string "¡Vuelve cuando tengas Partes que\n"
+	.string "compartir!$"
 
 Route212_House_EventScript_SNShardTutor_Hello::
-	.string "If you'd share your colored Shards\n"
-	.string "with me, I can teach your Pokémon some\l"
-	.string "moves. Would you like me to teach a\l"
-	.string "move?$"
+	.string "Si compartes conmigo tus Partes de\n"
+	.string "colores, puedo enseñar movimientos a\l"
+	.string "tus Pokémon. ¿Te gustaría que les\l"
+	.string "enseñe uno?$"
 
 Route212_House_EventScript_SNShardTutor_M12::
 	msgbox Route212_House_EventScript_SNShardTutor_C12, MSGBOX_YESNO
@@ -92,23 +93,23 @@ Route212_House_EventScript_SNShardTutor_M12::
 	end
 
 Route212_House_EventScript_SNShardTutor_Done::
-	.string "There! Your Pokémon learned the move.\n"
-	.string "Thank you for the Shards!$"
+	.string "¡Listo! Tu Pokémon aprendió el\n"
+	.string "movimiento. ¡Gracias por las Partes!$"
 
 Route212_House_EventScript_SNShardTutor_WhichMon::
-	.string "Which Pokémon should learn it?$"
+	.string "¿Qué Pokémon debería aprenderlo?$"
 
 Route212_House_EventScript_SNShardTutor_Poor::
 	msgbox Route212_House_EventScript_SNShardTutor_PoorT, MSGBOX_DEFAULT
 	goto Route212_House_EventScript_SNShardTutor_Menu
 
 Route212_House_EventScript_SNShardTutor_PoorT::
-	.string "You don't have enough Shards for that\n"
-	.string "move.$"
+	.string "No tienes suficientes Partes para\n"
+	.string "ese movimiento.$"
 
 Route212_House_EventScript_SNShardTutor_C12::
-	.string "SUCKER PUNCH costs 6 Blue, 2 Yellow\n"
-	.string "Shards. Is that all right?$"
+	.string "GOLPE BAJO cuesta 6 Partes Azules\n"
+	.string "y 2 Amarillas. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M11::
 	msgbox Route212_House_EventScript_SNShardTutor_C11, MSGBOX_YESNO
@@ -128,8 +129,8 @@ Route212_House_EventScript_SNShardTutor_M11::
 	end
 
 Route212_House_EventScript_SNShardTutor_C11::
-	.string "KNOCK OFF costs 4 Red, 4 Blue Shards.\n"
-	.string "Is that all right?$"
+	.string "DESARME cuesta 4 Partes Rojas y\n"
+	.string "4 Azules. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M10::
 	msgbox Route212_House_EventScript_SNShardTutor_C10, MSGBOX_YESNO
@@ -149,8 +150,8 @@ Route212_House_EventScript_SNShardTutor_M10::
 	end
 
 Route212_House_EventScript_SNShardTutor_C10::
-	.string "TRICK costs 4 Blue, 4 Yellow Shards. Is\n"
-	.string "that all right?$"
+	.string "TRUCO cuesta 4 Partes Azules y\n"
+	.string "4 Amarillas. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M9::
 	msgbox Route212_House_EventScript_SNShardTutor_C9, MSGBOX_YESNO
@@ -173,8 +174,9 @@ Route212_House_EventScript_SNShardTutor_M9::
 	end
 
 Route212_House_EventScript_SNShardTutor_C9::
-	.string "VACUUM WAVE costs 2 Red, 4 Blue, 2\n"
-	.string "Green Shards. Is that all right?$"
+	.string "ONDA VACÍO cuesta 2 Partes Rojas,\n"
+	.string "4 Azules y 2 Verdes.\l"
+	.string "¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M8::
 	msgbox Route212_House_EventScript_SNShardTutor_C8, MSGBOX_YESNO
@@ -194,8 +196,8 @@ Route212_House_EventScript_SNShardTutor_M8::
 	end
 
 Route212_House_EventScript_SNShardTutor_C8::
-	.string "ZEN HEADBUTT costs 4 Blue, 4 Yellow\n"
-	.string "Shards. Is that all right?$"
+	.string "CABEZAZO ZEN cuesta 4 Partes Azules\n"
+	.string "y 4 Amarillas. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M7::
 	msgbox Route212_House_EventScript_SNShardTutor_C7, MSGBOX_YESNO
@@ -218,8 +220,9 @@ Route212_House_EventScript_SNShardTutor_M7::
 	end
 
 Route212_House_EventScript_SNShardTutor_C7::
-	.string "AIR CUTTER costs 2 Red, 4 Blue, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "AIRE AFILADO cuesta 2 Partes Rojas,\n"
+	.string "4 Azules y 2 Verdes.\l"
+	.string "¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M6::
 	msgbox Route212_House_EventScript_SNShardTutor_C6, MSGBOX_YESNO
@@ -239,8 +242,8 @@ Route212_House_EventScript_SNShardTutor_M6::
 	end
 
 Route212_House_EventScript_SNShardTutor_C6::
-	.string "OMINOUS WIND costs 6 Blue, 2 Green\n"
-	.string "Shards. Is that all right?$"
+	.string "VIENTO ACIAGO cuesta 6 Partes Azules\n"
+	.string "y 2 Verdes. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M5::
 	msgbox Route212_House_EventScript_SNShardTutor_C5, MSGBOX_YESNO
@@ -260,8 +263,8 @@ Route212_House_EventScript_SNShardTutor_M5::
 	end
 
 Route212_House_EventScript_SNShardTutor_C5::
-	.string "ICE PUNCH costs 2 Red, 6 Blue Shards.\n"
-	.string "Is that all right?$"
+	.string "PUÑO HIELO cuesta 2 Partes Rojas y\n"
+	.string "6 Azules. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M4::
 	msgbox Route212_House_EventScript_SNShardTutor_C4, MSGBOX_YESNO
@@ -281,8 +284,8 @@ Route212_House_EventScript_SNShardTutor_M4::
 	end
 
 Route212_House_EventScript_SNShardTutor_C4::
-	.string "FIRE PUNCH costs 2 Red, 6 Blue Shards.\n"
-	.string "Is that all right?$"
+	.string "PUÑO FUEGO cuesta 2 Partes Rojas y\n"
+	.string "6 Azules. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M3::
 	msgbox Route212_House_EventScript_SNShardTutor_C3, MSGBOX_YESNO
@@ -302,8 +305,8 @@ Route212_House_EventScript_SNShardTutor_M3::
 	end
 
 Route212_House_EventScript_SNShardTutor_C3::
-	.string "THUNDER PUNCH costs 2 Red, 6 Blue\n"
-	.string "Shards. Is that all right?$"
+	.string "PUÑO TRUENO cuesta 2 Partes Rojas\n"
+	.string "y 6 Azules. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M2::
 	msgbox Route212_House_EventScript_SNShardTutor_C2, MSGBOX_YESNO
@@ -323,8 +326,8 @@ Route212_House_EventScript_SNShardTutor_M2::
 	end
 
 Route212_House_EventScript_SNShardTutor_C2::
-	.string "ICY WIND costs 6 Blue, 2 Green Shards.\n"
-	.string "Is that all right?$"
+	.string "VIENTO HIELO cuesta 6 Partes Azules\n"
+	.string "y 2 Verdes. ¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M1::
 	msgbox Route212_House_EventScript_SNShardTutor_C1, MSGBOX_YESNO
@@ -341,8 +344,8 @@ Route212_House_EventScript_SNShardTutor_M1::
 	end
 
 Route212_House_EventScript_SNShardTutor_C1::
-	.string "FURY CUTTER costs 8 Blue Shards. Is\n"
-	.string "that all right?$"
+	.string "CORTE FURIA cuesta 8 Partes Azules.\n"
+	.string "¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_M0::
 	msgbox Route212_House_EventScript_SNShardTutor_C0, MSGBOX_YESNO
@@ -365,53 +368,54 @@ Route212_House_EventScript_SNShardTutor_M0::
 	end
 
 Route212_House_EventScript_SNShardTutor_C0::
-	.string "DIVE costs 2 Red, 4 Blue, 2 Yellow\n"
-	.string "Shards. Is that all right?$"
+	.string "BUCEO cuesta 2 Partes Rojas,\n"
+	.string "4 Azules y 2 Amarillas.\l"
+	.string "¿Te parece bien?$"
 
 Route212_House_EventScript_SNShardTutor_Cancel::
-	.string "CANCEL$"
+	.string "CANCELAR$"
 
 Route212_House_EventScript_SNShardTutor_N12::
-	.string "SUCKER PUNCH$"
+	.string "GOLPE BAJO$"
 
 Route212_House_EventScript_SNShardTutor_N11::
-	.string "KNOCK OFF$"
+	.string "DESARME$"
 
 Route212_House_EventScript_SNShardTutor_N10::
-	.string "TRICK$"
+	.string "TRUCO$"
 
 Route212_House_EventScript_SNShardTutor_N9::
-	.string "VACUUM WAVE$"
+	.string "ONDA VACÍO$"
 
 Route212_House_EventScript_SNShardTutor_N8::
-	.string "ZEN HEADBUTT$"
+	.string "CABEZAZO ZEN$"
 
 Route212_House_EventScript_SNShardTutor_N7::
-	.string "AIR CUTTER$"
+	.string "AIRE AFILADO$"
 
 Route212_House_EventScript_SNShardTutor_N6::
-	.string "OMINOUS WIND$"
+	.string "VIENTO ACIAGO$"
 
 Route212_House_EventScript_SNShardTutor_N5::
-	.string "ICE PUNCH$"
+	.string "PUÑO HIELO$"
 
 Route212_House_EventScript_SNShardTutor_N4::
-	.string "FIRE PUNCH$"
+	.string "PUÑO FUEGO$"
 
 Route212_House_EventScript_SNShardTutor_N3::
-	.string "THUNDER PUNCH$"
+	.string "PUÑO TRUENO$"
 
 Route212_House_EventScript_SNShardTutor_N2::
-	.string "ICY WIND$"
+	.string "VIENTO HIELO$"
 
 Route212_House_EventScript_SNShardTutor_N1::
-	.string "FURY CUTTER$"
+	.string "CORTE FURIA$"
 
 Route212_House_EventScript_SNShardTutor_N0::
-	.string "DIVE$"
+	.string "BUCEO$"
 
 Route212_House_EventScript_SNShardTutor_Which::
-	.string "Which move should I teach?$"
+	.string "¿Qué movimiento debo enseñar?$"
 
 Route212_House_EventScript_PtNpc3::
 	lock
@@ -421,6 +425,6 @@ Route212_House_EventScript_PtNpc3::
 	end
 
 Route212_House_Text_PtNpc3_0::
-	.string "My daddy collects shards.\p"
-	.string "If you find any, please bring them\n"
-	.string "to us!$"
+	.string "Mi papá colecciona Partes.\p"
+	.string "¡Si encuentras alguna, tráenosla,\n"
+	.string "por favor!$"

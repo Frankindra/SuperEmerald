@@ -10,10 +10,10 @@ OreburghCity_MiningMuseum_EventScript_PtNpc1::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc1_0::
-	.string "Whoa! So this is coal? I never expected\n"
-	.string "something this big!\p"
-	.string "And that color! It really is as black as\n"
-	.string "they say!$"
+	.string "¡Guau! ¿Así que esto es carbón?\n"
+	.string "¡Nunca imaginé que fuera tan grande!\p"
+	.string "¡Y qué color! ¡De verdad es tan\n"
+	.string "negro como dicen!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc2::
 	lock
@@ -23,8 +23,8 @@ OreburghCity_MiningMuseum_EventScript_PtNpc2::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc2_0::
-	.string "Wow! The Pokémon that carried this\n"
-	.string "must be terribly strong!$"
+	.string "¡Vaya! ¡El Pokémon que cargó con\n"
+	.string "esto debe de ser fortísimo!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc3::
 	lock
@@ -34,9 +34,9 @@ OreburghCity_MiningMuseum_EventScript_PtNpc3::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc3_0::
-	.string "Well, how about that!\p"
-	.string "The Oreburgh Mine extends under the\n"
-	.string "seafloor!$"
+	.string "¡Anda, fíjate en esto!\p"
+	.string "¡La Mina Pirita se extiende por\n"
+	.string "debajo del fondo marino!$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil::
 	lock
@@ -61,9 +61,9 @@ OreburghCity_MiningMuseum_EventScript_SNFossil::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_None::
-	.string "Bring me a Fossil, any Fossil! The\n"
-	.string "UNDERGROUND Man in Eterna City digs\l"
-	.string "them up, you know.$"
+	.string "¡Tráeme un Fósil, el que sea! El\n"
+	.string "Hombre del SUBSUELO de Ciudad\l"
+	.string "Vetusta los desentierra, ¿sabes?$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_CLAW_FOSSIL::
 	bufferitemname STR_VAR_1, ITEM_CLAW_FOSSIL
@@ -89,13 +89,13 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_CLAW_FOSSIL::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Care::
-	.string "Take good care of it, yes!$"
+	.string "¡Cuídalo bien, ¿vale?!$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Got::
-	.string "{PLAYER} received {STR_VAR_2}!$"
+	.string "¡{PLAYER} recibió a {STR_VAR_2}!$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Work::
-	.string "Very well! Now, the extraction!$"
+	.string "¡Muy bien! ¡Comienza la extracción!$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Full::
 	msgbox OreburghCity_MiningMuseum_EventScript_SNFossil_FullT, MSGBOX_DEFAULT
@@ -103,8 +103,8 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_Full::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_FullT::
-	.string "You have no room for another Pokémon!\n"
-	.string "Make some room, please.$"
+	.string "¡No tienes sitio para otro Pokémon!\n"
+	.string "Haz algo de espacio, por favor.$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_No::
 	msgbox OreburghCity_MiningMuseum_EventScript_SNFossil_None, MSGBOX_DEFAULT
@@ -112,8 +112,8 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_No::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Ask::
-	.string "Ah! That is a {STR_VAR_1}! A {STR_VAR_2}\n"
-	.string "sleeps inside it! Shall I restore it?$"
+	.string "¡Ah! ¡Es un {STR_VAR_1}! ¡Dentro\n"
+	.string "duerme un {STR_VAR_2}! ¿Lo regenero?$"
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_ROOT_FOSSIL::
 	bufferitemname STR_VAR_1, ITEM_ROOT_FOSSIL
@@ -254,9 +254,9 @@ OreburghCity_MiningMuseum_EventScript_SNFossil_SKULL_FOSSIL::
 	end
 
 OreburghCity_MiningMuseum_EventScript_SNFossil_Hello::
-	.string "I am the one who brings Fossils back to\n"
-	.string "life! Show me a Fossil, and I will\l"
-	.string "extract the Pokémon within it, yes!$"
+	.string "¡Soy quien devuelve la vida a los\n"
+	.string "Fósiles! ¡Enséñame un Fósil y\l"
+	.string "extraeré el Pokémon que oculta!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc5::
 	lock
@@ -266,8 +266,8 @@ OreburghCity_MiningMuseum_EventScript_PtNpc5::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc5_0::
-	.string "Hello! Welcome to the Oreburgh Mining\n"
-	.string "Museum!$"
+	.string "¡Hola! ¡Te doy la bienvenida al\n"
+	.string "Museo Minero de Ciudad Pirita!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc6::
 	lock
@@ -277,12 +277,12 @@ OreburghCity_MiningMuseum_EventScript_PtNpc6::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc6_0::
-	.string "It's a little far from here, but there is\n"
-	.string "a city called Eterna City.\p"
-	.string "I've heard a curious person named the\n"
-	.string "UNDERGROUND Man lives there.\p"
-	.string "With a name like that, he must be an\n"
-	.string "authority on the UNDERGROUND.$"
+	.string "Está un poco lejos de aquí, pero\n"
+	.string "hay un lugar llamado Ciudad Vetusta.\p"
+	.string "Dicen que allí vive un tipo curioso\n"
+	.string "llamado el Hombre del SUBSUELO.\p"
+	.string "Con ese nombre, seguro que es toda\n"
+	.string "una autoridad en el SUBSUELO.$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc7::
 	lock
@@ -292,95 +292,96 @@ OreburghCity_MiningMuseum_EventScript_PtNpc7::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc7_0::
-	.string "Mining must take a strong mind, not\n"
-	.string "just a tough body.\p"
-	.string "Think about it. You're in darkness,\n"
-	.string "digging desperately through rock.$"
+	.string "La minería exige una mente fuerte,\n"
+	.string "no solo un cuerpo duro.\p"
+	.string "Piénsalo. Estás a oscuras, picando\n"
+	.string "sin descanso entre la roca.$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign7::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign7, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign7::
-	.string "Samples of coal from different regions\n"
-	.string "are displayed.$"
+	.string "Hay expuestas muestras de carbón\n"
+	.string "de distintas regiones.$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign9::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign9, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign9::
-	.string "The box contains categorized samples\n"
-	.string "of coal.$"
+	.string "La caja contiene muestras de carbón\n"
+	.string "clasificadas.$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign1::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign1, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign1::
-	.string "How Coal Is Made 1\p"
-	.string "“In a time long before history,\n"
-	.string "vegetative matter was swept along\p"
-	.string "by rain and rivers. It came to be buried\n"
-	.string "under the ground.”$"
+	.string "Cómo se forma el carbón (1)\p"
+	.string "“En tiempos anteriores a la historia,\n"
+	.string "la materia vegetal fue arrastrada\p"
+	.string "por la lluvia y los ríos, y acabó\n"
+	.string "enterrada bajo tierra.”$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign3::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign3, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign3::
-	.string "How Coal Is Made 2\p"
-	.string "“The buried plant matter was forced\n"
-	.string "ever deeper under the ground\p"
-	.string "due to tremors and fissures caused by\n"
-	.string "the shifting landmasses.”$"
+	.string "Cómo se forma el carbón (2)\p"
+	.string "“Los restos vegetales sepultados\n"
+	.string "fueron hundiéndose cada vez más\p"
+	.string "a causa de los temblores y grietas\n"
+	.string "del movimiento de las tierras.”$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign5::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign5, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign5::
-	.string "How Coal Is Made 3\p"
-	.string "“Deep under the ground, the plant\n"
-	.string "matter was subjected to heavy\p"
-	.string "pressure and the heat of magma. It\n"
-	.string "gradually turned into coal.”$"
+	.string "Cómo se forma el carbón (3)\p"
+	.string "“En lo hondo de la tierra, los\n"
+	.string "restos sufrieron una gran presión\p"
+	.string "y el calor del magma. Así, poco a\n"
+	.string "poco, se convirtieron en carbón.”$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign17::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign17, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign17::
-	.string "The everyday items and tools of past\n"
-	.string "mine workers are displayed.$"
+	.string "Se muestran herramientas y objetos\n"
+	.string "cotidianos de antiguos mineros.$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign11::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign11, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign11::
-	.string "Different kinds of lamps are displayed.\p"
-	.string "They appear to have been worn on\n"
-	.string "someone's head while underground.$"
+	.string "Hay distintos tipos de lámparas\n"
+	.string "expuestos.\p"
+	.string "Al parecer se llevaban en la cabeza\n"
+	.string "para trabajar bajo tierra.$"
 
 OreburghCity_MiningMuseum_EventScript_PtSign14::
 	msgbox OreburghCity_MiningMuseum_Text_PtSign14, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_PtSign14::
-	.string "Badly scarred wooden tools are\n"
-	.string "displayed.\p"
-	.string "They apparently dug out coal using\n"
-	.string "these tools in the olden days.$"
+	.string "Se exponen herramientas de madera\n"
+	.string "muy desgastadas.\p"
+	.string "Antiguamente extraían el carbón\n"
+	.string "con utensilios como estos.$"
 
 OreburghCity_MiningMuseum_EventScript_SNCoalLump::
 	msgbox OreburghCity_MiningMuseum_Text_SNCoalLump, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_SNCoalLump::
-	.string "An enormous lump of coal dug out of\n"
-	.string "the Oreburgh Mine is on display.\p"
-	.string "It's as black as can be!$"
+	.string "Hay expuesto un enorme trozo de\n"
+	.string "carbón extraído de la Mina Pirita.\p"
+	.string "¡Es negro como el betún!$"
 
 OreburghCity_MiningMuseum_EventScript_PtNpc8::
 	lock
@@ -390,16 +391,16 @@ OreburghCity_MiningMuseum_EventScript_PtNpc8::
 	end
 
 OreburghCity_MiningMuseum_Text_PtNpc8_0::
-	.string "The history of Oreburgh Mine…\p"
-	.string "You could call it a history of effort\n"
-	.string "and friendship between people and\l"
-	.string "Pokémon.$"
+	.string "La historia de la Mina Pirita…\p"
+	.string "Podría decirse que es una historia\n"
+	.string "de esfuerzo y amistad entre las\l"
+	.string "personas y los Pokémon.$"
 
 OreburghCity_MiningMuseum_EventScript_SNRocket::
 	msgbox OreburghCity_MiningMuseum_Text_SNRocket, MSGBOX_SIGN
 	end
 
 OreburghCity_MiningMuseum_Text_SNRocket::
-	.string "A model of a rocket is on display.\p"
-	.string "“Someday, fuel made from Oreburgh\n"
-	.string "coal may launch rockets like this.”$"
+	.string "Hay una maqueta de un cohete.\p"
+	.string "“Algún día, el combustible de\n"
+	.string "carbón de Pirita podrá lanzarlos.”$"

@@ -19,10 +19,12 @@ ViridianCity_Gym_EventScript_BlueAfterLeague::
 	end
 
 ViridianCity_Gym_Text_BlueAfterLeague::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you took my EARTHBADGE\n"
-	.string "all the way past Lance, huh?\p"
-	.string "Heh. Next time we battle, bring\n"
-	.string "the team that beat his dragons!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que llegaste con mi\n"
+	.string "MEDALLA TIERRA hasta vencer a Lance,\l"
+	.string "¿eh?\p"
+	.string "Je. ¡La próxima vez que luchemos,\n"
+	.string "trae al equipo que venció a sus\l"
+	.string "dragones!$"
 
 ViridianCity_Gym_EventScript_DefeatedGiovanni::
 	famechecker FAMECHECKER_GIOVANNI, 3
@@ -115,164 +117,168 @@ ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	end
 
 ViridianCity_Gym_Text_GiovanniIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo! Finally got here, huh?\p"
-	.string "I'm Blue, the leader of this gym.\p"
-	.string "…You're telling me you conquered\n"
-	.string "all the gyms in Kanto?\p"
-	.string "Heh! And the Hoenn LEAGUE too?\n"
-	.string "Then don't hold back.\p"
-	.string "I'm going to show you why I was once\n"
-	.string "the champion!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! Por fin has llegado, ¿eh?\p"
+	.string "Soy Azul, el Líder de este\n"
+	.string "Gimnasio.\p"
+	.string "…¿Me dices que has superado todos\n"
+	.string "los Gimnasios de Kanto?\p"
+	.string "¡Je! ¿Y también la LIGA de Hoenn?\n"
+	.string "Pues no te contengas.\p"
+	.string "¡Voy a enseñarte por qué fui una vez\n"
+	.string "el Campeón!$"
 
 ViridianCity_Gym_Text_GiovanniDefeat::
-	.string "What?\n"
-	.string "How the heck did I lose to you?\p"
-	.string "…Tch, all right…\n"
-	.string "Here, take this--it's the EARTHBADGE.\n"
+	.string "¿Qué?\n"
+	.string "¿Cómo narices he perdido contra ti?\p"
+	.string "…Tch, está bien…\n"
+	.string "Toma, es la MEDALLA TIERRA.\n"
 	.string "{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}$"
 
 ViridianCity_Gym_Text_GiovanniPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Listen, you.\p"
-	.string "You'd better not get too cocky just\n"
-	.string "because you beat me.\p"
-	.string "With all eight Kanto badges, Lance\n"
-	.string "will take you on at full power.\p"
-	.string "And there's someone on Mt. Silver…\n"
-	.string "Red. The one guy I could never beat.\p"
-	.string "Go see for yourself how strong\n"
-	.string "he is!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Escúchame bien.\p"
+	.string "No te creas gran cosa solo por\n"
+	.string "haberme vencido.\p"
+	.string "Con las ocho medallas de Kanto,\n"
+	.string "Lance luchará contigo al máximo.\p"
+	.string "Y hay alguien en el Monte Plateado…\n"
+	.string "Rojo. El único al que jamás pude\l"
+	.string "ganar.\p"
+	.string "¡Ve y comprueba tú mismo lo fuerte\n"
+	.string "que es!$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The EARTHBADGE is proof that\n"
-	.string "you beat every gym in Kanto.\p"
-	.string "With it, you can face the stronger\n"
-	.string "Elite Four and enter Mt. Silver.\p"
-	.string "Here, take this TM too.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La MEDALLA TIERRA demuestra\n"
+	.string "que venciste en todo Kanto.\p"
+	.string "Con ella podrás retar a un Alto\n"
+	.string "Mando más fuerte y entrar al\l"
+	.string "Monte Plateado.\p"
+	.string "Toma, llévate esta MT también.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
-	.string "{PLAYER} received TM26\n"
-	.string "from Blue.$"
+	.string "{PLAYER} recibió la MT26\n"
+	.string "de manos de Azul.$"
 
 ViridianCity_Gym_Text_ExplainTM26::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} TM26 contains EARTHQUAKE.\p"
-	.string "It's a powerful attack that causes\n"
-	.string "a massive tremor.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La MT26 contiene TERREMOTO.\p"
+	.string "Es un ataque muy potente que provoca\n"
+	.string "un gran temblor.$"
 
 ViridianCity_Gym_Text_YouDoNotHaveSpace::
-	.string "You do not have space for this!$"
+	.string "¡No tienes sitio para esto!$"
 
 ViridianCity_Gym_Text_YujiIntro::
-	.string "Heh!\n"
-	.string "You must be running out of steam\l"
-	.string "by now!$"
+	.string "¡Je!\n"
+	.string "¡Ya debes de estar quedándote\l"
+	.string "sin fuerzas!$"
 
 ViridianCity_Gym_Text_YujiDefeat::
-	.string "I ran out of gas!$"
+	.string "¡Me quedé sin fuelle!$"
 
 ViridianCity_Gym_Text_YujiPostBattle::
-	.string "You'll need power to keep up with\n"
-	.string "our gym leader.$"
+	.string "Necesitarás fuerza para seguirle\n"
+	.string "el ritmo a nuestro Líder.$"
 
 ViridianCity_Gym_Text_AtsushiIntro::
-	.string "Rrrroar!\n"
-	.string "I'm working myself into a rage!$"
+	.string "¡Rrrroar!\n"
+	.string "¡Me estoy poniendo furioso!$"
 
 ViridianCity_Gym_Text_AtsushiDefeat::
-	.string "Wargh!$"
+	.string "¡Guaaa!$"
 
 ViridianCity_Gym_Text_AtsushiPostBattle::
-	.string "I'm still not worthy!$"
+	.string "¡Aún no estoy a la altura!$"
 
 ViridianCity_Gym_Text_JasonIntro::
-	.string "Pokémon and I, we make wonderful\n"
-	.string "music together!$"
+	.string "¡Mis Pokémon y yo hacemos juntos\n"
+	.string "una música maravillosa!$"
 
 ViridianCity_Gym_Text_JasonDefeat::
-	.string "You are in perfect harmony!$"
+	.string "¡Estáis en perfecta armonía!$"
 
 ViridianCity_Gym_Text_JasonPostBattle::
-	.string "Do you know the identity of our\n"
-	.string "gym leader?$"
+	.string "¿Sabes quién es nuestro Líder de\n"
+	.string "Gimnasio?$"
 
 ViridianCity_Gym_Text_KiyoIntro::
-	.string "Karate is the ultimate form of\n"
-	.string "martial arts!$"
+	.string "¡El kárate es el arte marcial\n"
+	.string "definitivo!$"
 
 ViridianCity_Gym_Text_KiyoDefeat::
-	.string "Aiyah!$"
+	.string "¡Aiyá!$"
 
 ViridianCity_Gym_Text_KiyoPostBattle::
-	.string "If my Pokémon were as good at\n"
-	.string "karate as I…$"
+	.string "Si mis Pokémon fueran tan buenos\n"
+	.string "en kárate como yo…$"
 
 ViridianCity_Gym_Text_WarrenIntro::
-	.string "The truly talented win with style.$"
+	.string "Los que tienen talento de verdad\n"
+	.string "ganan con estilo.$"
 
 ViridianCity_Gym_Text_WarrenDefeat::
-	.string "I lost my grip!$"
+	.string "¡Perdí el control!$"
 
 ViridianCity_Gym_Text_WarrenPostBattle::
-	.string "The leader will scold me for\n"
-	.string "losing this way…$"
+	.string "El Líder me echará la bronca por\n"
+	.string "perder así…$"
 
 ViridianCity_Gym_Text_TakashiIntro::
-	.string "I'm the KARATE KING!\n"
-	.string "Your fate rests with me!$"
+	.string "¡Soy el REY DEL KÁRATE!\n"
+	.string "¡Tu destino está en mis manos!$"
 
 ViridianCity_Gym_Text_TakashiDefeat::
-	.string "Ayah!$"
+	.string "¡Ayá!$"
 
 ViridianCity_Gym_Text_TakashiPostBattle::
-	.string "The Pokémon League?\n"
-	.string "You? Don't get cocky!$"
+	.string "¿La Liga Pokémon?\n"
+	.string "¿Tú? ¡No te subas a la parra!$"
 
 ViridianCity_Gym_Text_ColeIntro::
-	.string "Your Pokémon will cower at the\n"
-	.string "crack of my whip!$"
+	.string "¡Tus Pokémon se acobardarán al\n"
+	.string "oír el chasquido de mi látigo!$"
 
 ViridianCity_Gym_Text_ColeDefeat::
-	.string "Yowch!\n"
-	.string "Whiplash!$"
+	.string "¡Ay!\n"
+	.string "¡Qué latigazo!$"
 
 ViridianCity_Gym_Text_ColePostBattle::
-	.string "Wait!\n"
-	.string "I was just careless!$"
+	.string "¡Espera!\n"
+	.string "¡Solo me he descuidado!$"
 
 ViridianCity_Gym_Text_SamuelIntro::
-	.string "Viridian Gym was closed for a\n"
-	.string "long time.\p"
-	.string "But now, our leader is back!$"
+	.string "El Gimnasio Verde estuvo cerrado\n"
+	.string "mucho tiempo.\p"
+	.string "¡Pero nuestro Líder ha vuelto!$"
 
 ViridianCity_Gym_Text_SamuelDefeat::
-	.string "I was beaten?$"
+	.string "¿Me han vencido?$"
 
 ViridianCity_Gym_Text_SamuelPostBattle::
-	.string "You can go on to the Pokémon\n"
-	.string "LEAGUE only by defeating our gym\l"
-	.string "leader!$"
+	.string "¡Solo podrás ir a la LIGA Pokémon\n"
+	.string "si derrotas a nuestro Líder de\l"
+	.string "Gimnasio!$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Hey there, champion!\p"
-	.string "The Viridian leader is Blue,\n"
-	.string "Prof. Oak's grandson.\p"
-	.string "He was the champion once, so this\n"
-	.string "will be the toughest of all the\l"
-	.string "gym leaders.$"
+	.string "¡Ey!\n"
+	.string "¡Hola, futuro campeón!\p"
+	.string "El Líder de Verde es Azul,\n"
+	.string "el nieto del Prof. Oak.\p"
+	.string "Fue Campeón una vez, así que será\n"
+	.string "el más duro de todos los Líderes\l"
+	.string "de Gimnasio.$"
 
 ViridianCity_Gym_Text_GymGuyPostVictory::
-	.string "Blow me away! You beat Blue, the\n"
-	.string "former champion!$"
+	.string "¡Increíble! ¡Has vencido a Azul,\n"
+	.string "el antiguo Campeón!$"
 
 ViridianCity_Gym_Text_GymStatue::
-	.string "Viridian POKéMON GYM\n"
-	.string "Leader: Blue\p"
-	.string "Winning Trainers:\n"
-	.string "Red$"
+	.string "GIMNASIO POKéMON de Verde\n"
+	.string "Líder: Azul\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo$"
 
 ViridianCity_Gym_Text_GymStatuePlayerWon::
-	.string "Viridian POKéMON GYM\n"
-	.string "Leader: Blue\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Verde\n"
+	.string "Líder: Azul\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo, {PLAYER}$"
 

@@ -11,11 +11,11 @@ CherrygroveCity_House1_EventScript_Baldingman::
 	end
 
 CherrygroveCity_GymSpeechHouse_Text_PokefanM::
-	.string "You're trying to see how good\n"
-	.string "you are as a Pokémon trainer?\p"
-	.string "You better visit the Pokémon\n"
-	.string "gyms all over Johto and collect\l"
-	.string "badges.$"
+	.string "¿Intentas demostrar lo bueno que\n"
+	.string "eres como entrenador Pokémon?\p"
+	.string "Será mejor que visites los\n"
+	.string "gimnasios Pokémon de todo Johto\l"
+	.string "y consigas medallas.$"
 
 CherrygroveCity_House1_EventScript_Kid::
 	lock
@@ -26,8 +26,8 @@ CherrygroveCity_House1_EventScript_Kid::
 	end
 
 CherrygroveCity_GymSpeechHouse_Text_BugCatcher::
-	.string "When I get older, I'm going to\n"
-	.string "be a gym leader!\p"
-	.string "I make my Pokémon battle with\n"
-	.string "my friend's to make them\l"
-	.string "tougher!$"
+	.string "¡Cuando sea mayor, seré Líder\n"
+	.string "de Gimnasio!\p"
+	.string "¡Hago que mis Pokémon luchen\n"
+	.string "contra los de mis amigos para\l"
+	.string "hacerlos más fuertes!$"

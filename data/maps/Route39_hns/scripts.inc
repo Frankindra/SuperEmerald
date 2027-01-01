@@ -7,19 +7,19 @@ Route39_EventScript_Norman::
 	end
 
 Route39_Text_PsychicNormanAfter::
-	.string "You know how Pokémon have\n"
-	.string "different abilities?\p"
-	.string "People are like that too.\n"
-	.string "Everyone has different\l"
-	.string "potential.$"
+	.string "¿Sabes que los Pokémon tienen\n"
+	.string "habilidades distintas?\p"
+	.string "Pues con las personas igual.\n"
+	.string "Cada una tiene un potencial\l"
+	.string "diferente.$"
 
 Route39_Text_PsychicNormanBeaten::
-	.string "Ooh, your Pokémon have\n"
-	.string "potential.$"
+	.string "Oh, tus Pokémon tienen\n"
+	.string "potencial.$"
 
 Route39_Text_PsychicNormanSeen::
-	.string "Let me see what your\n"
-	.string "Pokémon are capable of.$"
+	.string "Veamos de qué son capaces\n"
+	.string "tus Pokémon.$"
 
 Route39_EventScript_Ruth::
 	trainerbattle_single TRAINER_RUTH_HNS, Route39_Text_PokefanFRuthSeen, Route39_Text_PokefanFRuthBeaten
@@ -27,31 +27,31 @@ Route39_EventScript_Ruth::
 	end
 
 Route39_Text_PokefanFRuthAfter::
-	.string "Do you know about baby\n"
-	.string "Pokémon?\p"
-	.string "I bet they're just adorable!$"
+	.string "¿Conoces a los Pokémon\n"
+	.string "cría?\p"
+	.string "¡Seguro que son adorables!$"
 
 Route39_Text_PokefanFRuthBeaten::
-	.string "I don't mind losing.$"
+	.string "No me importa perder.$"
 
 Route39_Text_PokefanFRuthSeen::
-	.string "Such darling Pokémon.\p"
-	.string "Let's show our Pokémon\n"
-	.string "together at the same time.$"
+	.string "Qué Pokémon tan adorables.\p"
+	.string "Mostremos a nuestros Pokémon\n"
+	.string "a la vez.$"
 
 Route39_Text_PokefanMDerekSeen::
-	.string "This is a good time to brag\n"
-	.string "about my Pikachu!$"
+	.string "¡Es un buen momento para\n"
+	.string "presumir de mi Pikachu!$"
 
 Route39_Text_PokefanMDerekBeaten::
-	.string "I had no time to show off\n"
-	.string "Pikachu…$"
+	.string "No me dio tiempo a lucir\n"
+	.string "a Pikachu…$"
 
 Route39_Text_PokefanMDerekAfter::
-	.string "I'm not listening to your\n"
-	.string "bragging!\p"
-	.string "We POKé FANS have a policy\n"
-	.string "of not listening to bragging!$"
+	.string "¡No pienso escuchar cómo\n"
+	.string "presumes!\p"
+	.string "¡Los POKéFANS tenemos por norma\n"
+	.string "no escuchar fanfarronadas!$"
 
 SE_J_Route39_hns_Route39_EventScript_Derek::
 	trainerbattle_single TRAINER_DEREK_HNS, Route39_Text_PokefanMDerekSeen, Route39_Text_PokefanMDerekBeaten
@@ -64,17 +64,17 @@ Route39_EventScript_Eugene::
 	end
 
 Route39_Text_SailorEugeneAfter::
-	.string "My Pokémon were caught and\n"
-	.string "raised overseas.\p"
-	.string "They're my companions on\n"
-	.string "those long voyages.$"
+	.string "Mis Pokémon fueron capturados\n"
+	.string "y criados en alta mar.\p"
+	.string "Son mis compañeros en estas\n"
+	.string "largas travesías.$"
 
 Route39_Text_SailorEugeneBeaten::
-	.string "Awaaargh!$"
+	.string "¡Aaaaargh!$"
 
 Route39_Text_SailorEugeneSeen::
-	.string "I just got back to Olivine.\p"
-	.string "So how about a Pokémon battle?$"
+	.string "Acabo de volver a Ciudad Olivo.\p"
+	.string "¿Qué tal un combate Pokémon?$"
 
 Route39_EventScript_Miltank::
 	lock
@@ -87,7 +87,7 @@ Route39_EventScript_Miltank::
 	end
 
 Route39_Text_Miltank::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muuu!$"
 
 SE_J_Route39_hns_Route39_EventScript_Item_TM::
 	finditem ITEM_TM60
@@ -99,22 +99,22 @@ Route39_EventScript_Jamie::
 	end
 
 Route39_Text_PokefanFJaimeAfter::
-	.string "I met Umbreon at night right\n"
-	.string "here on Route 39.\p"
-	.string "I'm not sure why, but it\n"
-	.string "seems to like it when I\l"
-	.string "train here.\p"
-	.string "It seems to become friendlier\n"
-	.string "by training here than\l"
-	.string "anywhere else.$"
+	.string "Conocí a Umbreon de noche,\n"
+	.string "aquí mismo en la Ruta 39.\p"
+	.string "No sé por qué, pero parece\n"
+	.string "que le gusta que entrenemos\l"
+	.string "aquí.\p"
+	.string "Se vuelve más cariñoso\n"
+	.string "entrenando aquí que en ningún\l"
+	.string "otro lugar.$"
 
 Route39_Text_PokefanFJaimeBeaten::
-	.string "Oh, how disappointing…$"
+	.string "Oh, qué decepción…$"
 
 Route39_Text_PokefanFJaimeSeen::
-	.string "You came at just the right\n"
-	.string "time.\p"
-	.string "Let's battle.$"
+	.string "Has llegado en el momento\n"
+	.string "justo.\p"
+	.string "Luchemos.$"
 
 Route39_EventScript_Item_Nugget::
 	finditem ITEM_BIG_NUGGET
@@ -129,8 +129,8 @@ Route39_EventScript_Woman::
 	end
 
 Route39_Text_Woman::
-	.string "That shadow… Maybe it was a giant\n"
-	.string "Pidgey?$"
+	.string "Esa sombra… ¿Sería un Pidgey\n"
+	.string "gigante?$"
 
 Route39_EventScript_Sign3::
 	lock
@@ -140,13 +140,13 @@ Route39_EventScript_Sign3::
 	end
 
 Route39_Text_TrainerTips::
-	.string "TRAINER TIPS\p"
-	.string "Use HEADBUTT on trees to shake\n"
-	.string "POKéMON out.\p"
-	.string "Different kinds of POKéMON\n"
-	.string "drop out of trees.\p"
-	.string "Only some trees shake when\n"
-	.string "you hit them!$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "Usa GOLPE CABEZA en los árboles\n"
+	.string "para hacer caer POKéMON.\p"
+	.string "De los árboles caen distintos\n"
+	.string "tipos de POKéMON.\p"
+	.string "¡Solo algunos árboles tiemblan\n"
+	.string "cuando los golpeas!$"
 
 Route39_EventScript_Sign1::
 	lock
@@ -156,8 +156,8 @@ Route39_EventScript_Sign1::
 	end
 
 Route39_Text_Sign::
-	.string "Route 39\p"
-	.string "Olivine City - Ecruteak City$"
+	.string "Ruta 39\p"
+	.string "Ciudad Olivo - Ciudad Iris$"
 
 Route39_EventScript_Sign2::
 	lock
@@ -167,15 +167,16 @@ Route39_EventScript_Sign2::
 	end
 
 Route39_Text_MoomooFarmSign::
-	.string "Moomoo FARM\p"
-	.string "Enjoy Our Fresh and Tasty Milk$"
+	.string "GRANJA MU-MU\p"
+	.string "Disfruta de nuestra leche fresca$"
 
 Route39_EventScript_Baoba::
 	msgbox Route39_Text_Baoba, MSGBOX_NPC
 	end
 
 Route39_Text_Baoba::
-	.string "Hello! I'm Baoba. I run the\n"
-	.string "Safari Zone here in Johto.\p"
-	.string "If you'd like to visit, follow\n"
-	.string "the road west from Cianwood City.$"
+	.string "¡Hola! Soy Baoba y dirijo la\n"
+	.string "Zona Safari de Johto.\p"
+	.string "Si quieres visitarla, sigue el\n"
+	.string "camino al oeste de Ciudad\l"
+	.string "Orquídea.$"

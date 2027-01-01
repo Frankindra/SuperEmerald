@@ -6,7 +6,6 @@ Route209_Access_EventScript_PtNpc1::
 	end
 
 Route209_Access_Text_PtNpc1::
-	.string "There's a wrecked stone pillar up\n"
-	.string "ahead.\p"
-	.string "I wonder what it is? It's got me very\n"
-	.string "curious.$"
+	.string "Más adelante hay un pilar de piedra\n"
+	.string "en ruinas.\p"
+	.string "¿Qué será? Me tiene muy intrigado.$"

@@ -7,16 +7,17 @@ Route207_EventScript_Anthony::
 	end
 
 Route207_Text_AnthonyPost::
-	.string "Dig for Fossils in the UNDERGROUND.\p"
-	.string "The mining museum might be able to\n"
-	.string "bring back the ancient Pokémon!$"
+	.string "Excava buscando Fósiles en el\n"
+	.string "SUBSUELO.\p"
+	.string "¡Quizá en el Museo Minero puedan\n"
+	.string "revivir a los Pokémon antiguos!$"
 
 Route207_Text_AnthonyDefeat::
-	.string "Oh… We lost…$"
+	.string "Oh… Hemos perdido…$"
 
 Route207_Text_AnthonyIntro::
-	.string "Go for it, my Pokémon! I'll do my best,\n"
-	.string "too!$"
+	.string "¡A por todas, Pokémon! ¡Yo también\n"
+	.string "daré lo mejor de mí!$"
 
 Route207_EventScript_Lauren::
 	trainerbattle_single TRAINER_SHELLY_WEATHER_INSTITUTE_SINNOH, Route207_Text_LaurenIntro, Route207_Text_LaurenDefeat
@@ -24,17 +25,17 @@ Route207_EventScript_Lauren::
 	end
 
 Route207_Text_LaurenPost::
-	.string "I think we'll visit the TV station in\n"
-	.string "Jubilife City next.\p"
-	.string "Or maybe we should go to the Global\n"
-	.string "Terminal?$"
+	.string "Creo que luego iremos a la emisora\n"
+	.string "de Ciudad Jubileo.\p"
+	.string "¿O deberíamos visitar mejor la\n"
+	.string "Terminal Global?$"
 
 Route207_Text_LaurenDefeat::
-	.string "Oh… We lost…$"
+	.string "Oh… Hemos perdido…$"
 
 Route207_Text_LaurenIntro::
-	.string "Go do it, my Pokémon! I'll work hard,\n"
-	.string "too!$"
+	.string "¡Adelante, Pokémon! ¡Yo también me\n"
+	.string "esforzaré al máximo!$"
 
 Route207_EventScript_Austin::
 	trainerbattle_single TRAINER_SHELLY_SEAFLOOR_CAVERN_SINNOH, Route207_Text_AustinIntro, Route207_Text_AustinDefeat
@@ -42,16 +43,16 @@ Route207_EventScript_Austin::
 	end
 
 Route207_Text_AustinPost::
-	.string "Pokémon don't wear clothes. I worry\n"
-	.string "about them getting cold.$"
+	.string "Los Pokémon no llevan ropa. Me\n"
+	.string "preocupa que puedan coger frío.$"
 
 Route207_Text_AustinDefeat::
-	.string "I couldn't win with just energy…\n"
-	.string "Nothing's really that easy!$"
+	.string "No pude ganar solo con energía…\n"
+	.string "¡Nada es tan fácil en realidad!$"
 
 Route207_Text_AustinIntro::
-	.string "I wear shorts the whole year! I've got\n"
-	.string "energy to burn!$"
+	.string "¡Llevo pantalones cortos todo el\n"
+	.string "año! ¡Me sobra la energía!$"
 
 Route207_EventScript_Justin::
 	trainerbattle_single TRAINER_ARCHIE_SINNOH, Route207_Text_JustinIntro, Route207_Text_JustinDefeat
@@ -59,15 +60,15 @@ Route207_EventScript_Justin::
 	end
 
 Route207_Text_JustinPost::
-	.string "We need to rest up in Oreburgh City\n"
-	.string "before heading to Mt. Coronet again.$"
+	.string "Debemos descansar en Ciudad Pirita\n"
+	.string "antes de volver al Monte Corona.$"
 
 Route207_Text_JustinDefeat::
-	.string "Whoops! Taken down easily!$"
+	.string "¡Vaya! ¡Nos han barrido sin más!$"
 
 Route207_Text_JustinIntro::
-	.string "I just got through Mt. Coronet, but\n"
-	.string "I've still got energy to burn!$"
+	.string "Acabo de cruzar el Monte Corona,\n"
+	.string "¡pero aún tengo fuerzas de sobra!$"
 
 Route207_EventScript_Kevin::
 	trainerbattle_single TRAINER_VINCENT_SINNOH, Route207_Text_KevinIntro, Route207_Text_KevinDefeat
@@ -75,16 +76,16 @@ Route207_EventScript_Kevin::
 	end
 
 Route207_Text_KevinPost::
-	.string "Wahahahaha! …Go ahead, laugh at\n"
-	.string "me--the loser!$"
+	.string "¡Guajajaja! ¡Venga, ríete de mí,\n"
+	.string "que he perdido!$"
 
 Route207_Text_KevinDefeat::
-	.string "Wahahaha! There's nothing that I can\n"
-	.string "do but laugh!$"
+	.string "¡Guajaja! ¡Ya no me queda otra que\n"
+	.string "echarme a reír!$"
 
 Route207_Text_KevinIntro::
-	.string "Wahaha! Laughter brings good\n"
-	.string "fortune!$"
+	.string "¡Guajaja! ¡La risa trae buena\n"
+	.string "suerte!$"
 
 Route207_EventScript_Helen::
 	trainerbattle_single TRAINER_LEROY_SINNOH, Route207_Text_HelenIntro, Route207_Text_HelenDefeat
@@ -94,8 +95,8 @@ Route207_EventScript_Helen::
 	end
 
 Route207_Text_HelenPost::
-	.string "Yup! Good going! I like the way you\n"
-	.string "battle!$"
+	.string "¡Sí! ¡Bien hecho! ¡Me gusta cómo\n"
+	.string "combates!$"
 
 Route207_EventScript_Helen_Rematch::
 	trainerbattle_rematch TRAINER_LEROY_SINNOH, Route207_Text_HelenIntro, Route207_Text_HelenDefeat
@@ -103,48 +104,48 @@ Route207_EventScript_Helen_Rematch::
 	end
 
 Route207_Text_HelenDefeat::
-	.string "Oh, yeah? Let's do this again! …Oops.\n"
-	.string "I'm out of Pokémon!$"
+	.string "¿Ah, sí? ¡Repitamos! …Uy, perdón.\n"
+	.string "¡Me he quedado sin Pokémon!$"
 
 Route207_Text_HelenIntro::
-	.string "OK, OK! Let's be quick about this!$"
+	.string "¡Vale, vale! ¡Hagamos esto rápido!$"
 
 Route207_EventScript_PtNpc1::
 	msgbox Route207_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route207_Text_PtNpc1::
-	.string "That slope's too slippery. You'll need\n"
-	.string "a BIKE to get up.\p"
-	.string "You don't have a Bicycle? There's a\n"
-	.string "Cycle Shop in Eterna City.$"
+	.string "Esa cuesta resbala mucho. Necesitas\n"
+	.string "una BICI para subir.\p"
+	.string "¿No tienes Bicicleta? Hay una Tienda\n"
+	.string "de Bicis en Ciudad Vetusta.$"
 
 Route207_EventScript_PtSign1::
 	msgbox Route207_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route207_Text_PtSign1::
-	.string "Rt. 207 Oreburgh City$"
+	.string "Ruta 207 - Ciudad Pirita$"
 
 Route207_EventScript_PtSign2::
 	msgbox Route207_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route207_Text_PtSign2::
-	.string "Rt. 207 Mt. Coronet$"
+	.string "Ruta 207 - Monte Corona$"
 
 Route207_EventScript_PtSign3::
 	msgbox Route207_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route207_Text_PtSign3::
-	.string "TRAINER Tips POKéMON may become\n"
-	.string "immobilized if they are asleep or\l"
-	.string "paralyzed.\p"
-	.string "If it happens to your POKéMON, it\n"
-	.string "could be disastrous.\p"
-	.string "If your opponent's POKéMON can't\n"
-	.string "move, it's a big opportunity!$"
+	.string "PISTAS ENTRENADOR Los POKéMON\n"
+	.string "pueden quedar inmovilizados si\l"
+	.string "están dormidos o paralizados.\p"
+	.string "Si le pasa a tu POKéMON, puede\n"
+	.string "ser un desastre.\p"
+	.string "Si el POKéMON rival no puede\n"
+	.string "moverse, ¡aprovecha la ocasión!$"
 
 Route207_sinnoh_EventScript_SNHoneyTree::
 	lock

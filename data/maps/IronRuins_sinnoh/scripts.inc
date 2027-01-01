@@ -29,21 +29,21 @@ IronRuins_EventScript_PtSign1::
 	end
 
 IronRuins_Text_PtSign1::
-	.string "The POKéMON statue has stopped\n"
-	.string "emanating power.$"
+	.string "La estatua de POKéMON ha dejado\n"
+	.string "de emitir energía.$"
 
 IronRuins_EventScript_PtSign2::
 	msgbox IronRuins_Text_PtSign2, MSGBOX_SIGN
 	end
 
 IronRuins_Text_PtSign2::
-	.string "The POKéMON statue has stopped\n"
-	.string "emanating power.$"
+	.string "La estatua de POKéMON ha dejado\n"
+	.string "de emitir energía.$"
 
 IronRuins_EventScript_PtSign3::
 	msgbox IronRuins_Text_PtSign3, MSGBOX_SIGN
 	end
 
 IronRuins_Text_PtSign3::
-	.string "The POKéMON statue has stopped\n"
-	.string "emanating power.$"
+	.string "La estatua de POKéMON ha dejado\n"
+	.string "de emitir energía.$"

@@ -35,13 +35,14 @@ LavaridgeTown_Mart_EventScript_OldWoman::
 	end
 
 LavaridgeTown_Mart_Text_XSpeedFirstStrike:
-	.string "Use X SPEED to add to a Pokémon's\n"
-	.string "SPEED in battle.\p"
-	.string "That will help it get in the first\n"
-	.string "strike--a decided advantage!$"
+	.string "Usa VELOCIDAD X para subir la\n"
+	.string "VELOCIDAD de un Pokémon en combate.\p"
+	.string "Le ayudará a golpear primero,\n"
+	.string "¡una ventaja decisiva!$"
 
 LavaridgeTown_Mart_Text_LocalSpecialtyOnMtChimney:
-	.string "On Mt. Chimney's peak, there's a local\n"
-	.string "specialty that you can buy only there.\p"
-	.string "Give it to a Pokémon--it will be elated.$"
+	.string "En la cima del Monte Cenizo venden\n"
+	.string "una especialidad local exclusiva.\p"
+	.string "Dásela a un Pokémon y se pondrá\n"
+	.string "contentísimo.$"
 

@@ -10,19 +10,18 @@ PastoriaCity_House3_EventScript_PtNpc1::
 	end
 
 PastoriaCity_House3_Text_PtNpc1_0::
-	.string "The Pokémon Combee is quite\n"
-	.string "interesting.\p"
-	.string "Only the female evolves and grows\n"
-	.string "strong. The male does not.\p"
-	.string "Come to think of it, my wife was awfully\n"
-	.string "strong, too.\p"
-	.string "She evolved from my bride to the\n"
-	.string "mother of our kids.$"
+	.string "El Pokémon Combee es muy curioso.\p"
+	.string "Solo la hembra evoluciona y se hace\n"
+	.string "fuerte. El macho no.\p"
+	.string "Ahora que lo pienso, mi mujer\n"
+	.string "también era muy fuerte.\p"
+	.string "Evolucionó de mi novia a la madre\n"
+	.string "de nuestros hijos.$"
 
 PastoriaCity_House3_EventScript_PtNpc2::
 	msgbox PastoriaCity_House3_Text_PtNpc2, MSGBOX_NPC
 	end
 
 PastoriaCity_House3_Text_PtNpc2::
-	.string "You're good! You'd make an awesome Bug\n"
-	.string "Maniac!$"
+	.string "¡Eres bueno! ¡Serías un gran\n"
+	.string "Bichomaníaco!$"

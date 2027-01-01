@@ -358,178 +358,180 @@ CeruleanCity_EventScript_GymSign::
 	end
 
 CeruleanCity_Text_RivalIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo! {PLAYER}!\p"
-	.string "You're still struggling along back\n"
-	.string "here?\p"
-	.string "I'm doing great! I caught a bunch\n"
-	.string "of strong and smart Pokémon!\p"
-	.string "Here, let me see what you caught,\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, {PLAYER}!\p"
+	.string "¿Todavía sigues intentando\n"
+	.string "avanzar por aquí atrás?\p"
+	.string "¡A mí me va genial! ¡He atrapado\n"
+	.string "un montón de Pokémon muy listos\l"
+	.string "y fuertes!\p"
+	.string "¡A ver qué has atrapado tú,\n"
 	.string "{PLAYER}!$"
 
 CeruleanCity_Text_RivalDefeat::
-	.string "Hey!\n"
-	.string "Take it easy!\l"
-	.string "You won already!$"
+	.string "¡Oye!\n"
+	.string "¡Tómatelo con calma!\l"
+	.string "¡Si ya has ganado!$"
 
 CeruleanCity_Text_RivalPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, guess what?\p"
-	.string "I went to Bill's and got him to\n"
-	.string "show me his rare Pokémon.\p"
-	.string "That added a lot of pages to my\n"
-	.string "Pokédex!\p"
-	.string "After all, Bill's world famous as a\n"
-	.string "POKéMANIAC.\p"
-	.string "He invented the Pokémon Storage\n"
-	.string "System on PC, too.\p"
-	.string "Since you're using his system,\n"
-	.string "you should go thank him.\p"
-	.string "Well, I better get rolling!\n"
-	.string "Smell ya later!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oye, ¿a que no\n"
+	.string "sabes qué?\p"
+	.string "Fui a casa de Bill y conseguí que\n"
+	.string "me enseñara sus Pokémon raros.\p"
+	.string "¡Eso añadió un montón de páginas\n"
+	.string "a mi Pokédex!\p"
+	.string "Al fin y al cabo, Bill es famoso\n"
+	.string "en todo el mundo por ser un\l"
+	.string "POKéMANÍACO.\p"
+	.string "Además, inventó el Sistema de\n"
+	.string "Almacenamiento Pokémon para PC.\p"
+	.string "Ya que usas su sistema, deberías\n"
+	.string "ir a darle las gracias.\p"
+	.string "Bueno, ¡mejor me voy yendo!\n"
+	.string "¡Nos vemos!$"
 
 CeruleanCity_Text_OhRightLittlePresentAsFavor::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yeah, right.\p"
-	.string "I feel sorry for you. No, really.\n"
-	.string "You're always plodding behind me.\p"
-	.string "So here, I'll give you a little\n"
-	.string "present as a favor.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, sí, es verdad.\p"
+	.string "Me das pena. No, en serio.\n"
+	.string "Siempre vas por detrás de mí.\p"
+	.string "Así que toma, te haré un favor\n"
+	.string "y te daré un regalito.$"
 
 CeruleanCity_Text_ExplainFameCheckerSmellYa::
-	.string "A chatty gossip like you…\n"
-	.string "That thing's perfect.\p"
-	.string "I don't need it because I don't\n"
-	.string "give a hoot about others.\p"
-	.string "All right, this time I really am\n"
-	.string "gone. Smell ya!$"
+	.string "Para alguien tan cotilla como tú,\n"
+	.string "ese chisme es perfecto.\p"
+	.string "Yo no lo necesito, porque los\n"
+	.string "demás me importan un pimiento.\p"
+	.string "Bueno, esta vez me largo de\n"
+	.string "verdad. ¡Nos vemos!$"
 
 CeruleanCity_Text_GruntIntro::
-	.string "Hey! Stay out!\n"
-	.string "It's not your yard!\p"
-	.string "…Huh?\n"
-	.string "Me?\p"
-	.string "I'm an innocent bystander!\n"
-	.string "Don't you believe me?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
+	.string "¡Eh! ¡Fuera de aquí!\n"
+	.string "¡Este no es tu jardín!\p"
+	.string "¿Eh?\n"
+	.string "¿Yo?\p"
+	.string "¡Yo solo pasaba por aquí!\n"
+	.string "¿Es que no me crees?{PLAY_BGM}{MUS_RG_ENCOUNTER_ROCKET}$"
 
 CeruleanCity_Text_GruntDefeat::
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Grunt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Stop! I give up!\n"
-	.string "I'll leave quietly!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Recluta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Para! ¡Me rindo!\n"
+	.string "¡Me iré sin hacer ruido!$"
 
 CeruleanCity_Text_OkayIllReturnStolenTM::
-	.string "…Okay.\n"
-	.string "I'll return the TM I stole.$"
+	.string "Vale…\n"
+	.string "Devolveré la MT que robé.$"
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
-	.string "{PLAYER} recovered TM28 from\n"
-	.string "the Team Rocket GRUNT.$"
+	.string "{PLAYER} recuperó la MT28\n"
+	.string "del RECLUTA del Team Rocket.$"
 
 CeruleanCity_Text_BetterGetMovingBye::
-	.string "I better get moving!\n"
-	.string "Bye!$"
+	.string "¡Será mejor que me largue!\n"
+	.string "¡Adiós!$"
 
 CeruleanCity_Text_MakeRoomForThisCantRun::
-	.string "Make room for this!\n"
-	.string "I can't run until I give it to you!$"
+	.string "¡Haz sitio para esto!\n"
+	.string "¡No puedo huir hasta dártelo!$"
 
 CeruleanCity_Text_TrainerLifeIsToughIsntIt::
-	.string "You're a trainer, too?\p"
-	.string "Collecting, battling…\n"
-	.string "It's a tough life, isn't it?$"
+	.string "¿Tú también entrenas Pokémon?\p"
+	.string "Coleccionar, combatir…\n"
+	.string "Es una vida dura, ¿verdad?$"
 
 CeruleanCity_Text_YouCanCutDownSmallTrees::
-	.string "Did you know that you can CUT down\n"
-	.string "small trees?\p"
-	.string "Even that small tree in front of\n"
-	.string "the shop can be CUT down.\p"
-	.string "I think there's a way around it,\n"
-	.string "though.$"
+	.string "¿Sabías que puedes usar CORTE para\n"
+	.string "talar arbolitos?\p"
+	.string "Incluso ese arbolito delante de la\n"
+	.string "tienda se puede CORTAR.\p"
+	.string "Aunque creo que hay otro camino\n"
+	.string "para rodearlo.$"
 
 CeruleanCity_Text_IfSlowbroWasntThereCouldCutTree::
-	.string "If that Slowbro wasn't there, you\n"
-	.string "could CUT down the small tree.\p"
-	.string "That way, you could get to the\n"
-	.string "other side.\p"
-	.string "I think there's a way around it,\n"
-	.string "though.$"
+	.string "Si ese Slowbro no estuviera ahí,\n"
+	.string "podrías CORTAR el arbolito.\p"
+	.string "Así podrías pasar al otro lado.\p"
+	.string "Aunque creo que hay otro camino\n"
+	.string "para rodearlo.$"
 
 CeruleanCity_Text_PokemonEncyclopediaAmusing::
-	.string "You're making an encyclopedia on\n"
-	.string "Pokémon? That sounds amusing.$"
+	.string "¿Estás haciendo una enciclopedia\n"
+	.string "sobre Pokémon? Suena divertido.$"
 
 CeruleanCity_Text_PeopleHereWereRobbed::
-	.string "A house here was robbed by TEAM\n"
-	.string "Rocket a few years back.\p"
-	.string "Even our POLICE FORCE had trouble\n"
-	.string "with the ROCKETS back then!$"
+	.string "El TEAM Rocket robó en una casa\n"
+	.string "de aquí hace unos años.\p"
+	.string "¡Hasta nuestra POLICÍA tuvo\n"
+	.string "problemas con los ROCKET entonces!$"
 
 CeruleanCity_Text_SlowbroUseSonicboom::
-	.string "Okay! Slowbro!\n"
-	.string "Use SONICBOOM!$"
+	.string "¡Vale, Slowbro!\n"
+	.string "¡Usa BOMBA SÓNICA!$"
 
 CeruleanCity_Text_SlowbroPayAttention::
-	.string "Come on, Slowbro, pay attention!$"
+	.string "¡Vamos, Slowbro, presta atención!$"
 
 CeruleanCity_Text_SlowbroPunch::
-	.string "Slowbro, punch!$"
+	.string "¡Slowbro, golpea!$"
 
 CeruleanCity_Text_NoYouBlewItAgain::
-	.string "No!\n"
-	.string "You blew it again!$"
+	.string "¡No!\n"
+	.string "¡La has vuelto a pifiar!$"
 
 CeruleanCity_Text_SlowbroWithdraw::
-	.string "Slowbro, WITHDRAW!$"
+	.string "¡Slowbro, REFUGIO!$"
 
 CeruleanCity_Text_HardToControlMonsObedience::
-	.string "No! That's wrong!\n"
-	.string "It's so hard to control Pokémon!\p"
-	.string "Your Pokémon's obedience depends\n"
-	.string "on your abilities as a trainer.$"
+	.string "¡No, así no!\n"
+	.string "¡Qué difícil es controlar Pokémon!\p"
+	.string "La obediencia de tus Pokémon\n"
+	.string "depende de tu habilidad al\l"
+	.string "entrenarlos.$"
 
 CeruleanCity_Text_SlowbroTookSnooze::
-	.string "Slowbro took a snooze…$"
+	.string "Slowbro se echó una cabezada…$"
 
 CeruleanCity_Text_SlowbroLoafingAround::
-	.string "Slowbro is loafing around…$"
+	.string "Slowbro está haciendo el vago…$"
 
 CeruleanCity_Text_SlowbroTurnedAway::
-	.string "Slowbro turned away…$"
+	.string "Slowbro se dio la vuelta…$"
 
 CeruleanCity_Text_SlowbroIgnoredOrders::
-	.string "Slowbro ignored orders…$"
+	.string "Slowbro ignoró las órdenes…$"
 
 CeruleanCity_Text_WantBrightRedBicycle::
-	.string "I want a bright red bicycle.\p"
-	.string "I'll keep it at home, so it won't\n"
-	.string "get dirty.$"
+	.string "Quiero una bicicleta rojo intenso.\p"
+	.string "La guardaré en casa para que no se\n"
+	.string "ensucie.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
-	.string "This is Cerulean Cave.\p"
-	.string "Horribly strong Pokémon live inside\n"
-	.string "there.\p"
-	.string "It takes a very special trainer to\n"
-	.string "be allowed inside there.\p"
-	.string "You'd have to be strong enough to\n"
-	.string "become the Pokémon League\l"
-	.string "champion for starters.\p"
-	.string "And, you would have to have\n"
-	.string "made a great achievement.$"
+	.string "Esta es la Cueva Celeste.\p"
+	.string "Ahí dentro viven Pokémon\n"
+	.string "terriblemente fuertes.\p"
+	.string "Solo un Entrenador muy especial\n"
+	.string "tiene permiso para entrar.\p"
+	.string "Para empezar, tendrías que ser\n"
+	.string "capaz de ganar la Liga Pokémon.\p"
+	.string "Y además, tendrías que haber\n"
+	.string "logrado una gran hazaña.$"
 
 CeruleanCity_Text_CitySign::
-	.string "Cerulean City\n"
-	.string "A Mysterious, Blue Aura Surrounds\l"
-	.string "It$"
+	.string "Ciudad Celeste\n"
+	.string "La rodea un halo misterioso\l"
+	.string "y azulado$"
 
 CeruleanCity_Text_TrainerTipsHeldItems::
-	.string "TRAINER TIPS\p"
-	.string "A POKéMON can be made to hold\n"
-	.string "an item.\p"
-	.string "Some items can even be used by\n"
-	.string "the holding POKéMON in battle.$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "Un POKéMON puede llevar equipado\n"
+	.string "un objeto.\p"
+	.string "Algunos objetos incluso los usa\n"
+	.string "el propio POKéMON en combate.$"
 
 CeruleanCity_Text_BikeShopSign::
-	.string "Grass and caves handled easily!\n"
-	.string "BIKE SHOP$"
+	.string "¡Hierba y cuevas sin problemas!\n"
+	.string "TIENDA DE BICIS$"
 
 CeruleanCity_Text_GymSign::
-	.string "Cerulean City POKéMON GYM\n"
-	.string "Leader: Misty\l"
-	.string "The Tomboyish Mermaid!$"
+	.string "GIMNASIO POKéMON de Ciudad Celeste\n"
+	.string "Líder: Misty\l"
+	.string "¡La Sirena Marimacho!$"
 

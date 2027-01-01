@@ -8,16 +8,17 @@ Route216_EventScript_Blake::
 	end
 
 Route216_Text_BlakePost::
-	.string "I'd rather be asleep in the lodge's\n"
-	.string "bed…\p"
-	.string "I can't take this cold…$"
+	.string "Preferiría estar durmiendo en la\n"
+	.string "cama de la cabaña…\p"
+	.string "No aguanto este frío…$"
 
 Route216_Text_BlakeDefeat::
-	.string "But, how…? Am I weak at battling, too?$"
+	.string "¿Pero cómo…? ¿También soy flojo\n"
+	.string "en los combates?$"
 
 Route216_Text_BlakeIntro::
-	.string "I'm an elite battler, but cold is my\n"
-	.string "nemesis!$"
+	.string "Soy un luchador de élite, ¡pero el\n"
+	.string "frío es mi peor enemigo!$"
 
 Route216_EventScript_Laura::
 	trainerbattle_single TRAINER_DONNY_SINNOH, Route216_Text_LauraIntro, Route216_Text_LauraDefeat
@@ -25,15 +26,15 @@ Route216_EventScript_Laura::
 	end
 
 Route216_Text_LauraPost::
-	.string "Perhaps I should maybe change into a\n"
-	.string "more comfy outfit…$"
+	.string "Quizá debería cambiarme a algo\n"
+	.string "más cómodo…$"
 
 Route216_Text_LauraDefeat::
-	.string "Hunh?!$"
+	.string "¡¿Eh?!$"
 
 Route216_Text_LauraIntro::
-	.string "I'm fully kitted up and equipped!\n"
-	.string "Anytime will be fine!$"
+	.string "¡Vengo equipada hasta los dientes!\n"
+	.string "¡Cuando tú quieras!$"
 
 Route216_EventScript_Philip::
 	trainerbattle_single TRAINER_TALIA_SINNOH, Route216_Text_PhilipIntro, Route216_Text_PhilipDefeat
@@ -43,8 +44,8 @@ Route216_EventScript_Philip::
 	end
 
 Route216_Text_PhilipPost::
-	.string "Oh, gosh, this is bad! I think I'm\n"
-	.string "losing feeling all over my body!$"
+	.string "¡Ay, qué mal! ¡Creo que dejo de\n"
+	.string "sentir todo el cuerpo!$"
 
 Route216_EventScript_Philip_Rematch::
 	trainerbattle_rematch TRAINER_TALIA_SINNOH, Route216_Text_PhilipIntro, Route216_Text_PhilipDefeat
@@ -52,11 +53,11 @@ Route216_EventScript_Philip_Rematch::
 	end
 
 Route216_Text_PhilipDefeat::
-	.string "Huh? It's over, you say?$"
+	.string "¿Eh? ¿Que ya se ha acabado?$"
 
 Route216_Text_PhilipIntro::
-	.string "I can withstand this cold. That means\n"
-	.string "I can take any kind of attack!$"
+	.string "Aguanto este frío. ¡Eso quiere decir\n"
+	.string "que aguanto cualquier ataque!$"
 
 Route216_EventScript_Bradley::
 	trainerbattle_single TRAINER_ALLISON_SINNOH, Route216_Text_BradleyIntro, Route216_Text_BradleyDefeat
@@ -64,15 +65,15 @@ Route216_EventScript_Bradley::
 	end
 
 Route216_Text_BradleyPost::
-	.string "I quite enjoyed that battle! Let us\n"
-	.string "meet again. Slalom!$"
+	.string "¡Me ha encantado el combate! Nos\n"
+	.string "veremos de nuevo. ¡Eslalon!$"
 
 Route216_Text_BradleyDefeat::
-	.string "…I've hit an ice patch!$"
+	.string "…¡He pisado una placa de hielo!$"
 
 Route216_Text_BradleyIntro::
-	.string "I'm skiing right now, but OK. As we\n"
-	.string "Skiers say, “Spur thing!”$"
+	.string "Estoy esquiando, pero vale. Como\n"
+	.string "decimos los Esquiadores: “¡Pista!”$"
 
 Route216_EventScript_Garrett::
 	trainerbattle_single TRAINER_AARON_SINNOH, Route216_Text_GarrettIntro, Route216_Text_GarrettDefeat
@@ -80,16 +81,16 @@ Route216_EventScript_Garrett::
 	end
 
 Route216_Text_GarrettPost::
-	.string "If you don't play for keeps, you'll\n"
-	.string "lose battles you should be dominating.$"
+	.string "Si no vas en serio, perderás los\n"
+	.string "combates que deberías dominar.$"
 
 Route216_Text_GarrettDefeat::
-	.string "Good job! That was an excellent\n"
-	.string "battle.$"
+	.string "¡Buen trabajo! Ha sido un combate\n"
+	.string "excelente.$"
 
 Route216_Text_GarrettIntro::
-	.string "I always play for keeps! This isn't\n"
-	.string "practice!$"
+	.string "¡Siempre voy en serio! ¡Esto no es\n"
+	.string "un entrenamiento!$"
 
 Route216_EventScript_Maria::
 	trainerbattle_single TRAINER_PERRY_SINNOH, Route216_Text_MariaIntro, Route216_Text_MariaDefeat
@@ -97,17 +98,17 @@ Route216_EventScript_Maria::
 	end
 
 Route216_Text_MariaPost::
-	.string "You can make all the preparations in\n"
-	.string "the world, but if it doesn't work, it\l"
-	.string "doesn't work.$"
+	.string "Puedes prepararte todo lo que\n"
+	.string "quieras, pero si no funciona, no\l"
+	.string "funciona.$"
 
 Route216_Text_MariaDefeat::
-	.string "Oh, yeah? Eat snowball, punk!$"
+	.string "¿Ah, sí? ¡Toma bolazo de nieve!$"
 
 Route216_Text_MariaIntro::
-	.string "To be ready to answer any call! To be\n"
-	.string "ready to accept any challenge!\p"
-	.string "That is the way of a trainer!$"
+	.string "¡Listos para cualquier llamada!\n"
+	.string "¡Listos para aceptar cualquier reto!\p"
+	.string "¡Ese es el camino de un Entrenador!$"
 
 Route216_EventScript_Kaitlyn::
 	trainerbattle_single TRAINER_HUGH_SINNOH, Route216_Text_KaitlynIntro, Route216_Text_KaitlynDefeat
@@ -115,15 +116,15 @@ Route216_EventScript_Kaitlyn::
 	end
 
 Route216_Text_KaitlynPost::
-	.string "If it was skiing, I wouldn't lose. I\n"
-	.string "should go ski with my Pokémon…$"
+	.string "Esquiando no perdería. Debería ir a\n"
+	.string "esquiar con mi Pokémon…$"
 
 Route216_Text_KaitlynDefeat::
-	.string "Snivel…$"
+	.string "Snif…$"
 
 Route216_Text_KaitlynIntro::
-	.string "The fun things about winter! One,\n"
-	.string "skiing! Two, Pokémon!$"
+	.string "¡Lo divertido del invierno! Uno,\n"
+	.string "¡esquiar! Dos, ¡los Pokémon!$"
 
 Route216_EventScript_Edward::
 	trainerbattle_single TRAINER_PHIL_SINNOH, Route216_Text_EdwardIntro, Route216_Text_EdwardDefeat
@@ -133,8 +134,8 @@ Route216_EventScript_Edward::
 	end
 
 Route216_Text_EdwardPost::
-	.string "You know how to play your Pokémon\n"
-	.string "with an edge!$"
+	.string "¡Sabes cómo sacar partido a tus\n"
+	.string "Pokémon con mucho estilo!$"
 
 Route216_EventScript_Edward_Rematch::
 	trainerbattle_rematch TRAINER_PHIL_SINNOH, Route216_Text_EdwardIntro, Route216_Text_EdwardDefeat
@@ -142,11 +143,12 @@ Route216_EventScript_Edward_Rematch::
 	end
 
 Route216_Text_EdwardDefeat::
-	.string "I never expected you to be an\n"
-	.string "expert…$"
+	.string "No esperaba que fueras todo un\n"
+	.string "experto…$"
 
 Route216_Text_EdwardIntro::
-	.string "Are you a novice? Or around midlevel?$"
+	.string "¿Eres principiante o de nivel\n"
+	.string "medio?$"
 
 Route216_EventScript_Andrea::
 	trainerbattle_single TRAINER_PRESLEY_SINNOH, Route216_Text_AndreaIntro, Route216_Text_AndreaDefeat
@@ -156,10 +158,10 @@ Route216_EventScript_Andrea::
 	end
 
 Route216_Text_AndreaPost::
-	.string "It's so cold here, but here you are, so\n"
-	.string "full of energy.\p"
-	.string "I guess you kids are made tougher\n"
-	.string "than people my age.$"
+	.string "Con el frío que hace aquí y tú\n"
+	.string "tan lleno de energía.\p"
+	.string "Supongo que los jóvenes aguantáis\n"
+	.string "más que la gente de mi edad.$"
 
 Route216_EventScript_Andrea_Rematch::
 	trainerbattle_rematch TRAINER_PRESLEY_SINNOH, Route216_Text_AndreaIntro, Route216_Text_AndreaDefeat
@@ -167,23 +169,23 @@ Route216_EventScript_Andrea_Rematch::
 	end
 
 Route216_Text_AndreaDefeat::
-	.string "The winds of victory shifted…$"
+	.string "El viento de la victoria cambió…$"
 
 Route216_Text_AndreaIntro::
-	.string "How do you expect to battle in this\n"
-	.string "heavy snow?$"
+	.string "¿Cómo piensas combatir con esta\n"
+	.string "nevada tan fuerte?$"
 
 Route216_EventScript_PtSign1::
 	msgbox Route216_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route216_Text_PtSign1::
-	.string "Rt. 216 Mt. Coronet$"
+	.string "Ruta 216: Monte Corona$"
 
 Route216_EventScript_PtSign2::
 	msgbox Route216_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route216_Text_PtSign2::
-	.string "Snowbound Lodge A Warm Bed and Little\n"
-	.string "Else$"
+	.string "Posada Nevada: Una cama caliente\n"
+	.string "y poco más$"

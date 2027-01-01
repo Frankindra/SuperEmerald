@@ -10,10 +10,11 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc1_0::
-	.string "There are the contests! Then, we have\n"
-	.string "Amity Square!\p"
-	.string "Hearthome gets visitors from all over,\n"
-	.string "so things have to be nice and clean!$"
+	.string "¡Tenemos los Concursos y además\n"
+	.string "la Plaza Amistad!\p"
+	.string "Ciudad Corazón recibe visitas de\n"
+	.string "todas partes, ¡así que todo debe\l"
+	.string "estar bien limpio!$"
 
 HearthomeCity_Flat2_F1_EventScript_PtNpc2::
 	lock
@@ -23,10 +24,10 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc2_0::
-	.string "People all over the world follow\n"
-	.string "Pokémon contests.\p"
-	.string "What should I do? I could captivate\n"
-	.string "the whole world!$"
+	.string "Gente de todo el mundo sigue los\n"
+	.string "Concursos Pokémon.\p"
+	.string "¿Qué debería hacer? ¡Podría\n"
+	.string "cautivar al mundo entero!$"
 
 HearthomeCity_Flat2_F1_EventScript_PtNpc3::
 	lock
@@ -37,7 +38,7 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc3::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc3_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Shroomish:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pofwaaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Shroomish:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pofwaaah!$"
 
 HearthomeCity_Flat2_F1_EventScript_PtNpc4::
 	lock
@@ -47,5 +48,6 @@ HearthomeCity_Flat2_F1_EventScript_PtNpc4::
 	end
 
 HearthomeCity_Flat2_F1_Text_PtNpc4_0::
-	.string "My Shroomish finds Berries and things\n"
-	.string "when we go to Amity Square.$"
+	.string "Mi Shroomish encuentra Bayas y\n"
+	.string "otras cosas cuando vamos a la Plaza\l"
+	.string "Amistad.$"

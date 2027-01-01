@@ -243,5 +243,5 @@ FallarborTown_BattleTentBattleRoom_EventScript_SetUpObjects::
 
 
 FallarborTown_BattleTentBattleRoom_Text_PauseSaveFailed::
-	.string "The game couldn't be saved.\n"
-	.string "You can still continue the challenge.$"
+	.string "No se pudo guardar la partida.\n"
+	.string "Aún puedes continuar el desafío.$"

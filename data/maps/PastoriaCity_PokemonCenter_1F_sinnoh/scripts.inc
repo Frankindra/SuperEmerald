@@ -19,10 +19,10 @@ PastoriaCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 PastoriaCity_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "The Great Marsh is vast! How vast is it,\n"
-	.string "you ask?\p"
-	.string "Take a look from the Observatory and\n"
-	.string "you can see for yourself!$"
+	.string "¡El Gran Pantano es enorme! ¿Que\n"
+	.string "cuánto de enorme, preguntas?\p"
+	.string "¡Échale un vistazo desde el\n"
+	.string "Observatorio y compruébalo!$"
 
 PastoriaCity_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -32,12 +32,12 @@ PastoriaCity_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 PastoriaCity_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "Pastoria's Great Marsh was once a part\n"
-	.string "of the sea.\p"
-	.string "The seawater drained slowly away over\n"
-	.string "time, leaving the huge marshland.\p"
-	.string "That's why they say there are rare\n"
-	.string "Pokémon that you can only see here.$"
+	.string "El Gran Pantano de Pradera formó\n"
+	.string "parte del mar antaño.\p"
+	.string "El agua se fue retirando poco a\n"
+	.string "poco, dejando este gran pantano.\p"
+	.string "Por eso dicen que hay Pokémon raros\n"
+	.string "que solo se ven aquí.$"
 
 SE_PastoriaCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_PASTORIA_CITY_SINNOH

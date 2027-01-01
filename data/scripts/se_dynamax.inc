@@ -55,31 +55,32 @@ SE_DMAX_Movement_MagnoliaEnterPark::
 	step_end
 
 SE_DMAX_Text_MagnoliaHello::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh my! You must be the young\n"
-	.string "Trainer who beat the Sinnoh League.\p"
-	.string "I'm Magnolia, a Pokémon professor\n"
-	.string "from the Galar region.\p"
-	.string "There is a point of strange energy\n"
-	.string "inside the Battle Park, just ahead.\p"
-	.string "In Galar, such energy lets Pokémon\n"
-	.string "Dynamax. I came to study it.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vaya! Tú debes de ser\n"
+	.string "quien ganó la Liga de Sinnoh.\p"
+	.string "Soy Magnolia, Profesora Pokémon\n"
+	.string "de la región de Galar.\p"
+	.string "Hay una energía extraña dentro\n"
+	.string "del Parque Batalla, ahí delante.\p"
+	.string "En Galar, esa energía permite el\n"
+	.string "Dinamax. He venido a estudiarla.$"
 
 SE_DMAX_Text_MagnoliaDynamax::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When a Pokémon Dynamaxes, it grows\n"
-	.string "enormous, and its HP rises too.\p"
-	.string "Its moves become Max Moves for three\n"
-	.string "turns. Then it returns to normal.\p"
-	.string "It also returns to normal if you\n"
-	.string "switch it out.\p"
-	.string "A Trainer can do it only once per\n"
-	.string "battle, and only where the energy\l"
-	.string "allows it. You'll need this.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Al dinamaxizarse, un\n"
+	.string "Pokémon crece y suben sus PS.\p"
+	.string "Sus ataques serán movimientos\n"
+	.string "Dinamax durante tres turnos.\l"
+	.string "Después volverá a la normalidad.\p"
+	.string "También vuelve a la normalidad\n"
+	.string "si lo cambias.\p"
+	.string "Solo se usa una vez por combate\n"
+	.string "y donde esa energía lo permita.\l"
+	.string "Necesitarás esto.$"
 
 SE_DMAX_Text_MagnoliaGoToPark::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My assistant Hop is waiting in the\n"
-	.string "Battle Park. He'll show you how it\l"
-	.string "works in a real battle.\p"
-	.string "Come along when you're ready, dear.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi ayudante Paul espera\n"
+	.string "en el Parque Batalla. Te mostrará\l"
+	.string "cómo funciona en combate.\p"
+	.string "Ven cuando quieras, cielo.$"
 
 @ ---------------------------------------------------------------------------------------------
 @ Battle Park: Magnolia, Hop and Leon
@@ -93,13 +94,13 @@ SE_DMAX_EventScript_MagnoliaPark::
 	end
 
 SE_DMAX_Text_MagnoliaPark::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The energy is strongest right here,\n"
-	.string "in the Battle Park.\p"
-	.string "At the Battle Tower, choose FREE\n"
-	.string "rules to use Dynamax. That format\l"
-	.string "has its own records.\p"
-	.string "Remember: Three turns, once per\n"
-	.string "battle, and a switch ends it.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Magnolia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Aquí, en el Parque\n"
+	.string "Batalla, la energía es más fuerte.\p"
+	.string "En la Torre Batalla, elige reglas\n"
+	.string "LIBRES para usar Dinamax.\l"
+	.string "Ese formato tiene sus récords.\p"
+	.string "Recuerda: tres turnos, una vez\n"
+	.string "por combate, y al cambiar acaba.$"
 
 SE_DMAX_EventScript_Hop::
 	lock
@@ -160,58 +161,57 @@ SE_DMAX_Movement_LeonArrives::
 	step_end
 
 SE_DMAX_Text_HopIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the one the Professor told\n"
-	.string "me about! I'm Hop, her assistant.\p"
-	.string "Let's have a practice battle!\p"
-	.string "Here, both of us can Dynamax.\n"
-	.string "Pick a move and press START first.\p"
-	.string "Save it for your strongest Pokémon,\n"
-	.string "or for when you need to turn a\l"
-	.string "battle around.\p"
-	.string "Max Guard blocks almost anything for\n"
-	.string "a turn, so use it to stall a foe's\l"
-	.string "Dynamax!\p"
-	.string "And if you switch out, your Pokémon\n"
-	.string "goes back to normal size.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tú eres de quien me habló!\n"
+	.string "Soy Paul, su ayudante.\p"
+	.string "¡Hagamos un combate de práctica!\p"
+	.string "Aquí los dos podemos dinamaxizar.\n"
+	.string "Elige ataque y pulsa START antes.\p"
+	.string "Guárdalo para tu mejor Pokémon,\n"
+	.string "o para darle la vuelta al duelo.\p"
+	.string "Maxibarrera frena casi todo un\n"
+	.string "turno. ¡Úsala para aguantar el\l"
+	.string "Dinamax rival!\p"
+	.string "Y si cambias, tu Pokémon volverá\n"
+	.string "a su tamaño normal.$"
 
 SE_DMAX_Text_HopOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ready to give it a go?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te animas a probarlo?$"
 
 SE_DMAX_Text_HopRematch::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fancy another round of Dynamax\n"
-	.string "battling?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Te apetece otro combate\n"
+	.string "con Dinamax?$"
 
 SE_DMAX_Text_HopGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Right! Here I come!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! ¡Allá voy!$"
 
 SE_DMAX_Text_HopDefeat::
-	.string "Brilliant! You've got the hang of it!$"
+	.string "¡Genial! ¡Ya le pillaste el truco!$"
 
 SE_DMAX_Text_HopWon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're a natural!\n"
-	.string "Wait till my brother hears about…\p"
-	.string "Huh? Lee?!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué talento natural!\n"
+	.string "¡Cuando se entere mi hermano…!\p"
+	.string "¿Eh? ¿Lio?!$"
 
 SE_DMAX_Text_LeonArrives::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I saw that whole battle!\n"
-	.string "I'm Leon, Hop's brother. We both\n"
-	.string "help Professor Magnolia with her\l"
-	.string "Dynamax research.\p"
-	.string "In Galar I'm the Champion, and a\n"
-	.string "Champion never misses a good match.\p"
-	.string "Talk to me when you want to see\n"
-	.string "a real Dynamax exhibition!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vi todo el combate!\n"
+	.string "Soy Lionel, el hermano de Paul.\n"
+	.string "Ambos ayudamos a la Prof. Magnolia\l"
+	.string "con su estudio del Dinamax.\p"
+	.string "En Galar soy el Campeón, y nunca\n"
+	.string "me pierdo un buen combate.\p"
+	.string "¡Háblame cuando quieras ver una\n"
+	.string "auténtica exhibición Dinamax!$"
 
 SE_DMAX_Text_HopWonAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Beaten again! I'll catch up, you'll\n"
-	.string "see!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Otra derrota! ¡Ya te\n"
+	.string "alcanzaré, ya verás!$"
 
 SE_DMAX_Text_HopLost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Good battle! Rest up and try me\n"
-	.string "again anytime!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buen combate! Descansa y\n"
+	.string "vuelve a retarme cuando quieras.$"
 
 SE_DMAX_Text_HopLater::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Hop:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No rush! I'll be right here.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Paul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sin prisas! Aquí estaré.$"
 
 SE_DMAX_EventScript_Leon::
 	lock
@@ -261,32 +261,35 @@ SE_DMAX_EventScript_LeonLater::
 	end
 
 SE_DMAX_Text_LeonOffer::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} An exhibition match, Champion to\n"
-	.string "Champion! Both sides can Dynamax.\l"
-	.string "Shall we put on a show?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Exhibición de Campeón a\n"
+	.string "Campeón! Ambos con Dinamax.\l"
+	.string "¿Damos un buen espectáculo?$"
 
 SE_DMAX_Text_LeonRematch::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The crowd wants an encore!\n"
-	.string "Another exhibition?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El público pide otra!\n"
+	.string "¿Hacemos otra exhibición?$"
 
 SE_DMAX_Text_LeonGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's have a champion time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡A disfrutar como\n"
+	.string "campeones!$"
 
 SE_DMAX_Text_LeonDefeat::
-	.string "What a battle! That's the spirit!$"
+	.string "¡Qué combate! ¡Ese es el espíritu!$"
 
 SE_DMAX_Text_LeonWon::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Now that was a champion time!\p"
-	.string "I'll be at the Pokémon World\n"
-	.string "Tournament too. See you there!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eso sí que fue digno de\n"
+	.string "campeones!\p"
+	.string "También estaré en el Pokémon World\n"
+	.string "Tournament. ¡Nos vemos allí!$"
 
 SE_DMAX_Text_LeonReward::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take this, for the show!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Toma esto por el\n"
+	.string "espectáculo!$"
 
 SE_DMAX_Text_LeonLost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Great effort! Come back whenever\n"
-	.string "you want a rematch.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gran esfuerzo! Vuelve\n"
+	.string "cuando quieras la revancha.$"
 
 SE_DMAX_Text_LeonLater::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Leon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be waiting right here!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lionel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Aquí te estaré esperando!$"
 

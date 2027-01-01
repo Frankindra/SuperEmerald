@@ -283,177 +283,176 @@ DewfordTown_Gym_EventScript_GymStatue::
 	end
 
 DewfordTown_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, champion-\n"
-	.string "bound {PLAYER}?\p"
-	.string "Dewford's gym leader Brawly commands\n"
-	.string "FIGHTING-type Pokémon.\p"
-	.string "Going against him with NORMAL-type\n"
-	.string "Pokémon is asking for trouble.\p"
-	.string "FIGHTING Pokémon will lay a serious\n"
-	.string "smack down on NORMAL Pokémon,\l"
-	.string "so be careful!\p"
-	.string "What's worse, the gym is as dark as\n"
-	.string "the ocean floor.\p"
-	.string "But it will get brighter after defeating\n"
-	.string "the trainers in your way.\p"
-	.string "Hey, okay, go for it!$"
+	.string "¡Eh! ¿Qué tal vas, aspirante a\n"
+	.string "Campeón {PLAYER}?\p"
+	.string "Marcial, el Líder de Azuliza, usa\n"
+	.string "Pokémon de tipo LUCHA.\p"
+	.string "Enfrentarse a él con Pokémon de\n"
+	.string "tipo NORMAL es buscarse problemas.\p"
+	.string "Los Pokémon de tipo LUCHA machacan\n"
+	.string "a los de tipo NORMAL, así que\l"
+	.string "¡ten mucho cuidado!\p"
+	.string "Por si fuera poco, el gimnasio está\n"
+	.string "tan oscuro como el fondo del mar.\p"
+	.string "Pero se irá iluminando al vencer a\n"
+	.string "los Entrenadores que haya.\p"
+	.string "¡Venga, a por todas!$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
-	.string "Whoah! It's turned too bright in here!\p"
-	.string "Your future is bright, too!$"
+	.string "¡Guau! ¡Ahora esto brilla demasiado!\p"
+	.string "¡Tu futuro también es muy brillante!$"
 
 DewfordTown_Gym_Text_TakaoIntro:
-	.string "Might is right!\n"
-	.string "Come on!$"
+	.string "¡La fuerza manda!\n"
+	.string "¡Ven aquí!$"
 
 DewfordTown_Gym_Text_TakaoDefeat:
-	.string "Not enough power…$"
+	.string "Me faltó fuerza…$"
 
 DewfordTown_Gym_Text_TakaoPostBattle:
-	.string "Your skill overcame my strength!\n"
-	.string "Your technique is commendable!$"
+	.string "¡Tu destreza venció a mi fuerza!\n"
+	.string "¡Tu técnica es admirable!$"
 
 DewfordTown_Gym_Text_JocelynIntro:
-	.string "There's no need for Brawly to be\n"
-	.string "involved!\p"
-	.string "I'll crush you!$"
+	.string "¡No hace falta que intervenga\n"
+	.string "Marcial!\p"
+	.string "¡Te aplastaré yo!$"
 
 DewfordTown_Gym_Text_JocelynDefeat:
-	.string "But… How?\n"
-	.string "How could I lose so easily?$"
+	.string "Pero… ¿cómo?\n"
+	.string "¿Cómo he podido perder tan fácil?$"
 
 DewfordTown_Gym_Text_JocelynPostBattle:
-	.string "I'm not going to waste this loss.\n"
-	.string "I'll use it to motivate me to train!\p"
-	.string "One day I'll become a gym leader…\p"
-	.string "No, I'll become the Pokémon League\n"
-	.string "champion!$"
+	.string "Esta derrota no caerá en saco roto.\n"
+	.string "¡Me motivará para entrenar más duro!\p"
+	.string "Algún día seré Líder de Gimnasio…\p"
+	.string "¡No, seré la Campeona de la Liga\n"
+	.string "Pokémon!$"
 
 DewfordTown_Gym_Text_LauraIntro:
-	.string "Don't you dare brush me off!\n"
-	.string "It's not my fault if you cry!$"
+	.string "¡No te atrevas a subestimarme!\n"
+	.string "¡Si lloras luego, no será culpa mía!$"
 
 DewfordTown_Gym_Text_LauraDefeat:
-	.string "Waaaaaaah!\n"
-	.string "I lost!$"
+	.string "¡Buaaaaaaah!\n"
+	.string "¡He perdido!$"
 
 DewfordTown_Gym_Text_LauraPostBattle:
-	.string "I battle in the dark to make my heart\n"
-	.string "stronger.\p"
-	.string "But because it's so dark, I can never\n"
-	.string "see Brawly's face…$"
+	.string "Combato a oscuras para endurecer\n"
+	.string "mi espíritu.\p"
+	.string "Pero con tanta oscuridad, nunca\n"
+	.string "puedo ver la cara de Marcial…$"
 
 DewfordTown_Gym_Text_LilithIntro:
-	.string "Ufufu…\n"
-	.string "Are you stumbling around in the dark?$"
+	.string "Jijiji…\n"
+	.string "¿Vas dando tumbos en la oscuridad?$"
 
 DewfordTown_Gym_Text_LilithDefeat:
-	.string "Oh, you…\n"
-	.string "I don't want to know you!$"
+	.string "Ay, tú…\n"
+	.string "¡No quiero ni verte!$"
 
 DewfordTown_Gym_Text_LilithPostBattle:
-	.string "You deserve to stay lost and end up\n"
-	.string "back at the entrance again!$"
+	.string "¡Te mereces perderte y acabar\n"
+	.string "de nuevo en la entrada!$"
 
 DewfordTown_Gym_Text_BrendenIntro:
-	.string "I'll show you the gumption of\n"
-	.string "a sailing man!$"
+	.string "¡Te enseñaré las agallas de todo\n"
+	.string "un lobo de mar!$"
 
 DewfordTown_Gym_Text_BrendenDefeat:
-	.string "How'd this happen?\n"
-	.string "It's not like me to lose this way!$"
+	.string "¿Cómo ha pasado esto?\n"
+	.string "¡No es propio de mí perder así!$"
 
 DewfordTown_Gym_Text_BrendenPostBattle:
-	.string "Oh, aye! You're worthy of seeing\n"
-	.string "our gym leader.$"
+	.string "¡Pues sí! Eres digno de ver\n"
+	.string "a nuestro Líder de Gimnasio.$"
 
 DewfordTown_Gym_Text_CristianIntro:
-	.string "If you mean to pass, it has to be\n"
-	.string "through me!$"
+	.string "¡Si pretendes pasar, tendrás que\n"
+	.string "hacerlo por encima de mí!$"
 
 DewfordTown_Gym_Text_CristianDefeat:
-	.string "Grrrrr!\n"
-	.string "Vastly overpowered!$"
+	.string "¡Grrrrr!\n"
+	.string "¡Completamente superado!$"
 
 DewfordTown_Gym_Text_CristianPostBattle:
-	.string "You win!\n"
-	.string "Go after that badge!$"
+	.string "¡Tú ganas!\n"
+	.string "¡Ve a por esa medalla!$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Brawly!\n"
-	.string "Dewford's gym leader!\p"
-	.string "I've been churned in the rough waves\n"
-	.string "of these parts, and I've grown tough\l"
-	.string "in the pitch-black cave!\p"
-	.string "So you wanted to challenge me?\n"
-	.string "Let me see what you're made of!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Soy Marcial!\n"
+	.string "¡El Líder del Gimnasio de Azuliza!\p"
+	.string "¡Me he curtido en las fieras olas\n"
+	.string "de esta zona y me he fortalecido\l"
+	.string "en esta cueva tenebrosa!\p"
+	.string "¿Así que querías desafiarme?\n"
+	.string "¡Veamos de qué pasta estás hecho!$"
 
 DewfordTown_Gym_Text_BrawlyDefeat:
-	.string "Whoah, wow! You made a much bigger\n"
-	.string "splash than I expected!\p"
-	.string "You swamped me!\p"
-	.string "Okay, you've got me.\n"
-	.string "Take this gym badge!$"
+	.string "¡Vaya, qué pasada! ¡Has levantado\n"
+	.string "más olas de las que esperaba!\p"
+	.string "¡Me has barrido del mapa!\p"
+	.string "Vale, me rindo.\n"
+	.string "¡Toma esta medalla de gimnasio!$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
-	.string "{PLAYER} received the Knuckle Badge\n"
-	.string "from Brawly.$"
+	.string "{PLAYER} recibió la Medalla Puño\n"
+	.string "de manos de Marcial.$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The Knuckle Badge makes all Pokémon\n"
-	.string "up to Level 30, even those you get in\l"
-	.string "trades, obey without question.\p"
-	.string "And, you'll be able to use the HM move\n"
-	.string "FLASH outside of battle.\p"
-	.string "If you'd like, use this TECHNICAL\n"
-	.string "MACHINE, too.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con la Medalla Puño, todos\n"
+	.string "los Pokémon hasta el Nv. 30, incluso\l"
+	.string "los de intercambio, te obedecerán.\p"
+	.string "Además, podrás usar la MO DESTELLO\n"
+	.string "fuera de combate.\p"
+	.string "Si quieres, usa también esta\n"
+	.string "MÁQUINA TÉCNICA.$"
 
 DewfordTown_Gym_Text_ExplainBulkUp:
-	.string "That TM08 contains BULK UP.\p"
-	.string "It's a move that raises both ATTACK\n"
-	.string "and DEFENSE stats.\p"
+	.string "Esa MT08 contiene CORPULENCIA.\p"
+	.string "Es un movimiento que sube tanto el\n"
+	.string "ATAQUE como la DEFENSA.\p"
 	.string "… … … … … …$"
 
 DewfordTown_Gym_Text_RegisteredBrawly:
-	.string "Registered gym leader Brawly\n"
-	.string "in the PokéNav.$"
+	.string "Registrado el Líder de Gimnasio\n"
+	.string "Marcial en el PokéNav.$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I can see your talent becoming a giant\n"
-	.string "wave to cause a storm of astonishment\l"
-	.string "among trainers one day!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tu talento se volverá una\n"
+	.string "ola gigante que causará asombro\l"
+	.string "entre todos los Entrenadores!$"
 
 DewfordTown_Gym_Text_GymStatue:
-	.string "Dewford Town POKéMON GYM$"
+	.string "GIMNASIO POKéMON de Pueblo Azuliza$"
 
 DewfordTown_Gym_Text_GymStatueCertified:
-	.string "Dewford Town POKéMON GYM\p"
-	.string "Brawly's Certified Trainers:\n"
+	.string "GIMNASIO POKéMON de Pueblo Azuliza\p"
+	.string "Entrenadores certificados por Marcial:\n"
 	.string "{PLAYER}$"
 
 DewfordTown_Gym_Text_BrawlyPreRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A wave may draw back, but it\n"
-	.string "always returns to the shore.\p"
-	.string "A giant wave of a talent like you…\n"
-	.string "I knew you would return!\p"
-	.string "Show me how much higher\n"
-	.string "you've gone!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Una ola se retira, pero\n"
+	.string "siempre acaba volviendo a la orilla.\p"
+	.string "Un talento enorme como el tuyo…\n"
+	.string "¡Sabía que volverías!\p"
+	.string "¡Enséñame hasta dónde has llegado!$"
 
 DewfordTown_Gym_Text_BrawlyRematchDefeat:
-	.string "Wow!\n"
-	.string "Swamped again!$"
+	.string "¡Guau!\n"
+	.string "¡Barrido otra vez!$"
 
 DewfordTown_Gym_Text_BrawlyPostRematch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Battling is vast and it's deep.\n"
-	.string "You can't see the bottom.\l"
-	.string "It's just like the sea of Hoenn!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Combatir es inmenso y\n"
+	.string "profundo. No se le ve el fondo.\l"
+	.string "¡Igual que el mar de Hoenn!$"
 
 DewfordTown_Gym_Text_BrawlyRematchNeedTwoMons:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brawly:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A wave may draw back, but it\n"
-	.string "always returns to the shore.\p"
-	.string "A giant wave of a talent like you…\n"
-	.string "I knew you would return!\p"
-	.string "Oh? You only have one Pokémon\n"
-	.string "that can battle.\p"
-	.string "I'm sorry, but I'd like you to come back\n"
-	.string "with at least two Pokémon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Marcial:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Una ola se retira, pero\n"
+	.string "siempre acaba volviendo a la orilla.\p"
+	.string "Un talento enorme como el tuyo…\n"
+	.string "¡Sabía que volverías!\p"
+	.string "¿Eh? Solo tienes un Pokémon\n"
+	.string "listo para combatir.\p"
+	.string "Lo siento, pero vuelve con\n"
+	.string "al menos dos Pokémon.$"

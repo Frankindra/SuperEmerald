@@ -8,15 +8,16 @@ SSAqua_B1F_EventScript_Jeff::
 	end
 
 SSAqua_B1F_Text_SailorJeffAfter::
-	.string "I guess I can't win if I don't\n"
-	.string "get serious.$"
+	.string "Supongo que no puedo ganar si no\n"
+	.string "me pongo serio.$"
 
 SSAqua_B1F_Text_SailorJeffBeaten::
-	.string "Win or lose, my break's over!$"
+	.string "¡Gane o pierda, se acabó el\n"
+	.string "descanso!$"
 
 SSAqua_B1F_Text_SailorJeffSeen::
-	.string "Nothing beats a battle when\n"
-	.string "I'm on my break.$"
+	.string "No hay nada mejor que combatir\n"
+	.string "en mi descanso.$"
 
 SSAqua_B1F_EventScript_Wai::
 	trainerbattle_single TRAINER_WAI_HNS, SSAqua_B1F_Text_BlackbeltWaiSeen, SSAqua_B1F_Text_BlackbeltWaiBeaten
@@ -24,18 +25,17 @@ SSAqua_B1F_EventScript_Wai::
 	end
 
 SSAqua_B1F_Text_BlackbeltWaiAfter::
-	.string "I couldn't find the KARATE KING\n"
-	.string "in Johto.\p"
-	.string "He's supposed to be training in\n"
-	.string "a cave somewhere.$"
+	.string "No encontré al REY DEL KÁRATE en\n"
+	.string "Johto.\p"
+	.string "Se supone que está entrenando en\n"
+	.string "alguna cueva.$"
 
 SSAqua_B1F_Text_BlackbeltWaiBeaten::
-	.string "Rocked and rolled over!$"
+	.string "¡Me has arrollado como una ola!$"
 
 SSAqua_B1F_Text_BlackbeltWaiSeen::
-	.string "I'm building up my legs by\n"
-	.string "bracing\p"
-	.string "against the ship's rocking!$"
+	.string "¡Fortalezco las piernas\n"
+	.string "aguantando el vaivén del barco!$"
 
 SSAqua_B1F_EventScript_Nate::
 	trainerbattle_single TRAINER_NATE_HNS, SSAqua_B1F_Text_SchoolboyNateSeen, SSAqua_B1F_Text_SchoolboyNateBeaten
@@ -43,14 +43,14 @@ SSAqua_B1F_EventScript_Nate::
 	end
 
 SSAqua_B1F_Text_SchoolboyNateAfter::
-	.string "Radios pick up strange signals\n"
-	.string "inside the RUINS.$"
+	.string "La radio capta señales extrañas\n"
+	.string "dentro de las RUINAS.$"
 
 SSAqua_B1F_Text_SchoolboyNateBeaten::
-	.string "Yaargh!$"
+	.string "¡Aaargh!$"
 
 SSAqua_B1F_Text_SchoolboyNateSeen::
-	.string "Do you know the Ruins of Alph?$"
+	.string "¿Conoces las Ruinas Alfa?$"
 
 SSAqua_B1F_EventScript_Shirley::
 	trainerbattle_single TRAINER_SHIRLEY_HNS, SSAqua_B1F_Text_TeacherShirleySeen, SSAqua_B1F_Text_TeacherShirleyBeaten
@@ -58,15 +58,15 @@ SSAqua_B1F_EventScript_Shirley::
 	end
 
 SSAqua_B1F_Text_TeacherShirleyAfter::
-	.string "We're on a field trip to the\n"
-	.string "RUINS outside Violet.$"
+	.string "Estamos de excursión por las\n"
+	.string "RUINAS de Ciudad Malva.$"
 
 SSAqua_B1F_Text_TeacherShirleyBeaten::
-	.string "Aaack!$"
+	.string "¡Aaah!$"
 
 SSAqua_B1F_Text_TeacherShirleySeen::
-	.string "Don't lay a finger on my\n"
-	.string "students!$"
+	.string "¡No toques ni un pelo a mis\n"
+	.string "alumnos!$"
 
 SSAqua_B1F_EventScript_Ricky::
 	trainerbattle_single TRAINER_RICKY_HNS, SSAqua_B1F_Text_SchoolboyRickySeen, SSAqua_B1F_Text_SchoolboyRickyBeaten
@@ -74,15 +74,15 @@ SSAqua_B1F_EventScript_Ricky::
 	end
 
 SSAqua_B1F_Text_SchoolboyRickyAfter::
-	.string "I read that there are four of\n"
-	.string "those stone panels.$"
+	.string "Leí que hay cuatro de esos\n"
+	.string "paneles de piedra.$"
 
 SSAqua_B1F_Text_SchoolboyRickyBeaten::
-	.string "I was done in!$"
+	.string "¡Estoy acabado!$"
 
 SSAqua_B1F_Text_SchoolboyRickySeen::
-	.string "There are some odd stone panels\n"
-	.string "in the Ruins of Alph.$"
+	.string "Hay unos paneles de piedra muy\n"
+	.string "raros en las Ruinas Alfa.$"
 
 SSAqua_B1F_EventScript_Debra::
 	trainerbattle_single TRAINER_DEBRA_HNS, SSAqua_B1F_Text_PicnickerDebraSeen, SSAqua_B1F_Text_PicnickerDebraBeaten
@@ -90,14 +90,14 @@ SSAqua_B1F_EventScript_Debra::
 	end
 
 SSAqua_B1F_Text_PicnickerDebraAfter::
-	.string "Saffron, Celadon… I hear there\n"
-	.string "are many big cities in Kanto.$"
+	.string "Azafrán, Azulona… Oí que hay\n"
+	.string "muchas ciudades grandes en Kanto.$"
 
 SSAqua_B1F_Text_PicnickerDebraBeaten::
-	.string "Yow! You're too strong!$"
+	.string "¡Ay! ¡Eres demasiado fuerte!$"
 
 SSAqua_B1F_Text_PicnickerDebraSeen::
-	.string "I'm so bored. Want to battle?$"
+	.string "Qué aburrimiento. ¿Combatimos?$"
 
 SSAqua_B1F_EventScript_Kenneth::
 	trainerbattle_single TRAINER_KENNETH_HNS, SSAqua_B1F_Text_SailorKennethSeen, SSAqua_B1F_Text_SailorKennethBeaten
@@ -105,27 +105,27 @@ SSAqua_B1F_EventScript_Kenneth::
 	end
 
 SSAqua_B1F_Text_SailorKennethAfter::
-	.string "Eight badges! They must prove\n"
-	.string "that you've beaten\p"
-	.string "gym leaders.\p"
-	.string "No wonder you're so good!$"
+	.string "¡Ocho medallas! Eso demuestra que\n"
+	.string "has vencido a líderes de gimnasio.\p"
+	.string "¡Con razón eres tan fuerte!$"
 
 SSAqua_B1F_Text_SailorKennethBeaten::
-	.string "My lack of training is obvious…$"
+	.string "Se nota mi falta de\n"
+	.string "entrenamiento…$"
 
 SSAqua_B1F_Text_SailorKennethSeen::
-	.string "I'm a sailor man!\p"
-	.string "But I'm training Pokémon, so I\n"
-	.string "can become the CHAMP!$"
+	.string "¡Soy todo un marinero!\p"
+	.string "Pero entreno Pokémon para llegar\n"
+	.string "a ser el CAMPEÓN.$"
 
 SSAqua_B1F_EventScript_SleepySailor::
 	msgbox SSAqua_B1F_Text_FastShipOnDutySailorDirections, MSGBOX_NPC
 	end
 
 SSAqua_B1F_Text_FastShipOnDutySailorDirections::
-	.string "The dining room is up ahead.\p"
-	.string "The stairs at the end lead to\n"
-	.string "the CAPTAIN's cabin.$"
+	.string "El comedor está más adelante.\p"
+	.string "Las escaleras del fondo llevan\n"
+	.string "al camarote del CAPITÁN.$"
 
 SSAqua_B1F_EventScript_Jonah::
 	trainerbattle_single TRAINER_JONAH_HNS, SSAqua_B1F_Text_FisherJonahSeen, SSAqua_B1F_Text_FisherJonahBeaten
@@ -133,16 +133,16 @@ SSAqua_B1F_EventScript_Jonah::
 	end
 
 SSAqua_B1F_Text_FisherJonahAfter::
-	.string "I plan to fish off\n"
-	.string "Vermilion's pier.$"
+	.string "Pienso pescar desde el muelle\n"
+	.string "de Ciudad Carmín.$"
 
 SSAqua_B1F_Text_FisherJonahBeaten::
-	.string "I… I'm not bored anymore…$"
+	.string "Y-ya no estoy aburrido…$"
 
 SSAqua_B1F_Text_FisherJonahSeen::
-	.string "Even though we're out on the\n"
-	.string "sea, I can't fish!\p"
-	.string "This is boring! Let's battle!$"
+	.string "¡Aunque estemos en alta mar,\n"
+	.string "no puedo pescar!\p"
+	.string "¡Qué aburrido! ¡A combatir!$"
 
 SSAqua_B1F_EventScript_Fritz::
 	trainerbattle_single TRAINER_FRITZ_HNS, SSAqua_B1F_Text_JugglerFritzSeen, SSAqua_B1F_Text_JugglerFritzBeaten
@@ -150,20 +150,21 @@ SSAqua_B1F_EventScript_Fritz::
 	end
 
 SSAqua_B1F_Text_JugglerFritzAfter::
-	.string "No more ships for me.\n"
-	.string "Next time,\p"
-	.string "I'm taking the Magnet Train.$"
+	.string "Se acabaron los barcos para mí.\n"
+	.string "La próxima vez\p"
+	.string "me subiré al Magnetotrén.$"
 
 SSAqua_B1F_Text_JugglerFritzBeaten::
-	.string "I can't move anymore…$"
+	.string "Ya no puedo ni moverme…$"
 
 SSAqua_B1F_Text_JugglerFritzSeen::
-	.string "Urrf… I'm seasick!$"
+	.string "Uff… ¡Qué mareo tengo!$"
 
 SSAqua_B1F_Text_FastShipOnDutySailor::
-	.string "I'm on duty until we reach port.\p"
-	.string "My buddy takes the next watch. I hope\n"
-	.string "he remembered to set his alarm!$"
+	.string "Estoy de guardia hasta llegar a\n"
+	.string "puerto.\p"
+	.string "Mi compañero hace el siguiente\n"
+	.string "turno. ¡Ojalá pusiera la alarma!$"
 
 SE_J_SSAqua_B1F_hns_SSAqua_B1F_EventScript_SailorLookingForBuddy::
 	msgbox SSAqua_B1F_Text_FastShipOnDutySailor, MSGBOX_NPC
@@ -175,20 +176,20 @@ SSAqua_B1F_EventScript_Garrett::
 	end
 
 SSAqua_B1F_Text_SailorGarrettAfter::
-	.string "We get different passengers\n"
-	.string "from Vermilion City to\p"
-	.string "Olivine City.$"
+	.string "Llevamos pasajeros distintos de\n"
+	.string "Ciudad Carmín a Ciudad Olivo.$"
 
 SSAqua_B1F_Text_SailorGarrettBeaten::
-	.string "I lost on my home field…$"
+	.string "He perdido en mi propio terreno…$"
 
 SSAqua_B1F_Text_SailorGarrettSeen::
-	.string "This is where we sailors work!$"
+	.string "¡Aquí es donde trabajamos los\n"
+	.string "marineros!$"
 
 SSAqua_B1F_EventScript_Barfcan::
 	msgbox SSAqua_B1F_Text_BarfCan, MSGBOX_SIGN
 	end
 
 SSAqua_B1F_Text_BarfCan::
-    .string "Yuck!\n"
-    .string "Shouldn't have looked!$"
+	.string "¡Puaj!\n"
+	.string "¡No tendría que haber mirado!$"

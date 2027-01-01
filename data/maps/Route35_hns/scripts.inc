@@ -8,14 +8,14 @@ Route35_EventScript_PicnickerKim::
 	end
 
 Route35_Text_PicnickerKimAfter::
-	.string "The gym badges are pretty. I collect\n"
-	.string "them.$"
+	.string "Las medallas de gimnasio son\n"
+	.string "bonitas. Las colecciono.$"
 
 Route35_Text_PicnickerKimBeaten::
-	.string "Oh. I couldn't win…$"
+	.string "Oh. No he podido ganar…$"
 
 Route35_Text_PicnickerKimSeen::
-	.string "Are you going to the gym? Me too!$"
+	.string "¿Vas al gimnasio? ¡Yo también!$"
 
 Route35_EventScript_BirdKeeperBryan::
 	trainerbattle_single TRAINER_BRYAN_HNS, Route35_Text_BirdKeeperBryanSeen, Route35_Text_BirdKeeperBryanBeaten
@@ -23,18 +23,19 @@ Route35_EventScript_BirdKeeperBryan::
 	end
 
 Route35_Text_BirdKeeperBryanAfter::
-	.string "Some Pokémon flee right away.\p"
-	.string "Try catching them with Kurt's\n"
-	.string "FAST BALL.\p"
-	.string "Whenever I find a Aspear Berry, I\n"
-	.string "take it to Kurt.\p"
-	.string "He turns it into a custom BALL.$"
+	.string "Algunos Pokémon huyen enseguida.\p"
+	.string "Prueba a atraparlos con la\n"
+	.string "RAPID BALL de César.\p"
+	.string "Cada vez que encuentro una Baya\n"
+	.string "Perasi, se la llevo a César.\p"
+	.string "Él la convierte en una BALL\n"
+	.string "especial.$"
 
 Route35_Text_BirdKeeperBryanBeaten::
-	.string "Yikes! Not fast enough!$"
+	.string "¡Uy! ¡No fui bastante rápido!$"
 
 Route35_Text_BirdKeeperBryanSeen::
-	.string "What kinds of BALLS do you use?$"
+	.string "¿Qué tipo de BALLS usas?$"
 
 Route35_EventScript_PicnickerBrooke::
 	trainerbattle_single TRAINER_BROOKE_HNS, Route35_Text_PicnickerBrookeSeen, Route35_Text_PicnickerBrookeBeaten
@@ -42,15 +43,15 @@ Route35_EventScript_PicnickerBrooke::
 	end
 
 Route35_Text_PicnickerBrookeAfter::
-	.string "I can count on my Pokémon more than\n"
-	.string "my boyfriend.$"
+	.string "Puedo fiarme más de mis Pokémon\n"
+	.string "que de mi novio.$"
 
 Route35_Text_PicnickerBrookeBeaten::
-	.string "Oh, my! You're so strong!$"
+	.string "¡Madre mía! ¡Qué fuerte eres!$"
 
 Route35_Text_PicnickerBrookeSeen::
-	.string "My boyfriend's weak, so I can't rely\n"
-	.string "on him.$"
+	.string "Mi novio es muy débil, así que\n"
+	.string "no puedo contar con él.$"
 
 Route35_EventScript_CamperElliot::
 	trainerbattle_single TRAINER_ELLIOT_HNS, Route35_Text_CamperElliotSeen, Route35_Text_CamperElliotBeaten
@@ -58,15 +59,15 @@ Route35_EventScript_CamperElliot::
 	end
 
 Route35_Text_CamperElliotAfter::
-	.string "I was humiliated in front of my\n"
-	.string "girlfriend…$"
+	.string "He quedado en ridículo delante\n"
+	.string "de mi novia…$"
 
 Route35_Text_CamperElliotBeaten::
-	.string "I wish you would have lost for me…$"
+	.string "Ojalá te hubieras dejado ganar…$"
 
 Route35_Text_CamperElliotSeen::
-	.string "I'm gonna show my girlfriend I'm\n"
-	.string "hot stuff!$"
+	.string "¡Voy a demostrarle a mi novia\n"
+	.string "lo que valgo!$"
 
 Route35_EventScript_CamperIvan::
 	trainerbattle_single TRAINER_IVAN_HNS, Route35_Text_CamperIvanSeen, Route35_Text_CamperIvanBeaten
@@ -74,15 +75,15 @@ Route35_EventScript_CamperIvan::
 	end
 
 Route35_Text_CamperIvanAfter::
-	.string "Music on the radio changes the\n"
-	.string "moods of wild Pokémon.$"
+	.string "La música de la radio cambia el\n"
+	.string "humor de los Pokémon salvajes.$"
 
 Route35_Text_CamperIvanBeaten::
-	.string "I give!$"
+	.string "¡Me rindo!$"
 
 Route35_Text_CamperIvanSeen::
-	.string "I've been getting Pokémon data off\n"
-	.string "my radio. I think I'm good.$"
+	.string "Saco datos Pokémon de la radio.\n"
+	.string "Creo que se me da bien.$"
 
 Route35_EventScript_FirebreatherWalt::
 	trainerbattle_single TRAINER_WALT_HNS, Route35_Text_FirebreatherWaltSeen, Route35_Text_FirebreatherWaltBeaten
@@ -90,14 +91,16 @@ Route35_EventScript_FirebreatherWalt::
 	end
 
 Route35_Text_FirebreatherWaltAfter::
-	.string "The Pokémon March on the radio\n"
-	.string "lures wild Pokémon.$"
+	.string "La Marcha Pokémon de la radio\n"
+	.string "atrae a los Pokémon salvajes.$"
 
 Route35_Text_FirebreatherWaltBeaten::
-	.string "Ow! I scorched the tip of my nose!$"
+	.string "¡Ay! ¡Me he chamuscado la punta\n"
+	.string "de la nariz!$"
 
 Route35_Text_FirebreatherWaltSeen::
-	.string "I'm practicing my fire breathing.$"
+	.string "Estoy practicando cómo escupir\n"
+	.string "fuego.$"
 
 Route35_EventScript_JugglerIrwin::
 	trainerbattle_single TRAINER_IRWIN_HNS, Route35_Text_JugglerIrwinSeen, Route35_Text_JugglerIrwinBeaten, Route35_EventScript_RegisterIrwin
@@ -107,9 +110,10 @@ Route35_EventScript_JugglerIrwin::
 	end
 
 Route35_Text_JugglerIrwinAfter::
-	.string "I was going to dazzle you with my\n"
-	.string "prize Pokémon.\p"
-	.string "But your prowess electrified me!$"
+	.string "Iba a deslumbrarte con mis\n"
+	.string "mejores Pokémon.\p"
+	.string "¡Pero tu destreza me ha dejado\n"
+	.string "electrizado!$"
 
 Route35_EventScript_RematchIrwin::
 	trainerbattle_rematch TRAINER_IRWIN_HNS, Route35_Text_JugglerIrwinSeen, Route35_Text_JugglerIrwinBeaten
@@ -117,10 +121,11 @@ Route35_EventScript_RematchIrwin::
 	end
 
 Route35_Text_JugglerIrwinBeaten::
-	.string "Whew! That was a jolt!$"
+	.string "¡Uf! ¡Menuda descarga!$"
 
 Route35_Text_JugglerIrwinSeen::
-	.string "Behold my graceful BALL dexterity!$"
+	.string "¡Contempla mi elegante destreza\n"
+	.string "con las BALLS!$"
 
 Route35_EventScript_RegisterIrwin::
 	special PlayerFaceTrainerAfterBattle
@@ -130,9 +135,10 @@ Route35_EventScript_RegisterIrwin::
 	end
 
 Route35_Text_IrwinRegister::
-	.string "I was going to dazzle you with my\n"
-	.string "prize Pokémon.\p"
-	.string "But your prowess electrified me!$"
+	.string "Iba a deslumbrarte con mis\n"
+	.string "mejores Pokémon.\p"
+	.string "¡Pero tu destreza me ha dejado\n"
+	.string "electrizado!$"
 
 Route35_EventScript_PolicemanDirk::
 	trainerbattle_single TRAINER_DIRK_HNS, Route35_Text_OfficerDirkSeen, Route35_Text_OfficerDirkBeaten
@@ -140,15 +146,15 @@ Route35_EventScript_PolicemanDirk::
 	end
 
 Route35_Text_OfficerDirkAfter::
-	.string "You know, night time is fun in its\n"
-	.string "own ways.\p"
-	.string "But don't overdo it, OK?$"
+	.string "La noche también es divertida\n"
+	.string "a su manera.\p"
+	.string "Pero no te pases, ¿vale?$"
 
 Route35_Text_OfficerDirkBeaten::
-	.string "Whoops!$"
+	.string "¡Vaya!$"
 
 Route35_Text_OfficerDirkSeen::
-	.string "Danger lurks in the night!$"
+	.string "¡El peligro acecha en la noche!$"
 
 Route35_EventScript_BugCatcherArnie::
 	trainerbattle_single TRAINER_ARNIE_HNS, Route35_Text_BugCatcherArnieSeen, Route35_Text_BugCatcherArnieBeaten, Route35_EventScript_RegisterArnie
@@ -158,8 +164,9 @@ Route35_EventScript_BugCatcherArnie::
 	end
 
 Route35_Text_BugCatcherArnieAfter::
-	.string "My Venonat won me the Bug-Catching\n"
-	.string "Contest at the National Park.$"
+	.string "Con mi Venonat gané el Concurso\n"
+	.string "de Captura de Bichos del Parque\l"
+	.string "Nacional.$"
 
 Route35_EventScript_RematchArnie::
 	trainerbattle_rematch TRAINER_ARNIE_HNS, Route35_Text_ArnieRematchIntro, Route35_Text_ArnieRematchDefeat
@@ -167,15 +174,16 @@ Route35_EventScript_RematchArnie::
 	end
 
 Route35_Text_ArniePostRematch::
-	.string "My Venonat won me the Bug-Catching\n"
-	.string "Contest at the National Park.$"
+	.string "Con mi Venonat gané el Concurso\n"
+	.string "de Captura de Bichos del Parque\l"
+	.string "Nacional.$"
 
 Route35_Text_ArnieRematchDefeat::
-	.string "Huh? I shouldn't have lost that…$"
+	.string "¿Eh? No debería haber perdido…$"
 
 Route35_Text_ArnieRematchIntro::
-	.string "I'll go anywhere if bug Pokémon\n"
-	.string "appear there.$"
+	.string "Iré adonde sea si allí aparecen\n"
+	.string "Pokémon de tipo Bicho.$"
 
 Route35_EventScript_RegisterArnie::
 	special PlayerFaceTrainerAfterBattle
@@ -185,15 +193,16 @@ Route35_EventScript_RegisterArnie::
 	end
 
 Route35_Text_ArnieRegister::
-	.string "My Venonat won me the Bug-Catching\n"
-	.string "Contest at the National Park.$"
+	.string "Con mi Venonat gané el Concurso\n"
+	.string "de Captura de Bichos del Parque\l"
+	.string "Nacional.$"
 
 Route35_Text_BugCatcherArnieBeaten::
-	.string "Huh? I shouldn't have lost that…$"
+	.string "¿Eh? No debería haber perdido…$"
 
 Route35_Text_BugCatcherArnieSeen::
-	.string "I'll go anywhere if bug Pokémon\n"
-	.string "appear there.$"
+	.string "Iré adonde sea si allí aparecen\n"
+	.string "Pokémon de tipo Bicho.$"
 
 SE_J_Route35_hns_Route35_EventScript_Item_Payback::
 	finditem ITEM_TM_PAYBACK
@@ -215,7 +224,7 @@ Route35_EventScript_Sign2::
 	end
 
 Route35_Text_Sign2::
-	.string "National Park Gate$"
+	.string "Entrada del Parque Nacional$"
 
 Route35_EventScript_Sign1::
 	lock
@@ -225,4 +234,4 @@ Route35_EventScript_Sign1::
 	end
 
 Route35_Text_Sign::
-	.string "Route 35$"
+	.string "Ruta 35$"

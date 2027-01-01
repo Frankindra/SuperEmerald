@@ -15,6 +15,6 @@ Route217_House1_EventScript_SpellTagAfter::
 	end
 
 Route217_House1_Text_PtNpc1::
-	.string "…The SPELL TAG… It intensifies\n"
-	.string "Ghost-type moves…\p"
-	.string "May it serve you well…$"
+	.string "…El HECHIZO… Potencia los\n"
+	.string "movimientos de tipo Fantasma…\p"
+	.string "Que te sea de gran ayuda…$"

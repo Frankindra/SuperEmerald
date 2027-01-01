@@ -7,23 +7,25 @@ SSAqua_1F_EventScript_Sailor3::
 	end
 
 SSAqua_1F_Text_Sailor3::
-    .string "The passengers are all trainers.\p"
-    .string "They're all itching to battle in\n"
-    .string "their cabins.$"
+	.string "Los pasajeros son todos\n"
+	.string "Entrenadores.\p"
+	.string "Están deseando combatir en sus\n"
+	.string "camarotes.$"
 
 SSAqua_1F_EventScript_RoomSailor::
 	msgbox SSAqua_1F_Text_Sailor2_FirstTime, MSGBOX_NPC
 	end
 
 SSAqua_1F_Text_Sailor2_FirstTime::
-    .string "Here's your cabin.\p"
-    .string "If your Pokémon are hurt, take a\n"
-    .string "nap in the bed.\p"
-    .string "That will heal them.$"
+	.string "Aquí tienes tu camarote.\p"
+	.string "Si tus Pokémon están heridos,\n"
+	.string "échate una siesta en la cama.\p"
+	.string "Así se curarán.$"
 
 SSAqua_1F_Text_Sailor1_ToVermilion::
-	.string "The S.S. Aqua runs between Olivine\n"
-	.string "and Vermilion. Welcome aboard!$"
+	.string "El S.S. Aqua viaja entre Ciudad\n"
+	.string "Olivo y Ciudad Carmín.\l"
+	.string "¡Te damos la bienvenida a bordo!$"
 
 SE_J_SSAqua_1F_hns_SSAqua_1F_EventScript_DoorSailor::
 	goto_if_ne VAR_SE_CRUISE_STATE, 0, SE_EventScript_CruiseExitSailor

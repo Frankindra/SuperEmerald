@@ -8,16 +8,17 @@ FuegoIronworks_Inside_EventScript_Dillan::
 	end
 
 FuegoIronworks_Inside_Text_DillanPost::
-	.string "I toughened up my muscles from honest\n"
-	.string "work.\p"
-	.string "Pokémon have nothing on me!$"
+	.string "Me curtí los músculos a base de\n"
+	.string "trabajo duro.\p"
+	.string "¡Los Pokémon no me llegan ni a la\n"
+	.string "suela!$"
 
 FuegoIronworks_Inside_Text_DillanDefeat::
-	.string "I burned out…$"
+	.string "Me he quemado…$"
 
 FuegoIronworks_Inside_Text_DillanIntro::
-	.string "I work in the fiery foundry. You bet I'm\n"
-	.string "hot and sweaty!$"
+	.string "Trabajo en esta ardiente forja.\n"
+	.string "¡Ya te digo si paso calor y sudo!$"
 
 FuegoIronworks_Inside_EventScript_Holden::
 	trainerbattle_single TRAINER_RICKY_1_SINNOH, FuegoIronworks_Inside_Text_HoldenIntro, FuegoIronworks_Inside_Text_HoldenDefeat
@@ -25,17 +26,17 @@ FuegoIronworks_Inside_EventScript_Holden::
 	end
 
 FuegoIronworks_Inside_Text_HoldenPost::
-	.string "The floor panels move automatically.\n"
-	.string "We're pretty proud of them here!$"
+	.string "Las baldosas del suelo se mueven\n"
+	.string "solas. ¡Estamos muy orgullosos!$"
 
 FuegoIronworks_Inside_Text_HoldenDefeat::
-	.string "Fire! And once more, only because I\n"
-	.string "feel like it, fiyaaaah!$"
+	.string "¡Fuego! Y otra vez, solo porque me\n"
+	.string "apetece, ¡fueeegooo!$"
 
 FuegoIronworks_Inside_Text_HoldenIntro::
-	.string "Well! It's not often we get a visitor\n"
-	.string "like you to the ironworks!\p"
-	.string "Let's mark the occasion with a battle!$"
+	.string "¡Vaya! ¡No es común recibir visitas\n"
+	.string "como tú en la forja!\p"
+	.string "¡Celebremos la ocasión combatiendo!$"
 
 FuegoIronworks_Inside_EventScript_Conrad::
 	trainerbattle_single TRAINER_RICKY_2_SINNOH, FuegoIronworks_Inside_Text_ConradIntro, FuegoIronworks_Inside_Text_ConradDefeat
@@ -43,17 +44,17 @@ FuegoIronworks_Inside_EventScript_Conrad::
 	end
 
 FuegoIronworks_Inside_Text_ConradPost::
-	.string "The sweat of a working man is beautiful\n"
-	.string "to behold…\p"
-	.string "There is also beauty in the tears wept\n"
-	.string "from defeat…$"
+	.string "El sudor del trabajador es hermoso\n"
+	.string "de contemplar…\p"
+	.string "También hay belleza en las lágrimas\n"
+	.string "derramadas por la derrota…$"
 
 FuegoIronworks_Inside_Text_ConradDefeat::
-	.string "I'm going down in flames!$"
+	.string "¡Caigo entre llamas!$"
 
 FuegoIronworks_Inside_Text_ConradIntro::
-	.string "Are you maybe getting annoyed by\n"
-	.string "where the floor panels take you?$"
+	.string "¿Acaso te molesta adónde te llevan\n"
+	.string "las baldosas del suelo?$"
 
 FuegoIronworks_Inside_EventScript_SNFuego::
 	lock
@@ -96,7 +97,7 @@ FuegoIronworks_Inside_EventScript_SNFuego_Full::
 	end
 
 FuegoIronworks_Inside_EventScript_SNFuego_FullT::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your Bag is full!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Tienes la Mochila llena!$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_G2::
 	setvar VAR_0x8006, ITEM_YELLOW_SHARD
@@ -111,23 +112,23 @@ FuegoIronworks_Inside_EventScript_SNFuego_G0::
 	goto FuegoIronworks_Inside_EventScript_SNFuego_Give
 
 FuegoIronworks_Inside_EventScript_SNFuego_Cancel::
-	.string "CANCEL$"
+	.string "CANCELAR$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Green::
-	.string "GREEN SHARD$"
+	.string "PARTE VERDE$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Yellow::
-	.string "YELLOW SHARD$"
+	.string "PARTE AMARILLA$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Blue::
-	.string "BLUE SHARD$"
+	.string "PARTE AZUL$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Red::
-	.string "RED SHARD$"
+	.string "PARTE ROJA$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Which::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which Shard would you like for your\n"
-	.string "Star Piece?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué Parte quieres por\n"
+	.string "tu Trozo Estrella?$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_None::
 	msgbox FuegoIronworks_Inside_EventScript_SNFuego_NoneT, MSGBOX_DEFAULT
@@ -135,10 +136,10 @@ FuegoIronworks_Inside_EventScript_SNFuego_None::
 	end
 
 FuegoIronworks_Inside_EventScript_SNFuego_NoneT::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come back when you find a STAR PIECE.\n"
-	.string "They're buried on Iron Island, you\l"
-	.string "know.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vuelve cuando encuentres\n"
+	.string "un TROZO ESTRELLA. Están enterrados\l"
+	.string "en Isla Hierro, ¿sabes?$"
 
 FuegoIronworks_Inside_EventScript_SNFuego_Hello::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Do you have any Star Pieces?\n"
-	.string "You can trade them for various Shards.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sr. Fuego:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tienes Trozos Estrella?\n"
+	.string "Puedes cambiarlos por varias Partes.$"

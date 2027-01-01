@@ -11,7 +11,7 @@ Gate_EcruteakCity_Route42_EventScript_Policeman::
 	end
 
 Route42_Text_EcruteakGateOfficer::
-	.string "Mt. Mortar is like a maze\n"
-	.string "inside.\p"
-	.string "Be careful. Don't get lost\n"
-	.string "in there.$"
+	.string "El Monte Mortero es como un\n"
+	.string "laberinto por dentro.\p"
+	.string "Ten cuidado. No te pierdas allí\n"
+	.string "dentro.$"

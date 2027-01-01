@@ -10,8 +10,8 @@ Route223_EventScript_Wesley::
 	end
 
 Route223_Text_WesleyPost::
-	.string "It's OK. Just let me float away like\n"
-	.string "driftwood…$"
+	.string "No pasa nada. Dejadme flotar a la\n"
+	.string "deriva como un tronco…$"
 
 Route223_EventScript_Wesley_Rematch::
 	trainerbattle_rematch TRAINER_CAROL_SINNOH, Route223_Text_WesleyIntro, Route223_Text_WesleyDefeat
@@ -19,11 +19,11 @@ Route223_EventScript_Wesley_Rematch::
 	end
 
 Route223_Text_WesleyDefeat::
-	.string "Blblblblugh…$"
+	.string "Gluglugluglú…$"
 
 Route223_Text_WesleyIntro::
-	.string "I've decided! I'm off to the Pokémon\n"
-	.string "LEAGUE if I win!$"
+	.string "¡Decidido! ¡Si gano, me voy a la\n"
+	.string "LIGA Pokémon!$"
 
 Route223_EventScript_Ricardo::
 	trainerbattle_single TRAINER_NANCY_SINNOH, Route223_Text_RicardoIntro, Route223_Text_RicardoDefeat
@@ -31,17 +31,18 @@ Route223_EventScript_Ricardo::
 	end
 
 Route223_Text_RicardoPost::
-	.string "But you can be sure that there will be\n"
-	.string "bigger challenges in front of you.\p"
-	.string "Go! Go as far as you can! You alone can\n"
-	.string "broaden your horizons.$"
+	.string "Pero ten por seguro que ante ti\n"
+	.string "habrá retos aún mayores.\p"
+	.string "¡Ve! ¡Llega lo más lejos posible!\n"
+	.string "Solo tú puedes ampliar tus\l"
+	.string "horizontes.$"
 
 Route223_Text_RicardoDefeat::
-	.string "You've got the upper hand on me.$"
+	.string "Has podido conmigo.$"
 
 Route223_Text_RicardoIntro::
-	.string "It might not look like it, but I'm\n"
-	.string "traveling now.$"
+	.string "Aunque no lo parezca, ahora mismo\n"
+	.string "estoy de viaje.$"
 
 Route223_EventScript_Francisco::
 	trainerbattle_single TRAINER_MARTHA_SINNOH, Route223_Text_FranciscoIntro, Route223_Text_FranciscoDefeat
@@ -51,8 +52,9 @@ Route223_EventScript_Francisco::
 	end
 
 Route223_Text_FranciscoPost::
-	.string "What? You've got that many gym\n"
-	.string "badges? No wonder you're so tough…$"
+	.string "¿Qué? ¿Tienes tantas medallas de\n"
+	.string "gimnasio? Normal que seas tan\l"
+	.string "fuerte…$"
 
 Route223_EventScript_Francisco_Rematch::
 	trainerbattle_rematch TRAINER_MARTHA_SINNOH, Route223_Text_FranciscoIntro, Route223_Text_FranciscoDefeat
@@ -60,11 +62,11 @@ Route223_EventScript_Francisco_Rematch::
 	end
 
 Route223_Text_FranciscoDefeat::
-	.string "The world is so harsh…$"
+	.string "Qué duro es el mundo…$"
 
 Route223_Text_FranciscoIntro::
-	.string "The sea around these parts is harsh.\n"
-	.string "As am I!$"
+	.string "El mar por esta zona es duro.\n"
+	.string "¡Como yo!$"
 
 Route223_EventScript_Colton::
 	trainerbattle_single TRAINER_CEDRIC_SINNOH, Route223_Text_ColtonIntro, Route223_Text_ColtonDefeat
@@ -72,15 +74,16 @@ Route223_EventScript_Colton::
 	end
 
 Route223_Text_ColtonPost::
-	.string "What is the sea like in places like the\n"
-	.string "Kanto and Hoenn regions?$"
+	.string "¿Cómo será el mar en regiones como\n"
+	.string "Kanto y Hoenn?$"
 
 Route223_Text_ColtonDefeat::
-	.string "Boo! I'm not done with my dream!$"
+	.string "¡Buu! ¡Aún no he acabado con mi\n"
+	.string "sueño!$"
 
 Route223_Text_ColtonIntro::
-	.string "To swim every sea there is… That's my\n"
-	.string "dream!$"
+	.string "Nadar en todos los mares… ¡Ese es\n"
+	.string "mi sueño!$"
 
 Route223_EventScript_Troy::
 	trainerbattle_single TRAINER_IRENE_SINNOH, Route223_Text_TroyIntro, Route223_Text_TroyDefeat
@@ -88,16 +91,16 @@ Route223_EventScript_Troy::
 	end
 
 Route223_Text_TroyPost::
-	.string "If you don't know how, I'm willing to\n"
-	.string "show you how to swim.$"
+	.string "Si no sabes, estoy dispuesto a\n"
+	.string "enseñarte a nadar.$"
 
 Route223_Text_TroyDefeat::
-	.string "Kaploosh!$"
+	.string "¡Cataplof!$"
 
 Route223_Text_TroyIntro::
-	.string "Yes, I know I can surf, but I'd rather\n"
-	.string "swim instead.\p"
-	.string "It does seem weird, I agree.$"
+	.string "Sí, sé que puedo hacer Surf, pero\n"
+	.string "prefiero nadar.\p"
+	.string "Reconozco que parece raro.$"
 
 Route223_EventScript_Oscar::
 	trainerbattle_single TRAINER_GINA_AND_MIA_1_SINNOH, Route223_Text_OscarIntro, Route223_Text_OscarDefeat
@@ -105,16 +108,17 @@ Route223_EventScript_Oscar::
 	end
 
 Route223_Text_OscarPost::
-	.string "What to do… Train at the gym again, or\n"
-	.string "train by myself…$"
+	.string "¿Qué hago…? Entrenar otra vez en\n"
+	.string "el gimnasio o por mi cuenta…$"
 
 Route223_Text_OscarDefeat::
-	.string "Master Wake… I mean, Crasher Wake,\n"
-	.string "sorry!$"
+	.string "Maestro Mananti… Digo, Mananti,\n"
+	.string "¡perdón!$"
 
 Route223_Text_OscarIntro::
-	.string "I train at a Pokémon gym, too.\p"
-	.string "Don't think you're going to win easily!$"
+	.string "Yo también entreno en un gimnasio\n"
+	.string "Pokémon.\p"
+	.string "¡No te creas que ganarás fácil!$"
 
 Route223_EventScript_Miranda::
 	trainerbattle_single TRAINER_MIU_AND_YUKI_SINNOH, Route223_Text_MirandaIntro, Route223_Text_MirandaDefeat
@@ -124,10 +128,10 @@ Route223_EventScript_Miranda::
 	end
 
 Route223_Text_MirandaPost::
-	.string "Losing won't make me quit. I mean, this\n"
-	.string "is my dream!\p"
-	.string "The Pokémon League isn't going\n"
-	.string "anywhere, either.$"
+	.string "Perder no hará que me rinda.\n"
+	.string "¡Al fin y al cabo, es mi sueño!\p"
+	.string "Además, la Liga Pokémon no se va a\n"
+	.string "ir a ninguna parte.$"
 
 Route223_EventScript_Miranda_Rematch::
 	trainerbattle_rematch TRAINER_MIU_AND_YUKI_SINNOH, Route223_Text_MirandaIntro, Route223_Text_MirandaDefeat
@@ -135,11 +139,11 @@ Route223_EventScript_Miranda_Rematch::
 	end
 
 Route223_Text_MirandaDefeat::
-	.string "Th-this is so hard…$"
+	.string "E-esto es muy difícil…$"
 
 Route223_Text_MirandaIntro::
-	.string "I'm determined to go to the Pokémon\n"
-	.string "LEAGUE, no matter how hard it is.$"
+	.string "Estoy decidida a ir a la LIGA\n"
+	.string "Pokémon, por muy duro que sea.$"
 
 Route223_EventScript_Aubree::
 	trainerbattle_single TRAINER_HUEY_SINNOH, Route223_Text_AubreeIntro, Route223_Text_AubreeDefeat
@@ -147,15 +151,15 @@ Route223_EventScript_Aubree::
 	end
 
 Route223_Text_AubreePost::
-	.string "When I'm in my bikini, I'm at a loss\n"
-	.string "about where to carry my Poké Balls!$"
+	.string "Cuando voy en bikini, ¡no sé ni\n"
+	.string "dónde guardar mis Poké Balls!$"
 
 Route223_Text_AubreeDefeat::
-	.string "Was I multitasking too much, battling\n"
-	.string "and swimming at the same time?$"
+	.string "¿Habré hecho demasiadas cosas a la\n"
+	.string "vez combatiendo y nadando?$"
 
 Route223_Text_AubreeIntro::
-	.string "Excuse me for wearing my bikini!$"
+	.string "¡Disculpa que vaya en bikini!$"
 
 Route223_EventScript_Paige::
 	trainerbattle_single TRAINER_EDMOND_SINNOH, Route223_Text_PaigeIntro, Route223_Text_PaigeDefeat
@@ -163,16 +167,16 @@ Route223_EventScript_Paige::
 	end
 
 Route223_Text_PaigePost::
-	.string "Deep breathing after battle, too!\n"
-	.string "Breathe in…and out!$"
+	.string "¡A respirar hondo tras el combate!\n"
+	.string "¡Inspira… y espira!$"
 
 Route223_Text_PaigeDefeat::
-	.string "Breathe in…and out. Breathe in…and\n"
-	.string "out!$"
+	.string "Inspira… y espira. ¡Inspira…\n"
+	.string "y espira!$"
 
 Route223_Text_PaigeIntro::
-	.string "Deep breathing before battle!\n"
-	.string "Breathe in…and out!$"
+	.string "¡A respirar hondo antes de luchar!\n"
+	.string "¡Inspira… y espira!$"
 
 Route223_EventScript_Crystal::
 	trainerbattle_single TRAINER_DWAYNE_SINNOH, Route223_Text_CrystalIntro, Route223_Text_CrystalDefeat
@@ -182,10 +186,10 @@ Route223_EventScript_Crystal::
 	end
 
 Route223_Text_CrystalPost::
-	.string "While floating here, I think about\n"
-	.string "everything and nothing.\p"
-	.string "Like how I should battle next, and\n"
-	.string "what's for dinner tomorrow, and…$"
+	.string "Mientras floto aquí, pienso en todo\n"
+	.string "y en nada.\p"
+	.string "Como en mi próximo combate, qué\n"
+	.string "cenaré mañana y…$"
 
 Route223_EventScript_Crystal_Rematch::
 	trainerbattle_rematch TRAINER_DWAYNE_SINNOH, Route223_Text_CrystalIntro, Route223_Text_CrystalDefeat
@@ -193,14 +197,12 @@ Route223_EventScript_Crystal_Rematch::
 	end
 
 Route223_Text_CrystalDefeat::
-	.string "I can't take any more… I'm all tired\n"
-	.string "out!$"
+	.string "No puedo más… ¡Estoy agotada!$"
 
 Route223_Text_CrystalIntro::
-	.string "Your Pokémon doesn't seem to be\n"
-	.string "tiring at all from carrying you on its\l"
-	.string "back.\p"
-	.string "Let me see how strong it is!$"
+	.string "Tu Pokémon no parece cansarse nada\n"
+	.string "al llevarte a cuestas.\p"
+	.string "¡Déjame ver lo fuerte que es!$"
 
 Route223_EventScript_Cassandra::
 	trainerbattle_single TRAINER_LEONARD_SINNOH, Route223_Text_CassandraIntro, Route223_Text_CassandraDefeat
@@ -208,20 +210,20 @@ Route223_EventScript_Cassandra::
 	end
 
 Route223_Text_CassandraPost::
-	.string "I shouldn't be worried about what\n"
-	.string "bikini to wear.\p"
-	.string "The first thing to do is consider what\n"
-	.string "Pokémon I should be using!$"
+	.string "No debería preocuparme por qué\n"
+	.string "bikini ponerme.\p"
+	.string "¡Lo primero es pensar en qué Pokémon\n"
+	.string "debería usar!$"
 
 Route223_Text_CassandraDefeat::
-	.string "I'm speechless! I never lose when I'm\n"
-	.string "in my swimsuit!$"
+	.string "¡Me he quedado sin palabras! ¡Nunca\n"
+	.string "pierdo cuando llevo bañador!$"
 
 Route223_Text_CassandraIntro::
-	.string "Did you know, I was crowned the\n"
-	.string "champion of a swimsuit contest!\p"
-	.string "So now, I'm trying to win a title at a\n"
-	.string "Pokémon contest!$"
+	.string "¿Sabes qué? ¡Gané un concurso de\n"
+	.string "moda de baño!\p"
+	.string "¡Así que ahora intento ganar un\n"
+	.string "título en un concurso Pokémon!$"
 
 Route223_EventScript_Gabrielle::
 	trainerbattle_single TRAINER_DUNCAN_SINNOH, Route223_Text_GabrielleIntro, Route223_Text_GabrielleDefeat
@@ -229,17 +231,17 @@ Route223_EventScript_Gabrielle::
 	end
 
 Route223_Text_GabriellePost::
-	.string "Don't get me wrong, it's not as if I\n"
-	.string "don't like mountain men.\p"
-	.string "But, you know, my most favorite kind\n"
-	.string "of guy looks great with Pokémon!$"
+	.string "No me malinterpretes, no es que no\n"
+	.string "me gusten los chicos de montaña.\p"
+	.string "¡Pero mi tipo ideal es un chico que\n"
+	.string "quede genial con los Pokémon!$"
 
 Route223_Text_GabrielleDefeat::
-	.string "The tide is going out…$"
+	.string "La marea está bajando…$"
 
 Route223_Text_GabrielleIntro::
-	.string "My favorite kind of guy is someone\n"
-	.string "that looks good out on the open sea!$"
+	.string "¡Mi tipo de chico ideal es alguien\n"
+	.string "que luzca bien en alta mar!$"
 
 Route223_EventScript_Zachariah::
 	trainerbattle_single TRAINER_JAZMYN_SINNOH, Route223_Text_ZachariahIntro, Route223_Text_ZachariahDefeat
@@ -249,10 +251,10 @@ Route223_EventScript_Zachariah::
 	end
 
 Route223_Text_ZachariahPost::
-	.string "The way I battle now, well, I can only\n"
-	.string "look at the Pokémon League!\p"
-	.string "You, go on! You go to the Pokémon\n"
-	.string "LEAGUE for me, too!$"
+	.string "Tal como combato ahora, ¡solo puedo\n"
+	.string "mirar la Liga Pokémon desde lejos!\p"
+	.string "¡Tú sigue adelante! ¡Ve a la Liga\n"
+	.string "Pokémon también por mí!$"
 
 Route223_EventScript_Zachariah_Rematch::
 	trainerbattle_rematch TRAINER_JAZMYN_SINNOH, Route223_Text_ZachariahIntro, Route223_Text_ZachariahDefeat
@@ -260,8 +262,8 @@ Route223_EventScript_Zachariah_Rematch::
 	end
 
 Route223_Text_ZachariahDefeat::
-	.string "I'm shocked… No, really, I am.$"
+	.string "Me he quedado de piedra… En serio.$"
 
 Route223_Text_ZachariahIntro::
-	.string "I came out here because I wanted to\n"
-	.string "see the Pokémon League for myself.$"
+	.string "Vine hasta aquí porque quería ver\n"
+	.string "la Liga Pokémon en persona.$"

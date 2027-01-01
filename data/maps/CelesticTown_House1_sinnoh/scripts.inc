@@ -21,7 +21,7 @@ CelesticTown_House1_EventScript_PtNpc3::
 	end
 
 CelesticTown_House1_Text_PtNpc3::
-	.string "Putting on a pair of glasses changes\n"
-	.string "how the world looks.\p"
-	.string "Taking off a pair of glasses changes\n"
-	.string "how the world looks, too. Deep, man.$"
+	.string "Ponerse unas gafas cambia la forma\n"
+	.string "de ver el mundo.\p"
+	.string "Quitárselas también cambia cómo se\n"
+	.string "ve el mundo. Qué profundo, colega.$"

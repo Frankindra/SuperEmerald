@@ -15,18 +15,18 @@ ThreeIsland_House2_EventScript_Rocker::
 
 ThreeIsland_House2_Text_CantMakeThisSpoonBend::
 	.string "Urrrrrrrrgggghhhh…\n"
-	.string "Kwaaaaah!\p"
-	.string "…It's useless! I can't make this\n"
-	.string "spoon bend with my mind.\p"
-	.string "Maybe I really don't have any\n"
-	.string "psychic powers.$"
+	.string "¡Kuaaaaah!\p"
+	.string "…¡Es inútil! No consigo doblar\n"
+	.string "esta cuchara con la mente.\p"
+	.string "Quizá de verdad no tenga poderes\n"
+	.string "psíquicos.$"
 
 ThreeIsland_House2_Text_IAdmireSabrina::
-	.string "You know about a girl gym leader\n"
-	.string "in Saffron City?\p"
-	.string "She uses PSYCHIC-type Pokémon,\n"
-	.string "right?\p"
-	.string "I admire her, I really do.\p"
-	.string "I've heard that she's one cool\n"
-	.string "customer and beautiful, too.$"
+	.string "¿Conoces a esa Líder de Gimnasio\n"
+	.string "de Ciudad Azafrán?\p"
+	.string "Usa Pokémon de tipo PSÍQUICO,\n"
+	.string "¿verdad?\p"
+	.string "La admiro muchísimo, de verdad.\p"
+	.string "He oído que es muy fría, pero\n"
+	.string "también muy guapa.$"
 

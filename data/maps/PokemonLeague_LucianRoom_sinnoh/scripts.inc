@@ -19,15 +19,15 @@ PokemonLeague_LucianRoom_EventScript_Drake::
 	goto PokemonLeague_LucianRoom_EventScript_SNAfterBattle
 
 PokemonLeague_LucianRoom_Text_Defeat::
-	.string "Congratulations. You've now beaten\n"
-	.string "the Elite Four.\p"
-	.string "However, that doesn't mean you're done\n"
-	.string "with the Pokémon League.\p"
-	.string "There remains the champion.\p"
-	.string "I should warn you--the champion is far\n"
-	.string "stronger than the Elite Four.\p"
-	.string "Now, go on. Step through the doorway\n"
-	.string "to your final battle.$"
+	.string "Enhorabuena. Has logrado derrotar\n"
+	.string "al Alto Mando.\p"
+	.string "Sin embargo, aún no has terminado\n"
+	.string "con la Liga Pokémon.\p"
+	.string "Todavía queda el Campeón.\p"
+	.string "Debo advertirte que es mucho más\n"
+	.string "fuerte que el Alto Mando.\p"
+	.string "Ahora, adelante. Cruza la puerta\n"
+	.string "hacia tu combate final.$"
 
 PokemonLeague_LucianRoom_EventScript_SNRematchBattle::
 	trainerbattle_no_intro TRAINER_SE_ELITE_FOUR_LUCIAN_REMATCH, PokemonLeague_LucianRoom_Text_Defeat
@@ -43,27 +43,27 @@ PokemonLeague_LucianRoom_EventScript_Defeated::
 	end
 
 PokemonLeague_LucianRoom_Text_PostBattleSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll be reading books until the next\n"
-	.string "challenger arrives.\p"
-	.string "That will calm my nerves, so that I may\n"
-	.string "deal with all situations without\p"
-	.string "panicking.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Delos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Seguiré leyendo hasta que\n"
+	.string "llegue el próximo aspirante.\p"
+	.string "Eso calmará mis nervios para poder\n"
+	.string "afrontar cualquier situación sin\p"
+	.string "perder la calma.$"
 
 PokemonLeague_LucianRoom_Text_IntroSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, you timed your arrival well.\p"
-	.string "I've just finished reading a book, you\n"
-	.string "see.\p"
-	.string "Allow me to introduce myself.\p"
-	.string "I am Lucian. I am a user of the PSYCHIC\n"
-	.string "type.\p"
-	.string "I must say, you've already proven\n"
-	.string "yourself to be outstanding by coming\p"
-	.string "this far.\p"
-	.string "They say I am the toughest of the\n"
-	.string "Elite Four.\p"
-	.string "I'm afraid I will have to go all out\n"
-	.string "against you to live up to that\p"
-	.string "reputation.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Delos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, llegas en el momento\n"
+	.string "justo.\p"
+	.string "Verás, acabo de terminar de leer\n"
+	.string "un libro.\p"
+	.string "Permíteme presentarme.\p"
+	.string "Soy Delos, experto en Pokémon de\n"
+	.string "tipo PSÍQUICO.\p"
+	.string "Debo decir que ya has demostrado\n"
+	.string "ser brillante al llegar tan lejos.\p"
+	.string "Dicen que soy el miembro más duro\n"
+	.string "del Alto Mando.\p"
+	.string "Me temo que tendré que emplearme\n"
+	.string "a fondo contra ti para estar a la\p"
+	.string "altura de esa reputación.$"
 
 PokemonLeague_LucianRoom_EventScript_PostBattleSpeech::
 	msgbox PokemonLeague_LucianRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
@@ -75,4 +75,9 @@ PokemonLeague_LucianRoom_EventScript_SERematchIntro:: @ Super Emerald: the remat
 	goto PokemonLeague_LucianRoom_EventScript_SNRematchBattle
 
 PokemonLeague_LucianRoom_Text_SERematchIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lucian:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, the champion returns.\pI have read a great many books since\nour last battle.\pLet us see whether all that study\nwas enough.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Delos:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, vuelve quien ostenta\n"
+	.string "el título de Campeón.\p"
+	.string "He leído muchísimos libros desde\n"
+	.string "nuestro último combate.\p"
+	.string "Veamos si todo ese estudio ha sido\n"
+	.string "suficiente.$"

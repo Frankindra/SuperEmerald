@@ -32,77 +32,79 @@ VictoryRoad_B2F_EventScript_Dianne::
 	end
 
 VictoryRoad_B2F_Text_VitoIntro:
-	.string "I trained together with my whole family,\n"
-	.string "every one of us!\l"
-	.string "I'm not losing to anyone!$"
+	.string "¡Entrené con toda mi familia,\n"
+	.string "con cada uno de ellos!\l"
+	.string "¡No pienso perder contra nadie!$"
 
 VictoryRoad_B2F_Text_VitoDefeat:
-	.string "Better than my family?!\n"
-	.string "Is that possible?!$"
+	.string "¡¿Mejor que mi familia?!\n"
+	.string "¡¿Cómo es posible?!$"
 
 VictoryRoad_B2F_Text_VitoPostBattle:
-	.string "I was better than everyone in my\n"
-	.string "family. I've never lost before…\p"
-	.string "I've lost my confidence…\n"
-	.string "Maybe I'll go home…$"
+	.string "Era el mejor de toda mi familia.\n"
+	.string "Nunca había perdido antes…\p"
+	.string "He perdido la confianza…\n"
+	.string "Quizá me vuelva a casa…$"
 
 VictoryRoad_B2F_Text_OwenIntro:
-	.string "I'd heard that there was a tough\n"
-	.string "little kid around. Do they mean you?$"
+	.string "Había oído que andaba por aquí un\n"
+	.string "chaval muy duro. ¿Se refieren a ti?$"
 
 VictoryRoad_B2F_Text_OwenDefeat:
-	.string "The little shrimp is tough!$"
+	.string "¡El renacuajo es duro de pelar!$"
 
 VictoryRoad_B2F_Text_OwenPostBattle:
-	.string "The rumors I heard, that tough little\n"
-	.string "kid is from Petalburg City.$"
+	.string "Según los rumores que oí, ese crío\n"
+	.string "tan duro es de Ciudad Petalia.$"
 
 VictoryRoad_B2F_Text_CarolineIntro:
-	.string "You must be getting a little tired.$"
+	.string "Seguro que ya te estás cansando\n"
+	.string "un poco.$"
 
 VictoryRoad_B2F_Text_CarolineDefeat:
-	.string "No signs of tiring at all!$"
+	.string "¡Ni rastro de cansancio!$"
 
 VictoryRoad_B2F_Text_CarolinePostBattle:
-	.string "Victory Road and the Pokémon League\n"
-	.string "are long and grueling challenges.\l"
-	.string "Beware of fatigue!$"
+	.string "La Calle Victoria y la Liga Pokémon\n"
+	.string "son retos largos y agotadores.\l"
+	.string "¡Cuidado con el cansancio!$"
 
 VictoryRoad_B2F_Text_JulieIntro:
-	.string "You shouldn't get complacent just\n"
-	.string "because you have a lot of gym badges.\p"
-	.string "There's always going to be someone\n"
-	.string "who's better than you!$"
+	.string "No deberías confiarte solo porque\n"
+	.string "tengas muchas Medallas de Gimnasio.\p"
+	.string "¡Siempre habrá alguien mejor\n"
+	.string "que tú!$"
 
 VictoryRoad_B2F_Text_JulieDefeat:
-	.string "You're better than me!$"
+	.string "¡Eres mejor que yo!$"
 
 VictoryRoad_B2F_Text_JuliePostBattle:
-	.string "Gaze on your collected badges and\n"
-	.string "remember the trainers you've faced.$"
+	.string "Contempla las medallas que tienes\n"
+	.string "y recuerda a los Entrenadores\l"
+	.string "a los que te enfrentaste.$"
 
 VictoryRoad_B2F_Text_FelixIntro:
-	.string "I've come this far, but the tension's\n"
-	.string "giving me awful stomach pain…$"
+	.string "He llegado hasta aquí, pero la\n"
+	.string "tensión me da dolor de estómago…$"
 
 VictoryRoad_B2F_Text_FelixDefeat:
-	.string "Ooh…\n"
-	.string "It hurts…$"
+	.string "Ay…\n"
+	.string "Me duele…$"
 
 VictoryRoad_B2F_Text_FelixPostBattle:
-	.string "I can't help getting all tense knowing\n"
-	.string "that I'm nearing the Pokémon League.\p"
-	.string "It's all I can do to feign calm.$"
+	.string "No puedo evitar tensarme al saber\n"
+	.string "que me acerco a la Liga Pokémon.\p"
+	.string "Bastante hago con fingir calma.$"
 
 VictoryRoad_B2F_Text_DianneIntro:
-	.string "The elite among the elite gather in\n"
-	.string "this cave.\p"
-	.string "How are you finding it?$"
+	.string "La élite de la élite se reúne en\n"
+	.string "esta cueva.\p"
+	.string "¿Qué te está pareciendo?$"
 
 VictoryRoad_B2F_Text_DianneDefeat:
-	.string "Not rattled in the least bit!$"
+	.string "¡No te has inmutado ni un pelo!$"
 
 VictoryRoad_B2F_Text_DiannePostBattle:
-	.string "You do have guts! I like that!\n"
-	.string "Keep it going!$"
+	.string "¡Tienes agallas! ¡Eso me gusta!\n"
+	.string "¡Sigue así!$"
 

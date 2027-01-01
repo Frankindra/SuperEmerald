@@ -21,15 +21,15 @@ HearthomeCity_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Text_SNHappy::
-	.string "It makes me happy knowing I've helped\n"
-	.string "another person.$"
+	.string "Me hace feliz saber que he podido\n"
+	.string "ayudar a otra persona.$"
 
 HearthomeCity_Text_SNContestHall::
-	.string "This is the contest Hall. Please, do go\n"
-	.string "inside.$"
+	.string "Este es el Auditorio de Concursos.\n"
+	.string "Por favor, pasa dentro.$"
 
 HearthomeCity_Text_PtNpc1_Yes::
-	.string "Ah. Please follow me.$"
+	.string "Ah. Sígueme, por favor.$"
 
 HearthomeCity_EventScript_PtNpc1_No::
 	msgbox HearthomeCity_Text_PtNpc1_No, MSGBOX_DEFAULT
@@ -37,59 +37,59 @@ HearthomeCity_EventScript_PtNpc1_No::
 	end
 
 HearthomeCity_Text_PtNpc1_No::
-	.string "Oh, I do apologize. I should mind my\n"
-	.string "own business.$"
+	.string "Oh, discúlpame. No debería meterme\n"
+	.string "donde no me llaman.$"
 
 HearthomeCity_Text_PtNpc1::
-	.string "I'm visiting here all the way from the\n"
-	.string "Hoenn region.\p"
-	.string "I had been hoping to find the contest\n"
-	.string "Hall, but being new, I lost my way.\p"
-	.string "Fortunately, the local people very\n"
-	.string "kindly led me to my destination.\p"
-	.string "I was impressed by their kindness and\n"
-	.string "generosity to a complete stranger.\p"
-	.string "Now, may I offer you the courtesy of\n"
-	.string "showing you to the contest Hall?$"
+	.string "Estoy de visita desde la lejana\n"
+	.string "región de Hoenn.\p"
+	.string "Quería encontrar el Auditorio de\n"
+	.string "Concursos, pero como soy nuevo,\l"
+	.string "me perdí.\p"
+	.string "Por suerte, los lugareños me\n"
+	.string "indicaron el camino con amabilidad.\p"
+	.string "Me impresionó su generosidad y\n"
+	.string "cercanía con un desconocido.\p"
+	.string "Ahora, ¿me permites la cortesía de\n"
+	.string "acompañarte hasta el Auditorio?$"
 
 HearthomeCity_EventScript_PtNpc2::
 	msgbox HearthomeCity_Text_PtNpc2, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc2::
-	.string "You're a trainer, are you?\p"
-	.string "You've got two choices of challenges,\n"
-	.string "either the gym or a contest, right?$"
+	.string "Eres entrenador, ¿verdad?\p"
+	.string "Tienes dos retos donde elegir:\n"
+	.string "el gimnasio o un concurso, ¿no?$"
 
 HearthomeCity_EventScript_PtNpc3::
 	msgbox HearthomeCity_Text_PtNpc3, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc3::
-	.string "When I take my baby out in his\n"
-	.string "stroller, I see the town in a different\l"
-	.string "way.\p"
-	.string "I notice things like stairs and bumps\n"
-	.string "in the sidewalk.$"
+	.string "Cuando saco al bebé en su carrito,\n"
+	.string "veo la ciudad de otra manera.\p"
+	.string "Me fijo en cosas como escalones y\n"
+	.string "baches en la acera.$"
 
 HearthomeCity_EventScript_PtNpc4::
 	msgbox HearthomeCity_Text_PtNpc4, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc4::
-	.string "At the Lost Tower, people unburden\n"
-	.string "themselves of unbearable sorrow…\p"
-	.string "You'll understand what I mean if you\n"
-	.string "visit the Lost Tower on Route 209.$"
+	.string "En la Torre Perdida, la gente se\n"
+	.string "desahoga de penas insoportables…\p"
+	.string "Lo entenderás si visitas la Torre\n"
+	.string "Perdida en la Ruta 209.$"
 
 HearthomeCity_EventScript_PtNpc5::
 	msgbox HearthomeCity_Text_PtNpc5, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc5::
-	.string "I get to see Pokémon all day long, but\n"
-	.string "there sure are many kinds.\p"
-	.string "How many are there now?$"
+	.string "Veo Pokémon todo el día, pero hay\n"
+	.string "muchísimas especies distintas.\p"
+	.string "¿Cuántos habrá ya?$"
 
 HearthomeCity_EventScript_SNMrGoods::
 	lock
@@ -105,9 +105,9 @@ HearthomeCity_EventScript_SNMrGoods::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_Sent::
-	.string "A fine trainer like you deserves a fine\n"
-	.string "decoration! DECORATE your SECRET BASE\l"
-	.string "in Hoenn with it!$"
+	.string "¡Un gran entrenador como tú merece un\n"
+	.string "buen adorno! ¡DECORA tu BASE\l"
+	.string "SECRETA de Hoenn con él!$"
 
 HearthomeCity_EventScript_SNMrGoods_Full::
 	msgbox HearthomeCity_EventScript_SNMrGoods_FullT, MSGBOX_DEFAULT
@@ -115,8 +115,8 @@ HearthomeCity_EventScript_SNMrGoods_Full::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_FullT::
-	.string "Your decoration space is full! Make\n"
-	.string "some room and come back.$"
+	.string "¡Tienes el espacio de adornos lleno!\n"
+	.string "Haz un poco de sitio y vuelve.$"
 
 HearthomeCity_EventScript_SNMrGoods_Later::
 	msgbox HearthomeCity_EventScript_SNMrGoods_LaterT, MSGBOX_DEFAULT
@@ -124,14 +124,14 @@ HearthomeCity_EventScript_SNMrGoods_Later::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_LaterT::
-	.string "Show me a badge from the Hearthome\n"
-	.string "Gym, and I may have something rare for\l"
-	.string "you.$"
+	.string "Enséñame una medalla del Gimnasio\n"
+	.string "de Ciudad Corazón y quizá tenga\l"
+	.string "algo raro para ti.$"
 
 HearthomeCity_EventScript_SNMrGoods_Hello::
-	.string "They call me Mr. Goods. No one knows my\n"
-	.string "real name. No, not even I do…\p"
-	.string "I dedicate myself to seeking rarities.$"
+	.string "Me llaman Sr. Objetos. Nadie sabe mi\n"
+	.string "nombre real. No, ni siquiera yo…\p"
+	.string "Me dedico a buscar rarezas.$"
 
 HearthomeCity_EventScript_SNMrGoods_Done::
 	msgbox HearthomeCity_EventScript_SNMrGoods_DoneT, MSGBOX_DEFAULT
@@ -139,89 +139,89 @@ HearthomeCity_EventScript_SNMrGoods_Done::
 	end
 
 HearthomeCity_EventScript_SNMrGoods_DoneT::
-	.string "I'm still seeking rarities. One day I'll\n"
-	.string "find something even better.$"
+	.string "Sigo buscando rarezas. Algún día\n"
+	.string "encontraré algo todavía mejor.$"
 
 HearthomeCity_EventScript_PtNpc7::
 	msgbox HearthomeCity_Text_PtNpc7, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc7::
-	.string "I can't decide what Accessories I\n"
-	.string "should dress up Pokémon with.\p"
-	.string "There are just so many kinds.$"
+	.string "No sé con qué Accesorios debería\n"
+	.string "adornar a los Pokémon.\p"
+	.string "Hay tantísimos tipos distintos.$"
 
 HearthomeCity_EventScript_PtNpc8::
 	msgbox HearthomeCity_Text_PtNpc8, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc8::
-	.string "I used a FIRE STONE on my Pokémon, and\n"
-	.string "it evolved!$"
+	.string "¡Usé una PIEDRA FUEGO en mi Pokémon\n"
+	.string "y evolucionó!$"
 
 HearthomeCity_EventScript_PtNpc9::
 	msgbox HearthomeCity_Text_PtNpc9, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc9::
-	.string "I went for a stroll in Amity Square\n"
-	.string "with my Pachirisu today.\p"
-	.string "We came across a Pokémon feather\n"
-	.string "while we walked.\p"
-	.string "Do you think it'd make my Pachirisu\n"
-	.string "look any cuter?$"
+	.string "Hoy salí a pasear por la Plaza\n"
+	.string "Amistad con mi Pachirisu.\p"
+	.string "Nos encontramos una pluma Pokémon\n"
+	.string "mientras dábamos una vuelta.\p"
+	.string "¿Crees que mi Pachirisu estaría\n"
+	.string "aún más mono con ella?$"
 
 HearthomeCity_EventScript_PtNpc10::
 	msgbox HearthomeCity_Text_PtNpc10, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc10::
-	.string "I'd like to live in Hearthome when I\n"
-	.string "get married.\p"
-	.string "But my boyfriend wants to live in\n"
-	.string "Veilstone 'cause of its Game Corner…$"
+	.string "Me gustaría vivir en Ciudad Corazón\n"
+	.string "cuando me case.\p"
+	.string "Pero mi novio quiere vivir en Ciudad\n"
+	.string "Rocavelo por su Casino…$"
 
 HearthomeCity_EventScript_PtNpc11::
 	msgbox HearthomeCity_Text_PtNpc11, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc11::
-	.string "I lived in total seclusion up in the\n"
-	.string "mountains for thirty years!\p"
-	.string "I'm going to clean up some contests\n"
-	.string "with a dance move I came up with!$"
+	.string "¡Viví totalmente aislado en las\n"
+	.string "montañas durante treinta años!\p"
+	.string "¡Voy a arrasar en los concursos con\n"
+	.string "un paso de baile que me inventé!$"
 
 HearthomeCity_EventScript_PtNpc12::
 	msgbox HearthomeCity_Text_PtNpc12, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc12::
-	.string "I can feel the baby stroller getting\n"
-	.string "heavier each and every day.\p"
-	.string "I wonder what kind of Pokémon my child\n"
-	.string "will become friends with first?$"
+	.string "Noto que el carrito del bebé pesa\n"
+	.string "cada día un poco más.\p"
+	.string "¿De qué clase de Pokémon se hará\n"
+	.string "amigo primero mi pequeño?$"
 
 HearthomeCity_EventScript_PtNpc13::
 	msgbox HearthomeCity_Text_PtNpc13, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc13::
-	.string "This place is beautiful. Perhaps even\n"
-	.string "too much so.\p"
-	.string "Pokémon, people, and nature are in\n"
-	.string "perfect harmony here.$"
+	.string "Este lugar es precioso. Quizá\n"
+	.string "demasiado incluso.\p"
+	.string "Aquí los Pokémon, la gente y la\n"
+	.string "naturaleza viven en plena armonía.$"
 
 HearthomeCity_EventScript_PtNpc14::
 	msgbox HearthomeCity_Text_PtNpc14, MSGBOX_NPC
 	end
 
 HearthomeCity_Text_PtNpc14::
-	.string "I put my VS. SEEKER through its paces\n"
-	.string "a lot.\p"
-	.string "I battled this one intriguing trainer\n"
-	.string "over and over using it.\p"
-	.string "She asked me, “Do you like me?” Like,\n"
-	.string "oops! Hahahahah!$"
+	.string "Le doy muchísimo uso a mi\n"
+	.string "BUSCAPELEAS.\p"
+	.string "Lo usé para combatir una y otra vez\n"
+	.string "contra una entrenadora muy curiosa.\p"
+	.string "Me preguntó: “¿Te gusto?”. ¡Menudo\n"
+	.string "apuro! ¡Ja, ja, ja, ja!$"
 
 HearthomeCity_EventScript_PtNpc15::
 	lock
@@ -231,7 +231,7 @@ HearthomeCity_EventScript_PtNpc15::
 	end
 
 HearthomeCity_Text_PtNpc15_0::
-	.string "Apapapu!$"
+	.string "¡Apapapú!$"
 
 HearthomeCity_EventScript_PtNpc16::
 	lock
@@ -242,7 +242,7 @@ HearthomeCity_EventScript_PtNpc16::
 	end
 
 HearthomeCity_Text_PtNpc16_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyukyuuh!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Quiuquiuu!$"
 
 HearthomeCity_EventScript_PtNpc17::
 	lock
@@ -252,72 +252,74 @@ HearthomeCity_EventScript_PtNpc17::
 	end
 
 HearthomeCity_Text_PtNpc17_0::
-	.string "Papa! Mama!$"
+	.string "¡Papá! ¡Mamá!$"
 
 HearthomeCity_EventScript_PtSign1::
 	msgbox HearthomeCity_Text_PtSign1, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign1::
-	.string "Rt. 208 Rt. 212$"
+	.string "Ruta 208  Ruta 212$"
 
 HearthomeCity_EventScript_PtSign2::
 	msgbox HearthomeCity_Text_PtSign2, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign2::
-	.string "Rt. 209 Solaceon Town$"
+	.string "Ruta 209  Pueblo Sosiego$"
 
 HearthomeCity_EventScript_PtSign3::
 	msgbox HearthomeCity_Text_PtSign3, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign3::
-	.string "Amity Square West Gate Stroll with\n"
-	.string "Your POKéMON!$"
+	.string "Plaza Amistad (Acceso Oeste)\n"
+	.string "¡Pasea con tus POKéMON!$"
 
 HearthomeCity_EventScript_PtSign4::
 	msgbox HearthomeCity_Text_PtSign4, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign4::
-	.string "POKéMON CONTEST Hall Calling All\n"
-	.string "Enthusiasts!$"
+	.string "Auditorio de CONCURSOS POKéMON\n"
+	.string "¡Llamando a los aficionados!$"
 
 HearthomeCity_EventScript_PtSign5::
 	msgbox HearthomeCity_Text_PtSign5, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign5::
-	.string "Amity Square East Gate Stroll with\n"
-	.string "Your POKéMON!$"
+	.string "Plaza Amistad (Acceso Este)\n"
+	.string "¡Pasea con tus POKéMON!$"
 
 HearthomeCity_EventScript_PtSign6::
 	msgbox HearthomeCity_Text_PtSign6, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign6::
-	.string "POKéMON Fan Club All TRAINERS Welcome$"
+	.string "Club de Fans de POKéMON\n"
+	.string "¡Bienvenidos todos los ENTRENADORES!$"
 
 HearthomeCity_EventScript_PtSign7::
 	msgbox HearthomeCity_Text_PtSign7, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign7::
-	.string "Hearthome City POKéMON GYM LEADER:\n"
-	.string "Fantina The Alluring, Soulful Dancer!$"
+	.string "GIMNASIO POKéMON Ciudad Corazón\n"
+	.string "Líder: Fantina\n"
+	.string "¡La Bailarina Fascinante y con Alma!$"
 
 HearthomeCity_EventScript_PtSign8::
 	msgbox HearthomeCity_Text_PtSign8, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign8::
-	.string "Hearthome City Warm & Kind$"
+	.string "Ciudad Corazón: Cálida y amable$"
 
 HearthomeCity_EventScript_PtSign9::
 	msgbox HearthomeCity_Text_PtSign9, MSGBOX_SIGN
 	end
 
 HearthomeCity_Text_PtSign9::
-	.string "The POKéBLOCK House Delicious\n"
-	.string "POKéBLOCKS--Smiles for All$"
+	.string "La CASA POKéCUBOS\n"
+	.string "¡POKéCUBOS ricos, sonrisas a todos!$"

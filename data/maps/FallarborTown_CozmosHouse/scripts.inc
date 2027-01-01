@@ -66,57 +66,57 @@ FallarborTown_CozmosHouse_EventScript_CozmoIsHappy::
 	end
 
 FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh…\n"
-	.string "I never should have let myself be\l"
-	.string "conned into telling Team Magma where\l"
-	.string "you can find METEORITES…\p"
-	.string "That METEORITE from Meteor Falls…\n"
-	.string "It's never going to be mine now…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ay…\n"
+	.string "Nunca debí dejarme engañar para\l"
+	.string "decirle al Team Magma dónde hallar\l"
+	.string "METEORITOS…\p"
+	.string "Ese METEORITO de Cascada Meteoro…\n"
+	.string "Ya nunca será mío…$"
 
 FallarborTown_CozmosHouse_Text_IsThatMeteoriteMayIHaveIt:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh!\n"
-	.string "Hah?\p"
-	.string "That item…\p"
-	.string "Could it be?\p"
-	.string "Is it the METEORITE that Team Magma\n"
-	.string "took from Meteor Falls?\p"
-	.string "Please, may I have it?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh!\n"
+	.string "¿Eh?\p"
+	.string "Ese objeto…\p"
+	.string "¿Será posible?\p"
+	.string "¿Es el METEORITO que el Team Magma\n"
+	.string "se llevó de Cascada Meteoro?\p"
+	.string "Por favor, ¿me lo das?\p"
+	.string "No te lo pido gratis.\n"
+	.string "¿Qué tal a cambio de esta MT?$"
 
 FallarborTown_CozmosHouse_Text_PleaseUseThisTM:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This TM, it represents\n"
-	.string "my feeling of gratitude.\l"
-	.string "Please use it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esta MT representa\n"
+	.string "mi enorme gratitud.\l"
+	.string "¡Úsala, por favor!$"
 
 FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, thank you!\n"
-	.string "Now I can get back to my research.\p"
-	.string "There's something odd inside\n"
-	.string "this METEORITE. It looks like\l"
-	.string "traces of something other than rock.\p"
-	.string "I wonder what else fell with it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, gracias!\n"
+	.string "Por fin puedo seguir investigando.\p"
+	.string "Hay algo extraño dentro de este\n"
+	.string "METEORITO. Parecen restos de algo\l"
+	.string "que no es roca.\p"
+	.string "Me pregunto qué más caería con él.$"
 
 FallarborTown_CozmosHouse_Text_CrushedWithDisappointment:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, but…\n"
-	.string "I'm crushed with disappointment…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, pero…\n"
+	.string "Qué decepción tan grande…$"
 
 FallarborTown_CozmosHouse_Text_MayIHaveMeteorite:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Please, may I have that\n"
-	.string "METEORITE?\p"
-	.string "I'm not asking for it for free.\n"
-	.string "How about in exchange for this TM?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Cozmo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por favor, ¿puedo\n"
+	.string "quedarme ese METEORITO?\p"
+	.string "No te lo pido gratis.\n"
+	.string "¿Qué tal a cambio de esta MT?$"
 
 FallarborTown_CozmosHouse_Text_CozmoWentToMeteorFalls:
-	.string "Prof. Cozmo went off to Meteor Falls\n"
-	.string "on Route 114 with some people from\l"
-	.string "Team Magma.$"
+	.string "El Prof. Cozmo se fue a Cascada\n"
+	.string "Meteoro, en la Ruta 114, con gente\l"
+	.string "del Team Magma.$"
 
 FallarborTown_CozmosHouse_Text_FeelSorryForCozmo:
-	.string "Poor Prof. Cozmo…\n"
-	.string "He's so depressed… I feel sorry for him.$"
+	.string "Pobre Prof. Cozmo…\n"
+	.string "Está tan decaído… Me da mucha pena.$"
 
 FallarborTown_CozmosHouse_Text_CozmoIsSoHappy:
-	.string "Look at Prof. Cozmo…\n"
-	.string "He's so happy! I think it's cute.$"
+	.string "Mira al Prof. Cozmo…\n"
+	.string "¡Qué feliz está! Es hasta tierno.$"
 

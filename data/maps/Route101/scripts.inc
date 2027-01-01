@@ -257,42 +257,44 @@ Route101_Movement_BirchApproachPlayer:
 	step_end
 
 Route101_Text_HelpMe:
-	.string "H-help me!$"
+	.string "¡A-ayuda!$"
 
 Route101_Text_PleaseHelp:
-	.string "Hello! You over there!\n"
-	.string "Please! Help!\p"
-	.string "In my Bag!\n"
-	.string "There's a Poké Ball!$"
+	.string "¡Hola! ¡Tú, sí, tú!\n"
+	.string "¡Por favor! ¡Ayúdame!\p"
+	.string "¡En mi Mochila!\n"
+	.string "¡Hay una Poké Ball!$"
 
 Route101_Text_DontLeaveMe:
-	.string "Wh-Where are you going?!\n"
-	.string "Don't leave me like this!$"
+	.string "¡¿A-a dónde vas?!\n"
+	.string "¡No me dejes así!$"
 
 Route101_Text_YouSavedMe:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Birch:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Whew…\p"
-	.string "I was in the tall grass studying wild\n"
-	.string "Pokémon when I was jumped.\p"
-	.string "You saved me.\n"
-	.string "Thanks a lot!\p"
-	.string "Oh?\p"
-	.string "Hi, you're {PLAYER}{KUN}!\p"
-	.string "This is not the place to chat, so come\n"
-	.string "by my Pokémon LAB later, okay?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Prof. Abedul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Uf…\p"
+	.string "Estaba en la hierba alta estudiando\n"
+	.string "Pokémon salvajes cuando me atacó.\p"
+	.string "Me has salvado.\n"
+	.string "¡Muchas gracias!\p"
+	.string "¿Eh?\p"
+	.string "¡Anda, si eres {PLAYER}{KUN}!\p"
+	.string "Este no es sitio para charlar,\n"
+	.string "así que pásate luego por mi\l"
+	.string "LABORATORIO POKéMON, ¿vale?$"
 
 Route101_Text_TakeTiredPokemonToPokeCenter:
-	.string "If Pokémon get tired, take them to\n"
-	.string "a Pokémon CENTER.\p"
-	.string "There's a Pokémon CENTER in Oldale\n"
-	.string "TOWN right close by.$"
+	.string "Si los Pokémon se cansan, llévalos\n"
+	.string "a un CENTRO POKéMON.\p"
+	.string "Hay un CENTRO POKéMON en Pueblo\n"
+	.string "Escaso, aquí al lado.$"
 
 Route101_Text_WildPokemonInTallGrass:
-	.string "Wild Pokémon will jump out at you in\n"
-	.string "tall grass.\p"
-	.string "If you want to catch Pokémon, you have\n"
-	.string "to go into the tall grass and search.$"
+	.string "Los Pokémon salvajes salen de\n"
+	.string "repente en la hierba alta.\p"
+	.string "Si quieres atrapar Pokémon, tienes\n"
+	.string "que meterte en la hierba alta y\l"
+	.string "buscar.$"
 
 Route101_Text_RouteSign:
-	.string "Route 101\n"
-	.string "{UP_ARROW} Oldale Town$"
+	.string "Ruta 101\n"
+	.string "{UP_ARROW} Pueblo Escaso$"
 

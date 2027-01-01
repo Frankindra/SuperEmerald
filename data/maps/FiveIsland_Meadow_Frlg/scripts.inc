@@ -40,19 +40,19 @@ FiveIsland_Meadow_Text_DoorNeedsTwoPasswords::
 	.string "パスワードが　2つ　いるようだ$"
 
 FiveIsland_Meadow_Text_EnteredPasswordAnotherNeeded::
-	.string "{PLAYER} entered a password.\p"
-	.string "“Goldeen need log.”\p"
+	.string "{PLAYER} introdujo una contraseña.\p"
+	.string "“Goldeen necesita un tronco.”\p"
 	.string "… …  … …  … …\p"
-	.string "Another password is needed to\n"
-	.string "open the door…$"
+	.string "Hace falta otra contraseña para\n"
+	.string "abrir la puerta…$"
 
 FiveIsland_Meadow_Text_EnteredPasswordDoorOpened::
-	.string "{PLAYER} entered two passwords.\p"
-	.string "“Goldeen need log.”\n"
-	.string "“Yes, nah, Chansey.”\p"
+	.string "{PLAYER} introdujo dos contraseñas.\p"
+	.string "“Goldeen necesita un tronco.”\n"
+	.string "“Sí, no, Chansey.”\p"
 	.string "… …  … …  … …\p"
-	.string "The WAREHOUSE's door opened!$"
+	.string "¡La puerta del ALMACÉN se abrió!$"
 
 FiveIsland_Meadow_Text_WarehouseDoorAlreadyOpen::
-	.string "The WAREHOUSE's door is already\n"
-	.string "open.$"
+	.string "La puerta del ALMACÉN ya está\n"
+	.string "abierta.$"

@@ -122,18 +122,18 @@ Route16_NorthEntrance_1F_EventScript_OldMan::
 	end
 
 Route16_NorthEntrance_1F_Text_NoPedestriansOnCyclingRoad::
-	.string "No pedestrians are allowed on\n"
-	.string "Cycling Road!$"
+	.string "¡No se permite el paso a peatones\n"
+	.string "en el Camino de Bicis!$"
 
 Route16_NorthEntrance_1F_Text_CyclingRoadIsDownhillCourse::
-	.string "Cycling Road is a downhill course\n"
-	.string "by the sea. It's a great ride.$"
+	.string "El Camino de Bicis es un descenso\n"
+	.string "junto al mar. ¡Es una maravilla!$"
 
 Route16_NorthEntrance_1F_Text_ExcuseMeWaitUp::
-	.string "Excuse me!\n"
-	.string "Wait up, please!$"
+	.string "¡Perdona!\n"
+	.string "¡Espera un momento, por favor!$"
 
 Route16_NorthEntrance_1F_Text_HowdYouGetInGoodEffort::
-	.string "How'd you get in?\n"
-	.string "Good effort!$"
+	.string "¿Cómo has entrado?\n"
+	.string "¡Menudo esfuerzo!$"
 

@@ -23,19 +23,19 @@ AbandonedShip_CaptainsOffice_EventScript_ThisIsSSCactus::
 	end
 
 AbandonedShip_CaptainsOffice_Text_NoSuccessFindingScanner:
-	.string "I'm investigating this ship on behalf\n"
-	.string "of Capt. Stern.\p"
-	.string "He also asked me to find a SCANNER,\n"
-	.string "but I haven't had any success…$"
+	.string "Estoy investigando este barco por\n"
+	.string "encargo del Cap. Babor.\p"
+	.string "También me pidió buscar un ESCÁNER,\n"
+	.string "pero aún no he tenido suerte…$"
 
 AbandonedShip_CaptainsOffice_Text_OhCanYouDeliverScanner:
-	.string "Oh! That's a SCANNER!\p"
-	.string "Listen, can I get you to deliver that\n"
-	.string "to Capt. Stern?\p"
-	.string "I want to investigate this ship a\n"
-	.string "little more.$"
+	.string "¡Anda! ¡Si es un ESCÁNER!\p"
+	.string "Oye, ¿podrías entregárselo\n"
+	.string "al Cap. Babor?\p"
+	.string "Quiero investigar este barco\n"
+	.string "un poco más.$"
 
 AbandonedShip_CaptainsOffice_Text_ThisIsSSCactus:
-	.string "This ship is called S.S. CACTUS.\n"
-	.string "It seems to be from an earlier era.$"
+	.string "Este barco se llama S.S. CACTUS.\n"
+	.string "Parece de una época anterior.$"
 

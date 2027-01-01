@@ -8,16 +8,16 @@ Route221_EventScript_Dillon::
 	end
 
 Route221_Text_DillonPost::
-	.string "I may look like I'm swimming\n"
-	.string "gracefully, but beneath the surface\l"
-	.string "I'm kicking furiously.$"
+	.string "Puede que parezca que nado con\n"
+	.string "elegancia, pero bajo el agua\l"
+	.string "pataleo sin parar.$"
 
 Route221_Text_DillonDefeat::
-	.string "I'm finally feeling fatigued…$"
+	.string "Por fin noto el cansancio…$"
 
 Route221_Text_DillonIntro::
-	.string "Well? Does it look like I'm swimming\n"
-	.string "gracefully?$"
+	.string "¿Qué? ¿Parece que nado con\n"
+	.string "elegancia?$"
 
 Route221_EventScript_Vanessa::
 	trainerbattle_single TRAINER_TANYA_SINNOH, Route221_Text_VanessaIntro, Route221_Text_VanessaDefeat
@@ -25,18 +25,19 @@ Route221_EventScript_Vanessa::
 	end
 
 Route221_Text_VanessaPost::
-	.string "Sure I lost, but watch me! I'll get\n"
-	.string "tougher with water Pokémon.$"
+	.string "Vale, he perdido, ¡pero ya verás!\n"
+	.string "Me haré más fuerte con Pokémon\l"
+	.string "de tipo Agua.$"
 
 Route221_Text_VanessaDefeat::
-	.string "I can't boast when I lose… I'm so\n"
-	.string "disappointed…$"
+	.string "Si pierdo no puedo presumir…\n"
+	.string "Qué decepción…$"
 
 Route221_Text_VanessaIntro::
-	.string "One thing about Water-type Pokémon:\n"
-	.string "There's a huge variety!\p"
-	.string "I'll show you the Water-type Pokémon\n"
-	.string "I chose and why I'm so proud of them!$"
+	.string "Algo bueno de los Pokémon de tipo\n"
+	.string "Agua es su enorme variedad.\p"
+	.string "¡Te enseñaré los que elegí y por\n"
+	.string "qué estoy tan orgullosa de ellos!$"
 
 Route221_EventScript_Cory::
 	trainerbattle_single TRAINER_SHARON_SINNOH, Route221_Text_CoryIntro, Route221_Text_CoryDefeat
@@ -44,17 +45,17 @@ Route221_EventScript_Cory::
 	end
 
 Route221_Text_CoryPost::
-	.string "If you don't know how to fish, you're\n"
-	.string "missing half of life's enjoyment.\p"
-	.string "If you don't know Pokémon… You're\n"
-	.string "missing out on all of it!$"
+	.string "Si no sabes pescar, te pierdes la\n"
+	.string "mitad de lo bueno de la vida.\p"
+	.string "Y si no conoces a los Pokémon…\n"
+	.string "¡Te lo pierdes todo!$"
 
 Route221_Text_CoryDefeat::
-	.string "Sploosh!$"
+	.string "¡Chof!$"
 
 Route221_Text_CoryIntro::
-	.string "I like fishing, no question. But\n"
-	.string "battling? That's what I love!$"
+	.string "Pescar me gusta, sin duda. ¿Pero\n"
+	.string "combatir? ¡Eso sí que me encanta!$"
 
 Route221_EventScript_Ivan::
 	trainerbattle_single TRAINER_NIKKI_SINNOH, Route221_Text_IvanIntro, Route221_Text_IvanDefeat
@@ -64,8 +65,8 @@ Route221_EventScript_Ivan::
 	end
 
 Route221_Text_IvanPost::
-	.string "Pal Park, huh? I wonder what kinds of\n"
-	.string "Pokémon you can see there?$"
+	.string "El Parque Compi, ¿eh? ¿Qué clase de\n"
+	.string "Pokémon se podrán ver allí?$"
 
 Route221_EventScript_Ivan_Rematch::
 	trainerbattle_rematch TRAINER_NIKKI_SINNOH, Route221_Text_IvanIntro, Route221_Text_IvanDefeat
@@ -73,13 +74,14 @@ Route221_EventScript_Ivan_Rematch::
 	end
 
 Route221_Text_IvanDefeat::
-	.string "So? Hot stuff, huh? That's why I'm so\n"
-	.string "proud of my Pokémon!$"
+	.string "¿Qué tal? ¡Son una pasada, eh!\n"
+	.string "¡Por eso estoy tan orgulloso de\l"
+	.string "mis Pokémon!$"
 
 Route221_Text_IvanIntro::
-	.string "Are you going to the Pal Park, too?\p"
-	.string "For you, I'm willing to show off my\n"
-	.string "prized Pokémon!$"
+	.string "¿Tú también vas al Parque Compi?\p"
+	.string "¡Por ti, te mostraré mis Pokémon\n"
+	.string "más preciados!$"
 
 Route221_EventScript_Jake::
 	trainerbattle_single TRAINER_BRENDA_SINNOH, Route221_Text_JakeIntro, Route221_Text_JakeDefeat
@@ -89,8 +91,8 @@ Route221_EventScript_Jake::
 	end
 
 Route221_Text_JakePost::
-	.string "I think keeping up the effort to\n"
-	.string "better yourself is a talent in itself.$"
+	.string "Creo que esforzarse cada día por\n"
+	.string "mejorar ya es un talento en sí.$"
 
 Route221_EventScript_Jake_Rematch::
 	trainerbattle_rematch TRAINER_BRENDA_SINNOH, Route221_Text_JakeIntro, Route221_Text_JakeDefeat
@@ -98,13 +100,13 @@ Route221_EventScript_Jake_Rematch::
 	end
 
 Route221_Text_JakeDefeat::
-	.string "I'm burning with jealousy over your\n"
-	.string "raw talent!$"
+	.string "¡Me muero de envidia al ver tu\n"
+	.string "talento natural!$"
 
 Route221_Text_JakeIntro::
-	.string "They call me an Ace trainer.\p"
-	.string "Allow me to demonstrate the talent\n"
-	.string "that makes me so!$"
+	.string "Me llaman Entrenador Guay.\p"
+	.string "¡Permíteme demostrarte el talento\n"
+	.string "que me hace merecer ese título!$"
 
 Route221_EventScript_Shannon::
 	trainerbattle_single TRAINER_KATIE_SINNOH, Route221_Text_ShannonIntro, Route221_Text_ShannonDefeat
@@ -114,8 +116,9 @@ Route221_EventScript_Shannon::
 	end
 
 Route221_Text_ShannonPost::
-	.string "Beaten in battle, but not in spirit.\n"
-	.string "That's the mark of a real Ace trainer.$"
+	.string "Derrotada en combate, pero no en\n"
+	.string "espíritu. Esa es la señal de una\l"
+	.string "auténtica Entrenadora Guay.$"
 
 Route221_EventScript_Shannon_Rematch::
 	trainerbattle_rematch TRAINER_KATIE_SINNOH, Route221_Text_ShannonIntro, Route221_Text_ShannonDefeat
@@ -123,11 +126,12 @@ Route221_EventScript_Shannon_Rematch::
 	end
 
 Route221_Text_ShannonDefeat::
-	.string "I admit defeat…$"
+	.string "Admito la derrota…$"
 
 Route221_Text_ShannonIntro::
-	.string "Really? So you think you can beat me?\n"
-	.string "I'm an Ace trainer, you do realize?$"
+	.string "¿En serio? ¿Crees que puedes\n"
+	.string "vencerme? ¿Sabes que soy una\l"
+	.string "Entrenadora Guay, verdad?$"
 
 Route221_EventScript_SNHoneyTree::
 	lock
@@ -171,4 +175,5 @@ Route221_EventScript_PtSign1::
 	end
 
 Route221_Text_PtSign1::
-	.string "Pal Park A Place for New Beginnings$"
+	.string "Parque Compi\n"
+	.string "Un lugar para nuevos comienzos$"

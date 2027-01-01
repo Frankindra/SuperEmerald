@@ -434,130 +434,132 @@ BattleFrontier_BattleTowerBattleRoom_EventScript_RetireChallenge::
 	end
 
 BattleFrontier_BattleTowerBattleRoom_Text_RestoreMonsToFullHealth:
-	.string "We will restore your Pokémon to\n"
-	.string "full health.$"
+	.string "Vamos a curar por completo a\n"
+	.string "tus Pokémon.$"
 
 @ Unused
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForOpponent:
-	.string "You will be facing opponent no. {STR_VAR_1}.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. {STR_VAR_1}. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor2ndOpponent:
-	.string "You will be facing opponent no. 2.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 2. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor3rdOpponent:
-	.string "You will be facing opponent no. 3.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 3. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor4thOpponent:
-	.string "You will be facing opponent no. 4.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 4. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor5thOpponent:
-	.string "You will be facing opponent no. 5.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 5. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor6thOpponent:
-	.string "You will be facing opponent no. 6.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 6. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyFor7thOpponent:
-	.string "You will be facing opponent no. 7.\n"
-	.string "Are you ready?$"
+	.string "Vas a enfrentarte al rival\n"
+	.string "núm. 7. ¿Todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordYourBattle:
-	.string "Record your battle on your\n"
-	.string "FRONTIER PASS?$"
+	.string "¿Quieres grabar el combate en\n"
+	.string "tu PASE del FRENTE?$"
 
 BattleFrontier_BattleTowerLobby_Text_BattleRecordedOnPass:
-	.string "{PLAYER}'s battle was recorded\n"
-	.string "on the FRONTIER PASS.$"
+	.string "El combate de {PLAYER} se ha\n"
+	.string "grabado en el PASE del FRENTE.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SaveAndQuitGame:
-	.string "Would you like to save and\n"
-	.string "quit the game?$"
+	.string "¿Quieres guardar la partida y\n"
+	.string "salir del juego?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SavingPleaseWait:
-	.string "Saving your battle data.\n"
-	.string "Please wait.$"
+	.string "Guardando los datos del combate.\n"
+	.string "Espera un momento, por favor.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_CancelYourChallenge:
-	.string "Would you like to cancel your battle\n"
-	.string "ROOM challenge?$"
+	.string "¿Quieres cancelar tu desafío en\n"
+	.string "la SALA de Combate?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_RecordCouldntBeSaved::
-	.string "There was an error of some sort.\n"
-	.string "Your record could not be saved.$"
+	.string "Se ha producido un error.\n"
+	.string "No se pudo guardar el registro.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_SalonMaidenOnHerWay:
-	.string "Excuse me, but…\p"
-	.string "Our leader, the SALON MAIDEN, is on\n"
-	.string "her way here in hopes of battling you.\p"
-	.string "She should be arriving very shortly.$"
+	.string "Disculpa, pero…\p"
+	.string "Nuestra líder, la DAMA de la TORRE,\n"
+	.string "viene hacia aquí para combatir\l"
+	.string "contigo.\p"
+	.string "Debería llegar de un momento a\n"
+	.string "otro.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReadyForSalonMaiden:
-	.string "You will be facing the SALON MAIDEN.\n"
-	.string "Are you prepared?$"
+	.string "Te enfrentarás a la DAMA de la\n"
+	.string "TORRE. ¿Tienes todo listo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_GreetingsImAnabel:
-	.string "Greetings…\n"
-	.string "My name is Anabel.\p"
-	.string "I am the SALON MAIDEN, and I am in\n"
-	.string "charge of running the Battle Tower…\p"
-	.string "I have heard several rumors\n"
-	.string "about you…\p"
-	.string "In all honesty, what I have heard does\n"
-	.string "not seem attractive in any way…\p"
-	.string "The reason I've come to see you…\n"
-	.string "Well, there is but one reason…$"
+	.string "Saludos…\n"
+	.string "Me llamo Destra.\p"
+	.string "Soy la DAMA de la TORRE, y estoy\n"
+	.string "a cargo de la Torre Batalla…\p"
+	.string "He oído varios rumores sobre ti…\p"
+	.string "A decir verdad, lo que he oído no\n"
+	.string "me parece gran cosa…\p"
+	.string "El motivo por el que he venido…\n"
+	.string "Bueno, solo hay un motivo…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetMeSeeYourTalent:
-	.string "Let me see your talent in\n"
-	.string "its entirety…$"
+	.string "Déjame ver todo tu talento\n"
+	.string "al completo…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelTalentShallBeRecognized:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Anabel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu, nicely done…\p"
-	.string "Your FRONTIER PASS, please…\n"
-	.string "Your talent shall be recognized.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Destra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jijiji, bien hecho…\p"
+	.string "Tu PASE del FRENTE, por favor…\n"
+	.string "Tu talento será reconocido.$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_ReceivedAbilitySymbol:
-	.string "The Ability Symbol was embossed on\n"
-	.string "the FRONTIER PASS!$"
+	.string "¡El Símbolo de la Destreza se ha\n"
+	.string "grabado en el PASE del FRENTE!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_UntilNextTime:
 	.string "… … … … … …\p"
-	.string "You have confidence in your Pokémon\n"
-	.string "battling talent, don't you?\p"
-	.string "I urge you to keep battling and\n"
-	.string "keep on winning.\p"
-	.string "I will be waiting for you.\n"
-	.string "Until the next time we meet…$"
+	.string "Confías en tu talento para los\n"
+	.string "combates Pokémon, ¿verdad?\p"
+	.string "Te animo a seguir luchando y\n"
+	.string "cosechando victorias.\p"
+	.string "Te estaré esperando.\n"
+	.string "Hasta la próxima vez…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelYouCameBack:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Anabel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You really did come back to\n"
-	.string "see me…\p"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Destra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} De verdad has vuelto a\n"
+	.string "verme…\p"
 	.string "… … … … … …\p"
-	.string "You've won straight matches to see me…\n"
-	.string "I won't have to hold back against you…\p"
-	.string "It's been too long now…\p"
-	.string "Too long since I've been able to battle\n"
-	.string "without thinking about anything…$"
+	.string "Has ganado seguidos para verme…\n"
+	.string "No tendré que contenerme contigo…\p"
+	.string "Ha pasado demasiado tiempo…\p"
+	.string "Demasiado desde que pude combatir\n"
+	.string "sin pensar en nada más…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_LetsBeginShallWe:
-	.string "Let's begin, shall we?$"
+	.string "Empecemos, ¿de acuerdo?$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AnabelCongratsYourPassPlease:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Anabel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufu, congratulations…\n"
-	.string "Your FRONTIER PASS, please…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Destra:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiji, enhorabuena…\n"
+	.string "Tu PASE del FRENTE, por favor…$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_AbilitySymbolTookGoldenShine:
-	.string "The Ability Symbol took on\n"
-	.string "a golden shine!$"
+	.string "¡El Símbolo de la Destreza ha\n"
+	.string "adquirido un brillo dorado!$"
 
 BattleFrontier_BattleTowerBattleRoom_Text_WishICouldBattleYouAgain:
-	.string "That was fun…\p"
-	.string "I have never had a Pokémon battle\n"
-	.string "so enjoyable before…\p"
-	.string "I wish I could battle with you again…$"
+	.string "Qué divertido ha sido…\p"
+	.string "Nunca me había divertido tanto en\n"
+	.string "un combate Pokémon…\p"
+	.string "Ojalá pudiera volver a combatir\n"
+	.string "contigo…$"
 

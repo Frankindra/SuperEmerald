@@ -20,8 +20,8 @@ FullmoonIsland_EventScript_SailNo::
 	end
 
 FullmoonIsland_Text_AllRightThen::
-	.string "All right, then. Tell me if you'd like to\n"
-	.string "return to Canalave.$"
+	.string "Muy bien. Avísame cuando quieras\n"
+	.string "volver a Ciudad Canal.$"
 
 FullmoonIsland_Text_SailBack::
-	.string "Should we sail back to Canalave?$"
+	.string "¿Zarpamos de vuelta a Ciudad Canal?$"

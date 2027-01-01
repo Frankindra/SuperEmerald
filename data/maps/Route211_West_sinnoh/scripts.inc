@@ -8,15 +8,15 @@ Route211_West_EventScript_Alexandra::
 	end
 
 Route211_West_Text_AlexandraPost::
-	.string "There's a bird Pokémon that can learn\n"
-	.string "human speech! Did you know that?$"
+	.string "¿Sabías que existe un Pokémon pájaro\n"
+	.string "que aprende el habla humana?$"
 
 Route211_West_Text_AlexandraDefeat::
-	.string "Oh, you! I'm going to peck you for\n"
-	.string "that!$"
+	.string "¡Pero bueno! ¡Te voy a dar un\n"
+	.string "picotazo por eso!$"
 
 Route211_West_Text_AlexandraIntro::
-	.string "Look at these beautiful wings!$"
+	.string "¡Mira qué alas tan preciosas!$"
 
 Route211_West_EventScript_Louis::
 	trainerbattle_single TRAINER_YUJI_SINNOH, Route211_West_Text_LouisIntro, Route211_West_Text_LouisDefeat
@@ -24,16 +24,16 @@ Route211_West_EventScript_Louis::
 	end
 
 Route211_West_Text_LouisPost::
-	.string "Mt. Coronet has long been known as an\n"
-	.string "ancient and mysterious mountain.$"
+	.string "El Monte Corona es famoso por ser\n"
+	.string "una montaña antigua y misteriosa.$"
 
 Route211_West_Text_LouisDefeat::
-	.string "You loom before me as a giant\n"
-	.string "presence!$"
+	.string "¡Te alzas ante mí como una presencia\n"
+	.string "gigantesca!$"
 
 Route211_West_Text_LouisIntro::
-	.string "See how Mt. Coronet towers above us. I\n"
-	.string "want to be big like that one day!$"
+	.string "¡Mira cómo se alza el Monte Corona!\n"
+	.string "¡Algún día quiero ser así de grande!$"
 
 Route211_West_EventScript_Zach::
 	trainerbattle_single TRAINER_DAISUKE_SINNOH, Route211_West_Text_ZachIntro, Route211_West_Text_ZachDefeat
@@ -43,10 +43,10 @@ Route211_West_EventScript_Zach::
 	end
 
 Route211_West_Text_ZachPost::
-	.string "Sowing confusion among the foe is one\n"
-	.string "way a ninja battles.\p"
-	.string "A Pokémon can't overcome its\n"
-	.string "confusion unless it switches out.$"
+	.string "Sembrar la confusión en el rival es\n"
+	.string "una táctica ninja.\p"
+	.string "Un Pokémon no se libra de la\n"
+	.string "confusión a menos que lo cambies.$"
 
 Route211_West_EventScript_Zach_Rematch::
 	trainerbattle_rematch TRAINER_DAISUKE_SINNOH, Route211_West_Text_ZachIntro, Route211_West_Text_ZachDefeat
@@ -54,22 +54,24 @@ Route211_West_EventScript_Zach_Rematch::
 	end
 
 Route211_West_Text_ZachDefeat::
-	.string "Oh! My Zubat tristars…$"
+	.string "¡Ay! Mis estrellas ninja Zubat…$"
 
 Route211_West_Text_ZachIntro::
-	.string "Zubat! Doesn't that sound like a ninja\n"
-	.string "bursting from cover?$"
+	.string "¡Zubat! ¿No suena a un ninja\n"
+	.string "saliendo de su escondite?$"
 
 Route211_West_EventScript_PtSign1::
 	msgbox Route211_West_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route211_West_Text_PtSign1::
-	.string "Rt. 211 Mt. Coronet$"
+	.string "Ruta 211\n"
+	.string "Monte Corona$"
 
 Route211_West_EventScript_PtSign2::
 	msgbox Route211_West_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route211_West_Text_PtSign2::
-	.string "Rt. 211 Eterna City$"
+	.string "Ruta 211\n"
+	.string "Ciudad Vetusta$"

@@ -10,12 +10,12 @@ CanalaveCity_Library_F3_EventScript_PtNpc1::
 	end
 
 CanalaveCity_Library_F3_Text_PtNpc1_0::
-	.string "Every book contains someone's\n"
-	.string "memories of various places and times.\p"
-	.string "Libraries aren't just buildings where\n"
-	.string "books are kept, you know.\p"
-	.string "They're where different places and\n"
-	.string "times are gathered together.$"
+	.string "Cada libro guarda los recuerdos de\n"
+	.string "alguien sobre mil lugares y épocas.\p"
+	.string "Las bibliotecas no son solo simples\n"
+	.string "edificios donde guardar libros.\p"
+	.string "Son lugares donde se reúnen muchos\n"
+	.string "sitios y épocas distintas.$"
 
 CanalaveCity_Library_F3_EventScript_PtNpc1_WasThatAnEarthquake::
 	msgbox CanalaveCity_Library_F3_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -23,8 +23,8 @@ CanalaveCity_Library_F3_EventScript_PtNpc1_WasThatAnEarthquake::
 	end
 
 CanalaveCity_Library_F3_Text_PtNpc1_1::
-	.string "W-was that an earthquake? I didn't\n"
-	.string "imagine it?$"
+	.string "¿E-eso ha sido un terremoto? ¿No me\n"
+	.string "lo he imaginado, verdad?$"
 
 CanalaveCity_Library_F3_EventScript_PtNpc2::
 	lock
@@ -35,8 +35,8 @@ CanalaveCity_Library_F3_EventScript_PtNpc2::
 	end
 
 CanalaveCity_Library_F3_Text_PtNpc2_0::
-	.string "Someone's always checked out the book\n"
-	.string "I want to read…$"
+	.string "Siempre se han llevado prestado el\n"
+	.string "libro que quiero leer…$"
 
 CanalaveCity_Library_F3_EventScript_PtNpc2_ImFeelingWobbly::
 	msgbox CanalaveCity_Library_F3_Text_PtNpc2_1, MSGBOX_DEFAULT
@@ -44,9 +44,9 @@ CanalaveCity_Library_F3_EventScript_PtNpc2_ImFeelingWobbly::
 	end
 
 CanalaveCity_Library_F3_Text_PtNpc2_1::
-	.string "I'm feeling wobbly…\p"
-	.string "Even though the tremor has ended, my\n"
-	.string "knees still feel like jelly…$"
+	.string "Me tiembla todo el cuerpo…\p"
+	.string "Aunque el temblor ya ha parado,\n"
+	.string "sigo teniendo las piernas flojas…$"
 
 CanalaveCity_Library_F3_EventScript_PtSign1::
 	goto CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth
@@ -61,17 +61,17 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohMyth::
-	.string "“Sinnoh Myth”\p"
-	.string "Betray not your anger, lest ??? will\n"
-	.string "come.\p"
-	.string "Weep not with sorrow, or ??? will draw\n"
-	.string "near.\p"
-	.string "When joy and enjoyment come natural\n"
-	.string "as the very air, that is happiness.\p"
-	.string "Let such be blessed by the hand of\n"
-	.string "Master ???.\p"
-	.string "Those words were spoken often as\n"
-	.string "customary.$"
+	.string "“Mito de Sinnoh”\p"
+	.string "No des rienda suelta a tu ira, o\n"
+	.string "vendrá ???.\p"
+	.string "No llores con tristeza, o ??? se\n"
+	.string "acercará.\p"
+	.string "Cuando la alegría fluya tan natural\n"
+	.string "como el aire, eso es la felicidad.\p"
+	.string "Que todo ello sea bendecido por la\n"
+	.string "mano del gran ???.\p"
+	.string "Tales palabras solían recitarse\n"
+	.string "como costumbre.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutSinnohMythBack, MSGBOX_DEFAULT
@@ -79,11 +79,11 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutSinnohMythBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohMyth::
-	.string "This book is titled “Sinnoh Myth.” Want\n"
-	.string "to read it?$"
+	.string "Este libro se titula “Mito de\n"
+	.string "Sinnoh”. ¿Quieres leerlo?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign2::
 	goto CanalaveCity_Library_F3_EventScript_SNBookSinnohMyth
@@ -102,20 +102,20 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohRegionsMythology::
-	.string "“Sinnoh Region's Mythology”\p"
-	.string "Long ago, when Sinnoh had just been\n"
-	.string "made, Pokémon and humans led\p"
-	.string "separate lives.\p"
-	.string "That is not to say they did not help\n"
-	.string "each other. No, indeed they did.\p"
-	.string "They supplied each other with goods,\n"
-	.string "and supported each other.\p"
-	.string "A Pokémon proposed to the others to\n"
-	.string "always be ready to help humans.\p"
-	.string "It asked that Pokémon be ready to\n"
-	.string "appear before humans always.\p"
-	.string "Thus, to this day, Pokémon appear to us\n"
-	.string "if we venture into tall grass.$"
+	.string "“Mitología de la región de Sinnoh”\p"
+	.string "Antaño, cuando Sinnoh acababa de\n"
+	.string "crearse, los Pokémon y los humanos\p"
+	.string "vivían vidas separadas.\p"
+	.string "Eso no quiere decir que no se\n"
+	.string "ayudaran. En verdad, sí lo hacían.\p"
+	.string "Se intercambiaban bienes y se\n"
+	.string "apoyaban mutuamente.\p"
+	.string "Un Pokémon propuso a los demás\n"
+	.string "ayudar siempre a los humanos.\p"
+	.string "Pidió que los Pokémon estuvieran\n"
+	.string "dispuestos a aparecer ante ellos.\p"
+	.string "Por eso, aún hoy, aparecen Pokémon\n"
+	.string "si entramos en la hierba alta.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutSinnohRegionsMythologyBack, MSGBOX_DEFAULT
@@ -123,11 +123,11 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutSinnohRegionsMythologyBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohRegionsMythology::
-	.string "This book is titled “Sinnoh Region's\n"
-	.string "Mythology.” Want to read it?$"
+	.string "Se titula “Mitología de la región\n"
+	.string "de Sinnoh”. ¿Quieres leerlo?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign4::
 	goto CanalaveCity_Library_F3_EventScript_SNBookSinnohRegionsMythology
@@ -146,16 +146,16 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohsMyth::
-	.string "“Sinnoh's Myth”\p"
-	.string "Three Pokémon there were.\p"
-	.string "Into the lakes they dove. Deep, deep,\n"
-	.string "drawing no breath.\p"
-	.string "Deeper, deeper they dove. Into\n"
-	.string "suffocating depths they dove.\p"
-	.string "Deeper, then deepest they alight. From\n"
-	.string "the lake floor they rise.\p"
-	.string "Bearing with them the power to make\n"
-	.string "vast lands, they rise again.$"
+	.string "“El mito de Sinnoh”\p"
+	.string "Tres Pokémon había.\p"
+	.string "En los lagos se sumergieron. Hondo,\n"
+	.string "muy hondo, sin tomar aliento.\p"
+	.string "Más y más hondo bajaron. Hacia\n"
+	.string "abismos asfixiantes se hundieron.\p"
+	.string "En lo más hondo se posaron. Desde\n"
+	.string "el fondo del lago emergieron.\p"
+	.string "Portando consigo el poder de crear\n"
+	.string "vastas tierras, volvieron a surgir.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutSinnohsMythBack, MSGBOX_DEFAULT
@@ -163,11 +163,11 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutSinnohsMythBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadSinnohsMyth::
-	.string "This book is titled “Sinnoh's Myth.”\n"
-	.string "Want to read it?$"
+	.string "Este libro se titula “El mito de\n"
+	.string "Sinnoh”. ¿Quieres leerlo?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign6::
 	goto CanalaveCity_Library_F3_EventScript_SNBookSinnohsMyth
@@ -190,20 +190,19 @@ CanalaveCity_Library_F3_EventScript_SNBookVeilstonesMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNVeilstonesMyth3::
-	.string "To the skies, the young man shouted\n"
-	.string "his dismay.\p"
-	.string "“In having found the sword, I have\n"
-	.string "lost so much.\p"
-	.string "“Gorged with power, I grew blind to\n"
-	.string "Pokémon being alive.\p"
-	.string "“I will never fall savage again. This\n"
-	.string "sword I denounce and forsake.\p"
-	.string "“I plead for forgiveness, for I was but\n"
-	.string "a fool.”\p"
-	.string "So saying, the young man hurled the\n"
-	.string "sword to the ground, snapping it.\p"
-	.string "Seeing this, the Pokémon disappeared\n"
-	.string "to a place beyond seeing…$"
+	.string "Hacia los cielos gritó el joven su\n"
+	.string "pesar.\p"
+	.string "“Al hallar esta espada, cuánto he\n"
+	.string "perdido.\p"
+	.string "“Ebrio de poder, olvidé que los\n"
+	.string "Pokémon también están vivos.\p"
+	.string "“Jamás volveré a ser tan cruel.\n"
+	.string "Renuncio a la espada y la repudio.\p"
+	.string "“Pido perdón, pues fui un necio.”\p"
+	.string "Dicho esto, el joven arrojó la\n"
+	.string "espada al suelo, partiéndola.\p"
+	.string "Al verlo, el Pokémon desapareció\n"
+	.string "hacia un lugar invisible…$"
 
 CanalaveCity_Library_F3_EventScript_SNBookVeilstonesMyth_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutVeilstonesMythBack, MSGBOX_DEFAULT
@@ -211,39 +210,39 @@ CanalaveCity_Library_F3_EventScript_SNBookVeilstonesMyth_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutVeilstonesMythBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNVeilstonesMyth2::
-	.string "The young man, seeking the missing\n"
-	.string "Pokémon, journeyed afar.\p"
-	.string "Long did he search. And far and wide,\n"
-	.string "too, until one he did find.\p"
-	.string "Asked he, “Why do you hide?” To which\n"
-	.string "the Pokémon replied…\p"
-	.string "“If you bear your sword to bring harm\n"
-	.string "upon us, with claws and\p"
-	.string "fangs, we will exact a toll.\p"
-	.string "“From your kind we will take our toll,\n"
-	.string "for it must be done.\p"
-	.string "“Done it must be to guard ourselves\n"
-	.string "and for it, I apologize.”\p"
-	.string "…Would you like to keep reading?$"
+	.string "El joven, buscando a los Pokémon\n"
+	.string "perdidos, emprendió un largo viaje.\p"
+	.string "Mucho buscó por tierras lejanas,\n"
+	.string "hasta que al fin halló a uno.\p"
+	.string "Preguntó: “¿Por qué os escondéis?”.\n"
+	.string "A lo que el Pokémon respondió…\p"
+	.string "“Si empuñas tu espada para hacernos\n"
+	.string "daño, con garras y\p"
+	.string "colmillos nos cobraremos el precio.\p"
+	.string "“De los tuyos tomaremos tributo,\n"
+	.string "pues así debe hacerse.\p"
+	.string "“Debe hacerse para protegernos,\n"
+	.string "y por ello pido perdón.”\p"
+	.string "… ¿Quieres seguir leyendo?$"
 
 CanalaveCity_Library_F3_Text_SNVeilstonesMyth1::
-	.string "“Veilstone's Myth”\p"
-	.string "A young man, callow and foolish in\n"
-	.string "innocence, came to own a sword.\p"
-	.string "With it, he smote Pokémon, which gave\n"
-	.string "sustenance, with carefree abandon.\p"
-	.string "Those not taken as food, he discarded,\n"
-	.string "with no afterthought.\p"
-	.string "The following year, no Pokémon\n"
-	.string "appeared. Larders grew bare.\p"
-	.string "…Would you like to keep reading?$"
+	.string "“El mito de Rocavelo”\p"
+	.string "Un joven, inmaduro e ingenuo en su\n"
+	.string "inocencia, obtuvo una espada.\p"
+	.string "Con ella abatió sin miramientos a\n"
+	.string "los Pokémon que le daban sustento.\p"
+	.string "Descartaba sin remordimientos a los\n"
+	.string "que no tomaba como alimento.\p"
+	.string "Al año siguiente no salió ningún\n"
+	.string "Pokémon. Las despensas se vaciaron.\p"
+	.string "… ¿Quieres seguir leyendo?$"
 
 CanalaveCity_Library_F3_Text_SNAskReadVeilstonesMyth::
-	.string "This book is titled “Veilstone's Myth.”\n"
-	.string "Want to read it?$"
+	.string "Este libro se titula “El mito de\n"
+	.string "Rocavelo”. ¿Quieres leerlo?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign8::
 	goto CanalaveCity_Library_F3_EventScript_SNBookVeilstonesMyth
@@ -266,12 +265,12 @@ CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory::
 	end
 
 CanalaveCity_Library_F3_Text_SNTheOriginalStory3::
-	.string "The two beings wished, and from them,\n"
-	.string "matter came to be.\p"
-	.string "The three living things wished, and\n"
-	.string "from them, spirit came to be.\p"
-	.string "The world created, the Original One\n"
-	.string "took to unyielding sleep…$"
+	.string "Los dos seres desearon, y de ellos\n"
+	.string "nació la materia.\p"
+	.string "Los tres seres vivos desearon, y de\n"
+	.string "ellos nació el espíritu.\p"
+	.string "Ya creado el mundo, el Ser Original\n"
+	.string "se sumió en un profundo sueño…$"
 
 CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutTheOriginalStoryBack, MSGBOX_DEFAULT
@@ -279,29 +278,29 @@ CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutTheOriginalStoryBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNTheOriginalStory2::
-	.string "From itself, two beings the Original\n"
-	.string "One did make.\p"
-	.string "Time started to spin. Space began to\n"
-	.string "expand.\p"
-	.string "From itself again, three living things\n"
-	.string "the Original One did make.\p"
-	.string "…Would you like to keep reading?$"
+	.string "De sí mismo, dos seres creó el Ser\n"
+	.string "Original.\p"
+	.string "El tiempo empezó a girar. El espacio\n"
+	.string "comenzó a expandirse.\p"
+	.string "De sí mismo de nuevo, tres seres\n"
+	.string "vivos creó el Ser Original.\p"
+	.string "… ¿Quieres seguir leyendo?$"
 
 CanalaveCity_Library_F3_Text_SNTheOriginalStory1::
-	.string "In the beginning, there was only a\n"
-	.string "churning turmoil of chaos.\p"
-	.string "At the heart of chaos, where all things\n"
-	.string "became one, appeared an egg.\p"
-	.string "Having tumbled from the vortex, the\n"
-	.string "Egg gave rise to the Original One.\p"
-	.string "…Would you like to keep reading?$"
+	.string "Al principio solo existía un\n"
+	.string "agitado torbellino de caos.\p"
+	.string "En el corazón del caos, donde todo\n"
+	.string "era uno, apareció un huevo.\p"
+	.string "Tras surgir de la vorágine, del\n"
+	.string "Huevo nació el Ser Original.\p"
+	.string "… ¿Quieres seguir leyendo?$"
 
 CanalaveCity_Library_F3_Text_SNAskReadTheOriginalStory::
-	.string "This ancient book is titled “The\n"
-	.string "Original Story.” Want to read it?$"
+	.string "Este antiguo libro se titula “La\n"
+	.string "historia original”. ¿Lo lees?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign10::
 	goto CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory
@@ -320,18 +319,18 @@ CanalaveCity_Library_F3_EventScript_SNBookHorrificMyth::
 	end
 
 CanalaveCity_Library_F3_Text_SNHorrificMyth::
-	.string "Look not into the Pokémon's eyes.\p"
-	.string "In but an instant, you'll have no\n"
-	.string "recollection of who you are.\p"
-	.string "Return home, but how? When there is\n"
-	.string "nothing to remember?\p"
-	.string "Dare not touch the Pokémon's body.\p"
-	.string "In but three short days, all emotions\n"
-	.string "will drain away.\p"
-	.string "Above all, above all, harm not the\n"
+	.string "No mires a los ojos al Pokémon.\p"
+	.string "En un instante, olvidarás por\n"
+	.string "completo quién eres.\p"
+	.string "¿Cómo volver a casa, cuando ya no\n"
+	.string "queda nada que recordar?\p"
+	.string "No toques el cuerpo del Pokémon.\p"
+	.string "En tres breves días, toda emoción\n"
+	.string "se desvanecerá.\p"
+	.string "Sobre todo, jamás hagas daño al\n"
 	.string "Pokémon.\p"
-	.string "In a scant five days, the offender will\n"
-	.string "grow immobile in entirety.$"
+	.string "En apenas cinco días, el agresor\n"
+	.string "quedará inmóvil por completo.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookHorrificMyth_Back::
 	msgbox CanalaveCity_Library_F3_Text_SNPutHorrificMythBack, MSGBOX_DEFAULT
@@ -339,11 +338,11 @@ CanalaveCity_Library_F3_EventScript_SNBookHorrificMyth_Back::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutHorrificMythBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_Text_SNAskReadHorrificMyth::
-	.string "This book is titled “A Horrific Myth.”\n"
-	.string "Want to read it?$"
+	.string "Este libro se titula “Un mito\n"
+	.string "terrible”. ¿Quieres leerlo?$"
 
 CanalaveCity_Library_F3_EventScript_PtSign12::
 	goto CanalaveCity_Library_F3_EventScript_SNBookHorrificMyth
@@ -368,7 +367,7 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories::
 	end
 
 CanalaveCity_Library_F3_Text_SNPutSinnohFolkStoriesBack::
-	.string "{PLAYER} put the book back.$"
+	.string "{PLAYER} dejó el libro en su sitio.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_3::
 	msgbox CanalaveCity_Library_F3_Text_SNSinnohFolkStory3, MSGBOX_DEFAULT
@@ -376,13 +375,13 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_3::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory3::
-	.string "“Sinnoh Folk Story 3”\p"
-	.string "There once were Pokémon that became\n"
-	.string "very close to humans.\p"
-	.string "There once were humans and Pokémon\n"
-	.string "that ate together at the same table.\p"
-	.string "It was a time when there existed no\n"
-	.string "differences to distinguish the two.$"
+	.string "“Cuento popular de Sinnoh 3”\p"
+	.string "Hubo una vez Pokémon que llegaron a\n"
+	.string "estar muy unidos a los humanos.\p"
+	.string "Hubo una vez humanos y Pokémon que\n"
+	.string "comían juntos en la misma mesa.\p"
+	.string "Fue una época en la que no había\n"
+	.string "diferencias que los distinguieran.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_2::
 	msgbox CanalaveCity_Library_F3_Text_SNSinnohFolkStory2, MSGBOX_DEFAULT
@@ -390,12 +389,12 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_2::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory2::
-	.string "“Sinnoh Folk Story 2”\p"
-	.string "There lived a Pokémon in a forest.\p"
-	.string "In the forest, the Pokémon shed its\n"
-	.string "hide to sleep as a human.\p"
-	.string "Awakened, the human dons the Pokémon\n"
-	.string "hide to roam villages.$"
+	.string "“Cuento popular de Sinnoh 2”\p"
+	.string "Vivía un Pokémon en un bosque.\p"
+	.string "Allí, el Pokémon se quitaba la piel\n"
+	.string "para dormir como un humano.\p"
+	.string "Al despertar, el humano se ponía la\n"
+	.string "piel del Pokémon y recorría aldeas.$"
 
 CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_1::
 	msgbox CanalaveCity_Library_F3_Text_SNSinnohFolkStory1, MSGBOX_DEFAULT
@@ -403,35 +402,35 @@ CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories_1::
 	end
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStory1::
-	.string "“Sinnoh Folk Story 1”\p"
-	.string "Pick clean the bones of Pokémon\n"
-	.string "caught in the sea or stream.\p"
-	.string "Thank them for the meals they provide,\n"
-	.string "and pick their bones clean.\p"
-	.string "When the bones are as clean as can be,\n"
-	.string "set them free in the water from\p"
-	.string "which they came.\p"
-	.string "The Pokémon will return, fully fleshed,\n"
-	.string "and it begins anew.$"
+	.string "“Cuento popular de Sinnoh 1”\p"
+	.string "Limpia bien las espinas del Pokémon\n"
+	.string "pescado en el mar o en el río.\p"
+	.string "Agradécele el alimento que te da y\n"
+	.string "deja sus espinas bien limpias.\p"
+	.string "Cuando no quede ni rastro en ellas,\n"
+	.string "devuélvelas al agua de la que\p"
+	.string "vinieron.\p"
+	.string "El Pokémon regresará con toda su\n"
+	.string "carne, y todo volverá a empezar.$"
 
 CanalaveCity_Library_F3_Text_SNExit::
-	.string "EXIT$"
+	.string "SALIR$"
 
 CanalaveCity_Library_F3_Text_SNPart3::
-	.string "PART 3$"
+	.string "PARTE 3$"
 
 CanalaveCity_Library_F3_Text_SNPart2::
-	.string "PART 2$"
+	.string "PARTE 2$"
 
 CanalaveCity_Library_F3_Text_SNPart1::
-	.string "PART 1$"
+	.string "PARTE 1$"
 
 CanalaveCity_Library_F3_Text_SNReadWhichStory::
-	.string "Which story would you like to read?$"
+	.string "¿Qué relato te gustaría leer?$"
 
 CanalaveCity_Library_F3_Text_SNSinnohFolkStories::
-	.string "This book is titled “Sinnoh Folk\n"
-	.string "Stories.”$"
+	.string "Este libro se titula “Cuentos\n"
+	.string "populares de Sinnoh”.$"
 
 CanalaveCity_Library_F3_EventScript_PtSign14::
 	goto CanalaveCity_Library_F3_EventScript_SNBookSinnohFolkStories
@@ -442,9 +441,9 @@ CanalaveCity_Library_F3_EventScript_PtSign15::
 	end
 
 CanalaveCity_Library_F3_Text_PtSign15::
-	.string "On this floor, you will find many books\n"
-	.string "on the myths and legends of\p"
-	.string "the Sinnoh region.$"
+	.string "En esta planta encontrarás muchos\n"
+	.string "libros sobre mitos y leyendas de\p"
+	.string "la región de Sinnoh.$"
 
 CanalaveCity_Library_F3_EventScript_PtSign16::
 	goto CanalaveCity_Library_F3_EventScript_SNBookTheOriginalStory

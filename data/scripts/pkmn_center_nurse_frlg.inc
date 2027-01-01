@@ -77,18 +77,19 @@ Movement_Bow::
 	step_end
 
 Text_WelcomeWantToHealPkmn_Frlg::
-	.string "Welcome to our Pokémon CENTER!\p"
-	.string "Would you like me to heal your\n"
-	.string "Pokémon back to perfect health?$"
+	.string "¡Te damos la bienvenida al\n"
+	.string "Centro Pokémon!\p"
+	.string "¿Quieres que cure a tus Pokémon\n"
+	.string "y les devuelva la salud?$"
 
 Text_TakeYourPkmnForFewSeconds_Frlg::
-	.string "Okay, I'll take your Pokémon for a\n"
-	.string "few seconds.$"
+	.string "Muy bien, me quedo con tus\n"
+	.string "Pokémon unos segundos.$"
 
 Text_WeHopeToSeeYouAgain_Frlg::
-	.string "We hope to see you again!$"
+	.string "¡Esperamos volver a verte!$"
 
 Text_RestoredPkmnToFullHealth_Frlg::
-	.string "Thank you for waiting.\n"
-	.string "We've restored your Pokémon to\l"
-	.string "full health.$"
+	.string "Gracias por esperar.\n"
+	.string "Tus Pokémon han recuperado\l"
+	.string "toda su salud.$"

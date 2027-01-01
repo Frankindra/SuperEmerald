@@ -17,9 +17,9 @@
 
 static const u8 *const sDefaultTraderNames[NUM_TRADER_ITEMS] =
 {
-    COMPOUND_STRING("Tristan"),
-    COMPOUND_STRING("Philip"),
-    COMPOUND_STRING("Dennis"),
+    COMPOUND_STRING("Tristán"),
+    COMPOUND_STRING("Felipe"),
+    COMPOUND_STRING("Dionisio"),
     COMPOUND_STRING("ROBERTO"),
 };
 

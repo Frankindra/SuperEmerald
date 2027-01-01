@@ -103,8 +103,8 @@ VictoryRoad_1F_EventScript_EntranceWallyGreeting::
 	end
 
 VictoryRoad_1F_Text_WallyGreeting:
-	.string "Hi, {PLAYER}! I was hoping to see\n"
-	.string "you here!$"
+	.string "¡Hola, {PLAYER}! ¡Esperaba verte\n"
+	.string "por aquí!$"
 
 @ This Wally appears and remains at the exit after the Hall of Fame is entered
 VictoryRoad_1F_EventScript_ExitWally::
@@ -146,103 +146,106 @@ VictoryRoad_1F_EventScript_Katelynn::
 	end
 
 VictoryRoad_1F_Text_WallyNotGoingToLoseAnymore:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! {PLAYER}!\p"
-	.string "I bet you're surprised to see me here!\p"
-	.string "I made it all the way here, and it's\n"
-	.string "all thanks to you!\p"
-	.string "{PLAYER}, losing to you that time\n"
-	.string "made me stronger!\p"
-	.string "But I'm not going to lose anymore!\p"
-	.string "I'm going to win! For the Pokémon who\n"
-	.string "gave me courage and strength!\p"
-	.string "Okay… Here I come!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\p"
+	.string "¡Seguro que te sorprende verme!\p"
+	.string "¡He llegado hasta aquí, y todo es\n"
+	.string "gracias a ti!\p"
+	.string "¡{PLAYER}, perder contra ti aquella\n"
+	.string "vez me hizo más fuerte!\p"
+	.string "¡Pero ya no pienso volver a perder!\p"
+	.string "¡Voy a ganar! ¡Por los Pokémon que\n"
+	.string "me dieron valor y fuerza!\p"
+	.string "¡Vale… allá voy!$"
 
 VictoryRoad_1F_Text_WallyEntranceDefeat:
-	.string "Wow!\n"
-	.string "{PLAYER}, you are strong, after all!$"
+	.string "¡Vaya!\n"
+	.string "¡{PLAYER}, sí que eres fuerte!$"
 
 VictoryRoad_1F_Text_WallyPostEntranceBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I couldn't beat you today,\n"
-	.string "{PLAYER}, but one of these days, I'll\l"
-	.string "catch up to you!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hoy no he podido vencerte,\n"
+	.string "{PLAYER}, ¡pero algún día lograré\l"
+	.string "alcanzarte!$"
 
 VictoryRoad_1F_Text_WallyIntro:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! {PLAYER}!\p"
-	.string "I've gotten stronger since that last\n"
-	.string "time! I wanted to show you, {PLAYER}!\p"
-	.string "Okay… Here I come!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\p"
+	.string "¡Me he hecho más fuerte desde la\n"
+	.string "última vez! ¡Quería que lo vieras,\l"
+	.string "{PLAYER}!\p"
+	.string "¡Vale… allá voy!$"
 
 VictoryRoad_1F_Text_WallyDefeat:
-	.string "Wow!\n"
-	.string "{PLAYER}, you are strong, after all!$"
+	.string "¡Vaya!\n"
+	.string "¡{PLAYER}, sí que eres fuerte!$"
 
 VictoryRoad_1F_Text_WallyPostBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Wally:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I couldn't beat you this time,\n"
-	.string "too… But one of these days, {PLAYER},\l"
-	.string "I'm going to catch up to you…\p"
-	.string "I think I need to train somewhere\n"
-	.string "new, where nobody knows my team.\p"
-	.string "If you ever leave Hoenn, keep an eye\n"
-	.string "out for me. I'll be getting stronger!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Blasco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tampoco he podido ganarte\n"
+	.string "esta vez… Pero algún día, {PLAYER},\l"
+	.string "lograré alcanzarte…\p"
+	.string "Creo que debo entrenar en algún\n"
+	.string "lugar nuevo, donde nadie conozca a\l"
+	.string "mi equipo.\p"
+	.string "Si sales de Hoenn alguna vez, no me\n"
+	.string "pierdas de vista. ¡Me haré fuerte!$"
 
 VictoryRoad_1F_Text_EdgarIntro:
-	.string "I've made it this far a couple times,\n"
-	.string "but the last stretch is so long…$"
+	.string "Ya he llegado hasta aquí un par\n"
+	.string "de veces, pero el último tramo es\l"
+	.string "tan largo…$"
 
 VictoryRoad_1F_Text_EdgarDefeat:
-	.string "My dream ends here again…$"
+	.string "Mi sueño vuelve a acabar aquí…$"
 
 VictoryRoad_1F_Text_EdgarPostBattle:
-	.string "You've made it this far. Keep the\n"
-	.string "momentum going and become the\l"
-	.string "champion! If anyone can, it's you!$"
+	.string "Has llegado hasta aquí. ¡Sigue así\n"
+	.string "y hazte con el título de Campeón!\l"
+	.string "¡Si alguien puede hacerlo, eres tú!$"
 
 VictoryRoad_1F_Text_AlbertIntro:
-	.string "I didn't come all this way to lose now.\n"
-	.string "That possibility doesn't exist!$"
+	.string "No he llegado tan lejos para perder\n"
+	.string "ahora. ¡Esa opción no existe!$"
 
 VictoryRoad_1F_Text_AlbertDefeat:
-	.string "Impossible…\n"
-	.string "I lost?$"
+	.string "Imposible…\n"
+	.string "¿He perdido?$"
 
 VictoryRoad_1F_Text_AlbertPostBattle:
-	.string "I lost here…\p"
-	.string "That means I lack the qualifications\n"
-	.string "to become the champion…$"
+	.string "He perdido aquí…\p"
+	.string "Eso significa que aún no estoy a la\n"
+	.string "altura para ser Campeón…$"
 
 VictoryRoad_1F_Text_HopeIntro:
-	.string "This seemingly infinite and harsh road\n"
-	.string "lives up to its name of VICTORY.$"
+	.string "Este camino duro e interminable\n"
+	.string "hace honor a su nombre de VICTORIA.$"
 
 VictoryRoad_1F_Text_HopeDefeat:
-	.string "Your battle style is fantastic…$"
+	.string "Tu estilo de combate es fantástico…$"
 
 VictoryRoad_1F_Text_HopePostBattle:
-	.string "You seem to have the potential for\n"
-	.string "becoming the champion.$"
+	.string "Parece que tienes potencial para\n"
+	.string "convertirte en Campeón.$"
 
 VictoryRoad_1F_Text_QuincyIntro:
-	.string "What is the Victory Road?\n"
-	.string "I'll tell you if you win!$"
+	.string "¿Qué es la Calle Victoria?\n"
+	.string "¡Te lo diré si me ganas!$"
 
 VictoryRoad_1F_Text_QuincyDefeat:
-	.string "Okay!\n"
-	.string "Well done!$"
+	.string "¡Vale!\n"
+	.string "¡Bien hecho!$"
 
 VictoryRoad_1F_Text_QuincyPostBattle:
-	.string "Getting through here safely--that's\n"
-	.string "the final test for any trainer aiming\l"
-	.string "to become the Pokémon champion.\p"
-	.string "That's why it's called the VICTORY\n"
-	.string "ROAD.$"
+	.string "Superarla sano y salvo: esa es la\n"
+	.string "prueba final para todo Entrenador\l"
+	.string "que aspire a ser Campeón Pokémon.\p"
+	.string "Por eso se llama CALLE\n"
+	.string "VICTORIA.$"
 
 VictoryRoad_1F_Text_KatelynnIntro:
-	.string "I have nothing to say to anyone\n"
-	.string "that's come this far. Come on!$"
+	.string "No tengo nada que decir a quien\n"
+	.string "haya llegado tan lejos. ¡Adelante!$"
 
 VictoryRoad_1F_Text_KatelynnDefeat:
-	.string "This is a disgrace…$"
+	.string "Qué vergüenza…$"
 
 VictoryRoad_1F_Text_KatelynnPostBattle:
-	.string "Humph, go right on ahead.\n"
-	.string "See if I care.$"
+	.string "Bah, sigue adelante.\n"
+	.string "Como si me importara.$"

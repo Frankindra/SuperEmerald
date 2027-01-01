@@ -36,10 +36,10 @@ SootopolisCity_PokemonCenter_1F_EventScript_MetChampion::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_MetChampion:
-	.string "You beat Wallace here in town,\n"
-	.string "then Steven at the LEAGUE?\p"
-	.string "Wait till I tell my grandson who\n"
-	.string "I met at the Pokémon CENTER!$"
+	.string "¿Venciste a Plubio aquí y luego a\n"
+	.string "Máximo en la LIGA?\p"
+	.string "¡Espera a que le cuente a mi nieto\n"
+	.string "a quién conocí en el CENTRO POKÉMON!$"
 
 SootopolisCity_PokemonCenter_1F_EventScript_Woman::
 	lock
@@ -56,26 +56,28 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "Wallace is rumored to be one of the\n"
-	.string "toughest trainers in all of Hoenn.\p"
-	.string "He leads this town's gym.\p"
-	.string "But the champion… They say he's\n"
-	.string "even stronger than Wallace.\p"
-	.string "How strong could he be?$"
+	.string "Se rumorea que Plubio es uno de los\n"
+	.string "Entrenadores más duros de Hoenn.\p"
+	.string "Dirige el Gimnasio de esta ciudad.\p"
+	.string "Pero el Campeón… Dicen que es aún\n"
+	.string "más fuerte que Plubio.\p"
+	.string "¿Cómo de fuerte será?$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
-	.string "Everyone in town has taken refuge\n"
-	.string "and won't come out of their homes.\p"
-	.string "Even I would rather not venture\n"
-	.string "outside.$"
+	.string "Todo el mundo en la ciudad se ha\n"
+	.string "refugiado y no sale de sus casas.\p"
+	.string "Hasta yo prefiero no aventurarme\n"
+	.string "a salir fuera.$"
 
 SootopolisCity_PokemonCenter_1F_Text_AlwaysBeFriendsWithPokemon:
-	.string "Whenever, wherever, and whatever\n"
-	.string "happens, I will always be friends with\l"
+	.string "Siempre, donde sea y pase lo que\n"
+	.string "pase, siempre seré amigo de los\l"
 	.string "Pokémon.\p"
-	.string "Because it's fun to be with Pokémon!$"
+	.string "¡Porque es divertido estar con\l"
+	.string "ellos!$"
 
 SootopolisCity_PokemonCenter_1F_Text_ArentPokemonOurFriends:
-	.string "Aren't Pokémon our friends?\p"
-	.string "Why are they going wild this way?$"
+	.string "¿Acaso los Pokémon no son amigos\n"
+	.string "nuestros?\p"
+	.string "¿Por qué se descontrolan así?$"
 

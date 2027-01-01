@@ -10,12 +10,13 @@ RustboroCity_House2_EventScript_LittleGirl::
 	end
 
 RustboroCity_House2_Text_TrainerSchoolExcellent:
-	.string "The trainer's SCHOOL is excellent.\p"
-	.string "If you study there, you could even\n"
-	.string "become a gym leader.$"
+	.string "La ESCUELA de Entrenadores es\n"
+	.string "estupenda.\p"
+	.string "Si estudias allí, hasta podrías\n"
+	.string "llegar a ser Líder de Gimnasio.$"
 
 RustboroCity_House2_Text_RoxanneKnowsALot:
-	.string "Roxanne, the gym leader, really knows\n"
-	.string "a lot about Pokémon.\p"
-	.string "She's really strong, too!$"
+	.string "Petra, la Líder del Gimnasio, sabe\n"
+	.string "muchísimo sobre Pokémon.\p"
+	.string "¡Y también es muy fuerte!$"
 

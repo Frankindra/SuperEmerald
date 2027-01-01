@@ -287,164 +287,164 @@ TrainerHill_Entrance_Pokemart_Expanded:
 	pokemartlistend
 
 TrainerHill_Entrance_Text_StillGettingReady:
-	.string "This is the Trainer Hill where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "trainers.\p"
-	.string "Unfortunately, we're still getting\n"
-	.string "things ready. Please come back later!$"
+	.string "Esto es la Colina Desafío, donde\n"
+	.string "puedes disfrutar de combates dobles\l"
+	.string "contra muchos entrenadores.\p"
+	.string "Por desgracia, aún estamos con los\n"
+	.string "preparativos. ¡Vuelve más tarde!$"
 
 TrainerHill_Entrance_Text_WelcomeToTrainerHill:
-	.string "Welcome!\p"
-	.string "This is the Trainer Hill where\n"
-	.string "you may enjoy tag battles with many\l"
-	.string "trainers!$"
+	.string "¡Te damos la bienvenida!\p"
+	.string "¡Esto es la Colina Desafío, donde\n"
+	.string "podrás disfrutar de combates dobles\l"
+	.string "contra muchos entrenadores!$"
 
 TrainerHill_Entrance_Text_SaveGameBeforeEnter:
-	.string "Is this your first visit here?\p"
-	.string "Before you enter, please save\n"
-	.string "your game.$"
+	.string "¿Es la primera vez que vienes?\p"
+	.string "Antes de entrar, por favor, guarda\n"
+	.string "la partida.$"
 
 TrainerHill_Entrance_Text_TrainersUpToFloorX:
-	.string "Let's see…\n"
-	.string "The trainers here now are…\p"
-	.string "Up to floor no. {STR_VAR_1}.$"
+	.string "A ver…\n"
+	.string "Los entrenadores actuales están…\p"
+	.string "Hasta la planta núm. {STR_VAR_1}.$"
 
 TrainerHill_Entrance_Text_TrainersInEveryRoom:
-	.string "Let's see…\n"
-	.string "The trainers here now are…\p"
-	.string "There appear to be trainers gathered\n"
-	.string "in every room.$"
+	.string "A ver…\n"
+	.string "Los entrenadores actuales están…\p"
+	.string "Parece que hay entrenadores\n"
+	.string "reunidos en todas las salas.$"
 
 TrainerHill_Entrance_Text_LikeToChallengeTrainers:
-	.string "Would you like to challenge the\n"
-	.string "waiting trainers?$"
+	.string "¿Quieres desafiar a los\n"
+	.string "entrenadores que esperan?$"
 
 TrainerHill_Entrance_Text_TimeProgessGetSetGo:
-	.string "I will time your progress.\n"
-	.string "Best of luck!\p"
-	.string "On your marks…\p"
-	.string "Get set…\p"
-	.string "Go!$"
+	.string "Cronometraré tu recorrido.\n"
+	.string "¡Mucha suerte!\p"
+	.string "Preparados…\p"
+	.string "Listos…\p"
+	.string "¡Ya!$"
 
 TrainerHill_Entrance_Text_PleaseVisitUsAgain:
-	.string "Please do visit us again!$"
+	.string "¡Por favor, vuelve a visitarnos!$"
 
 TrainerHill_Entrance_Text_TooBadTremendousEffort:
-	.string "That was too bad.\p"
-	.string "I think you put in a tremendous\n"
-	.string "effort in your battling.\p"
-	.string "Please come back and try again!$"
+	.string "Qué lástima.\p"
+	.string "Creo que te has esforzado mucho\n"
+	.string "en tus combates.\p"
+	.string "¡Vuelve e inténtalo de nuevo!$"
 
 TrainerHill_Entrance_Text_HopeYouGiveItYourBest:
-	.string "I hope you give it your best.$"
+	.string "Espero que lo des todo.$"
 
 TrainerHill_Entrance_Text_MovedReceptionHereForSwitch:
-	.string "When the trainers switch places,\n"
-	.string "the movement can be hectic.\p"
-	.string "To avoid the stampede, we moved\n"
-	.string "the reception counter here.\p"
-	.string "I'm sorry for the inconvenience.$"
+	.string "Cuando los entrenadores cambian de\n"
+	.string "sitio, hay mucho ajetreo.\p"
+	.string "Para evitar aglomeraciones, movimos\n"
+	.string "el mostrador de recepción aquí.\p"
+	.string "Disculpa las molestias.$"
 
 TrainerHill_Entrance_Text_ThankYouForPlaying:
-	.string "Thank you for playing!$"
+	.string "¡Gracias por jugar!$"
 
 TrainerHill_Entrance_Text_ExplainTrainerHill:
-	.string "Here at the Trainer Hill, we conduct\n"
-	.string "an event called the Time Attack.\p"
-	.string "It is a race that measures how long\n"
-	.string "you take to reach our owner on\l"
-	.string "the rooftop from this counter.\p"
-	.string "The fastest times are posted on\n"
-	.string "the Time Board--try competing with\l"
-	.string "your friends.\p"
-	.string "In trainer battles along the way,\n"
-	.string "neither Exp. Points nor money will\l"
-	.string "be awarded.$"
+	.string "Aquí, en la Colina Desafío, hacemos\n"
+	.string "una prueba llamada Contrarreloj.\p"
+	.string "Es una carrera que mide cuánto\n"
+	.string "tardas en llegar desde aquí hasta\l"
+	.string "nuestro dueño en la azotea.\p"
+	.string "Los mejores tiempos salen en la\n"
+	.string "Tabla de Tiempos: ¡compite con\l"
+	.string "tus amigos!\p"
+	.string "En los combates del recorrido no\n"
+	.string "recibirás ni Puntos de Exp. ni\l"
+	.string "dinero.$"
 
 @ Unused
 TrainerHill_Entrance_Text_NeedAtLeastTwoPokemon:
-	.string "Oh, I'm sorry, but you appear to have\n"
-	.string "only one Pokémon with you.\p"
-	.string "You will need at least two Pokémon\n"
-	.string "to enter this event.$"
+	.string "Lo siento, pero parece que solo\n"
+	.string "llevas un Pokémon contigo.\p"
+	.string "Necesitarás al menos dos Pokémon\n"
+	.string "para participar en esta prueba.$"
 
 TrainerHill_Roof_Text_YouFinallyCameBravo:
-	.string "Hm! Hm!\p"
-	.string "You finally came!\n"
-	.string "Yes, you have arrived!\p"
-	.string "Wait! Don't say it!\n"
-	.string "I know why you came all the way\l"
-	.string "here by yourself!\p"
-	.string "You wanted to see me, the owner\n"
-	.string "of the Trainer Hill, because…\p"
-	.string "You want to form a tag team with me!\n"
-	.string "Wa-hoo!\p"
-	.string "…Uh?\n"
-	.string "That's not it?\p"
-	.string "Anyway, I watched you on your way up.\n"
-	.string "Marvelous battling! Bravo, indeed!$"
+	.string "¡Mmm, mmm!\p"
+	.string "¡Por fin has venido!\n"
+	.string "¡Sí, has llegado!\p"
+	.string "¡Espera! ¡No digas nada!\n"
+	.string "¡Sé por qué has subido hasta aquí\l"
+	.string "por tu propia cuenta!\p"
+	.string "Querías verme a mí, el dueño\n"
+	.string "de la Colina Desafío, porque…\p"
+	.string "¡Quieres hacer pareja conmigo!\n"
+	.string "¡Yuju!\p"
+	.string "¿Eh…?\n"
+	.string "¿No es eso?\p"
+	.string "En fin, te vi subir hasta aquí.\n"
+	.string "¡Combates de maravilla! ¡Bravo!$"
 
 TrainerHill_Roof_Text_HaveTheMostMarvelousGift:
-	.string "For a marvelous someone like you,\n"
-	.string "I have the most marvelous gift!$"
+	.string "Para alguien tan genial como tú,\n"
+	.string "¡tengo un regalo maravilloso!$"
 
 TrainerHill_Roof_Text_FullUpBeBackLaterForThis:
-	.string "Oh, no, full up with things!\n"
-	.string "You'll be back later for this!$"
+	.string "¡Oh, no, vas hasta arriba de cosas!\n"
+	.string "¡Vuelve más tarde a por esto!$"
 
 TrainerHill_Roof_Text_GotHereMarvelouslyQuickly:
-	.string "Oh, hold on here! Did you possibly get\n"
-	.string "here marvelously quickly?\p"
-	.string "How splendid! You needn't have\n"
-	.string "hurried so to see me!\p"
-	.string "That is so delightful. I'll have the Time\n"
-	.string "Board at the reception updated!$"
+	.string "¡Un momento! ¿Acaso has llegado\n"
+	.string "aquí a una velocidad asombrosa?\p"
+	.string "¡Qué espléndido! ¡No hacía falta\n"
+	.string "correr tanto para verme!\p"
+	.string "Qué alegría. ¡Haré que actualicen\n"
+	.string "la Tabla de Tiempos de recepción!$"
 
 TrainerHill_Roof_Text_YouWerentVeryQuick:
-	.string "But, oh…\n"
-	.string "You weren't very quick getting here.$"
+	.string "Pero, vaya…\n"
+	.string "Has tardado bastante en llegar.$"
 
 TrainerHill_Roof_Text_ArriveZippierNextTime:
-	.string "Perhaps it would please me more if you\n"
-	.string "arrived zippier next time.\p"
-	.string "Then, I should be pleased to form\n"
-	.string "a tag team with you!\p"
-	.string "Until we meet again, amigo!$"
+	.string "Quizá me alegraría más si la próxima\n"
+	.string "vez llegaras con más brío.\p"
+	.string "¡Entonces estaría encantado de\n"
+	.string "hacer pareja contigo!\p"
+	.string "¡Hasta la próxima, amigo!$"
 
 @ Unused
 TrainerHill_Roof_Text_BuiltTrainerHillToFindPartner:
-	.string "I had the Trainer Hill built for but\n"
-	.string "one reason and one only!\p"
-	.string "To find the most suitable partner\n"
-	.string "with whom I may form a tag team!$"
+	.string "¡Mandé construir la Colina Desafío\n"
+	.string "por una única y exclusiva razón!\p"
+	.string "¡Encontrar al compañero ideal con\n"
+	.string "quien formar una pareja de combate!$"
 
 TrainerHill_Entrance_Text_ChallengeTime:
-	.string "{STR_VAR_1} min. {STR_VAR_2}.{STR_VAR_3} sec.$"
+	.string "{STR_VAR_1} min. {STR_VAR_2},{STR_VAR_3} seg.$"
 
 TrainerHill_Entrance_Text_WhatSortOfTrainersAreAhead:
-	.string "Who knows what sort of trainers\n"
-	.string "and Pokémon combos are ahead?\p"
-	.string "All I know is that I'll knock aside\n"
-	.string "anyone that stands in my way!$"
+	.string "¿Quién sabe qué clase de parejas de\n"
+	.string "entrenadores y Pokémon nos esperan?\p"
+	.string "¡Solo sé que barreré a cualquiera\n"
+	.string "que se interponga en mi camino!$"
 
 TrainerHill_Entrance_Text_CantWaitToTestTheWaters:
-	.string "I heard tough trainers come to this\n"
-	.string "Trainer Hill from all over.\p"
-	.string "I can't wait to test the waters!\p"
-	.string "I'll knock aside anyone that stands\n"
-	.string "in my way!$"
+	.string "He oído que a la Colina Desafío\n"
+	.string "vienen grandes entrenadores.\p"
+	.string "¡Qué ganas de ponerme a prueba!\p"
+	.string "¡Barreré a cualquiera que se\n"
+	.string "interponga en mi camino!$"
 
 TrainerHill_Entrance_Text_FriendsTryingToReachTimeBoardTop:
-	.string "Do you see the Time Board over there?\p"
-	.string "My friends and I are trying to see who\n"
-	.string "can reach the top in the least time.$"
+	.string "¿Ves esa Tabla de Tiempos de allí?\p"
+	.string "Mis amigos y yo competimos por ver\n"
+	.string "quién llega arriba en menos tiempo.$"
 
 TrainerHill_Entrance_Text_DoYouKnowWhenTheyOpen:
-	.string "Do you know when they're opening\n"
-	.string "this place up?\p"
-	.string "I'm waiting here to be the first\n"
-	.string "challenger ever!$"
+	.string "¿Sabes cuándo van a abrir este\n"
+	.string "sitio?\p"
+	.string "¡Estoy esperando aquí para ser el\n"
+	.string "primer aspirante de la historia!$"
 
 TrainerHill_Elevator_Text_ReturnToReception:
-	.string "Would you like to return to\n"
-	.string "the reception counter?$"
+	.string "¿Quieres volver al mostrador\n"
+	.string "de recepción?$"

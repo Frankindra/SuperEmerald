@@ -10,15 +10,15 @@ PetalburgCity_House2_EventScript_SchoolKid::
 	end
 
 PetalburgCity_House2_Text_NormanBecameGymLeader:
-	.string "Norman became our town's new\n"
-	.string "gym leader.\p"
-	.string "I think he called his family over from\n"
-	.string "somewhere far away.$"
+	.string "Norman se convirtió en el nuevo\n"
+	.string "Líder de Gimnasio de la ciudad.\p"
+	.string "Creo que hizo venir a su familia\n"
+	.string "desde un lugar muy lejano.$"
 
 PetalburgCity_House2_Text_BattledNormanOnce:
-	.string "I battled Norman once, but, whew,\n"
-	.string "he was way too strong.\p"
-	.string "How would I put it?\p"
-	.string "I just got the feeling that he\n"
-	.string "lives for Pokémon.$"
+	.string "Una vez combatí contra Norman,\n"
+	.string "pero, uf, era demasiado fuerte.\p"
+	.string "¿Cómo lo diría yo?\p"
+	.string "Me dio la sensación de que vive\n"
+	.string "por y para los Pokémon.$"
 

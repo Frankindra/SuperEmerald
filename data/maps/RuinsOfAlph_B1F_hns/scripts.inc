@@ -10,8 +10,8 @@ RuinsOfAlph_B1F_EventScript_Hiker::
 	end
 
 RuinsOfAlph_B1F_Text_Hiker::
-	.string "This is a big room, but there's\n"
-	.string "nothing here.$"
+	.string "Es una sala enorme, pero aquí\n"
+	.string "no hay nada.$"
 
 RuinsOfAlph_B1F_EventScript_Gramps::
 	lock
@@ -21,10 +21,10 @@ RuinsOfAlph_B1F_EventScript_Gramps::
 	end
 
 RuinsOfAlph_B1F_Text_Gramps::
-	.string "Ancient buildings are often\n"
-	.string "tombs of kings.\p"
-	.string "Like the pyramids, for\n"
-	.string "instance.$"
+	.string "Las construcciones antiguas suelen\n"
+	.string "ser tumbas de reyes.\p"
+	.string "Como las pirámides, por\n"
+	.string "ejemplo.$"
 
 RuinsOfAlph_B1F_EventScript_Teacher::
 	lock
@@ -34,10 +34,10 @@ RuinsOfAlph_B1F_EventScript_Teacher::
 	end
 
 RuinsOfAlph_B1F_Text_Teacher::
-	.string "This place has a mystical\n"
-	.string "quality to it.\p"
-	.string "It feels sort of ethereal\n"
-	.string "even.$"
+	.string "Este lugar tiene un aire\n"
+	.string "místico.\p"
+	.string "Resulta hasta un poco\n"
+	.string "etéreo.$"
 
 RuinsOfAlph_PuzzleAndRewardChambers_EventScript_DomeFossil::
 	finditem ITEM_DOME_FOSSIL

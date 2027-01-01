@@ -75,13 +75,13 @@ static inline enum Gender SetQuickstartPlayerGender()
 static void CB2_SkipToNewGame(void)
 {
 #if FALSE // Super Emerald: was IS_FRLG
-    static const u8 sText_PlayerMale[] = _("RED");
-    static const u8 sText_PlayerFemale[] = _("LEAF");
-    static const u8 sText_Rival[] = _("BLUE");
+    static const u8 sText_PlayerMale[] = _("ROJO");
+    static const u8 sText_PlayerFemale[] = _("HOJA");
+    static const u8 sText_Rival[] = _("AZUL");
 #else
-    static const u8 sText_PlayerMale[] = _("BRENDAN");
-    static const u8 sText_PlayerFemale[] = _("MAY");
-    static const u8 sText_Rival[] = _("BLUE"); // Super Emerald: Kanto's rival, now Viridian Gym Leader
+    static const u8 sText_PlayerMale[] = _("BRUNO");
+    static const u8 sText_PlayerFemale[] = _("AURA");
+    static const u8 sText_Rival[] = _("AZUL"); // Super Emerald: Kanto's rival, now Viridian Gym Leader
 #endif  // IS_FRLG
 
     if (!UpdatePaletteFade())

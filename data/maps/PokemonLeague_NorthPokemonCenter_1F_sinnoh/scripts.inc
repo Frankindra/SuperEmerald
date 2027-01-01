@@ -62,8 +62,8 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_DoorGuard::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_GoForth::
-	.string "Trainer! Believe in yourself and your\n"
-	.string "Pokémon, and go forth!$"
+	.string "¡Entrenador! ¡Cree en ti y en tus\n"
+	.string "Pokémon, y sigue adelante!$"
 
 PokemonLeague_NorthPokemonCenter_1F_Movement_RightGuardOutOfWay::
 	walk_right
@@ -82,16 +82,16 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_NotAllBadges::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_HaventObtainedAllBadges::
-	.string "You haven't obtained all the badges.\p"
-	.string "If you're bound for the Pokémon\n"
-	.string "LEAGUE, you must return with them.$"
+	.string "Aún no tienes todas las medallas.\p"
+	.string "Si quieres entrar en la LIGA\n"
+	.string "POKéMON, debes volver con ellas.$"
 
 PokemonLeague_NorthPokemonCenter_1F_Text_MustHaveAllGymBadges::
-	.string "Beyond this point, only those trainers\n"
-	.string "who have collected all the gym badges\l"
-	.string "are permitted to enter.\p"
-	.string "Trainer, let us confirm that you have\n"
-	.string "all the gym badges.$"
+	.string "Más allá de este punto, solo pueden\n"
+	.string "pasar quienes hayan conseguido todas\l"
+	.string "las Medallas de Gimnasio.\p"
+	.string "Comprobemos si cuentas con todas\n"
+	.string "las Medallas de Gimnasio.$"
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_PlayerMoveToFrontFromLeft::
 	applymovement LOCALID_PLAYER, PokemonLeague_NorthPokemonCenter_1F_Movement_MoveToFrontFromLeft
@@ -130,29 +130,29 @@ PokemonLeague_NorthPokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_Text_PtNpc1::
-	.string "You will be facing the Elite Four of the\n"
-	.string "Pokémon League.\p"
-	.string "If you can't beat all four of them in a\n"
-	.string "row, you have to start from\p"
-	.string "the first one again.$"
+	.string "Vas a enfrentarte al Alto Mando de\n"
+	.string "la Liga Pokémon.\p"
+	.string "Si no consigues derrotar a los\n"
+	.string "cuatro seguidos, tendrás que\p"
+	.string "volver a empezar desde el primero.$"
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHACETRAINERF::
 	msgbox PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHACETRAINERF_Text, MSGBOX_NPC
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHACETRAINERF_Text::
-	.string "It doesn't matter if the going is slow.\p"
-	.string "Nor does it matter how many challenges\n"
-	.string "it takes.\p"
-	.string "I'm never giving up! Not until I beat\n"
-	.string "the Elite Four!$"
+	.string "No importa si avanzo despacio.\p"
+	.string "Tampoco importa cuántos intentos\n"
+	.string "me cueste.\p"
+	.string "¡Nunca me rendiré! ¡No hasta vencer\n"
+	.string "al Alto Mando!$"
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST::
 	msgbox PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text, MSGBOX_NPC
 	end
 
 PokemonLeague_NorthPokemonCenter_1F_EventScript_SNPtLEAGUENORTHGUITARIST_Text::
-	.string "What is the Pokémon League? Don't\n"
-	.string "take my word for it.\p"
-	.string "Take the challenge and experience it\n"
-	.string "for yourself!$"
+	.string "¿Qué es la Liga Pokémon? No te fíes\n"
+	.string "solo de mi palabra.\p"
+	.string "¡Acepta el desafío y experiméntalo\n"
+	.string "por tu cuenta!$"

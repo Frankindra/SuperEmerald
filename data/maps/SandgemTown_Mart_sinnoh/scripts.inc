@@ -10,16 +10,17 @@ SandgemTown_Mart_EventScript_PtNpc1::
 	end
 
 SandgemTown_Mart_Text_PtNpc1::
-	.string "If you come across a Pokémon you've\n"
-	.string "just gotta have, toss a Poké Ball!\p"
-	.string "Never leave home without one!$"
+	.string "Si te encuentras con un Pokémon\n"
+	.string "que quieres tener, ¡lánzale una\l"
+	.string "Poké Ball!\p"
+	.string "¡No salgas nunca de casa sin una!$"
 
 SandgemTown_Mart_EventScript_PtNpc2::
 	msgbox SandgemTown_Mart_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SandgemTown_Mart_Text_PtNpc2::
-	.string "If a Pokémon loses all its HP, it can't\n"
-	.string "battle anymore.\p"
-	.string "I'm buying lots of Potions to avoid\n"
-	.string "having that happen!$"
+	.string "Si un Pokémon pierde todos sus\n"
+	.string "PS, ya no puede combatir.\p"
+	.string "¡Voy a comprar un montón de\n"
+	.string "Pociones para evitar que pase!$"

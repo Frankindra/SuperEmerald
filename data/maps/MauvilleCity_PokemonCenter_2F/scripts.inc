@@ -23,10 +23,10 @@ MauvilleCity_PokemonCenter_2F_EventScript_Youngster::
 	end
 
 MauvilleCity_PokemonCenter_2F_Text_Youngster:
-	.string "Did you know that you can link battle\n"
-	.string "at the COLOSSEUM here?\p"
-	.string "They put up your record on the wall\n"
-	.string "for everyone to see.\p"
-	.string "It's embarrassing if you lose more\n"
-	.string "often than you win…$"
+	.string "¿Sabías que aquí puedes librar\n"
+	.string "combates en conexión en el COLISEO?\p"
+	.string "Cuelgan tu historial en la pared\n"
+	.string "para que todo el mundo lo vea.\p"
+	.string "Da un poco de vergüenza perder más\n"
+	.string "veces de las que ganas…$"
 

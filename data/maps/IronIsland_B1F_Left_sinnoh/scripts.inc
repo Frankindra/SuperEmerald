@@ -8,13 +8,13 @@ IronIsland_B1F_Left_EventScript_Lawrence::
 	end
 
 IronIsland_B1F_Left_Text_LawrencePost::
-	.string "When I'm with my Pokémon, I can camp\n"
-	.string "just about anywhere I want!$"
+	.string "Con mis Pokémon, puedo acampar\n"
+	.string "donde me venga en gana.$"
 
 IronIsland_B1F_Left_Text_LawrenceDefeat::
-	.string "I should've just stuck to camping out\n"
-	.string "here…$"
+	.string "Tendría que haberme limitado a\n"
+	.string "acampar por aquí…$"
 
 IronIsland_B1F_Left_Text_LawrenceIntro::
-	.string "Yeah, I like to camp! So what? Let's\n"
-	.string "battle!$"
+	.string "¡Sí, me gusta acampar! ¿Y qué?\n"
+	.string "¡Vamos a combatir!$"

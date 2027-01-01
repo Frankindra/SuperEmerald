@@ -8,14 +8,13 @@ LostTower_2F_EventScript_Oliver::
 	end
 
 LostTower_2F_Text_OliverPost::
-	.string "I had to come to the Lost Tower on a\n"
-	.string "dare…\p"
-	.string "I promised I'd make it all the way\n"
-	.string "to the top…$"
+	.string "Vine a la Torre Perdida por una\n"
+	.string "apuesta…\p"
+	.string "Prometí llegar hasta lo más alto…$"
 
 LostTower_2F_Text_OliverDefeat::
-	.string "Hey… You're no ghost…$"
+	.string "Eh… Tú no eres un fantasma…$"
 
 LostTower_2F_Text_OliverIntro::
-	.string "Waah! Ghost! Get away! Eek! Help me,\n"
-	.string "team!$"
+	.string "¡Aaah! ¡Un fantasma! ¡Atrás! ¡Ay,\n"
+	.string "equipo, ayudadme!$"

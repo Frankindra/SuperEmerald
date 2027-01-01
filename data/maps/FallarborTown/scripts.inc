@@ -52,44 +52,44 @@ FallarborTown_EventScript_MoveTutorSign::
 	end
 
 FallarborTown_Text_ShadyCharactersCozmosHome:
-	.string "Something's happening,\n"
-	.string "and I don't like it!\p"
-	.string "I've seen shady characters wandering\n"
-	.string "in and out of Prof. Cozmo's home…$"
+	.string "¡Algo está pasando y no me gusta\n"
+	.string "un pelo!\p"
+	.string "He visto a tipos sospechosos entrar\n"
+	.string "y salir de casa del Prof. Cozmo…$"
 
 FallarborTown_Text_RegionKnownForMeteors:
-	.string "This region's been known for meteors\n"
-	.string "since the olden days.\p"
-	.string "They say Meteor Falls was gouged out\n"
-	.string "by a falling meteorite long ago.$"
+	.string "Esta zona es famosa por los meteoros\n"
+	.string "desde tiempos antiguos.\p"
+	.string "Dicen que la Cascada Meteoro se\n"
+	.string "formó por la caída de un meteorito.$"
 
 FallarborTown_Text_MyPreciousAzurill:
-	.string "See! Take a look!\n"
-	.string "This is my precious Azurill!\p"
-	.string "It's slick and smooth and plushy, too!$"
+	.string "¡Mira! ¡Échale un vistazo!\n"
+	.string "¡Es mi preciado Azurill!\p"
+	.string "¡Es suave, brillante y achuchable!$"
 
 FallarborTown_Text_Azurill:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rooreelooo.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azurill:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ruriluu.$"
 
 FallarborTown_Text_HaveYouChallengedFlannery:
-	.string "Have you already challenged Flannery,\n"
-	.string "the leader of Lavaridge Gym?\p"
-	.string "The girl's grandfather was famous.\n"
-	.string "He was one of the Elite Four in the\l"
-	.string "Pokémon League at one point.\p"
-	.string "It wouldn't surprise me to see Flannery\n"
-	.string "become a great trainer in her own\l"
-	.string "right.$"
+	.string "¿Ya has desafiado a Candela,\n"
+	.string "la Líder del Gimnasio de Lavacalda?\p"
+	.string "El abuelo de esa chica era famoso.\n"
+	.string "Llegó a formar parte del Alto Mando\l"
+	.string "de la Liga Pokémon.\p"
+	.string "No me extrañaría ver a Candela\n"
+	.string "convertirse en una gran Entrenadora\l"
+	.string "por mérito propio.$"
 
 FallarborTown_Text_BattleTentSign:
-	.string "Battle Tent Fallarbor SITE\n"
-	.string "“May the Greatest Teams Gather!”$"
+	.string "Tienda Batalla DE Pueblo Pardal\n"
+	.string "“¡Que se reúnan los mejores equipos!”$"
 
 FallarborTown_Text_TownSign:
-	.string "Fallarbor Town\n"
-	.string "“A farm community with small gardens.”$"
+	.string "Pueblo Pardal\n"
+	.string "“Un pueblo agrícola con huertos.”$"
 
 FallarborTown_Text_MoveTutorSign:
-	.string "MOVE TUTOR'S HOUSE\n"
-	.string "“New moves taught to POKéMON.”$"
+	.string "CASA DEL TUTOR DE MOVIMIENTOS\n"
+	.string "“Se enseñan movimientos a POKéMON.”$"
 

@@ -7,18 +7,19 @@ EternaCity_HerbShop_EventScript_PtNpc1::
 	end
 
 EternaCity_HerbShop_Text_PtNpc1::
-	.string "Herbal meds work most impressively.\n"
-	.string "But your Pokémon won't like them.\p"
-	.string "They're horribly bitter and smelly!$"
+	.string "Las hierbas medicinales son muy\n"
+	.string "eficaces, pero no les gustan.\p"
+	.string "¡Son terriblemente amargas y huelen\n"
+	.string "fatal!$"
 
 EternaCity_HerbShop_EventScript_PtNpc2::
 	msgbox EternaCity_HerbShop_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_HerbShop_Text_PtNpc2::
-	.string "Someone ought to invent herbal\n"
-	.string "medicine that isn't bitter.\p"
-	.string "That would be a medical breakthrough!$"
+	.string "Alguien debería inventar medicinas\n"
+	.string "de hierbas que no fueran amargas.\p"
+	.string "¡Sería todo un avance médico!$"
 
 EternaCity_HerbShop_EventScript_Clerk::
 	lock

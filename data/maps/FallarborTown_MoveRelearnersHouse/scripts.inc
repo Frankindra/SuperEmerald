@@ -62,38 +62,39 @@ FallarborTown_MoveRelearnersHouse_EventScript_ComeBackWithHeartScale::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_ImTheMoveTutor:
-	.string "I'm the move TUTOR.\p"
-	.string "I teach Egg Moves to Pokémon that\n"
-	.string "can learn them by breeding.\p"
-	.string "I'll do it for a HEART SCALE.\n"
-	.string "I'm collecting those now.$"
+	.string "Soy el TUTOR de movimientos.\p"
+	.string "Enseño movimientos huevo a Pokémon\n"
+	.string "que pueden aprenderlos por cría.\p"
+	.string "Lo haré a cambio de una ESCAMA\n"
+	.string "CORAZÓN. ¡Las colecciono!$"
 
 FallarborTown_MoveRelearnersHouse_Text_ThatsAHeartScaleWantMeToTeachMove:
-	.string "Oh! That's it! That's an honest to\n"
-	.string "goodness HEART SCALE!\p"
-	.string "Let me guess, you want me to teach\n"
-	.string "an Egg Move?$"
+	.string "¡Oh! ¡Eso es! ¡Es una auténtica\n"
+	.string "ESCAMA CORAZÓN!\p"
+	.string "Déjame adivinar, ¿quieres que\n"
+	.string "enseñe un movimiento huevo?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TutorWhichMon:
-	.string "Which Pokémon needs tutoring?$"
+	.string "¿A qué Pokémon quieres enseñar?$"
 
 FallarborTown_MoveRelearnersHouse_Text_TeachWhichMove:
-	.string "Which move should I teach?$"
+	.string "¿Qué movimiento debería enseñar?$"
 
 FallarborTown_MoveRelearnersHouse_Text_DontHaveMoveToTeachPokemon:
-	.string "Sorry…\p"
-	.string "It doesn't appear as if I have any move\n"
-	.string "I can teach that Pokémon.$"
+	.string "Lo siento…\p"
+	.string "Parece que no tengo ningún\n"
+	.string "movimiento para ese Pokémon.$"
 
 FallarborTown_MoveRelearnersHouse_Text_HandedOverHeartScale:
-	.string "{PLAYER} handed over one HEART SCALE\n"
-	.string "in exchange.$"
+	.string "{PLAYER} entregó una ESCAMA CORAZÓN\n"
+	.string "a cambio.$"
 
 FallarborTown_MoveRelearnersHouse_Text_ComeBackWithHeartScale:
-	.string "If your Pokémon need to learn a move,\n"
-	.string "come back with a HEART SCALE.$"
+	.string "Si tus Pokémon necesitan aprender\n"
+	.string "un movimiento, vuelve con una\l"
+	.string "ESCAMA CORAZÓN.$"
 
 FallarborTown_MoveRelearnersHouse_Text_CantTeachEgg:
-	.string "Hunh? There isn't a single move that\n"
-	.string "I can teach an egg.$"
+	.string "¿Eh? No hay ni un solo movimiento\n"
+	.string "que pueda enseñar a un Huevo.$"
 

@@ -19,15 +19,16 @@ PokemonLeague_AaronRoom_EventScript_Sidney::
 	goto PokemonLeague_AaronRoom_EventScript_SNAfterBattle
 
 PokemonLeague_AaronRoom_Text_Defeat::
-	.string "I lost with the most beautiful and\n"
-	.string "toughest of the bug Pokémon…\p"
-	.string "We lost because I wasn't good enough…\p"
-	.string "That's it! Back to training camp! Let's\n"
-	.string "hear it for me!\p"
-	.string "No… That was wrong… Anyway… Go on to\n"
-	.string "the next room!\p"
-	.string "Three trainers are waiting for you.\n"
-	.string "They're all tougher than me.$"
+	.string "He perdido con los Pokémon bicho\n"
+	.string "más bellos y fuertes…\p"
+	.string "Perdimos porque no fui lo bastante\n"
+	.string "bueno…\p"
+	.string "¡Se acabó! ¡De vuelta al\n"
+	.string "entrenamiento! ¡Un aplauso para mí!\p"
+	.string "No… Eso ha quedado mal… En fin…\n"
+	.string "¡Pasa a la siguiente sala!\p"
+	.string "Te esperan tres entrenadores.\n"
+	.string "Todos son más fuertes que yo.$"
 
 PokemonLeague_AaronRoom_EventScript_SNRematchBattle::
 	trainerbattle_no_intro TRAINER_SE_ELITE_FOUR_AARON_REMATCH, PokemonLeague_AaronRoom_Text_Defeat
@@ -41,24 +42,26 @@ PokemonLeague_AaronRoom_EventScript_Defeated::
 	end
 
 PokemonLeague_AaronRoom_Text_PostBattleSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aaron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Go on, go to the next room.\p"
-	.string "I'm going to become a top-level trainer\n"
-	.string "who can't be outclassed with\p"
-	.string "my beautiful and tough bug Pokémon!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Alecrán:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Adelante, pasa a la\n"
+	.string "siguiente sala.\p"
+	.string "¡Voy a convertirme en un Entrenador\n"
+	.string "de élite invencible con mis\p"
+	.string "bellos y duros Pokémon Bicho!$"
 
 PokemonLeague_AaronRoom_Text_IntroSpeech::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aaron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello! Welcome to the Pokémon League!\p"
-	.string "I'm Aaron of the Elite Four. It's good\n"
-	.string "to meet you.\p"
-	.string "Oh, I should explain, I'm a huge fan of\n"
-	.string "bug Pokémon.\p"
-	.string "Bug Pokémon are nasty-mean, and yet\n"
-	.string "they're beautiful, too…\p"
-	.string "Would you like to know why I take on\n"
-	.string "challengers here?\p"
-	.string "It's because I want to become perfect,\n"
-	.string "just like my bug Pokémon!\p"
-	.string "OK! Let me take you on!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Alecrán:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Te doy la\n"
+	.string "bienvenida a la Liga Pokémon!\p"
+	.string "Soy Alecrán, del Alto Mando.\n"
+	.string "Es un placer conocerte.\p"
+	.string "Debo decirte que soy un gran\n"
+	.string "apasionado de los Pokémon Bicho.\p"
+	.string "Los Pokémon Bicho son duros y\n"
+	.string "temibles, pero también muy bellos…\p"
+	.string "¿Quieres saber por qué me enfrento\n"
+	.string "a los aspirantes aquí?\p"
+	.string "¡Porque quiero alcanzar la\n"
+	.string "perfección, igual que mis Pokémon!\p"
+	.string "¡Muy bien! ¡Prepárate para luchar!$"
 
 PokemonLeague_AaronRoom_EventScript_PostBattleSpeech::
 	msgbox PokemonLeague_AaronRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT
@@ -70,4 +73,9 @@ PokemonLeague_AaronRoom_EventScript_SERematchIntro:: @ Super Emerald: the rematc
 	goto PokemonLeague_AaronRoom_EventScript_SNRematchBattle
 
 PokemonLeague_AaronRoom_Text_SERematchIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aaron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're back! Welcome to the\nPOKéMON LEAGUE once again!\pMy bug Pokémon and I have trained\nhard since our last battle.\pThis time, we'll be perfect! Let's go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Alecrán:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has vuelto! ¡Te doy de nuevo\n"
+	.string "la bienvenida a la LIGA POKéMON!\p"
+	.string "Mis Pokémon Bicho y yo hemos\n"
+	.string "entrenado muy duro desde entonces.\p"
+	.string "¡Esta vez seremos perfectos!\n"
+	.string "¡Vamos allá!$"

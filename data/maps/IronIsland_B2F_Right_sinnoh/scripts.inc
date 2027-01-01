@@ -8,18 +8,18 @@ IronIsland_B2F_Right_EventScript_Noel::
 	end
 
 IronIsland_B2F_Right_Text_NoelPost::
-	.string "I used to work here a long time ago,\n"
-	.string "before it shut down.\p"
-	.string "I worked at the ironworks near\n"
-	.string "Floaroma Town, too.\p"
-	.string "You might say I'm drawn by iron as if by\n"
-	.string "magnet!$"
+	.string "Hace mucho trabajé aquí, antes de\n"
+	.string "que cerraran la mina.\p"
+	.string "También trabajé en la forja cerca\n"
+	.string "de Pueblo Aromaflor.\p"
+	.string "Se podría decir que el hierro me\n"
+	.string "atrae como un imán.$"
 
 IronIsland_B2F_Right_Text_NoelDefeat::
-	.string "The working-class hero waves bye…$"
+	.string "El héroe obrero se despide…$"
 
 IronIsland_B2F_Right_Text_NoelIntro::
-	.string "The working-class hero says hi!$"
+	.string "¡El héroe obrero te saluda!$"
 
 IronIsland_B2F_Right_EventScript_Braden::
 	trainerbattle_single TRAINER_LOLA_4_SINNOH, IronIsland_B2F_Right_Text_BradenIntro, IronIsland_B2F_Right_Text_BradenDefeat
@@ -27,13 +27,13 @@ IronIsland_B2F_Right_EventScript_Braden::
 	end
 
 IronIsland_B2F_Right_Text_BradenPost::
-	.string "I routinely check the lifts here. You\n"
-	.string "can be sure of their safety!$"
+	.string "Reviso los montacargas a menudo.\n"
+	.string "¡Puedes fiarte de su seguridad!$"
 
 IronIsland_B2F_Right_Text_BradenDefeat::
-	.string "A-OK! Looks safe to me! Not a problem\n"
-	.string "in sight!$"
+	.string "¡Todo en orden! ¡Parece seguro!\n"
+	.string "¡Ni un solo problema a la vista!$"
 
 IronIsland_B2F_Right_Text_BradenIntro::
-	.string "While I'm making sure the lifts are\n"
-	.string "safe, I'll focus on a battle with you!$"
+	.string "Mientras reviso los montacargas,\n"
+	.string "¡me centraré en combatir contigo!$"

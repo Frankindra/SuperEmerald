@@ -131,9 +131,9 @@ static const struct
     {REGION_MAP_HOENN, {0}, COMPOUND_STRING("L/R Hoenn")},
     {REGION_MAP_JOHTO, {FLAG_SE_VISITED_OLIVINE_CITY, FLAG_SE_VISITED_NEW_BARK_TOWN}, COMPOUND_STRING("L/R Johto")},
     {REGION_MAP_KANTO, {FLAG_WORLD_MAP_VERMILION_CITY, FLAG_WORLD_MAP_PALLET_TOWN}, COMPOUND_STRING("L/R Kanto")},
-    {REGION_MAP_SEVII123, {FLAG_WORLD_MAP_ONE_ISLAND, FLAG_WORLD_MAP_TWO_ISLAND, FLAG_WORLD_MAP_THREE_ISLAND}, COMPOUND_STRING("L/R Sevii 1-3")},
-    {REGION_MAP_SEVII45, {FLAG_WORLD_MAP_FOUR_ISLAND, FLAG_WORLD_MAP_FIVE_ISLAND}, COMPOUND_STRING("L/R Sevii 4-5")},
-    {REGION_MAP_SEVII67, {FLAG_WORLD_MAP_SIX_ISLAND, FLAG_WORLD_MAP_SEVEN_ISLAND}, COMPOUND_STRING("L/R Sevii 6-7")},
+    {REGION_MAP_SEVII123, {FLAG_WORLD_MAP_ONE_ISLAND, FLAG_WORLD_MAP_TWO_ISLAND, FLAG_WORLD_MAP_THREE_ISLAND}, COMPOUND_STRING("L/R Sete 1-3")},
+    {REGION_MAP_SEVII45, {FLAG_WORLD_MAP_FOUR_ISLAND, FLAG_WORLD_MAP_FIVE_ISLAND}, COMPOUND_STRING("L/R Sete 4-5")},
+    {REGION_MAP_SEVII67, {FLAG_WORLD_MAP_SIX_ISLAND, FLAG_WORLD_MAP_SEVEN_ISLAND}, COMPOUND_STRING("L/R Sete 6-7")},
     {REGION_MAP_SINNOH, {FLAG_SE_VISITED_CANALAVE_CITY_SINNOH, FLAG_SE_VISITED_TWINLEAF_TOWN_SINNOH}, COMPOUND_STRING("L/R Sinnoh")},
 };
 
@@ -710,10 +710,10 @@ static void DoAreaGlow(void)
 
 static const u8 *GetTimeOfDayTextWithButton(enum TimeOfDay timeOfDay)
 {
-    static const u8 gText_Morning[] = _("{DPAD_UPDOWN} MORNING");
-    static const u8 gText_Day[] = _("{DPAD_UPDOWN} DAY");
-    static const u8 gText_Evening[] = _("{DPAD_UPDOWN} EVENING");
-    static const u8 gText_Night[] = _("{DPAD_UPDOWN} NIGHT");
+    static const u8 gText_Morning[] = _("{DPAD_UPDOWN} MAÑANA");
+    static const u8 gText_Day[] = _("{DPAD_UPDOWN} DÍA");
+    static const u8 gText_Evening[] = _("{DPAD_UPDOWN} TARDE");
+    static const u8 gText_Night[] = _("{DPAD_UPDOWN} NOCHE");
 
     switch (gAreaTimeOfDay)
     {
@@ -754,7 +754,7 @@ static void ShowEncounterInfoLabel(void)
 
 static void ShowAreaUnknownLabel(void)
 {
-    static const u8 gText_AreaUnknown[] = _("AREA UNKNOWN");
+    static const u8 gText_AreaUnknown[] = _("ÁREA DESCONOCIDA");
     static const u8 sText_NoLabel[] = _("");
     int stringXPos = GetStringCenterAlignXOffset(FONT_NORMAL, gText_AreaUnknown, 80);
 

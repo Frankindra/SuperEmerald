@@ -33,9 +33,9 @@ ValorLakefront_Restaurant_EventScript_Changeover::
 	end
 
 ValorLakefront_Restaurant_Text_Changeover::
-	.string "We've finished our meal.\n"
-	.string "Come back inside to meet\l"
-	.string "today's diners.$"
+	.string "Ya hemos terminado de comer.\n"
+	.string "Vuelve a entrar para conocer a\l"
+	.string "los comensales de hoy.$"
 
 ValorLakefront_Restaurant_EventScript_SNC8::
 	goto_if_defeated TRAINER_MARLENE_SINNOH, ValorLakefront_Restaurant_EventScript_SNC8_Done
@@ -71,9 +71,9 @@ ValorLakefront_Restaurant_EventScript_SNC8_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRKayleeDef2::
-	.string "Oh, dear, if we take in too many\n"
-	.string "calories, we can always work them off\p"
-	.string "by battling!$"
+	.string "Ay, cariño, si comemos demasiadas\n"
+	.string "calorías, siempre podemos quemarlas\p"
+	.string "¡combatiendo!$"
 
 ValorLakefront_Restaurant_EventScript_SNC8_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNREmilioDef1, MSGBOX_DEFAULT
@@ -81,34 +81,34 @@ ValorLakefront_Restaurant_EventScript_SNC8_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNREmilioDef1::
-	.string "I feel compelled to analyze that which\n"
-	.string "is unknown to me.\p"
-	.string "By defining its composition, I feel\n"
-	.string "reassured in my knowledge.$"
+	.string "Siento el impulso de analizar todo\n"
+	.string "aquello que desconozco.\p"
+	.string "Al definir su composición, me siento\n"
+	.string "más seguro de lo que sé.$"
 
 ValorLakefront_Restaurant_Text_SNRKayleeLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREmilioLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_EventScript_SNC_End::
 	releaseall
 	end
 
 ValorLakefront_Restaurant_Text_SNREmilioDef0::
-	.string "The results of that battle are\n"
-	.string "insignificant. Let's drink up.$"
+	.string "El resultado de este combate es\n"
+	.string "irrelevante. ¡Bebamos!$"
 
 ValorLakefront_Restaurant_Text_SNREmilioAsk0::
-	.string "What is it? You are?\p"
-	.string "… …Oh, yes, a trainer.$"
+	.string "¿Qué ocurre? ¿Tú eres…?\p"
+	.string "… Ah, sí, un Entrenador.$"
 
 ValorLakefront_Restaurant_Text_SNREmilioIntro0::
-	.string "Hmm… This beverage's coloration\n"
-	.string "borders on the positively toxic…\p"
-	.string "However, my analysis indicates that it\n"
-	.string "is composed of natural ingredients.$"
+	.string "Hmm… El color de esta bebida roza\n"
+	.string "lo puramente tóxico…\p"
+	.string "Pero mi análisis indica que está\n"
+	.string "hecha de ingredientes naturales.$"
 
 ValorLakefront_Restaurant_EventScript_SNC8_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRKayleeIntro2, MSGBOX_DEFAULT
@@ -117,14 +117,14 @@ ValorLakefront_Restaurant_EventScript_SNC8_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC8_Ans
 
 ValorLakefront_Restaurant_Text_SNRKayleeAsk2::
-	.string "Oh, what good timing!\p"
-	.string "Would you join us for a quick battle?$"
+	.string "¡Oh, qué oportuno!\p"
+	.string "¿Nos acompañas en un combate rápido?$"
 
 ValorLakefront_Restaurant_Text_SNRKayleeIntro2::
-	.string "There isn't any point getting\n"
-	.string "impatient over the food, dear.\p"
-	.string "Isn't this the sort of situation that\n"
-	.string "you brought your Pokémon for?$"
+	.string "No sirve de nada impacientarse por\n"
+	.string "la comida, cariño.\p"
+	.string "¿No trajiste a tus Pokémon justo\n"
+	.string "para situaciones como esta?$"
 
 ValorLakefront_Restaurant_EventScript_SNC8_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNREmilioIntro1, MSGBOX_DEFAULT
@@ -133,14 +133,14 @@ ValorLakefront_Restaurant_EventScript_SNC8_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC8_Ans
 
 ValorLakefront_Restaurant_Text_SNREmilioAsk1::
-	.string "What is it now? Do you want me to\n"
-	.string "analyze your skill level?$"
+	.string "¿Qué pasa ahora? ¿Quieres que\n"
+	.string "analice tu nivel de destreza?$"
 
 ValorLakefront_Restaurant_Text_SNREmilioIntro1::
-	.string "Interesting… These hors d'oeuvres are\n"
-	.string "fascinating.\p"
-	.string "Plant fiber 20%, iron 5%, protein 35%.\n"
-	.string "Curious and curiouser…$"
+	.string "Interesante… Estos entremeses son\n"
+	.string "fascinantes.\p"
+	.string "Fibra vegetal 20%, hierro 5%,\n"
+	.string "proteínas 35%. Qué curioso…$"
 
 ValorLakefront_Restaurant_EventScript_SNC8_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNREmilioNeed, MSGBOX_DEFAULT
@@ -148,8 +148,8 @@ ValorLakefront_Restaurant_EventScript_SNC8_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREmilioNeed::
-	.string "One Pokémon is insufficient if you\n"
-	.string "want to battle against us.$"
+	.string "Un solo Pokémon es insuficiente si\n"
+	.string "quieres combatir contra nosotros.$"
 
 ValorLakefront_Restaurant_EventScript_SNC7::
 	goto_if_defeated TRAINER_JOHNSON_SINNOH, ValorLakefront_Restaurant_EventScript_SNC7_Done
@@ -185,8 +185,8 @@ ValorLakefront_Restaurant_EventScript_SNC7_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRGabriellaDef2::
-	.string "If it's not premonition, did you… Maybe\n"
-	.string "come from the future?$"
+	.string "Si no es premonición, ¿acaso…\n"
+	.string "vienes del futuro?$"
 
 ValorLakefront_Restaurant_EventScript_SNC7_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNRKendrickDef1, MSGBOX_DEFAULT
@@ -194,28 +194,28 @@ ValorLakefront_Restaurant_EventScript_SNC7_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNRKendrickDef1::
-	.string "I had a bad feeling about this\n"
-	.string "trainer…$"
+	.string "Tenía un mal presentimiento sobre\n"
+	.string "este Entrenador…$"
 
 ValorLakefront_Restaurant_Text_SNRGabriellaLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickDef0::
-	.string "This is just a minor setback. I can\n"
-	.string "easily make up for this!$"
+	.string "Esto es solo un pequeño revés.\n"
+	.string "¡Puedo recuperarlo fácilmente!$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickAsk0::
-	.string "Since I've been with her, I've been\n"
-	.string "riding a hot streak on the markets.\p"
-	.string "I'm surfing on a wave of good luck!\n"
-	.string "You're sure you want to battle us?$"
+	.string "Desde que salgo con ella, llevo una\n"
+	.string "buena racha en los mercados.\p"
+	.string "¡Surfeo una ola de buena suerte!\n"
+	.string "¿Seguro que quieres desafiarnos?$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickIntro0::
-	.string "And another brilliant day on the\n"
-	.string "markets! A toast to my Lady Luck!$"
+	.string "¡Y otro día brillante en la bolsa!\n"
+	.string "¡Brindo por mi diosa de la fortuna!$"
 
 ValorLakefront_Restaurant_EventScript_SNC7_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRGabriellaIntro2, MSGBOX_DEFAULT
@@ -224,16 +224,16 @@ ValorLakefront_Restaurant_EventScript_SNC7_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC7_Ans
 
 ValorLakefront_Restaurant_Text_SNRGabriellaAsk2::
-	.string "I'm convinced that he has some\n"
-	.string "extrasensory power or something.\p"
-	.string "I'm teaming up with a guy like that. Are\n"
-	.string "you sure you want to do this?$"
+	.string "Estoy convencida de que tiene algún\n"
+	.string "poder extrasensorial o algo así.\p"
+	.string "Hago equipo con alguien así.\n"
+	.string "¿Seguro que quieres hacer esto?$"
 
 ValorLakefront_Restaurant_Text_SNRGabriellaIntro2::
-	.string "How can you guess right about\n"
-	.string "everything all the time?\p"
-	.string "Do you really have the power of\n"
-	.string "premonition?$"
+	.string "¿Cómo puedes acertar siempre\n"
+	.string "en absolutamente todo?\p"
+	.string "¿De verdad tienes el poder de la\n"
+	.string "premonición?$"
 
 ValorLakefront_Restaurant_EventScript_SNC7_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNRKendrickIntro1, MSGBOX_DEFAULT
@@ -242,17 +242,16 @@ ValorLakefront_Restaurant_EventScript_SNC7_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC7_Ans
 
 ValorLakefront_Restaurant_Text_SNRKendrickAsk1::
-	.string "When I say “heart,” I don't mean what\n"
-	.string "that person's thinking.\p"
-	.string "It's about how they want to be\n"
-	.string "perceived.\p"
-	.string "Do you… Would you like me to think of\n"
-	.string "you as a tough trainer?$"
+	.string "Al decir “corazón”, no me refiero a\n"
+	.string "lo que esa persona esté pensando.\p"
+	.string "Sino a cómo quiere que la vean.\p"
+	.string "¿Te… te gustaría que te considerase\n"
+	.string "un Entrenador duro de pelar?$"
 
 ValorLakefront_Restaurant_Text_SNRKendrickIntro1::
-	.string "There's no need for technique.\p"
-	.string "You just have to read what's in your\n"
-	.string "opponent's heart.$"
+	.string "No hace falta técnica.\p"
+	.string "Solo tienes que leer lo que hay\n"
+	.string "en el corazón de tu rival.$"
 
 ValorLakefront_Restaurant_EventScript_SNC7_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNRKendrickNeed, MSGBOX_DEFAULT
@@ -260,12 +259,12 @@ ValorLakefront_Restaurant_EventScript_SNC7_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNRKendrickNeed::
-	.string "I'll only say this once, so listen\n"
-	.string "closely. I'll even say it slowly.\p"
-	.string "To battle against two trainers, you\n"
-	.string "need two or more Pokémon.\p"
-	.string "Now if you were to bring more Pokémon,\n"
-	.string "I could consider a battle…$"
+	.string "Solo lo diré una vez, así que\n"
+	.string "escucha bien. Lo diré despacio.\p"
+	.string "Para combatir contra dos rivales,\n"
+	.string "necesitas dos o más Pokémon.\p"
+	.string "Si trajeras más Pokémon, podría\n"
+	.string "considerar un combate…$"
 
 ValorLakefront_Restaurant_EventScript_SNC6::
 	goto_if_defeated TRAINER_BRANDI_SINNOH, ValorLakefront_Restaurant_EventScript_SNC6_Done
@@ -301,9 +300,9 @@ ValorLakefront_Restaurant_EventScript_SNC6_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRValerieDef2::
-	.string "Do you know what the most important\n"
-	.string "thing is for gourmet reporting?\p"
-	.string "It's a…thesaurus-like vocabulary!$"
+	.string "¿Sabes qué es lo más importante\n"
+	.string "para un reportaje gastronómico?\p"
+	.string "¡Un vocabulario… de diccionario!$"
 
 ValorLakefront_Restaurant_EventScript_SNC6_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNRDarrylDef1, MSGBOX_DEFAULT
@@ -311,25 +310,26 @@ ValorLakefront_Restaurant_EventScript_SNC6_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNRDarrylDef1::
-	.string "Photographing food isn't easy. It's\n"
-	.string "actually very technical.$"
+	.string "Fotografiar comida no es fácil.\n"
+	.string "En realidad es muy técnico.$"
 
 ValorLakefront_Restaurant_Text_SNRValerieLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRDarrylLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRDarrylDef0::
-	.string "Oh, man… Our drinks are lukewarm now.$"
+	.string "Vaya… Se nos han quedado\n"
+	.string "templadas las bebidas.$"
 
 ValorLakefront_Restaurant_Text_SNRDarrylAsk0::
-	.string "Hunh? You're inviting us to battle at a\n"
-	.string "time like this?$"
+	.string "¿Eh? ¿Nos retas a un combate\n"
+	.string "en un momento como este?$"
 
 ValorLakefront_Restaurant_Text_SNRDarrylIntro0::
-	.string "Let's start with a shot of the drinks\n"
-	.string "as a camera test.$"
+	.string "Empecemos con una foto de las\n"
+	.string "bebidas para probar la cámara.$"
 
 ValorLakefront_Restaurant_EventScript_SNC6_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRValerieIntro2, MSGBOX_DEFAULT
@@ -338,19 +338,19 @@ ValorLakefront_Restaurant_EventScript_SNC6_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC6_Ans
 
 ValorLakefront_Restaurant_Text_SNRValerieAsk2::
-	.string "It's not easy trying to describe food\n"
-	.string "while you're eating.\p"
-	.string "But I can battle anytime during\n"
-	.string "filming!$"
+	.string "No es fácil describir la comida\n"
+	.string "mientras estás comiendo.\p"
+	.string "¡Pero puedo combatir en cualquier\n"
+	.string "momento del rodaje!$"
 
 ValorLakefront_Restaurant_Text_SNRValerieIntro2::
-	.string "Chomp!\p"
-	.string "Mmm… This is… Light, and yet rich\n"
-	.string "flavored…\p"
-	.string "It delectably melts away…\p"
-	.string "A hint of an aftertaste, yet crisp…\p"
-	.string "Neither too sweet nor too bitter…\p"
-	.string "My words can't do this justice!$"
+	.string "¡Ñam!\p"
+	.string "Mmm… Esto está… Ligero, pero con\n"
+	.string "un sabor intenso…\p"
+	.string "Se deshace deliciosamente…\p"
+	.string "Con un regusto suave, pero fresco…\p"
+	.string "Ni muy dulce ni muy amargo…\p"
+	.string "¡Las palabras no le hacen justicia!$"
 
 ValorLakefront_Restaurant_EventScript_SNC6_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNRDarrylIntro1, MSGBOX_DEFAULT
@@ -359,17 +359,16 @@ ValorLakefront_Restaurant_EventScript_SNC6_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC6_Ans
 
 ValorLakefront_Restaurant_Text_SNRDarrylAsk1::
-	.string "Thanks, that was quick!\p"
-	.string "…Wait, where's the mist spray? Oh, you\n"
-	.string "want a battle?\p"
-	.string "Whatever, then. I'm up for your\n"
-	.string "challenge!$"
+	.string "¡Gracias, qué rapidez!\p"
+	.string "…Oye, ¿y el pulverizador? Ah,\n"
+	.string "¿quieres combatir?\p"
+	.string "Bueno, vale. ¡Acepto tu desafío!$"
 
 ValorLakefront_Restaurant_Text_SNRDarrylIntro1::
-	.string "Hey, these appetizers sure do look\n"
-	.string "delicious.\p"
-	.string "Will someone bring me a mist spray so\n"
-	.string "they look even fresher?$"
+	.string "Oye, estos aperitivos tienen una\n"
+	.string "pinta deliciosa.\p"
+	.string "¿Alguien me trae un pulverizador\n"
+	.string "para que parezcan aún más frescos?$"
 
 ValorLakefront_Restaurant_EventScript_SNC6_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNRDarrylNeed, MSGBOX_DEFAULT
@@ -377,11 +376,11 @@ ValorLakefront_Restaurant_EventScript_SNC6_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNRDarrylNeed::
-	.string "Yeah? What's up? Did you want to be on\n"
-	.string "TV, too?\p"
-	.string "Oh, right, sorry! You wanted to battle!\p"
-	.string "You'll be battling the two of us. You\n"
-	.string "need at least two Pokémon.$"
+	.string "¿Sí? ¿Qué pasa? ¿También quieres\n"
+	.string "salir por la tele?\p"
+	.string "¡Ah, perdona! ¡Querías combatir!\p"
+	.string "Combatirás contra los dos.\n"
+	.string "Necesitas al menos dos Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC5::
 	goto_if_defeated TRAINER_MAKAYLA_SINNOH, ValorLakefront_Restaurant_EventScript_SNC5_Done
@@ -417,8 +416,8 @@ ValorLakefront_Restaurant_EventScript_SNC5_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRBlytheDef2::
-	.string "Next time, let's come with everyone.\n"
-	.string "The baby, too!$"
+	.string "La próxima vez vendremos todos.\n"
+	.string "¡Y el bebé también!$"
 
 ValorLakefront_Restaurant_EventScript_SNC5_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNREmanuelDef1, MSGBOX_DEFAULT
@@ -426,30 +425,30 @@ ValorLakefront_Restaurant_EventScript_SNC5_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNREmanuelDef1::
-	.string "Let's get over the sting of this loss\n"
-	.string "by enjoying this delicious meal!$"
+	.string "¡Se nos pasará el mal trago de la\n"
+	.string "derrota disfrutando de esta comida!$"
 
 ValorLakefront_Restaurant_Text_SNRBlytheLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelDef0::
-	.string "The house will be a lot noisier when the\n"
-	.string "baby comes home with Mommy.$"
+	.string "Habrá mucho más ruido en casa cuando\n"
+	.string "el bebé vuelva con mamá.$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelAsk0::
-	.string "My wife's in the hospital waiting for\n"
-	.string "the baby to arrive.\p"
-	.string "Since I can't cook, I came here with my\n"
-	.string "daughter.\p"
-	.string "How would you like a battle with us\n"
-	.string "before we eat?$"
+	.string "Mi mujer está en el hospital\n"
+	.string "esperando a que nazca el bebé.\p"
+	.string "Como no sé cocinar, he venido aquí\n"
+	.string "con mi hija.\p"
+	.string "¿Qué tal un combate contra nosotros\n"
+	.string "antes de comer?$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelIntro0::
-	.string "Here's a toast for Mom. May she always\n"
-	.string "be healthy!$"
+	.string "Brindemos por mamá. ¡Que tenga\n"
+	.string "siempre mucha salud!$"
 
 ValorLakefront_Restaurant_EventScript_SNC5_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRBlytheIntro2, MSGBOX_DEFAULT
@@ -458,11 +457,12 @@ ValorLakefront_Restaurant_EventScript_SNC5_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC5_Ans
 
 ValorLakefront_Restaurant_Text_SNRBlytheAsk2::
-	.string "Mommy gave me my Pokémon. Want to see\n"
-	.string "how tough they are?$"
+	.string "Mamá me regaló mis Pokémon. ¿Quieres\n"
+	.string "ver lo fuertes que son?$"
 
 ValorLakefront_Restaurant_Text_SNRBlytheIntro2::
-	.string "I wish Mommy were here to eat with us…$"
+	.string "Ojalá mamá estuviera aquí para\n"
+	.string "comer con nosotros…$"
 
 ValorLakefront_Restaurant_EventScript_SNC5_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNREmanuelIntro1, MSGBOX_DEFAULT
@@ -471,13 +471,13 @@ ValorLakefront_Restaurant_EventScript_SNC5_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC5_Ans
 
 ValorLakefront_Restaurant_Text_SNREmanuelAsk1::
-	.string "I'm no cook, I'll admit that freely.\p"
-	.string "But battling Pokémon… There's\n"
-	.string "something I'm comfortable with.$"
+	.string "No soy cocinero, lo reconozco.\p"
+	.string "Pero combatir con Pokémon…\n"
+	.string "Eso sí se me da bien.$"
 
 ValorLakefront_Restaurant_Text_SNREmanuelIntro1::
-	.string "Wow… Look at these appetizers. This is\n"
-	.string "just so extravagant.$"
+	.string "Vaya… Mira qué aperitivos.\n"
+	.string "Esto es todo un lujo.$"
 
 ValorLakefront_Restaurant_EventScript_SNC5_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNREmanuelNeed, MSGBOX_DEFAULT
@@ -485,8 +485,8 @@ ValorLakefront_Restaurant_EventScript_SNC5_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREmanuelNeed::
-	.string "My daughter and I always battle\n"
-	.string "together, none of that one-on-one.$"
+	.string "Mi hija y yo siempre combatimos\n"
+	.string "juntos, nada de uno contra uno.$"
 
 ValorLakefront_Restaurant_EventScript_SNC4::
 	goto_if_defeated TRAINER_MAY_RUSTBORO_TORCHIC_SINNOH, ValorLakefront_Restaurant_EventScript_SNC4_Done
@@ -522,7 +522,7 @@ ValorLakefront_Restaurant_EventScript_SNC4_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRMeredithDef2::
-	.string "Is the dessert coming soon?$"
+	.string "¿Traerán pronto el postre?$"
 
 ValorLakefront_Restaurant_EventScript_SNC4_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNREstebanDef1, MSGBOX_DEFAULT
@@ -530,29 +530,29 @@ ValorLakefront_Restaurant_EventScript_SNC4_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNREstebanDef1::
-	.string "We're going to eat this delicious stuff\n"
-	.string "now. Bye-bye!$"
+	.string "Ahora vamos a comernos estas\n"
+	.string "delicias. ¡Adiós!$"
 
 ValorLakefront_Restaurant_Text_SNRMeredithLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREstebanLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREstebanDef0::
-	.string "I don't get it. Grown-ups always have a\n"
-	.string "toast before eating.\p"
-	.string "What's that for? And I don't see any\n"
-	.string "bread?$"
+	.string "No lo entiendo. Los mayores siempre\n"
+	.string "hacen un brindis antes de comer.\p"
+	.string "¿Para qué es eso? ¡Y además no\n"
+	.string "veo ningún pan!$"
 
 ValorLakefront_Restaurant_Text_SNREstebanAsk0::
-	.string "Oh, hi, trainer!\p"
-	.string "Want to battle Pokémon with us before\n"
-	.string "we have a yummy meal?$"
+	.string "¡Hola, Entrenador!\p"
+	.string "¿Quieres combatir con nosotros\n"
+	.string "antes de comer algo riquísimo?$"
 
 ValorLakefront_Restaurant_Text_SNREstebanIntro0::
-	.string "What should I have today? Juice, ice\n"
-	.string "cream, cake, and, and…$"
+	.string "¿Qué pido hoy? Zumo, helado,\n"
+	.string "tarta y… y…$"
 
 ValorLakefront_Restaurant_EventScript_SNC4_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRMeredithIntro2, MSGBOX_DEFAULT
@@ -561,12 +561,12 @@ ValorLakefront_Restaurant_EventScript_SNC4_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC4_Ans
 
 ValorLakefront_Restaurant_Text_SNRMeredithAsk2::
-	.string "Oh? A battle, you say? Well, certainly.\n"
-	.string "Why not?$"
+	.string "¿Eh? ¿Un combate, dices?\n"
+	.string "Pues claro, ¿por qué no?$"
 
 ValorLakefront_Restaurant_Text_SNRMeredithIntro2::
-	.string "This is a special occasion, Esteban.\p"
-	.string "This is to celebrate your great grades!$"
+	.string "Es una ocasión especial, Esteban.\p"
+	.string "¡Es para celebrar tus buenas notas!$"
 
 ValorLakefront_Restaurant_EventScript_SNC4_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNREstebanIntro1, MSGBOX_DEFAULT
@@ -575,13 +575,13 @@ ValorLakefront_Restaurant_EventScript_SNC4_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC4_Ans
 
 ValorLakefront_Restaurant_Text_SNREstebanAsk1::
-	.string "I do my homework while eating. I can\n"
-	.string "battle anytime!$"
+	.string "Hago los deberes mientras como.\n"
+	.string "¡Puedo combatir cuando sea!$"
 
 ValorLakefront_Restaurant_Text_SNREstebanIntro1::
-	.string "Wow, they bring out things one dish at\n"
-	.string "a time!\p"
-	.string "It's not like how it is at home!$"
+	.string "¡Hala, traen las cosas plato a\n"
+	.string "plato!\p"
+	.string "¡No es como en casa!$"
 
 ValorLakefront_Restaurant_EventScript_SNC4_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNREstebanNeed, MSGBOX_DEFAULT
@@ -589,8 +589,8 @@ ValorLakefront_Restaurant_EventScript_SNC4_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREstebanNeed::
-	.string "If you have two Pokémon, I'll take you\n"
-	.string "on with my mom.$"
+	.string "Si tienes dos Pokémon, me enfrentaré\n"
+	.string "a ti junto con mi mamá.$"
 
 ValorLakefront_Restaurant_EventScript_SNC3::
 	goto_if_defeated TRAINER_PAT_SINNOH, ValorLakefront_Restaurant_EventScript_SNC3_Done
@@ -626,9 +626,9 @@ ValorLakefront_Restaurant_EventScript_SNC3_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRAlisonDef2::
-	.string "The meal was delicious, and our battle\n"
-	.string "was so much fun.\p"
-	.string "I really insist that we split the bill.$"
+	.string "La comida estaba deliciosa y nuestro\n"
+	.string "combate ha sido muy divertido.\p"
+	.string "Insisto en que paguemos a medias.$"
 
 ValorLakefront_Restaurant_EventScript_SNC3_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNREugeneDef1, MSGBOX_DEFAULT
@@ -636,30 +636,30 @@ ValorLakefront_Restaurant_EventScript_SNC3_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNREugeneDef1::
-	.string "Alison, seeing your smiling face…\p"
-	.string "I can't tell if these appetizers are\n"
-	.string "delicious or not!$"
+	.string "Alison, al ver tu sonrisa…\p"
+	.string "¡Ya ni sé si estos aperitivos\n"
+	.string "están buenos o no!$"
 
 ValorLakefront_Restaurant_Text_SNRAlisonLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREugeneLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNREugeneDef0::
-	.string "Oh, no, I'm sorry we lost. Alison, you're\n"
-	.string "not upset?$"
+	.string "Oh, no, siento que hayamos perdido.\n"
+	.string "Alison, ¿no estás enfadada?$"
 
 ValorLakefront_Restaurant_Text_SNREugeneAsk0::
-	.string "She's the girl from the Pokémon-goods\n"
-	.string "shop I go to all the time.\p"
-	.string "We're incredibly happy together. Would\n"
-	.string "you like to battle us?$"
+	.string "Es la chica de la tienda Pokémon\n"
+	.string "a la que voy siempre.\p"
+	.string "Somos muy felices juntos.\n"
+	.string "¿Quieres combatir contra nosotros?$"
 
 ValorLakefront_Restaurant_Text_SNREugeneIntro0::
-	.string "Alison, um, I, er… Thank you for coming\n"
-	.string "today…\p"
-	.string "Should we make a toast?$"
+	.string "Alison, eh, yo… Gracias por venir\n"
+	.string "hoy…\p"
+	.string "¿Hacemos un brindis?$"
 
 ValorLakefront_Restaurant_EventScript_SNC3_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRAlisonIntro2, MSGBOX_DEFAULT
@@ -668,14 +668,14 @@ ValorLakefront_Restaurant_EventScript_SNC3_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC3_Ans
 
 ValorLakefront_Restaurant_Text_SNRAlisonAsk2::
-	.string "If I team up with my date, it could be\n"
-	.string "an interesting combination.\p"
-	.string "I think we could battle in an intriguing\n"
-	.string "manner. Do you?$"
+	.string "Si formo equipo con mi cita, puede\n"
+	.string "salir una combinación interesante.\p"
+	.string "Creo que nuestro combate sería\n"
+	.string "curioso. ¿Tú qué crees?$"
 
 ValorLakefront_Restaurant_Text_SNRAlisonIntro2::
-	.string "Eugene, I think you're a little awkward,\n"
-	.string "but you're very earnest.$"
+	.string "Eugene, creo que eres un poco torpe,\n"
+	.string "pero muy sincero.$"
 
 ValorLakefront_Restaurant_EventScript_SNC3_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNREugeneIntro1, MSGBOX_DEFAULT
@@ -684,13 +684,12 @@ ValorLakefront_Restaurant_EventScript_SNC3_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC3_Ans
 
 ValorLakefront_Restaurant_Text_SNREugeneAsk1::
-	.string "Are you Alison's fan, too?$"
+	.string "¿Tú también eres fan de Alison?$"
 
 ValorLakefront_Restaurant_Text_SNREugeneIntro1::
-	.string "If my Pokémon buddies hear I went on a\n"
-	.string "date with you, Alison…\p"
-	.string "They're probably going to hate me for\n"
-	.string "it…$"
+	.string "Si mis amigos se enteran de que\n"
+	.string "he tenido una cita contigo, Alison…\p"
+	.string "Seguro que me odiarán por ello…$"
 
 ValorLakefront_Restaurant_EventScript_SNC3_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNREugeneNeed, MSGBOX_DEFAULT
@@ -698,8 +697,8 @@ ValorLakefront_Restaurant_EventScript_SNC3_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNREugeneNeed::
-	.string "If you want to battle us, you have to\n"
-	.string "have two Pokémon.$"
+	.string "Si quieres combatir contra nosotros,\n"
+	.string "necesitas dos Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC2::
 	goto_if_defeated TRAINER_CALE_SINNOH, ValorLakefront_Restaurant_EventScript_SNC2_Done
@@ -735,9 +734,9 @@ ValorLakefront_Restaurant_EventScript_SNC2_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRRebeccaDef2::
-	.string "Battling is fine, of course.\p"
-	.string "But for me, I would rather be out\n"
-	.string "enjoying good meals.$"
+	.string "Combatir está bien, por supuesto.\p"
+	.string "Pero yo prefiero salir a disfrutar\n"
+	.string "de una buena comida.$"
 
 ValorLakefront_Restaurant_EventScript_SNC2_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNRLeonardoDef1, MSGBOX_DEFAULT
@@ -745,31 +744,31 @@ ValorLakefront_Restaurant_EventScript_SNC2_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNRLeonardoDef1::
-	.string "Well, so much for that.\p"
-	.string "We'll keep a stiff upper lip and look\n"
-	.string "forward to enjoying the main course.$"
+	.string "Bueno, qué se le va a hacer.\p"
+	.string "Al mal tiempo, buena cara. Ahora\n"
+	.string "a disfrutar del plato principal.$"
 
 ValorLakefront_Restaurant_Text_SNRRebeccaLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoDef0::
-	.string "Well, so much for that. Let's try to\n"
-	.string "enjoy the rest of our meal.$"
+	.string "Bueno, qué se le va a hacer.\n"
+	.string "Intentemos disfrutar de la comida.$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoAsk0::
-	.string "Since I took my retirement, I've been\n"
-	.string "traveling with my wife.\p"
-	.string "We both enjoy searching for delicious\n"
-	.string "dining experiences.\p"
-	.string "You seem to enjoy battling with\n"
-	.string "Pokémon. Am I right?$"
+	.string "Desde que me jubilé, he estado\n"
+	.string "viajando con mi mujer.\p"
+	.string "A ambos nos encanta descubrir\n"
+	.string "experiencias gastronómicas.\p"
+	.string "Parece que a ti te gusta combatir\n"
+	.string "con Pokémon, ¿no es cierto?$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoIntro0::
-	.string "Let me propose a toast to many more\n"
-	.string "happy years together.$"
+	.string "Propongo un brindis por muchos\n"
+	.string "años más felices juntos.$"
 
 ValorLakefront_Restaurant_EventScript_SNC2_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRRebeccaIntro2, MSGBOX_DEFAULT
@@ -778,13 +777,13 @@ ValorLakefront_Restaurant_EventScript_SNC2_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC2_Ans
 
 ValorLakefront_Restaurant_Text_SNRRebeccaAsk2::
-	.string "Would you like to sample a bite?\p"
-	.string "… Oh, right. Pokémon?$"
+	.string "¿Te gustaría probar un bocado?\p"
+	.string "…Ah, claro. ¿Pokémon?$"
 
 ValorLakefront_Restaurant_Text_SNRRebeccaIntro2::
-	.string "…! This sauce!\p"
-	.string "It's a spicy sauce in Hoenn style made\n"
-	.string "from grated Cheri Berries!$"
+	.string "… ¡Esta salsa!\p"
+	.string "¡Es una salsa picante de Hoenn\n"
+	.string "hecha con Bayas Zreza ralladas!$"
 
 ValorLakefront_Restaurant_EventScript_SNC2_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNRLeonardoIntro1, MSGBOX_DEFAULT
@@ -793,17 +792,17 @@ ValorLakefront_Restaurant_EventScript_SNC2_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC2_Ans
 
 ValorLakefront_Restaurant_Text_SNRLeonardoAsk1::
-	.string "When you get to be an accomplished\n"
-	.string "gourmet like myself, one can tell at\p"
-	.string "a glance if a dish is delicious or not.\p"
-	.string "You would battle against such a\n"
-	.string "discerning gourmet?$"
+	.string "Cuando llegas a ser un gourmet tan\n"
+	.string "consumado como yo, sabes a primera\p"
+	.string "vista si un plato está bueno o no.\p"
+	.string "¿Te atreves a combatir contra un\n"
+	.string "gourmet tan exigente?$"
 
 ValorLakefront_Restaurant_Text_SNRLeonardoIntro1::
-	.string "Hmm! Now, this is special!\p"
-	.string "It appears as if it were only grazed\n"
-	.string "with fire, but in reality, much\p"
-	.string "care has gone into its preparation!$"
+	.string "¡Mmm! ¡Esto sí que es especial!\p"
+	.string "Parece que apenas lo ha tocado el\n"
+	.string "fuego, ¡pero en realidad lleva una\p"
+	.string "elaboración muy cuidada!$"
 
 ValorLakefront_Restaurant_EventScript_SNC2_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNRLeonardoNeed, MSGBOX_DEFAULT
@@ -811,9 +810,9 @@ ValorLakefront_Restaurant_EventScript_SNC2_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNRLeonardoNeed::
-	.string "If your intention is to test your skill\n"
-	.string "on us, I daresay you ought to\p"
-	.string "bring at least another Pokémon.$"
+	.string "Si quieres poner a prueba tu\n"
+	.string "habilidad ante nosotros, deberías\p"
+	.string "traer al menos otro Pokémon.$"
 
 ValorLakefront_Restaurant_EventScript_SNC1::
 	goto_if_defeated TRAINER_LEONEL_SINNOH, ValorLakefront_Restaurant_EventScript_SNC1_Done
@@ -849,9 +848,9 @@ ValorLakefront_Restaurant_EventScript_SNC1_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRKylieDef2::
-	.string "Your father's cooking has a very\n"
-	.string "magical quality to it.\p"
-	.string "It seems to perk people up with energy.$"
+	.string "La cocina de tu padre tiene algo\n"
+	.string "mágico.\p"
+	.string "Parece llenar de energía a la gente.$"
 
 ValorLakefront_Restaurant_EventScript_SNC1_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNRRomanDef1, MSGBOX_DEFAULT
@@ -859,26 +858,26 @@ ValorLakefront_Restaurant_EventScript_SNC1_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNRRomanDef1::
-	.string "Finally. Now we can go about enjoying\n"
-	.string "our meal without disruption.$"
+	.string "Por fin. Ahora podremos disfrutar de\n"
+	.string "nuestra comida sin interrupciones.$"
 
 ValorLakefront_Restaurant_Text_SNRKylieLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRRomanLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRRomanDef0::
-	.string "We've lost, but let's make a toast to\n"
-	.string "our future together anyway!$"
+	.string "Hemos perdido, ¡pero brindemos\n"
+	.string "igualmente por nuestro futuro!$"
 
 ValorLakefront_Restaurant_Text_SNRRomanAsk0::
-	.string "What is it? A battle? Bahaha… You\n"
-	.string "think you can beat me?$"
+	.string "¿Qué pasa? ¿Un combate? ¡Jajaja…!\n"
+	.string "¿Crees que puedes ganarme?$"
 
 ValorLakefront_Restaurant_Text_SNRRomanIntro0::
-	.string "Actually, my father happens to be the\n"
-	.string "chef here.$"
+	.string "De hecho, resulta que mi padre es\n"
+	.string "el chef de este restaurante.$"
 
 ValorLakefront_Restaurant_EventScript_SNC1_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRKylieIntro2, MSGBOX_DEFAULT
@@ -887,15 +886,15 @@ ValorLakefront_Restaurant_EventScript_SNC1_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC1_Ans
 
 ValorLakefront_Restaurant_Text_SNRKylieAsk2::
-	.string "Eating this fabulous meal has really\n"
-	.string "lifted my spirits.\p"
-	.string "Join us for a battle?$"
+	.string "Esta fabulosa comida me ha levantado\n"
+	.string "mucho el ánimo.\p"
+	.string "¿Echas un combate con nosotros?$"
 
 ValorLakefront_Restaurant_Text_SNRKylieIntro2::
-	.string "This succulent flavor! It reminds me of\n"
-	.string "a world trip I took.\p"
-	.string "My father and I traveled everywhere\n"
-	.string "dining at only the best restaurants.$"
+	.string "¡Qué sabor tan rico! Me recuerda a\n"
+	.string "un viaje que hice por el mundo.\p"
+	.string "Mi padre y yo viajamos por doquier\n"
+	.string "comiendo en los mejores sitios.$"
 
 ValorLakefront_Restaurant_EventScript_SNC1_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNRRomanIntro1, MSGBOX_DEFAULT
@@ -904,13 +903,13 @@ ValorLakefront_Restaurant_EventScript_SNC1_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC1_Ans
 
 ValorLakefront_Restaurant_Text_SNRRomanAsk1::
-	.string "…Are you maybe asking me for a battle?\p"
-	.string "Well, certainly! I never back down from\n"
-	.string "a challenge!$"
+	.string "…¿Me estás retando a un combate?\p"
+	.string "¡Pues claro! ¡Nunca rechazo un\n"
+	.string "desafío!$"
 
 ValorLakefront_Restaurant_Text_SNRRomanIntro1::
-	.string "I have to hand it to my father-- these\n"
-	.string "hors d'oeuvres are delicious!$"
+	.string "Hay que reconocerlo: ¡mi padre hace\n"
+	.string "unos entremeses deliciosos!$"
 
 ValorLakefront_Restaurant_EventScript_SNC1_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNRRomanNeed, MSGBOX_DEFAULT
@@ -918,8 +917,8 @@ ValorLakefront_Restaurant_EventScript_SNC1_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNRRomanNeed::
-	.string "If you want to challenge us, bring some\n"
-	.string "more Pokémon.$"
+	.string "Si quieres desafiarnos, trae algún\n"
+	.string "Pokémon más.$"
 
 ValorLakefront_Restaurant_EventScript_SNC0::
 	goto_if_defeated TRAINER_DAYTON_SINNOH, ValorLakefront_Restaurant_EventScript_SNC0_Done
@@ -955,10 +954,10 @@ ValorLakefront_Restaurant_EventScript_SNC0_D2::
 	end
 
 ValorLakefront_Restaurant_Text_SNRHarleyDef2::
-	.string "The models of great paintings were\n"
-	.string "often rather plump.\p"
-	.string "That means I can keep eating without\n"
-	.string "obsessing over my figure!$"
+	.string "Las modelos de los grandes cuadros\n"
+	.string "solían estar bastante rellenitas.\p"
+	.string "¡Eso significa que puedo comer sin\n"
+	.string "obsesionarme con mi figura!$"
 
 ValorLakefront_Restaurant_EventScript_SNC0_D1::
 	msgbox ValorLakefront_Restaurant_Text_SNRIsmaelDef1, MSGBOX_DEFAULT
@@ -966,26 +965,27 @@ ValorLakefront_Restaurant_EventScript_SNC0_D1::
 	end
 
 ValorLakefront_Restaurant_Text_SNRIsmaelDef1::
-	.string "My hors d'oeuvres have gone cold…$"
+	.string "Se me han quedado fríos los\n"
+	.string "entremeses…$"
 
 ValorLakefront_Restaurant_Text_SNRHarleyLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRIsmaelLose::
-	.string "Oh!$"
+	.string "¡Oh!$"
 
 ValorLakefront_Restaurant_Text_SNRIsmaelDef0::
-	.string "Though we lost our battle… A toast to\n"
-	.string "your beauty, that no\p"
-	.string "painting could ever hope to capture!$"
+	.string "Aunque hayamos perdido… ¡Brindo por\n"
+	.string "tu belleza, que ningún cuadro\p"
+	.string "podrá llegar a plasmar jamás!$"
 
 ValorLakefront_Restaurant_Text_SNRIsmaelAsk0::
-	.string "What is it? Do you wish for a battle?$"
+	.string "¿Qué ocurre? ¿Deseas un combate?$"
 
 ValorLakefront_Restaurant_Text_SNRIsmaelIntro0::
-	.string "With someone as beautiful as you for\n"
-	.string "my model, I am sure to paint\p"
-	.string "a masterpiece!$"
+	.string "¡Con alguien tan bella como tú de\n"
+	.string "modelo, seguro que pintaré\p"
+	.string "una obra maestra!$"
 
 ValorLakefront_Restaurant_EventScript_SNC0_V2::
 	msgbox ValorLakefront_Restaurant_Text_SNRHarleyIntro2, MSGBOX_DEFAULT
@@ -994,15 +994,15 @@ ValorLakefront_Restaurant_EventScript_SNC0_V2::
 	goto ValorLakefront_Restaurant_EventScript_SNC0_Ans
 
 ValorLakefront_Restaurant_Text_SNRHarleyAsk2::
-	.string "I feel guilty just eating all this\n"
-	.string "delicious food like this.\p"
-	.string "I'll join in the battle, too!$"
+	.string "Me da apuro ponerme a comer todas\n"
+	.string "estas delicias así sin más.\p"
+	.string "¡Yo también me uno al combate!$"
 
 ValorLakefront_Restaurant_Text_SNRHarleyIntro2::
-	.string "Today's main dish is scrumptiously\n"
-	.string "delicious!\p"
-	.string "If I can keep eating this food, I'll\n"
-	.string "model anytime I can!$"
+	.string "¡El plato principal de hoy está\n"
+	.string "exquisito!\p"
+	.string "¡Si puedo seguir comiendo así, haré\n"
+	.string "de modelo siempre que pueda!$"
 
 ValorLakefront_Restaurant_EventScript_SNC0_V1::
 	msgbox ValorLakefront_Restaurant_Text_SNRIsmaelIntro1, MSGBOX_DEFAULT
@@ -1011,16 +1011,15 @@ ValorLakefront_Restaurant_EventScript_SNC0_V1::
 	goto ValorLakefront_Restaurant_EventScript_SNC0_Ans
 
 ValorLakefront_Restaurant_Text_SNRIsmaelAsk1::
-	.string "What is it? Are you feeling hungry,\n"
-	.string "too?\p"
-	.string "Oh, I see, that's not it! You wanted a\n"
-	.string "battle!$"
+	.string "¿Qué pasa? ¿También tienes hambre?\p"
+	.string "¡Ah, ya veo, no es eso! ¡Querías\n"
+	.string "un combate!$"
 
 ValorLakefront_Restaurant_Text_SNRIsmaelIntro1::
-	.string "There is no price too high for the sake\n"
-	.string "of my art…\p"
-	.string "That said, my oh my, these meals look\n"
-	.string "awfully pricey…$"
+	.string "No hay precio demasiado alto en pos\n"
+	.string "de mi arte…\p"
+	.string "Dicho esto, madre mía, estos platos\n"
+	.string "parecen carísimos…$"
 
 ValorLakefront_Restaurant_EventScript_SNC0_Need::
 	msgbox ValorLakefront_Restaurant_Text_SNRIsmaelNeed, MSGBOX_DEFAULT
@@ -1028,10 +1027,10 @@ ValorLakefront_Restaurant_EventScript_SNC0_Need::
 	end
 
 ValorLakefront_Restaurant_Text_SNRIsmaelNeed::
-	.string "Before we make our toast, I'd hoped for\n"
-	.string "a battle…\p"
-	.string "However, you seem to be short a\n"
-	.string "Pokémon for that.$"
+	.string "Antes de brindar, esperaba echar\n"
+	.string "un combate…\p"
+	.string "Pero parece que te falta algún\n"
+	.string "Pokémon para eso.$"
 
 ValorLakefront_Restaurant_EventScript_SNT1::
 	setvar VAR_0x8004, 1
@@ -1056,7 +1055,7 @@ ValorLakefront_Restaurant_EventScript_SNPtWAITER::
 @ Cada mesa: VAR_0x8004 = mesa; el special pone en VAR_RESULT la pareja de hoy (0-8)
 
 ValorLakefront_Restaurant_Text_SNRWaiter::
-	.string "At our restaurant, you can enjoy more\n"
-	.string "than just exquisite dining.\p"
-	.string "You may also partake in battles. Bon\n"
-	.string "appetit!$"
+	.string "En nuestro restaurante no solo\n"
+	.string "disfrutarás de una cocina exquisita.\p"
+	.string "También podrás librar combates.\n"
+	.string "¡Buen provecho!$"

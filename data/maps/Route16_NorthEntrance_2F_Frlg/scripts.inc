@@ -51,49 +51,49 @@ Route16_NorthEntrance_2F_EventScript_GetAideRequestInfo::
 	return
 
 Route16_NorthEntrance_2F_Text_OnBikeRideWithGirlfriend::
-	.string "I'm on a relaxing ride on my new\n"
-	.string "bike with my girlfriend.$"
+	.string "Estoy dando un tranquilo paseo en\n"
+	.string "mi bici nueva con mi novia.$"
 
 Route16_NorthEntrance_2F_Text_RidingTogetherOnNewBikes::
-	.string "We're going riding together on our\n"
-	.string "new bikes.$"
+	.string "Vamos a dar una vuelta juntos\n"
+	.string "con nuestras bicis nuevas.$"
 
 Route16_NorthEntrance_2F_Text_ItsCeladonDeptStore::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "It's the Celadon Dept. Store!$"
+	.string "A ver qué se ve por los\n"
+	.string "prismáticos…\p"
+	.string "¡Es el Centro Comercial de Azulona!$"
 
 Route16_NorthEntrance_2F_Text_LongPathOverWater::
-	.string "Let's see what the binoculars have\n"
-	.string "to show…\p"
-	.string "There's a long path over water far\n"
-	.string "away.$"
+	.string "A ver qué se ve por los\n"
+	.string "prismáticos…\p"
+	.string "A lo lejos se ve un largo camino\n"
+	.string "sobre el agua.$"
 
 Route16_NorthEntrance_2F_Text_GiveAmuletCoinIfCaught40::
-	.string "Hello! I help Prof. Oak survey\n"
-	.string "the Pokémon of Kanto.\p"
-	.string "If your Kanto Pokédex has data\n"
-	.string "on 40 species, I'm supposed to\l"
-	.string "give you a reward.\p"
-	.string "Prof. Oak entrusted me with an\n"
-	.string "AMULET COIN for you.\p"
-	.string "So, {PLAYER}, let me ask you.\p"
-	.string "Have you gathered data on at least\n"
-	.string "40 kinds of Pokémon?$"
+	.string "¡Hola! Ayudo al Prof. Oak a\n"
+	.string "estudiar los Pokémon de Kanto.\p"
+	.string "Si tu Pokédex de Kanto tiene\n"
+	.string "datos de 40 especies, debo darte\l"
+	.string "una recompensa.\p"
+	.string "El Prof. Oak me confió una\n"
+	.string "MONEDA AMULETO para ti.\p"
+	.string "Así que dime, {PLAYER}.\p"
+	.string "¿Has reunido datos de al menos\n"
+	.string "40 tipos de Pokémon?$"
 
 Route16_NorthEntrance_2F_Text_GreatHereYouGo::
-	.string "Great! You have caught or owned\n"
-	.string "{STR_VAR_3} kinds of Pokémon!\p"
-	.string "Congratulations!\n"
-	.string "Here you go!$"
+	.string "¡Genial! ¡Has capturado o tenido\n"
+	.string "{STR_VAR_3} tipos de Pokémon!\p"
+	.string "¡Enhorabuena!\n"
+	.string "¡Aquí tienes!$"
 
 Route16_NorthEntrance_2F_Text_ReceivedAmuletCoinFromAide::
-	.string "{PLAYER} received the AMULET COIN\n"
-	.string "from the AIDE.$"
+	.string "{PLAYER} recibió la MONEDA AMULETO\n"
+	.string "del AYUDANTE.$"
 
 Route16_NorthEntrance_2F_Text_ExplainAmuletCoin::
-	.string "An AMULET COIN is an item to be\n"
-	.string "held by a Pokémon.\p"
-	.string "If the Pokémon appears in a winning\n"
-	.string "battle, you will earn more money.$"
+	.string "La MONEDA AMULETO es un objeto que\n"
+	.string "debe llevar un Pokémon.\p"
+	.string "Si participa en un combate y\n"
+	.string "ganas, conseguirás más dinero.$"
 

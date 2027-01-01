@@ -1,286 +1,284 @@
 SecretBase_Text_Trainer0Intro:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Since you're already here, how would\n"
-	.string "you like to battle?$"
+	.string "¿Ya tienes una BASE SECRETA?\p"
+	.string "Di mil vueltas por todas partes\n"
+	.string "antes de elegir este sitio.\p"
+	.string "Ya que estás aquí, ¿te apetece\n"
+	.string "echar un combate?$"
 
 SecretBase_Text_Trainer0AcceptBattle:
-	.string "Okay!\n"
-	.string "Here we come!$"
+	.string "¡Vale!\n"
+	.string "¡Allá vamos!$"
 
 SecretBase_Text_Trainer0DeclineBattle:
-	.string "Hunh?\n"
-	.string "Oh, you can't now…$"
+	.string "¿Eh?\n"
+	.string "Oh, ahora no puedes…$"
 
 SecretBase_Text_Trainer0Defeated::
-	.string "Waaargh! You're too strong!\n"
-	.string "About me losing… Please keep it secret!$"
+	.string "¡Uaaah! ¡Eres demasiado fuerte!\n"
+	.string "Que he perdido… ¡Guarda el secreto!$"
 
 SecretBase_Text_Trainer0PostBattle:
-	.string "What do you think of my SECRET BASE?\n"
-	.string "Come visit me again tomorrow.$"
+	.string "¿Qué te parece mi BASE SECRETA?\n"
+	.string "Vuelve a visitarme mañana.$"
 
 SecretBase_Text_Trainer0PreChampion:
-	.string "Have you made a SECRET BASE already?\p"
-	.string "I went here, there, everywhere before\n"
-	.string "choosing this place.\p"
-	.string "Feel free to hang out!$"
+	.string "¿Ya tienes una BASE SECRETA?\p"
+	.string "Di mil vueltas por todas partes\n"
+	.string "antes de elegir este sitio.\p"
+	.string "¡Pásalo bien por aquí!$"
 
 SecretBase_Text_Trainer5Intro:
-	.string "There're a lot of places where\n"
-	.string "you can make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?\p"
-	.string "Oh, would you like to have a battle?$"
+	.string "Hay montones de sitios donde\n"
+	.string "puedes hacer una BASE SECRETA.\p"
+	.string "Pero este es el que más me gusta.\n"
+	.string "¿A que está genial?\p"
+	.string "Oye, ¿quieres echar un combate?$"
 
 SecretBase_Text_Trainer5AcceptBattle:
-	.string "Okay, here goes!$"
+	.string "¡Vale, allá voy!$"
 
 SecretBase_Text_Trainer5DeclineBattle:
 	.string "Oh…\n"
-	.string "You can't now, okay.$"
+	.string "Ahora no puedes, vale.$"
 
 SecretBase_Text_Trainer5Defeated::
-	.string "Hmmm… It's our loss…\n"
-	.string "But don't tell anyone!\l"
-	.string "It's a confidential secret!$"
+	.string "Mmm… Hemos perdido…\n"
+	.string "¡Pero no se lo digas a nadie!\l"
+	.string "¡Es alto secreto!$"
 
 SecretBase_Text_Trainer5PostBattle:
-	.string "If you're in this area again,\n"
-	.string "I hope you'll visit me.$"
+	.string "Si vuelves a pasar por esta zona,\n"
+	.string "espero que vengas a visitarme.$"
 
 SecretBase_Text_Trainer5PreChampion:
-	.string "There're a lot of places where you can\n"
-	.string "make a SECRET BASE.\p"
-	.string "But I like this spot best.\n"
-	.string "Don't you think it's nice?$"
+	.string "Hay montones de sitios donde\n"
+	.string "puedes hacer una BASE SECRETA.\p"
+	.string "Pero este es el que más me gusta.\n"
+	.string "¿A que está genial?$"
 
 SecretBase_Text_Trainer1Intro:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "Oh! Were you thinking about\n"
-	.string "taking this spot, too?\p"
-	.string "I'll tell you what, you can have this\n"
-	.string "spot if you can beat me.$"
+	.string "Este sitio es muy popular.\n"
+	.string "Siempre está ocupado.\p"
+	.string "¡Anda! ¿Tú también pensabas\n"
+	.string "quedarte con este sitio?\p"
+	.string "Hagamos una cosa: te lo puedes\n"
+	.string "quedar si consigues ganarme.$"
 
 SecretBase_Text_Trainer1AcceptBattle:
-	.string "Okay!\n"
-	.string "I'm going to defend my SECRET BASE!$"
+	.string "¡Vale!\n"
+	.string "¡Voy a defender mi BASE SECRETA!$"
 
 SecretBase_Text_Trainer1DeclineBattle:
-	.string "Hunh? Is that right?\n"
-	.string "You're not interested in this spot?$"
+	.string "¿Eh? ¿En serio?\n"
+	.string "¿No te interesa este sitio?$"
 
 SecretBase_Text_Trainer1Defeated::
-	.string "I can't keep going!\n"
-	.string "I surrender!$"
+	.string "¡No puedo seguir!\n"
+	.string "¡Me rindo!$"
 
 SecretBase_Text_Trainer1PostBattle:
-	.string "Okay, when I move one day,\n"
-	.string "this place will be yours!$"
+	.string "Vale, el día que me mude,\n"
+	.string "¡este sitio será tuyo!$"
 
 SecretBase_Text_Trainer1PreChampion:
-	.string "This is a popular spot.\n"
-	.string "It's always taken.\p"
-	.string "I waited a long time for it to open.\n"
-	.string "I finally got to use it!$"
+	.string "Este sitio es muy popular.\n"
+	.string "Siempre está ocupado.\p"
+	.string "Esperé mucho a que quedara libre.\n"
+	.string "¡Por fin pude usarlo!$"
 
 SecretBase_Text_Trainer6Intro:
-	.string "Welcome to my Pokémon LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.\p"
-	.string "Would you like to see how strong I am?$"
+	.string "Te doy la bienvenida a mi\n"
+	.string "LABORATORIO Pokémon.\p"
+	.string "Investigo los combates en secreto.\p"
+	.string "¿Quieres ver lo fuerte que soy?$"
 
 SecretBase_Text_Trainer6AcceptBattle:
-	.string "I'm going to go all out!$"
+	.string "¡Voy a darlo todo!$"
 
 SecretBase_Text_Trainer6DeclineBattle:
 	.string "Oh.\n"
-	.string "Some other time, then!$"
+	.string "¡En otra ocasión, entonces!$"
 
 SecretBase_Text_Trainer6Defeated::
-	.string "Hmm… I've still got lots to learn.\n"
-	.string "I have to study some more.$"
+	.string "Mmm… Aún me queda mucho por\n"
+	.string "aprender. Debo estudiar más.$"
 
 SecretBase_Text_Trainer6PostBattle:
-	.string "Thanks for battling with me.\n"
-	.string "Please come back again tomorrow.$"
+	.string "Gracias por combatir conmigo.\n"
+	.string "Vuelve mañana, por favor.$"
 
 SecretBase_Text_Trainer6PreChampion:
-	.string "Welcome to my Pokémon LAB.\p"
-	.string "I carry out research on battling in\n"
-	.string "secrecy.$"
+	.string "Te doy la bienvenida a mi\n"
+	.string "LABORATORIO Pokémon.\p"
+	.string "Investigo los combates en secreto.$"
 
 SecretBase_Text_Trainer2Intro:
-	.string "A big mansion is nice, but I like this\n"
-	.string "sort of place more.\p"
-	.string "I like it because all kinds of people\n"
-	.string "come visit me.\p"
-	.string "So, how would you like a battle?$"
+	.string "Una gran mansión está bien, pero\n"
+	.string "prefiero un lugar como este.\p"
+	.string "Me gusta porque viene a visitarme\n"
+	.string "todo tipo de gente.\p"
+	.string "¿Qué me dices de un combate?$"
 
 SecretBase_Text_Trainer2AcceptBattle:
-	.string "That's the way!$"
+	.string "¡Así se habla!$"
 
 SecretBase_Text_Trainer2DeclineBattle:
-	.string "When you're ready, give me a shout!$"
+	.string "¡Avísame cuando estés a punto!$"
 
 SecretBase_Text_Trainer2Defeated::
-	.string "Aww! Done in!\n"
-	.string "But it's still fun to battle!$"
+	.string "¡Ay! ¡Me has derrotado!\n"
+	.string "¡Pero combatir sigue siendo genial!$"
 
 SecretBase_Text_Trainer2PostBattle:
-	.string "Well, anyway, I should go buy some\n"
-	.string "decorations and furniture.\p"
-	.string "I want my SECRET BASE to be a place\n"
-	.string "other people can enjoy.$"
+	.string "En fin, debería ir a comprar\n"
+	.string "algunos adornos y muebles.\p"
+	.string "Quiero que mi BASE SECRETA sea un\n"
+	.string "sitio donde la gente disfrute.$"
 
 SecretBase_Text_Trainer2PreChampion:
-	.string "A big mansion is nice, but I like this\n"
-	.string "sort of place more.\p"
-	.string "I like it because all kinds of people\n"
-	.string "come visit me.$"
+	.string "Una gran mansión está bien, pero\n"
+	.string "prefiero un lugar como este.\p"
+	.string "Me gusta porque viene a visitarme\n"
+	.string "todo tipo de gente.$"
 
 SecretBase_Text_Trainer7Intro:
-	.string "I simply adore shopping for decorations\n"
-	.string "and furniture.\p"
-	.string "I also love raising Pokémon just\n"
-	.string "as much.\p"
-	.string "If you would be so kind, will you battle\n"
-	.string "with my Pokémon?$"
+	.string "Me chifla ir de compras a por\n"
+	.string "adornos y muebles.\p"
+	.string "Y también me encanta entrenar\n"
+	.string "a mis Pokémon.\p"
+	.string "Si eres tan amable, ¿combatirías\n"
+	.string "contra mis Pokémon?$"
 
 SecretBase_Text_Trainer7AcceptBattle:
-	.string "Thank you.\n"
-	.string "Shall we begin?$"
+	.string "Gracias.\n"
+	.string "¿Empezamos?$"
 
 SecretBase_Text_Trainer7DeclineBattle:
 	.string "Oh.\n"
-	.string "How disappointing…$"
+	.string "Qué decepción…$"
 
 SecretBase_Text_Trainer7Defeated::
-	.string "I concede…$"
+	.string "Me rindo…$"
 
 SecretBase_Text_Trainer7PostBattle:
-	.string "That was all in good fun!\n"
-	.string "I should go enjoy shopping now.$"
+	.string "¡Ha sido muy divertido!\n"
+	.string "Ahora me iré de compras.$"
 
 SecretBase_Text_Trainer7PreChampion:
-	.string "I simply adore shopping for decorations\n"
-	.string "and furniture.\p"
-	.string "I also love raising Pokémon just\n"
-	.string "as much.$"
+	.string "Me chifla ir de compras a por\n"
+	.string "adornos y muebles.\p"
+	.string "Y también me encanta entrenar\n"
+	.string "a mis Pokémon.$"
 
 SecretBase_Text_Trainer3Intro:
-	.string "Some people make their SECRET BASES in\n"
-	.string "hard-to-find places.\l"
-	.string "Do they want to just lie low?\p"
-	.string "But since you found me, how about we\n"
-	.string "have a battle?$"
+	.string "Hay quien hace su BASE SECRETA\n"
+	.string "en sitios difíciles de encontrar.\l"
+	.string "¿Es que quiere esconderse?\p"
+	.string "Pero ya que me has encontrado,\n"
+	.string "¿echamos un combate?$"
 
 SecretBase_Text_Trainer3AcceptBattle:
-	.string "I'm not going down easily!$"
+	.string "¡No caeré fácilmente!$"
 
 SecretBase_Text_Trainer3DeclineBattle:
-	.string "Oh… Are you maybe tired from searching\n"
-	.string "for this place?$"
+	.string "Oh… ¿Te has cansado de buscar\n"
+	.string "este sitio?$"
 
 SecretBase_Text_Trainer3Defeated::
-	.string "I went down…$"
+	.string "He caído…$"
 
 SecretBase_Text_Trainer3PostBattle:
-	.string "Where's your SECRET BASE?\n"
-	.string "I should go visit you there.$"
+	.string "¿Dónde está tu BASE SECRETA?\n"
+	.string "Debería ir a visitarte allí.$"
 
 SecretBase_Text_Trainer3PreChampion:
-	.string "Some people make their SECRET BASES in\n"
-	.string "hard-to-find places.\l"
-	.string "Do they want to just lie low?$"
+	.string "Hay quien hace su BASE SECRETA\n"
+	.string "en sitios difíciles de encontrar.\l"
+	.string "¿Es que quiere esconderse?$"
 
 SecretBase_Text_Trainer8Intro:
-	.string "People have told me that you can get\n"
-	.string "decorations in several ways.\p"
-	.string "We should have a race to see who can\n"
-	.string "get nicer decorations and furniture!\p"
-	.string "In the meantime, want to battle?$"
+	.string "Me han dicho que los adornos se\n"
+	.string "pueden conseguir de varias formas.\p"
+	.string "¡A ver quién consigue los mejores\n"
+	.string "adornos y muebles!\p"
+	.string "Mientras tanto, ¿combatimos?$"
 
 SecretBase_Text_Trainer8AcceptBattle:
-	.string "This is my SECRET BASE.\n"
-	.string "I can't lose!$"
+	.string "Esta es mi BASE SECRETA.\n"
+	.string "¡No puedo perder!$"
 
 SecretBase_Text_Trainer8DeclineBattle:
-	.string "I'll battle with you anytime.$"
+	.string "Combatiré contigo cuando quieras.$"
 
 SecretBase_Text_Trainer8Defeated::
-	.string "Huh?\n"
-	.string "Did I just lose?$"
+	.string "¿Eh?\n"
+	.string "¿Acabo de perder?$"
 
 SecretBase_Text_Trainer8PostBattle:
-	.string "I won't lose at collecting decorations.\n"
-	.string "Come visit again!$"
+	.string "No perderé coleccionando adornos.\n"
+	.string "¡Vuelve a visitarme!$"
 
 SecretBase_Text_Trainer8PreChampion:
-	.string "People have told me that you can get\n"
-	.string "decorations in several ways.\p"
-	.string "We should have a race to see who can\n"
-	.string "get nicer decorations and furniture!$"
+	.string "Me han dicho que los adornos se\n"
+	.string "pueden conseguir de varias formas.\p"
+	.string "¡A ver quién consigue los mejores\n"
+	.string "adornos y muebles!$"
 
 SecretBase_Text_Trainer4Intro:
-	.string "I found a spot I liked, and I did it up\n"
-	.string "with my favorite decorations.\p"
-	.string "I raise my favorite Pokémon and grow\n"
-	.string "stronger with it.\p"
-	.string "That's what I do.\n"
-	.string "Want to battle with me?$"
+	.string "Encontré un sitio que me gustó\n"
+	.string "y puse mis adornos favoritos.\p"
+	.string "Entreno a mi Pokémon favorito\n"
+	.string "y me hago más fuerte con él.\p"
+	.string "Eso es lo que hago.\n"
+	.string "¿Quieres combatir conmigo?$"
 
 SecretBase_Text_Trainer4AcceptBattle:
-	.string "Show me what you're made of!$"
+	.string "¡Demuéstrame lo que vales!$"
 
 SecretBase_Text_Trainer4DeclineBattle:
-	.string "I guess there are times when you're not\n"
-	.string "into it.$"
+	.string "Supongo que hay veces en las que\n"
+	.string "no te apetece.$"
 
 SecretBase_Text_Trainer4Defeated::
-	.string "I know exactly what you're made of now.$"
+	.string "Ya sé exactamente lo que vales.$"
 
 SecretBase_Text_Trainer4PostBattle:
-	.string "We can both become stronger.\n"
-	.string "Let's keep at it!$"
+	.string "Podemos hacernos más fuertes.\n"
+	.string "¡Sigamos esforzándonos!$"
 
 SecretBase_Text_Trainer4PreChampion:
-	.string "I found a spot I liked, and I did it up\n"
-	.string "with my favorite decorations.\p"
-	.string "I raise my favorite Pokémon and grow\n"
-	.string "stronger with it.\p"
-	.string "Every day is a great day.$"
+	.string "Encontré un sitio que me gustó\n"
+	.string "y puse mis adornos favoritos.\p"
+	.string "Entreno a mi Pokémon favorito\n"
+	.string "y me hago más fuerte con él.\p"
+	.string "Cada día es un gran día.$"
 
 SecretBase_Text_Trainer9Intro:
-	.string "You can learn a lot about the taste\n"
-	.string "and sense of people by the kinds of\l"
-	.string "decorations they have, and how they\l"
-	.string "display them.\p"
-	.string "What do you think of my taste?\n"
-	.string "Are you speechless?\p"
-	.string "Want to see my taste in battling?$"
+	.string "Se aprende mucho del gusto de la\n"
+	.string "gente según los adornos que tiene\l"
+	.string "y cómo los coloca.\p"
+	.string "¿Qué te parece mi estilo?\n"
+	.string "¿Te has quedado sin palabras?\p"
+	.string "¿Quieres ver mi estilo al combatir?$"
 
 SecretBase_Text_Trainer9AcceptBattle:
-	.string "There's no holding back!$"
+	.string "¡No pienso contenerme!$"
 
 SecretBase_Text_Trainer9DeclineBattle:
-	.string "I'll be happy to demonstrate my style\n"
-	.string "anytime.$"
+	.string "Será un placer mostrarte\n"
+	.string "mi estilo cuando quieras.$"
 
 SecretBase_Text_Trainer9Defeated::
-	.string "You're supremely talented!\n"
-	.string "Your power seems to be limitless…$"
+	.string "¡Tienes un talento increíble!\n"
+	.string "Tu poder parece no tener límites…$"
 
 SecretBase_Text_Trainer9PostBattle:
-	.string "What did you think of my style?\n"
-	.string "I'll keep on polishing it!$"
+	.string "¿Qué te ha parecido mi estilo?\n"
+	.string "¡Seguiré perfeccionándolo!$"
 
 SecretBase_Text_Trainer9PreChampion:
-	.string "You can learn a lot about the taste\n"
-	.string "and sense of people by the kinds of\l"
-	.string "decorations they have, and how they\l"
-	.string "display them.\p"
-	.string "What do you think of my taste?\n"
-	.string "Are you speechless?$"
+	.string "Se aprende mucho del gusto de la\n"
+	.string "gente según los adornos que tiene\l"
+	.string "y cómo los coloca.\p"
+	.string "¿Qué te parece mi estilo?\n"
+	.string "¿Te has quedado sin palabras?$"

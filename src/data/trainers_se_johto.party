@@ -1,5 +1,5 @@
 === TRAINER_SE_LEADER_FALKNER ===
-Name: Falkner
+Name: Pegaso
 Class: Leader
 Pic: Leader Falkner
 Gender: Male
@@ -49,7 +49,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tailwind
 
 === TRAINER_SE_LEADER_BUGSY ===
-Name: Bugsy
+Name: Antón
 Class: Leader
 Pic: Leader Bugsy
 Gender: Male
@@ -99,7 +99,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_SE_LEADER_WHITNEY ===
-Name: Whitney
+Name: Blanca
 Class: Leader
 Pic: Leader Whitney
 Gender: Female
@@ -163,7 +163,7 @@ Ability: Magic Guard
 - Calm Mind
 
 === TRAINER_SE_LEADER_MORTY ===
-Name: Morty
+Name: Morti
 Class: Leader
 Pic: Leader Morty
 Gender: Male
@@ -213,7 +213,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hypnosis
 
 === TRAINER_SE_LEADER_CHUCK ===
-Name: Chuck
+Name: Aníbal
 Class: Leader
 Pic: Leader Chuck
 Gender: Male
@@ -263,7 +263,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bulk Up
 
 === TRAINER_SE_LEADER_JASMINE ===
-Name: Jasmine
+Name: Yasmina
 Class: Leader
 Pic: Leader Jasmine
 Gender: Female
@@ -313,7 +313,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Curse
 
 === TRAINER_SE_LEADER_PRYCE ===
-Name: Pryce
+Name: Fredo
 Class: Leader
 Pic: Leader Pryce
 Gender: Male
@@ -363,7 +363,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stone Edge
 
 === TRAINER_SE_LEADER_CLAIR ===
-Name: Clair
+Name: Débora
 Class: Leader
 Pic: Leader Clair
 Gender: Female
@@ -413,7 +413,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Rain Dance
 
 === TRAINER_SE_RED ===
-Name: Red
+Name: Rojo
 Class: Pkmn Trainer 1
 Pic: Red
 Gender: Male
@@ -471,7 +471,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 
 === TRAINER_SE_ORO_1_FERALIGATR ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -497,7 +497,7 @@ Level: 52
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_1_MEGANIUM ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -523,7 +523,7 @@ Level: 52
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_1_TYPHLOSION ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -549,7 +549,7 @@ Level: 52
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_2_FERALIGATR ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -579,7 +579,7 @@ Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_2_MEGANIUM ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -609,7 +609,7 @@ Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_2_TYPHLOSION ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -639,7 +639,7 @@ Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_3_FERALIGATR ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -673,7 +673,7 @@ Level: 68
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_3_MEGANIUM ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -707,7 +707,7 @@ Level: 68
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_ORO_3_TYPHLOSION ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -741,7 +741,7 @@ Level: 68
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
 === TRAINER_SE_LEADER_FALKNER_REMATCH ===
-Name: Falkner
+Name: Pegaso
 Class: Leader
 Pic: Leader Falkner
 Gender: Male
@@ -799,7 +799,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_SE_LEADER_BUGSY_REMATCH ===
-Name: Bugsy
+Name: Antón
 Class: Leader
 Pic: Leader Bugsy
 Gender: Male
@@ -857,7 +857,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Defend Order
 
 === TRAINER_SE_LEADER_WHITNEY_REMATCH ===
-Name: Whitney
+Name: Blanca
 Class: Leader
 Pic: Leader Whitney
 Gender: Female
@@ -921,7 +921,7 @@ Ability: Magic Guard
 - Calm Mind
 
 === TRAINER_SE_LEADER_MORTY_REMATCH ===
-Name: Morty
+Name: Morti
 Class: Leader
 Pic: Leader Morty
 Gender: Male
@@ -979,7 +979,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Destiny Bond
 
 === TRAINER_SE_LEADER_CHUCK_REMATCH ===
-Name: Chuck
+Name: Aníbal
 Class: Leader
 Pic: Leader Chuck
 Gender: Male
@@ -1037,7 +1037,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Substitute
 
 === TRAINER_SE_LEADER_JASMINE_REMATCH ===
-Name: Jasmine
+Name: Yasmina
 Class: Leader
 Pic: Leader Jasmine
 Gender: Female
@@ -1095,7 +1095,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 
 === TRAINER_SE_LEADER_PRYCE_REMATCH ===
-Name: Pryce
+Name: Fredo
 Class: Leader
 Pic: Leader Pryce
 Gender: Male
@@ -1153,7 +1153,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Team
 
 === TRAINER_SE_LEADER_CLAIR_REMATCH ===
-Name: Clair
+Name: Débora
 Class: Leader
 Pic: Leader Clair
 Gender: Female
@@ -1211,7 +1211,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Beam
 
 === TRAINER_SE_ORO_REMATCH_FERALIGATR ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -1278,7 +1278,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Punch
 
 === TRAINER_SE_ORO_REMATCH_MEGANIUM ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -1345,7 +1345,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Synthesis
 
 === TRAINER_SE_ORO_REMATCH_TYPHLOSION ===
-Name: Gold
+Name: Oro
 Class: Rival
 Pic: Gold
 Gender: Male
@@ -1412,7 +1412,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
 
 === TRAINER_SE_PROTON_RETURN ===
-Name: Proton
+Name: Petrel
 Class: Team Rocket Frlg
 Pic: SE Proton
 Gender: Male
@@ -1462,7 +1462,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fire Blast
 
 === TRAINER_SE_PETREL_RETURN ===
-Name: Petrel
+Name: Protón
 Class: Team Rocket Frlg
 Pic: SE Petrel
 Gender: Male
@@ -1512,7 +1512,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Explosion
 
 === TRAINER_SE_ARIANA_RETURN ===
-Name: Ariana
+Name: Atenea
 Class: Team Rocket Frlg
 Pic: SE Ariana
 Gender: Female
@@ -1572,7 +1572,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 === TRAINER_SE_ARCHER_RETURN ===
-Name: Archer
+Name: Atlas
 Class: Team Rocket Frlg
 Pic: SE Archer
 Gender: Male
@@ -1632,7 +1632,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Nasty Plot
 
 === TRAINER_SE_MUSEUM_THIEF ===
-Name: Grimsley
+Name: Aza
 Class: Burglar Frlg
 Pic: Burglar Frlg
 Gender: Male
@@ -1823,7 +1823,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_MAHOGANY_GRUNT_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1845,7 +1845,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_MAHOGANY_GRUNT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -1867,7 +1867,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_MAHOGANY_GRUNT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1889,7 +1889,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_ARCHER_FINAL ===
-Name: Archer
+Name: Atlas
 Class: Team Rocket Frlg
 Pic: SE Archer
 Gender: Male
@@ -1930,7 +1930,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_ARIANA_FINAL ===
-Name: Ariana
+Name: Atenea
 Class: Team Rocket Frlg
 Pic: SE Ariana
 Gender: Female
@@ -1970,7 +1970,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_WAREHOUSE_GRUNT_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -1992,7 +1992,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_WAREHOUSE_GRUNT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2014,7 +2014,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_WAREHOUSE_GRUNT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2036,7 +2036,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_WAREHOUSE_ADMIN ===
-Name: Proton
+Name: Petrel
 Class: Team Rocket Frlg
 Pic: SE Proton
 Gender: Male
@@ -2084,7 +2084,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_CELADON_GRUNT_1 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2106,7 +2106,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_CELADON_GRUNT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Female
@@ -2128,7 +2128,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_CELADON_GRUNT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -2220,7 +2220,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 
 
 === TRAINER_SE_GEETA_SAFARI ===
-Name: Geeta
+Name: Ságita
 Class: Champion
 Pic: SE Geeta
 Gender: Female
@@ -2261,7 +2261,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mortal Spin
 
 === TRAINER_SE_GEETA_ROUTE26 ===
-Name: Geeta
+Name: Ságita
 Class: Champion
 Pic: SE Geeta
 Gender: Female
@@ -2339,7 +2339,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mortal Spin
 
 === TRAINER_SE_ZINNIA_METEOR_FALLS ===
-Name: Zinnia
+Name: Tristana
 Class: Pkmn Trainer 1
 Pic: SE Zinnia
 Gender: Female
@@ -2397,7 +2397,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
 
 === TRAINER_SE_ZINNIA_SKY_PILLAR ===
-Name: Zinnia
+Name: Tristana
 Class: Pkmn Trainer 1
 Pic: SE Zinnia
 Gender: Female
@@ -2540,7 +2540,7 @@ IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
 
 === TRAINER_SE_DREAMER_LUCY ===
-Name: Lucy
+Name: Fortunia
 Class: Fairy Tale Girl
 Pic: SE Dreamer
 Gender: Female
@@ -2820,7 +2820,7 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Dream Eater
 
 === TRAINER_SE_LEAF_1_VENUSAUR ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -2870,7 +2870,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Synthesis
 
 === TRAINER_SE_LEAF_1_CHARIZARD ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -2920,7 +2920,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Focus Blast
 
 === TRAINER_SE_LEAF_1_BLASTOISE ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -2970,7 +2970,7 @@ IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 - Flash Cannon
 
 === TRAINER_SE_LEAF_2_VENUSAUR ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3028,7 +3028,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Synthesis
 
 === TRAINER_SE_LEAF_2_CHARIZARD ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3086,7 +3086,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Blast
 
 === TRAINER_SE_LEAF_2_BLASTOISE ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3144,7 +3144,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 
 === TRAINER_SE_LEAF_3_VENUSAUR ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3202,7 +3202,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Synthesis
 
 === TRAINER_SE_LEAF_3_CHARIZARD ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3260,7 +3260,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Focus Blast
 
 === TRAINER_SE_LEAF_3_BLASTOISE ===
-Name: Leaf
+Name: Hoja
 Class: Rival
 Pic: Leaf
 Gender: Female
@@ -3318,7 +3318,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flash Cannon
 
 === TRAINER_BG_GUEST_LEON ===
-Name: Leon
+Name: Lionel
 Class: Champion
 Pic: SE Leon
 Gender: Male
@@ -3394,7 +3394,7 @@ EVs: 252 SpA / 4 SpD / 252 Spe
 - Dragon Pulse
 
 === TRAINER_BG_GUEST_RAIHAN ===
-Name: Raihan
+Name: Roy
 Class: Leader
 Pic: SE Raihan
 Gender: Male
@@ -3470,7 +3470,7 @@ EVs: 252 HP / 252 SpA / 4 SpD
 - Body Press
 
 === TRAINER_BG_GUEST_MARNIE ===
-Name: Marnie
+Name: Roxy
 Class: Leader
 Pic: SE Marnie
 Gender: Female
@@ -3546,7 +3546,7 @@ EVs: 252 HP / 4 Atk / 252 SpD
 - Thunder Wave
 
 === TRAINER_BG_GUEST_DIANTHA ===
-Name: Diantha
+Name: Dianta
 Class: Champion
 Pic: SE Diantha
 Gender: Female
@@ -3698,7 +3698,7 @@ EVs: 252 Atk / 4 Def / 252 Spe
 - Dragon Dance
 
 === TRAINER_BG_GUEST_ALDER ===
-Name: Alder
+Name: Mirto
 Class: Champion
 Pic: SE Alder
 Gender: Male
@@ -3774,7 +3774,7 @@ EVs: 252 SpA / 4 SpD / 252 Spe
 - Giga Drain
 
 === TRAINER_BG_GUEST_IONO ===
-Name: Iono
+Name: e-Nigma
 Class: Leader
 Pic: SE Iono
 Gender: Female
@@ -3851,7 +3851,7 @@ EVs: 252 HP / 252 Def / 4 SpA
 - Toxic
 
 === TRAINER_BG_GUEST_LARRY ===
-Name: Larry
+Name: Laureano
 Class: Elite Four
 Pic: SE Larry
 Gender: Male
@@ -4392,7 +4392,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Stun Spore
 
 === TRAINER_LRM_KOGA_3 ===
-Name: Janine
+Name: Sachiko
 Class: Leader Frlg
 Pic: Leader Janine
 Gender: Female
@@ -4450,7 +4450,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 
 === TRAINER_LRM_KOGA_4 ===
-Name: Janine
+Name: Sachiko
 Class: Leader Frlg
 Pic: Leader Janine
 Gender: Female
@@ -4740,7 +4740,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confuse Ray
 
 === TRAINER_LRM_GIOVANNI_3 ===
-Name: Blue
+Name: Azul
 Class: Leader Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -4798,7 +4798,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Steel Wing
 
 === TRAINER_LRM_GIOVANNI_4 ===
-Name: Blue
+Name: Azul
 Class: Leader Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -4856,7 +4856,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Steel Wing
 
 === TRAINER_LRM_FALKNER_3 ===
-Name: Falkner
+Name: Pegaso
 Class: Leader
 Pic: Leader Falkner
 Gender: Male
@@ -4914,7 +4914,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_LRM_FALKNER_4 ===
-Name: Falkner
+Name: Pegaso
 Class: Leader
 Pic: Leader Falkner
 Gender: Male
@@ -4972,7 +4972,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Roost
 
 === TRAINER_LRM_BUGSY_3 ===
-Name: Bugsy
+Name: Antón
 Class: Leader
 Pic: Leader Bugsy
 Gender: Male
@@ -5030,7 +5030,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Defend Order
 
 === TRAINER_LRM_BUGSY_4 ===
-Name: Bugsy
+Name: Antón
 Class: Leader
 Pic: Leader Bugsy
 Gender: Male
@@ -5088,7 +5088,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Defend Order
 
 === TRAINER_LRM_WHITNEY_3 ===
-Name: Whitney
+Name: Blanca
 Class: Leader
 Pic: Leader Whitney
 Gender: Female
@@ -5152,7 +5152,7 @@ Ability: Magic Guard
 - Calm Mind
 
 === TRAINER_LRM_WHITNEY_4 ===
-Name: Whitney
+Name: Blanca
 Class: Leader
 Pic: Leader Whitney
 Gender: Female
@@ -5216,7 +5216,7 @@ Ability: Magic Guard
 - Calm Mind
 
 === TRAINER_LRM_MORTY_3 ===
-Name: Morty
+Name: Morti
 Class: Leader
 Pic: Leader Morty
 Gender: Male
@@ -5274,7 +5274,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Destiny Bond
 
 === TRAINER_LRM_MORTY_4 ===
-Name: Morty
+Name: Morti
 Class: Leader
 Pic: Leader Morty
 Gender: Male
@@ -5332,7 +5332,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Destiny Bond
 
 === TRAINER_LRM_CHUCK_3 ===
-Name: Chuck
+Name: Aníbal
 Class: Leader
 Pic: Leader Chuck
 Gender: Male
@@ -5390,7 +5390,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Substitute
 
 === TRAINER_LRM_CHUCK_4 ===
-Name: Chuck
+Name: Aníbal
 Class: Leader
 Pic: Leader Chuck
 Gender: Male
@@ -5448,7 +5448,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Substitute
 
 === TRAINER_LRM_JASMINE_3 ===
-Name: Jasmine
+Name: Yasmina
 Class: Leader
 Pic: Leader Jasmine
 Gender: Female
@@ -5506,7 +5506,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 
 === TRAINER_LRM_JASMINE_4 ===
-Name: Jasmine
+Name: Yasmina
 Class: Leader
 Pic: Leader Jasmine
 Gender: Female
@@ -5564,7 +5564,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Iron Tail
 
 === TRAINER_LRM_PRYCE_3 ===
-Name: Pryce
+Name: Fredo
 Class: Leader
 Pic: Leader Pryce
 Gender: Male
@@ -5622,7 +5622,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Team
 
 === TRAINER_LRM_PRYCE_4 ===
-Name: Pryce
+Name: Fredo
 Class: Leader
 Pic: Leader Pryce
 Gender: Male
@@ -5680,7 +5680,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Double Team
 
 === TRAINER_LRM_CLAIR_3 ===
-Name: Clair
+Name: Débora
 Class: Leader
 Pic: Leader Clair
 Gender: Female
@@ -5738,7 +5738,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Beam
 
 === TRAINER_LRM_CLAIR_4 ===
-Name: Clair
+Name: Débora
 Class: Leader
 Pic: Leader Clair
 Gender: Female
@@ -5796,7 +5796,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hyper Beam
 
 === TRAINER_LRM_ROARK_3 ===
-Name: Roark
+Name: Roco
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
 Gender: Male
@@ -5846,7 +5846,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FIRE_FANG
 
 === TRAINER_LRM_ROARK_4 ===
-Name: Roark
+Name: Roco
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_ROARK
 Gender: Male
@@ -5980,7 +5980,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_HYPER_BEAM
 
 === TRAINER_LRM_MAYLENE_3 ===
-Name: Maylene
+Name: Brega
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -6030,7 +6030,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_LRM_MAYLENE_4 ===
-Name: Maylene
+Name: Brega
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_MAYLENE
 Gender: Female
@@ -6080,7 +6080,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_BONE_RUSH
 
 === TRAINER_LRM_WAKE_3 ===
-Name: Wake
+Name: Mananti
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -6134,7 +6134,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_FOCUS_BLAST
 
 === TRAINER_LRM_WAKE_4 ===
-Name: Wake
+Name: Mananti
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_WAKE
 Gender: Male
@@ -6272,7 +6272,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_THUNDER
 
 === TRAINER_LRM_BYRON_3 ===
-Name: Byron
+Name: Acerón
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -6326,7 +6326,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_LRM_BYRON_4 ===
-Name: Byron
+Name: Acerón
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_BYRON
 Gender: Male
@@ -6380,7 +6380,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_AVALANCHE
 
 === TRAINER_LRM_CANDICE_3 ===
-Name: Candice
+Name: Inverna
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -6434,7 +6434,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WATER_PULSE
 
 === TRAINER_LRM_CANDICE_4 ===
-Name: Candice
+Name: Inverna
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_CANDICE
 Gender: Female
@@ -6488,7 +6488,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_WATER_PULSE
 
 === TRAINER_LRM_VOLKNER_3 ===
-Name: Volkner
+Name: Lectro
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -6538,7 +6538,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_LRM_VOLKNER_4 ===
-Name: Volkner
+Name: Lectro
 Class: Leader
 Pic: TRAINER_PIC_SINNOH_LEADER_VOLKNER
 Gender: Male
@@ -6588,7 +6588,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - MOVE_GIGA_IMPACT
 
 === TRAINER_LRM_MALLOW_2 ===
-Name: Mallow
+Name: Lulú
 Class: Captain
 Pic: SE Mallow
 Gender: Female
@@ -6621,7 +6621,7 @@ Ability: Contrary
 - Synthesis
 
 === TRAINER_LRM_MALLOW_3 ===
-Name: Mallow
+Name: Lulú
 Class: Captain
 Pic: SE Mallow
 Gender: Female
@@ -6654,7 +6654,7 @@ Ability: Contrary
 - Synthesis
 
 === TRAINER_LRM_LANA_2 ===
-Name: Lana
+Name: Nereida
 Class: Captain
 Pic: SE Lana
 Gender: Female
@@ -6687,7 +6687,7 @@ Ability: Water Bubble
 - Mirror Coat
 
 === TRAINER_LRM_LANA_3 ===
-Name: Lana
+Name: Nereida
 Class: Captain
 Pic: SE Lana
 Gender: Female
@@ -6720,7 +6720,7 @@ Ability: Water Bubble
 - Mirror Coat
 
 === TRAINER_LRM_OLIVIA_2 ===
-Name: Olivia
+Name: Mayla
 Class: Kahuna
 Pic: SE Olivia
 Gender: Female
@@ -6761,7 +6761,7 @@ Ability: No Guard
 - Swords Dance
 
 === TRAINER_LRM_OLIVIA_3 ===
-Name: Olivia
+Name: Mayla
 Class: Kahuna
 Pic: SE Olivia
 Gender: Female
@@ -6802,7 +6802,7 @@ Ability: No Guard
 - Swords Dance
 
 === TRAINER_LRM_MINA_2 ===
-Name: Mina
+Name: Rika
 Class: Captain
 Pic: SE Mina
 Gender: Female
@@ -6842,7 +6842,7 @@ Level: 71
 - Sing
 
 === TRAINER_LRM_MINA_3 ===
-Name: Mina
+Name: Rika
 Class: Captain
 Pic: SE Mina
 Gender: Female
@@ -6882,7 +6882,7 @@ Level: 75
 - Sing
 
 === TRAINER_LRM_SOPHOCLES_2 ===
-Name: Sophocles
+Name: Chris
 Class: Captain
 Pic: SE Sophocles
 Gender: Male
@@ -6924,7 +6924,7 @@ Ability: Levitate
 - Sticky Web
 
 === TRAINER_LRM_SOPHOCLES_3 ===
-Name: Sophocles
+Name: Chris
 Class: Captain
 Pic: SE Sophocles
 Gender: Male
@@ -6966,7 +6966,7 @@ Ability: Levitate
 - Sticky Web
 
 === TRAINER_LRM_ILIMA_2 ===
-Name: Ilima
+Name: Liam
 Class: Captain
 Pic: SE Ilima
 Gender: Male
@@ -7008,7 +7008,7 @@ Ability: Stakeout
 - Thunder Fang
 
 === TRAINER_LRM_ILIMA_3 ===
-Name: Ilima
+Name: Liam
 Class: Captain
 Pic: SE Ilima
 Gender: Male

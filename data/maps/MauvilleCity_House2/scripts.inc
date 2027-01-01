@@ -44,25 +44,25 @@ MauvilleCity_House2_EventScript_DeclineTrade::
 	end
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "If I had a BIKE, it'd be easy to cycle to\n"
-	.string "Slateport for some shopping.\p"
-	.string "I'd be able to buy HARBOR MAIL at the\n"
-	.string "Pokémon MART in Slateport…$"
+	.string "Si tuviera una BICI, iría rápido\n"
+	.string "a Portual a hacer compras.\p"
+	.string "Podría comprar CARTA PUERTO en la\n"
+	.string "TIENDA Pokémon de Ciudad Portual…$"
 
 MauvilleCity_House2_Text_TradeHarborMailForCoinCase:
-	.string "Oh! You have HARBOR MAIL?\n"
-	.string "Will you trade it for a COIN CASE?$"
+	.string "¡Oh! ¿Tienes una CARTA PUERTO?\n"
+	.string "¿Me la cambias por un MONEDERO?$"
 
 MauvilleCity_House2_Text_IllTradeYouCoinCase:
-	.string "Oh, I'm so happy!\n"
-	.string "Okay, I'll trade you a COIN CASE!$"
+	.string "¡Ay, qué alegría me das!\n"
+	.string "¡Vale, te doy el MONEDERO a cambio!$"
 
 MauvilleCity_House2_Text_UseCoinCaseAtGameCorner:
-	.string "That COIN CASE can be used\n"
-	.string "at the Game Corner.$"
+	.string "Ese MONEDERO se puede usar\n"
+	.string "en el Casino.$"
 
 MauvilleCity_House2_Text_ThatsDisappointing:
-	.string "Oh, that's disappointing.\p"
-	.string "A COIN CASE is needed for the\n"
-	.string "Game Corner.$"
+	.string "Oh, qué lástima.\p"
+	.string "El MONEDERO hace falta para\n"
+	.string "jugar en el Casino.$"
 

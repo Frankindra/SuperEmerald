@@ -168,33 +168,33 @@ SE_FMT_EventScript_ReleaseAll:
 	end
 
 SE_FMT_Text_WhichRules:
-	.string "Which rules would you like to\n"
-	.string "battle under?$"
+	.string "¿Bajo qué reglas quieres\n"
+	.string "combatir?$"
 
 SE_FMT_Text_WhichRecords:
-	.string "Which rules' records would you\n"
-	.string "like to see?$"
+	.string "¿De qué reglas quieres ver\n"
+	.string "los récords?$"
 
 SE_FMT_Text_SummaryStandard:
-	.string "{STR_VAR_1} rules: Mega Evolution\n"
-	.string "and Z-Moves. Dynamax and\l"
-	.string "Terastallization are not allowed.$"
+	.string "Reglas {STR_VAR_1}: Megaevolución\n"
+	.string "y movimientos Z. Dinamax y\l"
+	.string "Teracristalización prohibidos.$"
 
 SE_FMT_Text_SummaryTactical:
-	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
-	.string "Z-Move, Dynamax or Terastallization\l"
-	.string "per Trainer and battle. Choose\l"
-	.string "wisely!$"
+	.string "Reglas {STR_VAR_1}: Una Megaevolución,\n"
+	.string "movimiento Z, Dinamax o\l"
+	.string "Teracristalización por Entrenador\l"
+	.string "y combate. ¡Elige bien!$"
 
 SE_FMT_Text_SummaryFree:
-	.string "{STR_VAR_1} rules: One Mega Evolution,\n"
-	.string "one Z-Move, one Dynamax and one\l"
-	.string "Terastallization per Trainer and\l"
-	.string "battle.$"
+	.string "Reglas {STR_VAR_1}: Una Megaevolución,\n"
+	.string "un movimiento Z, un Dinamax y una\l"
+	.string "Teracristalización por Entrenador\l"
+	.string "y combate.$"
 
 SE_FMT_Text_Confirm:
-	.string "These rules have their own records.\n"
-	.string "Battle with these rules?$"
+	.string "Estas reglas tienen sus récords.\n"
+	.string "¿Combates con estas reglas?$"
 
 SE_FMT_Text_ComeAgain:
-	.string "We hope to see you again.$"
+	.string "Esperamos volver a verte.$"

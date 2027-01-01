@@ -29,21 +29,21 @@ EventScript_TooDark::
 	end
 
 sText_NotFoundNearby:
-	.string "It couldn't be found nearby.\n"
-	.string "Try looking in a different area!$"
+	.string "No se ha encontrado cerca.\n"
+	.string "¡Prueba a buscar en otra zona!$"
 
 sText_TryMovingSlower:
-	.string "The Pokémon got away!\p"
-	.string "Up close, hold {A_BUTTON} while you walk\n"
-	.string "to sneak up on it, and don't run.$"
+	.string "¡El Pokémon ha escapado!\p"
+	.string "De cerca, mantén pulsado {A_BUTTON} al\n"
+	.string "andar para acercarte sin correr.$"
 
 sText_PokemonGotAway:
-	.string "The Pokémon got away!$"
+	.string "¡El Pokémon ha escapado!$"
 
 sText_LostSignal:
-	.string "There is no reaction.\n"
-	.string "The signal was lost!$"
+	.string "No hay respuesta.\n"
+	.string "¡Se ha perdido la señal!$"
 
 sText_TooDark:
-	.string "It's too dark to search\n"
-	.string "for a Pokémon!$"
+	.string "¡Está muy oscuro para buscar\n"
+	.string "un Pokémon!$"

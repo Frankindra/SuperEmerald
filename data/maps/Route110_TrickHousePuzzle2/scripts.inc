@@ -100,42 +100,45 @@ Route110_TrickHousePuzzle2_EventScript_Georgia::
 	end
 
 Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master is smart.”\n"
+	.string "{PLAYER} escribió el código secreto\n"
+	.string "en la puerta.\p"
+	.string "“El Maestro Treta es listo.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "¡La cerradura se abrió!$"
 
 Route110_TrickHousePuzzle2_Text_TedIntro:
-	.string "Which switch closes which hole?$"
+	.string "¿Qué interruptor cierra cada\n"
+	.string "agujero?$"
 
 Route110_TrickHousePuzzle2_Text_TedDefeat:
-	.string "After that battle, I'm even more\n"
-	.string "confused!$"
+	.string "¡Después de este combate,\n"
+	.string "estoy aún más liado!$"
 
 Route110_TrickHousePuzzle2_Text_TedPostBattle:
-	.string "Can I get you to push all the buttons\n"
-	.string "for me?$"
+	.string "¿Podrías pulsar todos los botones\n"
+	.string "por mí?$"
 
 Route110_TrickHousePuzzle2_Text_PaulIntro:
-	.string "Oh! You're on your second Trick House\n"
-	.string "challenge!$"
+	.string "¡Anda! ¡Ya vas por el segundo reto\n"
+	.string "de la Casa Treta!$"
 
 Route110_TrickHousePuzzle2_Text_PaulDefeat:
-	.string "You're good at battling too?$"
+	.string "¿También se te da bien combatir?$"
 
 Route110_TrickHousePuzzle2_Text_PaulPostBattle:
-	.string "The Trick Master rigged all the tricks\n"
-	.string "in this house all by himself.$"
+	.string "El Maestro Treta preparó todas\n"
+	.string "las trampas de la casa él solo.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
-	.string "I want to make my own gym one day.\n"
-	.string "So, I'm studying how to set traps.$"
+	.string "Algún día tendré mi propio\n"
+	.string "gimnasio. Estoy estudiando\l"
+	.string "cómo poner trampas.$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
-	.string "I didn't study battling enough!$"
+	.string "¡No estudié bastante los combates!$"
 
 Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
-	.string "You're strong, aren't you?\n"
-	.string "Maybe even enough to be a gym leader!$"
+	.string "Eres muy fuerte, ¿eh?\n"
+	.string "¡Puede que hasta para ser Líder\l"
+	.string "de Gimnasio!$"
 

@@ -7,8 +7,8 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc1::
-	.string "Welcome to the Veilstone Department\n"
-	.string "Store! Please enjoy your shopping.$"
+	.string "¡Bienvenido al Centro Comercial de\n"
+	.string "Rocavelo! Disfruta de tus compras.$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc2::
 	lock
@@ -18,10 +18,10 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc2_0::
-	.string "A friend traded me a Machoke using\n"
-	.string "a link cable.\p"
-	.string "But instead of a Machoke, I got a\n"
-	.string "different Pokémon!$"
+	.string "Un amigo me intercambió un Machoke\n"
+	.string "con el cable link.\p"
+	.string "¡Pero en vez de un Machoke, recibí\n"
+	.string "un Pokémon distinto!$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc3::
 	lock
@@ -31,10 +31,10 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc3::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc3_0::
-	.string "I wrote some secrets in my Mail as a\n"
-	.string "reminder…\p"
-	.string "If someone reads it… I'm in deep\n"
-	.string "trouble.$"
+	.string "Escribí unos secretos en mi Carta\n"
+	.string "para no olvidarlos…\p"
+	.string "Como alguien la lea… estoy en un\n"
+	.string "buen lío.$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc4::
 	lock
@@ -79,18 +79,18 @@ VeilstoneCity_DepartmentStore_3F_EventScript_PtNpc6::
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtNpc6_0::
-	.string "I would love to buy up all the\n"
-	.string "merchandise here.\p"
-	.string "Even once would do!$"
+	.string "Me encantaría comprar toda la\n"
+	.string "mercancía de aquí.\p"
+	.string "¡Aunque fuera una sola vez!$"
 
 VeilstoneCity_DepartmentStore_3F_EventScript_PtSign1::
 	msgbox VeilstoneCity_DepartmentStore_3F_Text_PtSign1, MSGBOX_SIGN
 	end
 
 VeilstoneCity_DepartmentStore_3F_Text_PtSign1::
-	.string "B1F: Food & Produce\p"
-	.string "1F: TRAINERS' Zone\p"
-	.string "2F: Battle Collection\p"
-	.string "3F: TM Corner\p"
-	.string "4F: Poké Dolls & Goods\p"
-	.string "5F: Rooftop Plaza$"
+	.string "S1: Alimentación\p"
+	.string "PB: Zona de ENTRENADORES\p"
+	.string "P1: Colección Combate\p"
+	.string "P2: Rincón de las MT\p"
+	.string "P3: Muñecos Poké y artículos\p"
+	.string "P4: Terraza de la azotea$"

@@ -22,9 +22,9 @@ Route228_House2_EventScript_PtNpc1_GentlemanEnd::
 	end
 
 Route228_House2_Text_PtNpc1_2::
-	.string "Ah… Pay me no heed, then.\p"
-	.string "I only hoped to unburden myself of\n"
-	.string "some guilt…$"
+	.string "Ah… No me hagas caso, entonces.\p"
+	.string "Solo quería descargar un poco la\n"
+	.string "conciencia…$"
 
 Route228_House2_EventScript_PtNpc1_ShouldntBurdenYou::
 	msgbox Route228_House2_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -33,64 +33,65 @@ Route228_House2_EventScript_PtNpc1_ShouldntBurdenYou::
 	end
 
 Route228_House2_Text_PtNpc1_1::
-	.string "No… I shouldn't burden you with this.\p"
-	.string "My grandson grew up in that city by the\n"
-	.string "sea.\p"
-	.string "Worn down by trying to live up to his\n"
-	.string "parents' expectations, he found\l"
-	.string "refuge\p"
-	.string "in tinkering with machines.\p"
-	.string "I wonder even now if I should have\n"
-	.string "taken him in and raised him myself.\p"
-	.string "Though I'm not certain if that would\n"
-	.string "have been a good choice or not…\p"
-	.string "I don't think anyone could say.\p"
-	.string "I'm sorry, I shouldn't have said any of\n"
-	.string "this to you…$"
+	.string "No… No debería cargarte con esto.\p"
+	.string "Mi nieto creció en esa ciudad junto\n"
+	.string "al mar.\p"
+	.string "Agotado por intentar estar a la\n"
+	.string "altura de lo que sus padres\l"
+	.string "esperaban de él, encontró refugio\p"
+	.string "en trastear con máquinas.\p"
+	.string "Aún hoy me pregunto si debí\n"
+	.string "acogerlo y criarlo yo mismo.\p"
+	.string "Aunque tampoco sé si habría sido una\n"
+	.string "buena decisión o no…\p"
+	.string "Creo que nadie podría saberlo.\p"
+	.string "Perdona, no debería haberte contado\n"
+	.string "nada de esto…$"
 
 Route228_House2_Text_PtNpc1_0::
-	.string "You're a trainer who travels all over…\n"
-	.string "Have you been to Sunyshore, the port\l"
-	.string "town?\p"
-	.string "Would… Would you lend an ear to this\n"
-	.string "old man's tale?$"
+	.string "Eres un Entrenador que viaja por\n"
+	.string "todas partes… ¿Has estado en Ciudad\l"
+	.string "Marina, la ciudad portuaria?\p"
+	.string "¿Le… le prestarías oído a la\n"
+	.string "historia de este anciano?$"
 
 Route228_House2_EventScript_PtSign1::
 	msgbox Route228_House2_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign1::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Mind and Matter” “The Presence of\n"
-	.string "Spirit”…$"
+	.string "Hay muchos libros antiguos que\n"
+	.string "parecen muy difíciles.\p"
+	.string "“Mente y materia”, “La presencia del\n"
+	.string "espíritu”…$"
 
 Route228_House2_EventScript_PtSign2::
 	msgbox Route228_House2_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign2::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Machines and Their Construction”\n"
-	.string "“The Mechanism of Perfection”…$"
+	.string "Hay muchos libros antiguos que\n"
+	.string "parecen muy difíciles.\p"
+	.string "“Las máquinas y su construcción”,\n"
+	.string "“El mecanismo de la perfección”…$"
 
 Route228_House2_EventScript_PtSign3::
 	msgbox Route228_House2_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign3::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Beyond Time and Space” “What Is the\n"
-	.string "Space-Time Continuum?”…$"
+	.string "Hay muchos libros antiguos que\n"
+	.string "parecen muy difíciles.\p"
+	.string "“Más allá del tiempo y el espacio”,\n"
+	.string "“¿Qué es el continuo\l"
+	.string "espaciotemporal?”…$"
 
 Route228_House2_EventScript_PtSign4::
 	msgbox Route228_House2_Text_PtSign4, MSGBOX_SIGN
 	end
 
 Route228_House2_Text_PtSign4::
-	.string "There are many old and\n"
-	.string "difficult-looking books here.\p"
-	.string "“Space and the Galaxies” “The\n"
-	.string "Beginning of Space”…$"
+	.string "Hay muchos libros antiguos que\n"
+	.string "parecen muy difíciles.\p"
+	.string "“El espacio y las galaxias”,\n"
+	.string "“El origen del espacio”…$"

@@ -56,33 +56,34 @@ LavaridgeTown_HerbShop_EventScript_ExplainCharcoal::
 	end
 
 LavaridgeTown_HerbShop_Text_WelcomeToHerbShop:
-	.string "Welcome to the HERB SHOP, home of\n"
-	.string "effective and inexpensive medicine!$"
+	.string "¡Bienvenido al HERBOLARIO, hogar\n"
+	.string "de las medicinas buenas y baratas!$"
 
 LavaridgeTown_HerbShop_Text_GoGoggles:
-	.string "Your friend left some Go-Goggles\n"
-	.string "here for you.$"
+	.string "Un amigo tuyo dejó unas Gafas\n"
+	.string "Aislantes aquí para ti.$"
 
 LavaridgeTown_HerbShop_Text_GoGogglesExplain:
-	.string "They'll protect your eyes from\n"
-	.string "sandstorms in the desert.$"
+	.string "Te protegerán los ojos de las\n"
+	.string "tormentas de arena del desierto.$"
 
 LavaridgeTown_HerbShop_Text_YouveComeToLookAtHerbalMedicine:
-	.string "You've come to look at herbal medicine\n"
-	.string "in Lavaridge?\p"
-	.string "That's rather commendable.\p"
-	.string "I like you! Take this!$"
+	.string "¿Has venido a ver las hierbas\n"
+	.string "medicinales de Lavacalda?\p"
+	.string "Eso es muy loable.\p"
+	.string "¡Me caes bien! ¡Toma esto!$"
 
 LavaridgeTown_HerbShop_Text_ExplainCharcoal:
-	.string "That CHARCOAL I gave you, it's used\n"
-	.string "for making herbal medicine.\p"
-	.string "It also does wonders when held by\n"
-	.string "a Pokémon.\p"
-	.string "It intensifies the power of FIRE-type\n"
-	.string "moves.$"
+	.string "Ese CARBÓN que te di se usa para\n"
+	.string "elaborar medicinas herbales.\p"
+	.string "También hace maravillas si lo\n"
+	.string "lleva un Pokémon.\p"
+	.string "Potencia los movimientos de tipo\n"
+	.string "FUEGO.$"
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Herbal medicine works impressively well.\n"
-	.string "But your Pokémon will dislike you for it.\l"
-	.string "It must be horribly bitter!$"
+	.string "Las hierbas medicinales son muy\n"
+	.string "eficaces.\l"
+	.string "Pero a tu Pokémon le disgustarán.\l"
+	.string "¡Deben de estar muy amargas!$"
 

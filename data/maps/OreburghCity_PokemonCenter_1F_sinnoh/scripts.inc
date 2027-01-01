@@ -16,28 +16,28 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc1::
-	.string "I sense a strong trainer… Could\n"
-	.string "it be you?$"
+	.string "Percibo a un Entrenador muy fuerte…\n"
+	.string "¿Serás tú?$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc2::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc2::
-	.string "Switch on the PC at any Pokémon\n"
-	.string "CENTER.\p"
-	.string "Connect to “Someone's PC” and access\n"
-	.string "the Pokémon Storage System.\p"
-	.string "That's all you need to do to store or\n"
-	.string "bring out your Pokémon.$"
+	.string "Enciende el PC en cualquier CENTRO\n"
+	.string "POKÉMON.\p"
+	.string "Conéctate al “PC de Alguien” y entra\n"
+	.string "al Sistema de Almacenamiento.\p"
+	.string "Así de fácil puedes guardar o sacar\n"
+	.string "a tus Pokémon.$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc3::
-	.string "Yay! I traded with a trainer from\n"
-	.string "Johto in the Union Room upstairs!$"
+	.string "¡Bien! ¡Intercambié con alguien de\n"
+	.string "Johto en la Sala Unión de arriba!$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc4::
 	lock
@@ -48,14 +48,14 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc4::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc4::
-	.string "Hmmm! What, or who, is this TEAM\n"
-	.string "Galactic?!\p"
-	.string "They make wonderful claims of a dream\n"
-	.string "energy source on one hand…\p"
-	.string "But rumor has it, they steal Pokémon\n"
-	.string "from others by force.\p"
-	.string "It's a mystery! They're mysterious!\n"
-	.string "Isn't anyone investigating them?$"
+	.string "¡Mmm! ¿Qué o quiénes son los del\n"
+	.string "Equipo Galaxia?\p"
+	.string "Por un lado prometen una fuente de\n"
+	.string "energía de ensueño…\p"
+	.string "Pero se rumorea que roban Pokémon\n"
+	.string "a la fuerza.\p"
+	.string "¡Es todo un misterio! ¿Es que nadie\n"
+	.string "los está investigando?$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc4_SNVar0::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc4_SNVar0, MSGBOX_DEFAULT
@@ -63,31 +63,31 @@ OreburghCity_PokemonCenter_1F_EventScript_PtNpc4_SNVar0::
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc4_SNVar0::
-	.string "Hmmm! What, or who, is this Team\n"
-	.string "Galactic?!\p"
-	.string "Lately, they've renounced such acts as\n"
-	.string "stealing Pokémon.\p"
-	.string "They're still involved in developing\n"
-	.string "dream energies, but ethically now.$"
+	.string "¡Mmm! ¿Qué o quiénes eran los del\n"
+	.string "Equipo Galaxia?\p"
+	.string "Últimamente han renunciado a actos\n"
+	.string "como robar Pokémon.\p"
+	.string "Siguen desarrollando energías de\n"
+	.string "ensueño, pero ahora de forma ética.$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc5::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc5, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc5::
-	.string "You know how you can battle a friend\n"
-	.string "using a link cable?\p"
-	.string "Well now, you can capture it as a\n"
-	.string "Battle Video using a Vs. Recorder!$"
+	.string "¿Sabes que puedes luchar contra un\n"
+	.string "amigo usando el cable link?\p"
+	.string "¡Pues ahora puedes grabarlo como\n"
+	.string "Vídeo Lucha con la Cámara Lucha!$"
 
 OreburghCity_PokemonCenter_1F_EventScript_PtNpc6::
 	msgbox OreburghCity_PokemonCenter_1F_Text_PtNpc6, MSGBOX_NPC
 	end
 
 OreburghCity_PokemonCenter_1F_Text_PtNpc6::
-	.string "I want to get a Vs. Recorder!\p"
-	.string "Then I could record all my great\n"
-	.string "battles and watch them again!$"
+	.string "¡Quiero conseguir una Cámara Lucha!\p"
+	.string "¡Así podría grabar mis mejores\n"
+	.string "combates y verlos otra vez!$"
 
 SE_OreburghCity_PC_OnTransition::
 	setrespawn HEAL_LOCATION_OREBURGH_CITY_SINNOH

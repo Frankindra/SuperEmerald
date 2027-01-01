@@ -8,5 +8,5 @@ SandgemTown_PokemonCenter_2F_EventScript_PtNpc1::
 	end
 
 SandgemTown_PokemonCenter_2F_Text_PtNpc1::
-	.string "What kind of TRAINER's sign will get\n"
-	.string "people laughing?$"
+	.string "¿Qué clase de firma de ENTRENADOR\n"
+	.string "hará que la gente se ría?$"

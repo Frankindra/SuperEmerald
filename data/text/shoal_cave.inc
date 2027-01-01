@@ -1,53 +1,53 @@
 ShoalCave_LowTideEntranceRoom_Text_AreYouPlanningOnGoingInThere:
-	.string "Are you planning on going deep\n"
-	.string "in there?\p"
-	.string "How about bringing me back some\n"
-	.string "SHOAL SALT and SHOAL SHELLS?\p"
-	.string "I can make you something good if\n"
-	.string "you bring me the ingredients.$"
+	.string "¿Piensas adentrarte mucho\n"
+	.string "ahí dentro?\p"
+	.string "¿Qué tal si me traes algo de\n"
+	.string "SAL CARDUMEN y CONCHA CARDUMEN?\p"
+	.string "Puedo hacerte algo bueno si\n"
+	.string "me traes los ingredientes.$"
 
 ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
-	.string "If you bring me four each of the\n"
-	.string "SHOAL SALT and SHOAL SHELLS,\l"
-	.string "I can make you a SHELL BELL…\p"
-	.string "You can get those ingredients\n"
-	.string "every day.$"
+	.string "Si me traes cuatro de SAL CARDUMEN\n"
+	.string "y cuatro de CONCHA CARDUMEN,\l"
+	.string "puedo hacerte una CAMPANA CONCHA…\p"
+	.string "Puedes conseguir esos ingredientes\n"
+	.string "todos los días.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hey! SHOAL SALT and SHOAL SHELLS!\n"
-	.string "And enough of them, too!\p"
-	.string "Would you like me to make you\n"
-	.string "a SHELL BELL with them?$"
+	.string "¡Anda! ¡SAL CARDUMEN y CONCHA\n"
+	.string "CARDUMEN! ¡Y suficientes!\p"
+	.string "¿Quieres que te haga una\n"
+	.string "CAMPANA CONCHA con ellas?$"
 
 ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
-	.string "All righty, then! I'll make you\n"
-	.string "a SHELL BELL right away.\p"
+	.string "¡Muy bien! Ahora mismo te hago\n"
+	.string "una CAMPANA CONCHA.\p"
 	.string "… … … … … … … …\n"
 	.string "… … … … … … … …\p"
-	.string "There! Done!$"
+	.string "¡Listo! ¡Ya está!$"
 
 ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
-	.string "Have a Pokémon hold on to that.\n"
-	.string "It'll love it, that's for certain.\p"
-	.string "Why, the SHELL BELL's chime…\n"
-	.string "It's simply sublime!\p"
-	.string "You can get its ingredients every day,\n"
-	.string "so I can make you more.$"
+	.string "Dásela a llevar a un Pokémon.\n"
+	.string "Seguro que le encanta.\p"
+	.string "El tintineo de la CAMPANA CONCHA…\n"
+	.string "¡Es sencillamente sublime!\p"
+	.string "Puedes conseguir los ingredientes\n"
+	.string "a diario, así que te haré más.$"
 
 ShoalCave_LowTideEntranceRoom_Text_WantedToMakeShellBell:
-	.string "Oh… Is that so…\n"
-	.string "I wanted to make a SHELL BELL…$"
+	.string "Ah… Vaya…\n"
+	.string "Quería hacer una CAMPANA CONCHA…$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
-	.string "You don't have space in your Bag\n"
-	.string "if I were to make it for you.\p"
-	.string "You should make room and come back\n"
-	.string "for a SHELL BELL.$"
+	.string "No tienes sitio en la Mochila\n"
+	.string "si te la hiciera ahora.\p"
+	.string "Haz algo de hueco y vuelve\n"
+	.string "a por una CAMPANA CONCHA.$"
 
 ShoalCave_Text_WasShoalSaltNowNothing:
-	.string "There was some SHOAL SALT here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Aquí había algo de SAL CARDUMEN.\n"
+	.string "Pero ya no queda nada.$"
 
 ShoalCave_Text_WasShoallShellNowNothing:
-	.string "There was a SHOAL SHELL here.\n"
-	.string "But, there's nothing here now.$"
+	.string "Aquí había una CONCHA CARDUMEN.\n"
+	.string "Pero ya no queda nada.$"

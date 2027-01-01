@@ -120,18 +120,19 @@ EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
 	step_end
 
 EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
-	.string "Beyond this point, only those trainers\n"
-	.string "who have collected all the gym badges\l"
-	.string "are permitted to enter.\p"
-	.string "Trainer, let us confirm that you have\n"
-	.string "all the gym badges.$"
+	.string "Más allá de este punto, solo pueden\n"
+	.string "pasar los Entrenadores que tengan\l"
+	.string "todas las medallas de gimnasio.\p"
+	.string "Veamos si posees todas las medallas\n"
+	.string "de gimnasio.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
-	.string "You haven't obtained all the badges.\p"
-	.string "If you're bound for the Pokémon\n"
-	.string "LEAGUE, you must return with them.$"
+	.string "Aún no has conseguido todas las\n"
+	.string "medallas.\p"
+	.string "Si quieres desafiar a la LIGA\n"
+	.string "POKéMON, debes volver con ellas.$"
 
 EverGrandeCity_PokemonLeague_1F_Text_GoForth:
-	.string "Trainer! Believe in yourself and your\n"
-	.string "Pokémon, and go forth!$"
+	.string "¡Entrenador! ¡Cree en ti y en tus\n"
+	.string "Pokémon, y sigue adelante!$"
 

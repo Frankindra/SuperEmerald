@@ -10,19 +10,19 @@ HotelGrandLake_EventScript_PtNpc1::
 	end
 
 HotelGrandLake_Text_PtNpc1_0::
-	.string "This hotel is so romantic…\p"
-	.string "I hope a knight on a Pokémon will sweep\n"
-	.string "me away for a honeymoon here!$"
+	.string "Este hotel es tan romántico…\p"
+	.string "¡Ojalá un caballero sobre un Pokémon\n"
+	.string "me traiga de luna de miel aquí!$"
 
 HotelGrandLake_EventScript_PtNpc2::
 	msgbox HotelGrandLake_Text_PtNpc2, MSGBOX_NPC
 	end
 
 HotelGrandLake_Text_PtNpc2::
-	.string "Ah, hello. You wish to stay a night? Ah,\n"
-	.string "but you've no reservations.\p"
-	.string "I'm afraid we are totally booked. You\n"
-	.string "may rest a while, if you wish.$"
+	.string "Ah, hola. ¿Deseas pasar una noche?\n"
+	.string "Vaya, pero no tienes reserva.\p"
+	.string "Me temo que estamos completos. Puedes\n"
+	.string "descansar un rato, si quieres.$"
 
 HotelGrandLake_EventScript_SNGameDirector::
 	lock
@@ -34,8 +34,8 @@ HotelGrandLake_EventScript_SNGameDirector::
 	end
 
 HotelGrandLake_Text_SNDirector::
-	.string "I'm the game director! I love Pokémon\n"
-	.string "and I made a game about them.\p"
-	.string "If you complete the NATIONAL Pokédex,\n"
-	.string "show it to me! I will give you something\l"
-	.string "special.$"
+	.string "¡Soy el director del juego! Amo los\n"
+	.string "Pokémon e hice un juego sobre ellos.\p"
+	.string "¡Si completas la Pokédex NACIONAL,\n"
+	.string "enséñamela! Te daré algo muy\l"
+	.string "especial.$"

@@ -61,27 +61,27 @@ EverGrandeCity_GlaciasRoom_EventScript_Defeated::
 	end
 
 EverGrandeCity_GlaciasRoom_Text_IntroSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Glacia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome, my name is Glacia\n"
-	.string "of the Elite Four.\p"
-	.string "I've traveled from afar to Hoenn\n"
-	.string "so that I may hone my ice skills.\p"
-	.string "But all I have seen are challenges by\n"
-	.string "weak trainers and their Pokémon.\p"
-	.string "What about you?\p"
-	.string "It would please me to no end if I could\n"
-	.string "go all out against you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nívea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Te doy la bienvenida, me\n"
+	.string "llamo Nívea, del Alto Mando.\p"
+	.string "He viajado desde lejos hasta Hoenn\n"
+	.string "para pulir mis técnicas de hielo.\p"
+	.string "Pero solo he visto desafíos de\n"
+	.string "Entrenadores débiles y sus Pokémon.\p"
+	.string "¿Y tú qué tal?\p"
+	.string "¡Me alegraría muchísimo poder darlo\n"
+	.string "todo contra ti!$"
 
 EverGrandeCity_GlaciasRoom_Text_Defeat:
-	.string "You and your Pokémon…\n"
-	.string "How hot your spirits burn!\p"
-	.string "The all-consuming heat overwhelms.\p"
-	.string "It's no surprise that my icy skills\n"
-	.string "failed to harm you.$"
+	.string "Tus Pokémon y tú…\n"
+	.string "¡Con qué ardor brillan vuestras almas!\p"
+	.string "Ese calor arrollador me supera.\p"
+	.string "No me extraña que mis gélidas\n"
+	.string "técnicas no os hayan hecho mella.$"
 
 EverGrandeCity_GlaciasRoom_Text_PostBattleSpeech:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Glacia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Advance to the next room.\p"
-	.string "And there, confirm the truly fearsome\n"
-	.string "side of the Pokémon League.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Nívea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Avanza a la siguiente sala.\p"
+	.string "Y allí, comprueba el lado más\n"
+	.string "temible de la Liga Pokémon.$"
 
 
 EverGrandeCity_GlaciasRoom_EventScript_RematchBattle::

@@ -23,15 +23,16 @@ CanalaveCity_Gym_EventScript_David::
 	end
 
 CanalaveCity_Gym_Text_DavidPost::
-	.string "I must rededicate myself to training.\n"
-	.string "The road extends into infinity…$"
+	.string "Debo volver a entrenar duro.\n"
+	.string "El camino se extiende sin fin…$"
 
 CanalaveCity_Gym_Text_DavidDefeat::
-	.string "That was… A complete trashing!$"
+	.string "Eso ha sido…\n"
+	.string "¡Una paliza total!$"
 
 CanalaveCity_Gym_Text_DavidIntro::
-	.string "Aiyaah! We're coming out swinging with\n"
-	.string "super-heavy judo chops!$"
+	.string "¡Aiyá! ¡Vamos a atacar con golpes\n"
+	.string "de judo superpesados!$"
 
 CanalaveCity_Gym_EventScript_Jackson::
 	trainerbattle_single TRAINER_JERRY_4_SINNOH, CanalaveCity_Gym_Text_JacksonIntro, CanalaveCity_Gym_Text_JacksonDefeat
@@ -39,15 +40,15 @@ CanalaveCity_Gym_EventScript_Jackson::
 	end
 
 CanalaveCity_Gym_Text_JacksonPost::
-	.string "I can't keep this up! I'll go back to\n"
-	.string "oiling the lifts.$"
+	.string "¡Así no hay quien pueda! Volveré a\n"
+	.string "engrasar los ascensores.$"
 
 CanalaveCity_Gym_Text_JacksonDefeat::
-	.string "You've got me feeling down!$"
+	.string "¡Me has dejado por los suelos!$"
 
 CanalaveCity_Gym_Text_JacksonIntro::
-	.string "Up and down you go on the lifts.\n"
-	.string "Me? I like to battle!$"
+	.string "Subes y bajas en los ascensores.\n"
+	.string "¿Y yo? ¡Yo prefiero combatir!$"
 
 CanalaveCity_Gym_EventScript_Gary::
 	trainerbattle_single TRAINER_JERRY_5_SINNOH, CanalaveCity_Gym_Text_GaryIntro, CanalaveCity_Gym_Text_GaryDefeat
@@ -55,18 +56,18 @@ CanalaveCity_Gym_EventScript_Gary::
 	end
 
 CanalaveCity_Gym_Text_GaryPost::
-	.string "I get to work all day with my Pokémon,\n"
-	.string "and even battle sometimes.\p"
-	.string "I get all the fun I need every day!$"
+	.string "Trabajo todo el día con mis Pokémon\n"
+	.string "y a veces hasta combato.\p"
+	.string "¡Me lo paso en grande cada día!$"
 
 CanalaveCity_Gym_Text_GaryDefeat::
-	.string "That move was devastating!$"
+	.string "¡Ese movimiento fue devastador!$"
 
 CanalaveCity_Gym_Text_GaryIntro::
-	.string "A Pokémon gym isn't only about seeing\n"
-	.string "how tough your Pokémon happen to be.\p"
-	.string "It's so much deeper than just that.\n"
-	.string "It's a test of you as a person.$"
+	.string "Un Gimnasio Pokémon no sirve solo\n"
+	.string "para medir la fuerza de tus Pokémon.\p"
+	.string "Es mucho más profundo que eso.\n"
+	.string "Es una prueba para ti como persona.$"
 
 CanalaveCity_Gym_EventScript_Ricky::
 	trainerbattle_single TRAINER_KAREN_1_SINNOH, CanalaveCity_Gym_Text_RickyIntro, CanalaveCity_Gym_Text_RickyDefeat
@@ -74,17 +75,18 @@ CanalaveCity_Gym_EventScript_Ricky::
 	end
 
 CanalaveCity_Gym_Text_RickyPost::
-	.string "If you give up, well, that's when\n"
-	.string "everything ends for you!$"
+	.string "Si te rindes, entonces sí que se\n"
+	.string "acabó todo para ti.$"
 
 CanalaveCity_Gym_Text_RickyDefeat::
-	.string "I never gave up, but still I failed to\n"
-	.string "win…$"
+	.string "No me rendí en ningún momento,\n"
+	.string "pero aun así he perdido…$"
 
 CanalaveCity_Gym_Text_RickyIntro::
-	.string "Steel represents an unbending spirit!\p"
-	.string "If one refuses to accept defeat, the\n"
-	.string "path to victory reveals itself!$"
+	.string "¡El acero representa un espíritu\n"
+	.string "inquebrantable!\p"
+	.string "¡Si uno se niega a aceptar la\n"
+	.string "derrota, se abre paso la victoria!$"
 
 CanalaveCity_Gym_EventScript_Cesar::
 	trainerbattle_single TRAINER_KAREN_2_SINNOH, CanalaveCity_Gym_Text_CesarIntro, CanalaveCity_Gym_Text_CesarDefeat
@@ -92,19 +94,20 @@ CanalaveCity_Gym_EventScript_Cesar::
 	end
 
 CanalaveCity_Gym_Text_CesarPost::
-	.string "Your earnest enthusiasm… I guess\n"
-	.string "that kinda makes you an ace.\p"
-	.string "Maybe you're a trainer who has the\n"
-	.string "potential to surpass aces!$"
+	.string "Ese entusiasmo tan sincero…\n"
+	.string "Supongo que te convierte en un as.\p"
+	.string "¡Quizá seas un Entrenador con\n"
+	.string "potencial para superar a los ases!$"
 
 CanalaveCity_Gym_Text_CesarDefeat::
-	.string "Wow… I'm in the mood to sing a lullaby…$"
+	.string "Vaya… Me han entrado ganas de\n"
+	.string "cantar una nana…$"
 
 CanalaveCity_Gym_Text_CesarIntro::
-	.string "An ace has the knowledge and\n"
-	.string "experience of battling at high levels.\p"
-	.string "I'll demonstrate what that means to a\n"
-	.string "noob like you!$"
+	.string "Un as tiene los conocimientos y la\n"
+	.string "experiencia de los grandes combates.\p"
+	.string "¡Voy a demostrarle lo que significa\n"
+	.string "a un novato como tú!$"
 
 CanalaveCity_Gym_EventScript_Gerardo::
 	trainerbattle_single TRAINER_KAREN_3_SINNOH, CanalaveCity_Gym_Text_GerardoIntro, CanalaveCity_Gym_Text_GerardoDefeat
@@ -112,18 +115,18 @@ CanalaveCity_Gym_EventScript_Gerardo::
 	end
 
 CanalaveCity_Gym_Text_GerardoPost::
-	.string "The way you helped each other… That\n"
-	.string "is what made you prevail!$"
+	.string "La forma en que os habéis ayudado…\n"
+	.string "¡Eso es lo que os ha dado el triunfo!$"
 
 CanalaveCity_Gym_Text_GerardoDefeat::
-	.string "A spectacular loss! But it's still a\n"
-	.string "loss!$"
+	.string "¡Una derrota espectacular!\n"
+	.string "¡Pero derrota al fin y al cabo!$"
 
 CanalaveCity_Gym_Text_GerardoIntro::
-	.string "Pokémon and people have worked\n"
-	.string "together for many years.\p"
-	.string "Let us show you an example of that\n"
-	.string "history!$"
+	.string "Los Pokémon y las personas llevan\n"
+	.string "muchos años trabajando juntos.\p"
+	.string "¡Déjanos mostrarte un ejemplo de\n"
+	.string "esa historia!$"
 
 CanalaveCity_Gym_EventScript_Breanna::
 	trainerbattle_single TRAINER_KAREN_4_SINNOH, CanalaveCity_Gym_Text_BreannaIntro, CanalaveCity_Gym_Text_BreannaDefeat
@@ -131,18 +134,18 @@ CanalaveCity_Gym_EventScript_Breanna::
 	end
 
 CanalaveCity_Gym_Text_BreannaPost::
-	.string "Start by becoming friendly with your\n"
-	.string "Pokémon. I mean really friendly.\p"
-	.string "If you do that, you'll learn naturally\n"
-	.string "how you should battle with it.$"
+	.string "Empieza por hacerte muy amigo de\n"
+	.string "tu Pokémon. Pero amigo de verdad.\p"
+	.string "Si lo haces, aprenderás sin darte\n"
+	.string "cuenta cómo debes combatir con él.$"
 
 CanalaveCity_Gym_Text_BreannaDefeat::
-	.string "My focus was too narrow minded…$"
+	.string "Mi enfoque era demasiado cerrado…$"
 
 CanalaveCity_Gym_Text_BreannaIntro::
-	.string "By focusing on only one type, you can\n"
-	.string "really see the strengths and\p"
-	.string "weaknesses of that Pokémon.$"
+	.string "Al centrarte en un solo tipo, ves\n"
+	.string "de verdad las fortalezas y\p"
+	.string "debilidades de ese Pokémon.$"
 
 CanalaveCity_Gym_EventScript_Leader::
 	goto_if_set FLAG_SYS_GAME_CLEAR, CanalaveCity_Gym_EventScript_SNRematch
@@ -153,17 +156,18 @@ CanalaveCity_Gym_EventScript_Leader::
 	end
 
 CanalaveCity_Gym_Text_LeaderPostBattle::
-	.string "Gwahahahaha! The Sinnoh region is\n"
-	.string "vast!\p"
-	.string "Tough trainers like you and {PLAYER}\n"
-	.string "crop up constantly\p"
-	.string "to challenge the old guard!\p"
-	.string "With more young trainers like my son\n"
-	.string "and you two taking charge, the\p"
-	.string "future of Pokémon is bright!\p"
-	.string "But I'm not stepping aside just yet!\p"
-	.string "I merely need to rededicate myself to\n"
-	.string "training on Iron Island.$"
+	.string "¡Buajajaja! ¡La región de Sinnoh\n"
+	.string "es inmensa!\p"
+	.string "¡Constantemente surgen Entrenadores\n"
+	.string "duros como tú y {PLAYER}\l"
+	.string "para desafiar a la vieja guardia!\p"
+	.string "Con jóvenes como mi hijo y vosotros\n"
+	.string "dos tomando las riendas, ¡el futuro\l"
+	.string "de los Pokémon es brillante!\p"
+	.string "¡Pero aún no pienso hacerme a un\n"
+	.string "lado!\p"
+	.string "Solo tengo que volver a entrenar\n"
+	.string "duro en la Isla Hierro.$"
 
 CanalaveCity_Gym_EventScript_GiveTM::
 	giveitem ITEM_TM91
@@ -174,10 +178,10 @@ CanalaveCity_Gym_EventScript_GiveTM::
 	end
 
 CanalaveCity_Gym_Text_ExplainTM::
-	.string "That TM91 contains the move FLASH\n"
-	.string "CANNON.\p"
-	.string "If it hits, it may also lower the\n"
-	.string "target's Special Defense.$"
+	.string "Esa MT91 contiene el movimiento\n"
+	.string "FOCO RESPLANDOR.\p"
+	.string "Si acierta, puede bajar la Defensa\n"
+	.string "Especial del objetivo.$"
 
 CanalaveCity_Gym_EventScript_LeaderDefeated::
 	message CanalaveCity_Gym_Text_ReceivedBadge
@@ -195,28 +199,30 @@ CanalaveCity_Gym_EventScript_LeaderDefeated::
 	goto CanalaveCity_Gym_EventScript_GiveTM
 
 CanalaveCity_Gym_Text_ExplainBadge::
-	.string "Having the Mine badge enables you to\n"
-	.string "use the hidden move STRENGTH anytime\p"
-	.string "outside of battle.\p"
-	.string "Here! Take this, too!$"
+	.string "Con la Medalla Mina podrás usar la\n"
+	.string "MO FUERZA fuera de combate en\l"
+	.string "cualquier momento.\p"
+	.string "¡Toma! ¡Llévate esto también!$"
 
 CanalaveCity_Gym_Text_ReceivedBadge::
-	.string "{PLAYER} received the Mine badge from\n"
-	.string "Byron!$"
+	.string "¡{PLAYER} recibió la Medalla Mina\n"
+	.string "de manos de Acerón!$"
 
 CanalaveCity_Gym_Text_LeaderDefeat::
-	.string "You were strong enough to take down\n"
-	.string "my prized team of Pokémon.\p"
-	.string "In recognition of that power, I give\n"
-	.string "you this: The Mine badge!$"
+	.string "Has sido lo bastante fuerte como\n"
+	.string "para derrotar a mi querido equipo.\p"
+	.string "En reconocimiento a ese poder, te\n"
+	.string "entrego la Medalla Mina.$"
 
 CanalaveCity_Gym_Text_LeaderIntro::
-	.string "Ah! That's Oreburgh's gym badge!\p"
-	.string "I see, I see! You've defeated my son.\p"
-	.string "But that's no surprise. He still has\n"
-	.string "much to learn.\p"
-	.string "In place of my son Roark, I, Byron, will\n"
-	.string "take your challenge!$"
+	.string "¡Ah! ¡Esa es la medalla del\n"
+	.string "Gimnasio de Ciudad Pirita!\p"
+	.string "¡Ya veo, ya veo! Has vencido a mi\n"
+	.string "hijo.\p"
+	.string "Pero no me sorprende. Todavía le\n"
+	.string "queda mucho por aprender.\p"
+	.string "¡En lugar de mi hijo Roco, yo,\n"
+	.string "Acerón, aceptaré tu desafío!$"
 
 CanalaveCity_Gym_EventScript_SNRematch::
 	lock
@@ -231,14 +237,15 @@ CanalaveCity_Gym_EventScript_SNRematch::
 	end
 
 CanalaveCity_Gym_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate! ¡Vuelve\n"
+	.string "cuando quieras para la revancha!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad eres el\n"
+	.string "CAMPEÓN!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues esta vez no me contendré!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_No::
 	msgbox CanalaveCity_Gym_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -246,14 +253,14 @@ CanalaveCity_Gym_EventScript_SNRematch_No::
 	end
 
 CanalaveCity_Gym_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando estés preparado!$"
 
 CanalaveCity_Gym_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te convertiste en Campeón!\n"
+	.string "¡Bienvenido de nuevo!\p"
+	.string "He estado entrenando aún más duro\n"
+	.string "desde nuestro último combate.\p"
+	.string "¿Aceptas otro combate contra mí?$"
 
 CanalaveCity_Gym_EventScript_PtGymGuide::
 	lock
@@ -265,28 +272,27 @@ CanalaveCity_Gym_EventScript_PtGymGuide::
 	end
 
 CanalaveCity_Gym_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Byron, the\n"
-	.string "Solid-Rock Father of Roark from\l"
-	.string "Oreburgh.\p"
-	.string "He uses Steel-type Pokémon like\n"
-	.string "Magneton, Steelix and Bastiodon.\p"
-	.string "Steel types are weak to Fire, Fighting\n"
-	.string "and Ground moves!\p"
-	.string "This gym is a steel workshop on\n"
-	.string "three levels: The floor, the grating\l"
-	.string "catwalks and Byron's floor on top.\p"
-	.string "Each lift has the same number at both\n"
-	.string "ends. Not every lift goes somewhere\l"
-	.string "useful, so pick your platform well!\p"
-	.string "Step on a pad again to ride back!$"
+	.string "¡Déjame hablarte de este gimnasio!\p"
+	.string "El Líder es Acerón, el férreo padre\n"
+	.string "de Roco, el de Ciudad Pirita.\p"
+	.string "Usa Pokémon de tipo Acero como\n"
+	.string "Magneton, Steelix y Bastiodon.\p"
+	.string "¡El tipo Acero es débil ante Fuego,\n"
+	.string "Lucha y Tierra!\p"
+	.string "Este gimnasio es un taller de acero\n"
+	.string "en tres niveles: el suelo, las\l"
+	.string "pasarelas y el piso de Acerón.\p"
+	.string "Cada ascensor tiene el mismo número\n"
+	.string "en ambos extremos. No todos llevan\l"
+	.string "a un sitio útil, ¡elige bien!\p"
+	.string "¡Pisa otra vez el panel para volver!$"
 
 CanalaveCity_Gym_Text_PtGymGuide::
-	.string "Hey there, champion!\p"
-	.string "The gym leader here uses Steel-type\n"
-	.string "Pokémon.\p"
-	.string "Steel-type Pokémon have high Defense,\n"
-	.string "so you'd have to hit them hard!$"
+	.string "¡Eh, futuro Campeón!\p"
+	.string "El Líder de este gimnasio usa\n"
+	.string "Pokémon de tipo Acero.\p"
+	.string "Los de tipo Acero tienen una Defensa\n"
+	.string "alta, ¡así que dale duro!$"
 
 CanalaveCity_Gym_EventScript_PtGymGuideAfter::
 	msgbox CanalaveCity_Gym_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -294,16 +300,16 @@ CanalaveCity_Gym_EventScript_PtGymGuideAfter::
 	end
 
 CanalaveCity_Gym_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "Good going! That's one more gym\n"
-	.string "badge for your trainer Case!\p"
-	.string "I tell you what, you're really turning\n"
-	.string "into one fine trainer.\p"
-	.string "If you were to say you're going to try\n"
-	.string "to become the Pokémon CHAMP…\p"
-	.string "No one'd laugh at you now! I'm in your\n"
-	.string "corner, kiddo!$"
+	.string "¡Oh, {PLAYER}! ¡Has derrotado al\n"
+	.string "Líder del gimnasio!\p"
+	.string "¡Bien hecho! ¡Una medalla más para\n"
+	.string "tu Caja de Medallas!\p"
+	.string "Te digo una cosa: te estás\n"
+	.string "convirtiendo en un gran Entrenador.\p"
+	.string "Si dijeras que vas a intentar ser\n"
+	.string "el CAMPEÓN Pokémon…\p"
+	.string "¡Ya nadie se reiría de ti! ¡Tienes\n"
+	.string "todo mi apoyo, chaval!$"
 
 CanalaveCity_Gym_EventScript_PtGymStatue::
 	lockall
@@ -313,10 +319,10 @@ CanalaveCity_Gym_EventScript_PtGymStatue::
 	end
 
 CanalaveCity_Gym_Text_PtGymStatue::
-	.string "Canalave City POKéMON GYM\n"
-	.string "Leader: Byron\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON de Ciudad Canal\n"
+	.string "Líder: Acerón\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León$"
 
 CanalaveCity_Gym_EventScript_PtGymStatueWon::
 	msgbox CanalaveCity_Gym_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -324,7 +330,7 @@ CanalaveCity_Gym_EventScript_PtGymStatueWon::
 	end
 
 CanalaveCity_Gym_Text_PtGymStatueWon::
-	.string "Canalave City POKéMON GYM\n"
-	.string "Leader: Byron\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Ciudad Canal\n"
+	.string "Líder: Acerón\p"
+	.string "ENTRENADORES certificados:\n"
+	.string "Israel, León, {PLAYER}$"

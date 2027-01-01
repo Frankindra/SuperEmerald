@@ -12,7 +12,8 @@ GoldenrodDeptStore1_EventScript_PokefanF::
 	end
 
 GoldenrodDeptStore1_Text_PokefanF::
-    .string "I'm raring to shop again today!$"
+	.string "¡Hoy tengo unas ganas enormes\n"
+	.string "de ir de compras otra vez!$"
 
 GoldenrodDeptStore1_EventScript_BugCatcher::
 	lock
@@ -23,9 +24,10 @@ GoldenrodDeptStore1_EventScript_BugCatcher::
 	end
 
 GoldenrodDeptStore1_Text_BugCatcher::
-    .string "Mom's good at bargain hunting.\p"
-    .string "She always buys stuff at lower\n"
-    .string "prices.$"
+	.string "A mi madre se le da genial cazar\n"
+	.string "gangas.\p"
+	.string "Siempre compra las cosas mucho\n"
+	.string "más baratas.$"
 
 GoldenrodDeptStore1_EventScript_Gentleman::
 	lock
@@ -36,10 +38,10 @@ GoldenrodDeptStore1_EventScript_Gentleman::
 	end
 
 GoldenrodDeptStore1_Text_Gentleman::
-    .string "The DEPT.STORE has a decent\n"
-    .string "selection.\p"
-    .string "But some items are only available\n"
-    .string "as Game Corner prizes.$"
+	.string "El CENTRO COMERCIAL tiene un\n"
+	.string "surtido bastante decente.\p"
+	.string "Pero algunos objetos solo se\n"
+	.string "consiguen como premio en el Casino.$"
 
 GoldenrodDeptStore1_EventScript_Receptionist::
 	lock
@@ -50,7 +52,8 @@ GoldenrodDeptStore1_EventScript_Receptionist::
 	end
 
 GoldenrodDeptStor1_Text_Receptionist::
-    .string "Welcome to Goldenrod DEPT.STORE.$"
+	.string "Bienvenido al CENTRO COMERCIAL\n"
+	.string "de Ciudad Trigal.$"
 
 GoldenrodDeptStore1_EventScript_Directory::
 	lock
@@ -60,11 +63,11 @@ GoldenrodDeptStore1_EventScript_Directory::
 	end
 
 GoldenrodDeptStore1_Text_Directory::
-    .string "1F SERVICE COUNTER\n"
-	.string "YOU ARE HERE.\p"
-    .string "2F TRAINER'S MARKET\p"
-    .string "3F BATTLE COLLECTION\p"
-    .string "4F MEDICINE BOX\p"
-    .string "5F TM CORNER\p"
-    .string "6F TRANQUIL SQUARE\p"
-    .string "ROOFTOP LOOKOUT$"
+	.string "PB: ATENCIÓN AL CLIENTE\n"
+	.string "ESTÁS AQUÍ.\p"
+	.string "P1: MERCADO DE ENTRENADORES\p"
+	.string "P2: COLECCIÓN DE COMBATE\p"
+	.string "P3: BOTICA\p"
+	.string "P4: RINCÓN DE LAS MT\p"
+	.string "P5: PLAZA TRANQUILA\p"
+	.string "MIRADOR DE LA AZOTEA$"

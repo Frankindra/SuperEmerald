@@ -315,78 +315,79 @@ Route110_TrickHousePuzzle7_EventScript_Everett::
 	end
 
 Route110_TrickHousePuzzle7_Text_WroteSecretCodeLockOpened::
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master is huggable.”\n"
+	.string "{PLAYER} escribió el código secreto\n"
+	.string "en la puerta.\p"
+	.string "“El Maestro Treta es adorable.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "¡La cerradura se abrió!$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaIntro:
-	.string "The Trick Master always vanishes\n"
-	.string "like smoke. How does he do it?$"
+	.string "El Maestro Treta siempre se esfuma\n"
+	.string "como el humo. ¿Cómo lo hará?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaDefeat:
-	.string "Aiyeeeh! You're much too strong!\n"
-	.string "How do you do it?$"
+	.string "¡Aaaah! ¡Eres demasiado fuerte!\n"
+	.string "¿Cómo lo haces?$"
 
 Route110_TrickHousePuzzle7_Text_JoshuaPostBattle:
-	.string "I wish I could appear and disappear as\n"
-	.string "if I were smoke, too.$"
+	.string "Ojalá yo también pudiera aparecer\n"
+	.string "y desaparecer como si fuera humo.$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaIntro:
-	.string "Going around the same spot…\n"
-	.string "It begets ill fortune…$"
+	.string "Dar vueltas por el mismo sitio…\n"
+	.string "Trae mala suerte…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaDefeat:
-	.string "Defeated!\n"
-	.string "It's a bad sign…$"
+	.string "¡Derrotada!\n"
+	.string "Eso es mal augurio…$"
 
 Route110_TrickHousePuzzle7_Text_PatriciaPostBattle:
-	.string "I've circled the same spot over ten\n"
-	.string "times now… It's ill fortune…$"
+	.string "Ya he dado vueltas por el mismo\n"
+	.string "sitio más de diez veces… Qué gafe…$"
 
 Route110_TrickHousePuzzle7_Text_AlexisIntro:
-	.string "Whoever wins will get through here\n"
-	.string "first. That's the feeling I get.$"
+	.string "Quien gane saldrá primero de aquí.\n"
+	.string "Es la corazonada que tengo.$"
 
 Route110_TrickHousePuzzle7_Text_AlexisDefeat:
-	.string "Oh!\n"
-	.string "Well, go ahead, then!$"
+	.string "¡Oh!\n"
+	.string "¡Pues pasa delante, entonces!$"
 
 Route110_TrickHousePuzzle7_Text_AlexisPostBattle:
-	.string "You're solving all the puzzles in the\n"
-	.string "Trick House. That's the feeling I get.$"
+	.string "Estás resolviendo todos los puzles\n"
+	.string "de la Casa Treta. Qué corazonada.$"
 
 Route110_TrickHousePuzzle7_Text_MarielaIntro:
-	.string "Nufufufu, here at last!\n"
-	.string "Let's get right with it!$"
+	.string "¡Jujuju, por fin llegas!\n"
+	.string "¡Vayamos al grano!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaDefeat:
-	.string "You're so casual about winning!$"
+	.string "¡Ganas con demasiada facilidad!$"
 
 Route110_TrickHousePuzzle7_Text_MarielaPostBattle:
-	.string "Humph! I'm not upset!\n"
-	.string "Not me!$"
+	.string "¡Jum! ¡No estoy enfadada!\n"
+	.string "¡Para nada!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroIntro:
-	.string "I ever so closely watched you coming!$"
+	.string "¡Te he observado muy de cerca\n"
+	.string "mientras venías!$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroDefeat:
-	.string "This outcome I didn't see coming…$"
+	.string "Este resultado no me lo esperaba…$"
 
 Route110_TrickHousePuzzle7_Text_AlvaroPostBattle:
-	.string "Well, anyway, we both picked a weird\n"
-	.string "place to get acquainted.\p"
-	.string "As one weirdo to another,\n"
-	.string "let's do our best!$"
+	.string "En fin, ambos elegimos un sitio\n"
+	.string "raro para conocernos.\p"
+	.string "Como buenos raritos que somos,\n"
+	.string "¡esforcémonos al máximo!$"
 
 Route110_TrickHousePuzzle7_Text_EverettIntro:
-	.string "It's awfully cramped in here…$"
+	.string "Aquí dentro casi no hay espacio…$"
 
 Route110_TrickHousePuzzle7_Text_EverettDefeat:
-	.string "Oh, yes, strong you are.$"
+	.string "Oh, sí, fuerte que eres.$"
 
 Route110_TrickHousePuzzle7_Text_EverettPostBattle:
-	.string "I was hoping to switch places with you\n"
-	.string "when I beat you, but…$"
+	.string "Esperaba cambiarte el sitio\n"
+	.string "cuando te venciera, pero…$"
 

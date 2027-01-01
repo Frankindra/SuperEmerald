@@ -22,20 +22,21 @@ MossdeepCity_House1_EventScript_Woman::
 	end
 
 MossdeepCity_House1_Text_HmmYourPokemon:
-	.string "Hmm!\n"
-	.string "Your {STR_VAR_1}…$"
+	.string "¡Mmm!\n"
+	.string "Tu {STR_VAR_1}…$"
 
 MossdeepCity_House1_Text_ItLikesXPokeblocks:
-	.string "It likes {STR_VAR_1}S,\n"
-	.string "doesn't it?\p"
-	.string "No, I'm positive of it! It definitely\n"
-	.string "likes {STR_VAR_1}S!$"
+	.string "Le gusta el {STR_VAR_1},\n"
+	.string "¿verdad?\p"
+	.string "¡Sí, estoy seguro! ¡Seguro que\n"
+	.string "le encanta el {STR_VAR_1}!$"
 
 MossdeepCity_House1_Text_DoesntLikeOrDislikePokeblocks:
-	.string "It doesn't appear to like or dislike\n"
-	.string "any {POKEBLOCK}S.$"
+	.string "No parece que le guste ni le\n"
+	.string "disguste ningún {POKEBLOCK}.$"
 
 MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
-	.string "My husband can tell what kind of\n"
-	.string "{POKEBLOCK}S a Pokémon likes at a glance.$"
+	.string "Mi marido sabe a simple vista\n"
+	.string "qué clase de {POKEBLOCK}S le gustan\l"
+	.string "a un Pokémon.$"
 

@@ -7,8 +7,8 @@ Route218_West_EventScript_PtNpc1::
 	end
 
 Route218_West_Text_PtNpc1::
-	.string "Route 218 up ahead is a great fishing\n"
-	.string "hole that's almost unknown to people.$"
+	.string "La Ruta 218 de ahí delante es un\n"
+	.string "buen sitio de pesca casi secreto.$"
 
 Route218_West_EventScript_Scientist::
 	msgbox Route218_West_Text_Scientist, MSGBOX_NPC
@@ -25,7 +25,7 @@ Route218_West_EventScript_End::
 	end
 
 Route218_West_Text_Scientist::
-	.string "I'm studying the Pokémon that\n"
-	.string "live in the waters of Route 218.\p"
-	.string "The species you find can depend\n"
-	.string "on how you fish.$"
+	.string "Estudio los Pokémon que viven en\n"
+	.string "las aguas de la Ruta 218.\p"
+	.string "Las especies que encuentres\n"
+	.string "dependen de cómo pesques.$"

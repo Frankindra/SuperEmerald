@@ -115,122 +115,122 @@ EventScript_Indigo_HighestAuthority::
 @ Flavor text for interacting with various background objects
 
 Text_Bookshelf::
-	.string "It's crammed full of POKéMON\n"
-	.string "books.$"
+	.string "Está lleno a rebosar de libros\n"
+	.string "sobre POKéMON.$"
 
 Text_NothingButPokemonBooks::
 	.string "ほんだなに　ならんでいるのは\n"
 	.string "ポケモンの　ほん　ばかりだ$"
 
 Text_ATownMap::
-	.string "A TOWN MAP.$"
+	.string "Un MAPA.$"
 
 Text_PokeMartShelf::
-	.string "Wow!\n"
-	.string "Tons of POKéMON stuff!$"
+	.string "¡Guau!\n"
+	.string "¡Un montón de cosas POKéMON!$"
 
 Text_DishesPlatesNeatlyLinedUp::
-	.string "Dishes and plates are neatly\n"
-	.string "lined up.$"
+	.string "Los platos y fuentes están\n"
+	.string "bien ordenados.$"
 
 Text_Kitchen::
-	.string "It smells delicious!\n"
-	.string "Somebody's been cooking here.$"
+	.string "¡Huele de maravilla!\n"
+	.string "Alguien ha estado cocinando aquí.$"
 
 Text_Dresser::
-	.string "It's a nicely made dresser.\n"
-	.string "It will hold a lot of stuff.$"
+	.string "Es una cómoda muy bien hecha.\n"
+	.string "Cabe un montón de cosas.$"
 
 Text_Snacks::
-	.string "There's a pile of snacks here.$"
+	.string "Aquí hay un montón de aperitivos.$"
 
 Text_PokemartSign::
-	.string "All your item needs fulfilled!\n"
-	.string "POKéMON MART$"
+	.string "¡Todo lo que necesitas en objetos!\n"
+	.string "TIENDA POKéMON$"
 
 Text_PokecenterSign::
-	.string "Heal Your POKéMON!\n"
-	.string "POKéMON CENTER$"
+	.string "¡Cura a tus POKéMON!\n"
+	.string "CENTRO POKéMON$"
 
 Text_Indigo_UltimateGoal::
-	.string "Indigo Plateau\p"
-	.string "The ultimate goal of TRAINERS!\n"
-	.string "Pokémon League HQ$"
+	.string "Meseta Añil\p"
+	.string "¡La meta final de los ENTRENADORES!\n"
+	.string "Sede de la Liga Pokémon$"
 
 Text_Indigo_HighestAuthority::
-	.string "Indigo Plateau\p"
-	.string "The highest POKéMON authority!\n"
-	.string "Pokémon League HQ$"
+	.string "Meseta Añil\p"
+	.string "¡La máxima autoridad POKéMON!\n"
+	.string "Sede de la Liga Pokémon$"
 
 Text_Food::
-	.string "It should be packed with all kinds\n"
-	.string "of delicious things to eat.$"
+	.string "Debería estar lleno de todo tipo\n"
+	.string "de cosas ricas para comer.$"
 
 Text_Blueprints::
-	.string "It's a blueprint of some sort.\n"
-	.string "It's filled with diagrams and text.$"
+	.string "Es una especie de plano.\n"
+	.string "Está lleno de diagramas y texto.$"
 
 Text_Painting::
-	.string "It's a pretty picture of a POKéMON.\n"
-	.string "It looks like it's feeling good.$"
+	.string "Es un bonito cuadro de un POKéMON.\n"
+	.string "Parece que se encuentra muy bien.$"
 
 Text_PowerPlantMachine::
-	.string "What could this machine be?\n"
-	.string "Better not mess around with it!$"
+	.string "¿Qué será esta máquina?\n"
+	.string "¡Mejor no tocar nada!$"
 
 Text_Telephone::
-	.string "It's a telephone.\n"
-	.string "Better not use it.$"
+	.string "Es un teléfono.\n"
+	.string "Mejor no usarlo.$"
 
 Text_Computer::
-	.string "It's all complicated words and\n"
-	.string "numbers that make no sense…$"
+	.string "Son todo palabras complicadas y\n"
+	.string "números sin sentido…$"
 
 Text_AdvertisingPoster::
-	.string "It's an advertising poster about\n"
-	.string "all kinds of products.$"
+	.string "Es un cartel publicitario de\n"
+	.string "todo tipo de productos.$"
 
 Text_TastyFood::
-	.string "Oh, that smells tasty!\n"
-	.string "It might get the stomach growling!$"
+	.string "¡Mmm, qué bien huele!\n"
+	.string "¡Se me va a abrir el apetito!$"
 
 Text_TrashBin::
-	.string "Inside this…\n"
+	.string "Aquí dentro…\n"
 	.string "……\p"
-	.string "There's nothing here!$"
+	.string "¡No hay nada!$"
 
 Text_Cup::
-	.string "It's a cup with a POKéMON mark\n"
-	.string "on it.$"
+	.string "Es una taza con el símbolo de\n"
+	.string "POKéMON.$"
 
 Text_PolishedWindow::
-	.string "The window is very well polished.$"
+	.string "La ventana está muy reluciente.$"
 
 Text_BeautifulSkyWindow::
-	.string "Outside the window…\p"
-	.string "The sky looks fantastically\n"
-	.string "beautiful.$"
+	.string "Al otro lado de la ventana…\p"
+	.string "El cielo se ve fantásticamente\n"
+	.string "hermoso.$"
 
 Text_BlinkingLights::
-	.string "Lights in different colors are\n"
-	.string "flashing on and off.$"
+	.string "Se encienden y apagan luces de\n"
+	.string "diferentes colores.$"
 
 Text_NeatlyLinedUpTools::
-	.string "All sorts of tools are lined up\n"
-	.string "neatly.$"
+	.string "Hay todo tipo de herramientas bien\n"
+	.string "ordenadas.$"
 
 Text_ImpressiveMachine::
-	.string "It's a machine of some sort.\n"
-	.string "It sure is impressive.$"
+	.string "Es algún tipo de máquina.\n"
+	.string "Desde luego es impresionante.$"
 
 Text_VideoGame::
-	.string "It's the latest video game!\n"
-	.string "It sure looks fun!$"
+	.string "¡Es el último videojuego!\n"
+	.string "¡Seguro que es divertidísimo!$"
 
 Text_Burglary::
-	.string "There are obvious signs of burglary\n"
-	.string "here…$"
+	.string "Hay claras señales de robo\n"
+	.string "por aquí…$"
 
 Text_PlayerFacingTVScreen::
-	.string "There's a POKéMON on TV!\n"
-	.string "It looks like it's having fun.$"
+	.string "¡Hay un POKéMON en la tele!\n"
+	.string "Parece que se lo está pasando bien.$"

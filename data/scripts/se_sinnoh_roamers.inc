@@ -34,12 +34,12 @@ SE_EventScript_SinnohRoamerGone::
 	end
 
 SE_Text_MespritRoaming:
-	.string "Mesprit flew off across Sinnoh!\p"
-	.string "You can find its current route in\n"
-	.string "your Journal or Pokédex.$"
+	.string "¡Mesprit echó a volar por Sinnoh!\p"
+	.string "Puedes ver su ruta actual en tu\n"
+	.string "Diario o en la Pokédex.$"
 
 SE_Text_CresseliaRoaming:
-	.string "Cresselia left a Lunar Wing and\n"
-	.string "flew off across Sinnoh.\p"
-	.string "You can find its current route in\n"
-	.string "your Journal or Pokédex.$"
+	.string "Cresselia dejó una Pluma Lunar y\n"
+	.string "echó a volar por Sinnoh.\p"
+	.string "Puedes ver su ruta actual en tu\n"
+	.string "Diario o en la Pokédex.$"

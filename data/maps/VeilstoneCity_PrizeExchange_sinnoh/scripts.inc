@@ -7,19 +7,19 @@ VeilstoneCity_PrizeExchange_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_PrizeExchange_Text_PtNpc1::
-	.string "Welcome!\p"
-	.string "You may exchange your Coins for\n"
-	.string "fabulous prizes here!$"
+	.string "¡Bienvenido!\p"
+	.string "¡Aquí puedes canjear tus Fichas por\n"
+	.string "fabulosos premios!$"
 
 VeilstoneCity_PrizeExchange_EventScript_PtNpc2::
 	msgbox VeilstoneCity_PrizeExchange_Text_PtNpc2, MSGBOX_NPC
 	end
 
 VeilstoneCity_PrizeExchange_Text_PtNpc2::
-	.string "I used to be able to tell what type\n"
-	.string "a Pokémon's Hidden Power would be.\p"
-	.string "…But lately my own hidden power has\n"
-	.string "gone quiet. How sad!$"
+	.string "Antes sabía decir de qué tipo sería\n"
+	.string "el Poder Oculto de un Pokémon.\p"
+	.string "… Pero últimamente mi propio poder\n"
+	.string "oculto se ha apagado. ¡Qué pena!$"
 
 VeilstoneCity_PrizeExchange_EventScript_PtNpc3::
 	lock
@@ -29,5 +29,5 @@ VeilstoneCity_PrizeExchange_EventScript_PtNpc3::
 	end
 
 VeilstoneCity_PrizeExchange_Text_PtNpc3_0::
-	.string "They have prizes I really want. But\n"
-	.string "Coins, I have none!$"
+	.string "Tienen premios que quiero mucho.\n"
+	.string "¡Pero Fichas no tengo ni una!$"

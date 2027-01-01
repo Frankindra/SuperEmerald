@@ -89,76 +89,77 @@ AquaHideout_B2F_EventScript_Grunt8::
 	end
 
 AquaHideout_B2F_Text_MattIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hehehe…\p"
-	.string "Got here already, did you?\n"
-	.string "We underestimated you!\p"
-	.string "But this is it!\p"
-	.string "I'm a cut above the GRUNTS you've seen\n"
-	.string "so far.\p"
-	.string "I'm not stalling for time.\n"
-	.string "I'm going to pulverize you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matías:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jejeje…\p"
+	.string "¿Ya estás aquí?\n"
+	.string "¡Te subestimamos!\p"
+	.string "¡Pero hasta aquí has llegado!\p"
+	.string "Yo juego en otra liga que los\n"
+	.string "RECLUTAS que has visto hasta ahora.\p"
+	.string "No estoy haciendo tiempo.\n"
+	.string "¡Voy a pulverizarte!$"
 
 AquaHideout_B2F_Text_MattDefeat:
-	.string "Hehehe…\n"
-	.string "So, I lost, too…$"
+	.string "Jejeje…\n"
+	.string "Así que yo también he perdido…$"
 
 AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
-	.string "Hehehe!\p"
-	.string "While I was toying with you, our BOSS\n"
-	.string "got through his preparations!$"
+	.string "¡Jejeje!\p"
+	.string "¡Mientras jugaba contigo, nuestro\n"
+	.string "JEFE terminó sus preparativos!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matt:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hehehe!\p"
-	.string "Our BOSS has already gone on his way to\n"
-	.string "some cave under the sea!\p"
-	.string "If you're going to give chase, you'd\n"
-	.string "better search the big, wide sea beyond\l"
-	.string "Lilycove.\p"
-	.string "But will you find it then?\n"
-	.string "Hehehe!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Matías:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Jejeje!\p"
+	.string "¡Nuestro JEFE ya va de camino\n"
+	.string "a una cueva bajo el mar!\p"
+	.string "Si piensas seguirlo, más te vale\n"
+	.string "buscar en el inmenso mar más allá\l"
+	.string "de Ciudad Calagua.\p"
+	.string "¿Pero lograrás encontrarla?\n"
+	.string "¡Jejeje!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "Wahahah, I grew weary of waiting!\n"
-	.string "You owe me a battle, too!$"
+	.string "¡Guajaja, me cansé de esperar!\n"
+	.string "¡Me debes un combate a mí también!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
-	.string "Tired of waiting…\n"
-	.string "Lost and dazed…$"
+	.string "Cansado de esperar…\n"
+	.string "Derrotado y mareado…$"
 
 AquaHideout_B2F_Text_Grunt4PostBattle:
-	.string "BOSS…\n"
-	.string "Is this good enough?$"
+	.string "JEFE…\n"
+	.string "¿Con esto basta?$"
 
 AquaHideout_B2F_Text_Grunt6Intro:
-	.string "Warp panels, the HIDEOUT's pride\n"
-	.string "and joy!\p"
-	.string "You're clueless about where you are,\n"
-	.string "aren't you?\p"
-	.string "Fluster and tire out the enemy, then\n"
-	.string "lower the boom! That's our plan!$"
+	.string "Paneles de teletransporte,\n"
+	.string "¡el orgullo de la GUARIDA!\p"
+	.string "No tienes ni idea de dónde estás,\n"
+	.string "¿verdad?\p"
+	.string "Aturdir y agotar al rival y luego\n"
+	.string "darle el golpe de gracia.\l"
+	.string "¡Ese es nuestro plan!$"
 
 AquaHideout_B2F_Text_Grunt6Defeat:
-	.string "What's wrong with you?\n"
-	.string "You're not tired at all!$"
+	.string "¿Qué te pasa?\n"
+	.string "¡No estás nada cansado!$"
 
 AquaHideout_B2F_Text_Grunt6PostBattle:
-	.string "That reminds me… I can't remember\n"
-	.string "where I put the Master Ball.\p"
-	.string "If I fail to guard it, our BOSS will\n"
-	.string "chew me out…$"
+	.string "Ahora que lo pienso… No recuerdo\n"
+	.string "dónde dejé la Master Ball.\p"
+	.string "Si no la protejo bien, el JEFE\n"
+	.string "me echará una bronca…$"
 
 AquaHideout_B2F_Text_Grunt8Intro:
-	.string "When I joined Team Aqua, the first\n"
-	.string "thing I had to learn was how these\l"
-	.string "warp panels connected.$"
+	.string "Al unirme al Team Aqua, lo primero\n"
+	.string "que tuve que aprender fue adónde\l"
+	.string "llevaban estos teletransportadores.$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
-	.string "I was too occupied thinking about\n"
-	.string "the warp panels…$"
+	.string "Estaba demasiado pendiente de los\n"
+	.string "paneles de teletransporte…$"
 
 AquaHideout_B2F_Text_Grunt8PostBattle:
-	.string "I'll have to learn about how I can\n"
-	.string "battle more effectively…$"
+	.string "Tendré que aprender a combatir\n"
+	.string "de forma más eficaz…$"
 
 @ Super Emerald: the Aqua Hideout grunts (and Matt) are hidden after the Mossdeep Gym. If that
 @ happened before Team Aqua left in the submarine, the hideout was empty and the game froze

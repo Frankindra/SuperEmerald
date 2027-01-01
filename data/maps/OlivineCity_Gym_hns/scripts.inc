@@ -3,16 +3,16 @@ OlivineCity_Gym_hns_MapScripts::
 
 
 OlivineCity_Gym_Text_JasmineSteelTypeIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jasmine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Thank you for your help at the\n"
-	.string "LIGHTHOUSE…\p"
-	.string "But this is different.\n"
-	.string "Please allow me to introduce myself.\p"
-	.string "I am Jasmine, a gym leader.\n"
-	.string "I use the STEEL-type.\p"
-	.string "…Do you know about the STEEL-type?\p"
-	.string "It's a type that was only recently\n"
-	.string "discovered.\p"
-	.string "…Um… May I begin?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Yasmina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Gracias por tu ayuda\n"
+	.string "en el FARO…\p"
+	.string "Pero esto es distinto.\n"
+	.string "Permíteme presentarme.\p"
+	.string "Soy Yasmina, Líder de Gimnasio.\n"
+	.string "Uso el tipo ACERO.\p"
+	.string "…¿Conoces el tipo ACERO?\p"
+	.string "Es un tipo que se ha descubierto\n"
+	.string "hace muy poco tiempo.\p"
+	.string "…Esto… ¿Puedo empezar?$"
 
 SE_J_OlivineCity_Gym_hns_OlivineCity_Gym_EventScript_Jasmine::
 	msgbox OlivineCity_Gym_Text_JasmineSteelTypeIntro, MSGBOX_NPC
@@ -28,8 +28,8 @@ OlivineCity_Gym_EventScript_Lass::
 	end
 
 OlivineCity_Gym_Text_Lass::
-	.string "Jasmine is so gentle outside the gym.\n"
-	.string "Wait until you see her battle!$"
+	.string "Yasmina es muy dulce fuera del\n"
+	.string "Gimnasio. ¡Espera a verla combatir!$"
 
 OlivineCity_Gym_EventScript_Lass2::
 	msgbox OlivineCity_Gym_Text_Lass2, MSGBOX_DEFAULT
@@ -38,10 +38,10 @@ OlivineCity_Gym_EventScript_Lass2::
 	end
 
 OlivineCity_Gym_Text_Lass2::
-	.string "You are amazing…\n"
-	.string "You should aim even higher, since\l"
-	.string "you have such potential.\p"
-	.string "Have you been to Mahogany Town?$"
+	.string "Eres increíble…\n"
+	.string "Deberías apuntar aún más alto, ya\l"
+	.string "que tienes tanto potencial.\p"
+	.string "¿Has estado ya en Pueblo Caoba?$"
 
 OlivineCity_Gym_EventScript_Gent::
 	lock
@@ -53,9 +53,9 @@ OlivineCity_Gym_EventScript_Gent::
 	end
 
 OlivineCity_Gym_Text_Gent::
-	.string "Listen carefully when Jasmine speaks.\p"
-	.string "Her voice is soft, but her Pokémon\n"
-	.string "never miss a command.$"
+	.string "Escucha bien cuando hable Yasmina.\p"
+	.string "Tiene una voz suave, pero sus\n"
+	.string "Pokémon obedecen cada orden.$"
 
 OlivineCity_Gym_EventScript_Gent2::
 	msgbox OlivineCity_Gym_Text_Gent2, MSGBOX_DEFAULT
@@ -64,17 +64,18 @@ OlivineCity_Gym_EventScript_Gent2::
 	end
 
 OlivineCity_Gym_Text_Gent2::
-	.string "Impressive!\n"
-	.string "You should continue your journey to\l"
-	.string "different places.\p"
-	.string "Since you can use SURF, why don't you\n"
-	.string "try it on the Lake of Rage?$"
+	.string "¡Impresionante!\n"
+	.string "Deberías seguir tu viaje por otros\l"
+	.string "lugares.\p"
+	.string "Ya que sabes usar SURF, ¿por qué no\n"
+	.string "lo pruebas en el Lago de la Furia?$"
 
 OlivineCity_Gym_Text_GymGuideText::
-	.string "Jasmine's Skarmory scatters spikes.\p"
-	.string "The more you switch Pokémon, the\n"
-	.string "more those spikes can hurt.\p"
-	.string "Save some strength for Steelix, too!$"
+	.string "El Skarmory de Yasmina echa púas.\p"
+	.string "Cuanto más cambies de Pokémon, más\n"
+	.string "daño te harán esas púas.\p"
+	.string "¡Guarda fuerzas también\n"
+	.string "para Steelix!$"
 
 SE_J_OlivineCity_Gym_hns_OlivineCity_Gym_EventScript_GymGuide::
 	msgbox OlivineCity_Gym_Text_GymGuideText, MSGBOX_NPC
@@ -89,8 +90,9 @@ OlivineCity_Gym_EventScript_Statue::
 	end
 
 OlivineCity_Gym_Text_GymStatue::
-	.string "Olivine City POKéMON GYM\p"
-	.string "Jasmine's Certified Trainers:\n"
+	.string "GIMNASIO POKéMON de Ciudad Olivo\p"
+	.string "Entrenadores certificados\n"
+	.string "por Yasmina:\l"
 	.string "Gold$"
 
 OlivineCity_Gym_EventScript_Statue2::
@@ -100,6 +102,7 @@ OlivineCity_Gym_EventScript_Statue2::
 	end
 
 OlivineCity_Gym_Text_GymStatueCertified::
-	.string "Olivine City POKéMON GYM\p"
-	.string "Jasmine's Certified Trainers:\n"
+	.string "GIMNASIO POKéMON de Ciudad Olivo\p"
+	.string "Entrenadores certificados\n"
+	.string "por Yasmina:\l"
 	.string "Gold, {PLAYER}$"

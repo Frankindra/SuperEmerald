@@ -7,14 +7,14 @@ FiveIsland_LostCave_Room4_EventScript_Laura::
 	end
 
 FiveIsland_LostCave_Room4_Text_LauraIntro::
-	.string "I think there is a mysterious power\n"
-	.string "at work in this cave.$"
+	.string "Creo que hay un poder misterioso\n"
+	.string "actuando en esta cueva.$"
 
 FiveIsland_LostCave_Room4_Text_LauraDefeat::
-	.string "If you don't go into the right\n"
-	.string "tunnel, you won't get ahead.$"
+	.string "Si no entras en el túnel correcto,\n"
+	.string "no podrás avanzar.$"
 
 FiveIsland_LostCave_Room4_Text_LauraPostBattle::
-	.string "Earlier, a lady went into the caves\n"
-	.string "ahead.$"
+	.string "Antes, una dama entró en las\n"
+	.string "cuevas de más adelante.$"
 

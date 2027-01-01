@@ -507,11 +507,21 @@ static void Task_FirstBattleEnterParty_RunPrinterMsg2(u8 taskId);
 static void Task_FirstBattleEnterParty_FadeNormal(u8 taskId);
 static void Task_FirstBattleEnterParty_WaitFadeNormal(u8 taskId);
 
-static const u8 sText_askText[] = _("Would you like to change {STR_VAR_1}'s\nability to {STR_VAR_2}?");
-static const u8 sText_doneText[] = _("{STR_VAR_1}'s ability became\n{STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_BasePointsResetToZero[] = _("{STR_VAR_1}'s base points\nwere all reset to zero!{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxHM[] = _("Cannot send that mon to the box,\nbecause it knows a HM move.{PAUSE_UNTIL_PRESS}");
-static const u8 sText_CannotSendMonToBoxPartner[] = _("Cannot send a mon that doesn't\nbelong to you to the box.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_askText[] = _(
+    "¿Quieres cambiar la habilidad\n"
+    "de {STR_VAR_1} a {STR_VAR_2}?");
+static const u8 sText_doneText[] = _(
+    "¡La habilidad de {STR_VAR_1} pasó\n"
+    "a ser {STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_BasePointsResetToZero[] = _(
+    "¡Los puntos de base de {STR_VAR_1}\n"
+    "han vuelto a cero!{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CannotSendMonToBoxHM[] = _(
+    "No puedes enviar a este Pokémon\n"
+    "a la caja porque conoce una MO.{PAUSE_UNTIL_PRESS}");
+static const u8 sText_CannotSendMonToBoxPartner[] = _(
+    "No puedes enviar a la caja un\n"
+    "Pokémon que no es tuyo.{PAUSE_UNTIL_PRESS}");
 
 // static const data
 #include "data/party_menu.h"
@@ -4224,7 +4234,9 @@ static void CursorCb_FieldMove(u8 taskId)
             if (Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) && !SE_HasTeleportDestination())
             {
                 // Super Emerald: Teleport only goes back to a Pokémon Center of this region
-                DisplayPartyMenuMessage(COMPOUND_STRING("There's no Pokémon Center to\nreturn to in this region yet.{PAUSE_UNTIL_PRESS}"), TRUE);
+                DisplayPartyMenuMessage(COMPOUND_STRING(
+    "Aún no hay ningún Centro Pokémon\n"
+    "al que volver en esta región.{PAUSE_UNTIL_PRESS}"), TRUE);
                 gTasks[taskId].func = Task_ReturnToChooseMonAfterText;
                 return;
             }
@@ -5226,8 +5238,12 @@ void ItemUseCB_AbilityPatch(u8 taskId, TaskFunc task)
 
 void Task_Mint(u8 taskId)
 {
-    static const u8 sText_askText[] = _("It might affect {STR_VAR_1}'s stats.\nAre you sure you want to use it?");
-    static const u8 sText_doneText[] = _("{STR_VAR_1}'s stats may have changed due\nto the effects of the {STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
+    static const u8 sText_askText[] = _(
+    "Puede alterar las estadísticas de\n"
+    "{STR_VAR_1}. ¿Seguro que quieres usarlo?");
+    static const u8 sText_doneText[] = _(
+    "¡Las estadísticas de {STR_VAR_1} han\n"
+    "podido cambiar por {STR_VAR_2}!{PAUSE_UNTIL_PRESS}");
     s16 *data = gTasks[taskId].data;
 
     switch (tState)
@@ -6190,7 +6206,9 @@ static void BufferMonStatsToTaskData(struct Pokemon *mon, s16 *data)
 
 void Task_DynamaxCandy(u8 taskId)
 {
-    static const u8 sText_doneText[] = _("{STR_VAR_1}'s Dynamax Level\nincreased by 1!{PAUSE_UNTIL_PRESS}");
+    static const u8 sText_doneText[] = _(
+    "¡El Nivel Dinamax de {STR_VAR_1}\n"
+    "ha subido en 1!{PAUSE_UNTIL_PRESS}");
     s16 *data = gTasks[taskId].data;
 
     switch (tState)
@@ -8495,7 +8513,9 @@ void CursorCb_MoveItemCallback(u8 taskId)
             StringExpandPlaceholders(gStringVar4, gText_XsYWereSwapped);
             if (GetStringWidth(FONT_NORMAL, gStringVar4, 0) > GetWindowAttribute(WIN_MSG, WINDOW_WIDTH) * TILE_WIDTH)
             {
-                StringAppend(buffer, COMPOUND_STRING("{STR_VAR_1}'s {STR_VAR_2}\lwere swapped!{PAUSE_UNTIL_PRESS}"));
+                StringAppend(buffer, COMPOUND_STRING(
+    "¡Se han intercambiado {STR_VAR_2}\l"
+    "de {STR_VAR_1}!{PAUSE_UNTIL_PRESS}"));
             }
             else
             {

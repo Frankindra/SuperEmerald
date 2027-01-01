@@ -12,17 +12,17 @@ BlackthornCity_PokemonCenter_EventScript_Gent::
 	end
 
 BlackthornCity_PokemonCenter1FGentlemanText::
-	.string "Deep inside far-off Indigo\n"
-	.string "PLATEAU is the Pokémon League.\p"
-	.string "I hear the best trainers gather\n"
-	.string "there from around the country.$"
+	.string "En lo más hondo de la lejana\n"
+	.string "MESETA AÑIL está la Liga Pokémon.\p"
+	.string "Oí que los mejores entrenadores\n"
+	.string "se reúnen allí de todo el país.$"
 
 BlackthornCity_PokemonCenter_EventScript_Twin::
 	msgbox BlackthornCity_PokemonCenter1FTwinText, MSGBOX_NPC
 	end
 
 BlackthornCity_PokemonCenter1FTwinText::
-	.string "There was this move I just had\n"
-	.string "to teach my Pokémon.\p"
-	.string "So I got the move DELETER to make\n"
-	.string "it forget an HM move.$"
+	.string "Había un movimiento que tenía que\n"
+	.string "enseñarle a mi Pokémon sí o sí.\p"
+	.string "Así que el QUITA-MOVIMIENTOS le\n"
+	.string "hizo olvidar una MO.$"

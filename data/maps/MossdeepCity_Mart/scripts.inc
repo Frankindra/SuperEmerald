@@ -37,22 +37,24 @@ MossdeepCity_Mart_EventScript_Sailor::
 	end
 
 MossdeepCity_Mart_Text_ReviveIsFantastic:
-	.string "REVIVE is fantastic!\p"
-	.string "Give it to a fainted Pokémon,\n"
-	.string "and the Pokémon will arise.\p"
-	.string "But be careful, REVIVE doesn't restore\n"
-	.string "the used-up PP of moves.$"
+	.string "¡REVIVIR es fantástico!\p"
+	.string "Dáselo a un Pokémon debilitado\n"
+	.string "y volverá en sí.\p"
+	.string "Pero cuidado, REVIVIR no recupera\n"
+	.string "los PP gastados de los movimientos.$"
 
 MossdeepCity_Mart_Text_MaxRepelLastsLongest:
-	.string "MAX REPEL keeps all weak Pokémon away.\p"
-	.string "Out of all the REPEL sprays, it lasts\n"
-	.string "the longest.$"
+	.string "REPELENTE MÁX. aleja a todos los\n"
+	.string "Pokémon débiles.\p"
+	.string "De todos los REPELENTES, es el que\n"
+	.string "más dura.$"
 
 MossdeepCity_Mart_Text_NetAndDiveBallsRare:
-	.string "The NET and DIVE BALLS are rare Poké\n"
-	.string "Balls that are only made in Mossdeep.\p"
-	.string "A NET BALL is effective against\n"
-	.string "BUG-type and WATER-type Pokémon.\p"
-	.string "A DIVE BALL works best on Pokémon\n"
-	.string "at the bottom of the sea.$"
+	.string "Las MALLA BALL y BUCEO BALL son\n"
+	.string "Poké Balls raras que solo se hacen\l"
+	.string "en Ciudad Algaria.\p"
+	.string "La MALLA BALL es eficaz contra los\n"
+	.string "Pokémon de tipo BICHO y AGUA.\p"
+	.string "La BUCEO BALL funciona mejor con\n"
+	.string "Pokémon del fondo del mar.$"
 

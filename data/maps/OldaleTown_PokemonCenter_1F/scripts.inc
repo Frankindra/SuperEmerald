@@ -38,25 +38,27 @@ OldaleTown_PokemonCenter_1F_EventScript_WirelessClubAvailable::
 	end
 
 OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
-	.string "That PC in the corner there is\n"
-	.string "for any Pokémon trainer to use.\p"
-	.string "Naturally, that means you're welcome\n"
-	.string "to use it, too.$"
+	.string "Ese PC de la esquina puede usarlo\n"
+	.string "cualquier Entrenador Pokémon.\p"
+	.string "Por supuesto, eso significa que tú\n"
+	.string "también puedes usarlo.$"
 
 OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
-	.string "Pokémon CENTERS are great!\p"
-	.string "You can use their services as much\n"
-	.string "as you like, and it's all for free.\l"
-	.string "You never have to worry!$"
+	.string "¡Los CENTROS Pokémon son geniales!\p"
+	.string "Puedes usar sus servicios todo lo\n"
+	.string "que quieras y totalmente gratis.\l"
+	.string "¡No tienes que preocuparte de nada!$"
 
 OldaleTown_PokemonCenter_1F_Text_WirelessClubNotAvailable:
-	.string "The Pokémon WIRELESS CLUB on\n"
-	.string "the second floor was built recently.\p"
-	.string "But they say they're still making\n"
-	.string "adjustments.$"
+	.string "El CLUB INALÁMBRICO Pokémon del\n"
+	.string "piso de arriba lo construyeron\l"
+	.string "hace poco.\p"
+	.string "Pero dicen que aún están haciendo\n"
+	.string "ajustes.$"
 
 OldaleTown_PokemonCenter_1F_Text_TradedInWirelessClub:
-	.string "The Pokémon WIRELESS CLUB on\n"
-	.string "the second floor was built recently.\p"
-	.string "I traded Pokémon right away.$"
+	.string "El CLUB INALÁMBRICO Pokémon del\n"
+	.string "piso de arriba lo construyeron\l"
+	.string "hace poco.\p"
+	.string "Yo intercambié Pokémon enseguida.$"
 

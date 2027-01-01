@@ -11,13 +11,14 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc1::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc1_0::
-	.string "Hi! Let's get blending!\p"
-	.string "Here's my advice for making tasty\n"
-	.string "POKéBLOCKS for your Pokémon crew!\p"
-	.string "Press the A Button just as the\n"
-	.string "BLENDER's arrow reaches your marker.\p"
-	.string "The faster it spins, the better your\n"
-	.string "POKéBLOCKS turn out!$"
+	.string "¡Hola! ¡Vamos a mezclar bayas!\p"
+	.string "¡Aquí va mi consejo para hacer\n"
+	.string "ricos POKéCUBOS para tus Pokémon!\p"
+	.string "Pulsa el Botón A justo cuando\n"
+	.string "la flecha del LICUABAYAS llegue\l"
+	.string "a tu marca.\p"
+	.string "¡Cuanto más rápido gire, mejores\n"
+	.string "saldrán los POKéCUBOS!$"
 
 HearthomeCity_PoffinHouse_EventScript_SNCase::
 	checkitem ITEM_POKEBLOCK_CASE
@@ -37,22 +38,22 @@ HearthomeCity_PoffinHouse_EventScript_SNHasCase::
 	end
 
 HearthomeCity_PoffinHouse_Text_SNHasCase::
-	.string "Oh, you already have a POKéBLOCK CASE\n"
-	.string "from Hoenn! Then you're all set.\p"
-	.string "Feed POKéBLOCKS to your Pokémon and\n"
-	.string "they'll shine in contests!$"
+	.string "¡Oh, ya tienes un TUBO POKéCUBOS\n"
+	.string "de Hoenn! Entonces ya estás listo.\p"
+	.string "¡Dale POKéCUBOS a tus Pokémon y\n"
+	.string "brillarán en los concursos!$"
 
 HearthomeCity_PoffinHouse_Text_SNCase2::
-	.string "Put berries in a berry BLENDER to\n"
-	.string "make POKéBLOCKS for your Pokémon.\p"
-	.string "You'll find berry BLENDERS at the\n"
-	.string "Contest Hall here in Hearthome!$"
+	.string "Pon bayas en un LICUABAYAS para\n"
+	.string "hacer POKéCUBOS para tus Pokémon.\p"
+	.string "¡Encontrarás LICUABAYAS en el\n"
+	.string "Auditorio de Ciudad Corazón!$"
 
 HearthomeCity_PoffinHouse_Text_SNCase::
-	.string "Welcome to the POKéBLOCK HOUSE!\p"
-	.string "If you want to make POKéBLOCKS, you'll\n"
-	.string "need something to keep them in.\p"
-	.string "Here, take this!$"
+	.string "¡Bienvenido a la CASA POKéCUBOS!\p"
+	.string "Si quieres hacer POKéCUBOS,\n"
+	.string "necesitarás algo donde guardarlos.\p"
+	.string "¡Toma, quédate esto!$"
 
 HearthomeCity_PoffinHouse_EventScript_PtNpc2::
 	lock
@@ -62,9 +63,9 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc2::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc2_0::
-	.string "Eating good food makes people and\n"
-	.string "Pokémon more energetic and happy.\p"
-	.string "In that sense, we're exactly alike.$"
+	.string "Comer buena comida hace que gente y\n"
+	.string "Pokémon estén más alegres y activos.\p"
+	.string "En ese sentido, somos igualitos.$"
 
 HearthomeCity_PoffinHouse_EventScript_PtNpc3::
 	lock
@@ -74,11 +75,11 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc3::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc3_0::
-	.string "Have you got some Berries?\p"
-	.string "To make delicious POKéBLOCKS, the key\n"
-	.string "ingredient is a rare Berry.\p"
-	.string "And, the more cooks you have, the more\n"
-	.string "delicious the POKéBLOCK!$"
+	.string "¿Tienes algunas Bayas?\p"
+	.string "Para hacer POKéCUBOS deliciosos, la\n"
+	.string "clave está en usar una Baya rara.\p"
+	.string "¡Y cuantos más cocineros haya,\n"
+	.string "más rico saldrá el POKéCUBO!$"
 
 HearthomeCity_PoffinHouse_EventScript_PtNpc4::
 	lock
@@ -88,8 +89,8 @@ HearthomeCity_PoffinHouse_EventScript_PtNpc4::
 	end
 
 HearthomeCity_PoffinHouse_Text_PtNpc4_0::
-	.string "At the berry BLENDERS in Hoenn, I can\n"
-	.string "cook up POKéBLOCKS with my friends!$"
+	.string "¡En los LICUABAYAS de Hoenn puedo\n"
+	.string "preparar POKéCUBOS con mis amigos!$"
 
 @ The shared Sinnoh Poké Mart starts basic for a new trainer, then expands with
 @ 1, 3, 5 and 8 Sinnoh badges. Visiting champions keep the supplies they have

@@ -569,7 +569,7 @@ Nidoran F
 Level: 50
 
 === TRAINER_LASS_DAWN ===
-Name: Dawn
+Name: Maya
 Class: Lass Frlg
 Pic: Lass Frlg
 Gender: Male
@@ -1549,7 +1549,7 @@ Geodude
 Level: 51
 
 === TRAINER_HIKER_LUCAS ===
-Name: Lucas
+Name: León
 Class: Hiker Frlg
 Pic: Hiker Frlg
 Gender: Male
@@ -2113,7 +2113,7 @@ Seadra
 Level: 54
 
 === TRAINER_SWIMMER_MALE_REECE ===
-Name: Tucker
+Name: Tactio
 Class: Swimmer M Frlg
 Pic: Swimmer M Frlg
 Gender: Male
@@ -2680,7 +2680,7 @@ Bidoof
 Level: 55
 
 === TRAINER_SWIMMER_FEMALE_MELISSA ===
-Name: Mina
+Name: Rika
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Female
@@ -2716,7 +2716,7 @@ Victreebel
 Level: 55
 
 === TRAINER_BEAUTY_OLIVIA ===
-Name: Olivia
+Name: Mayla
 Class: Beauty Frlg
 Pic: Beauty Frlg
 Gender: Female
@@ -2980,7 +2980,7 @@ Vileplume
 Level: 54
 
 === TRAINER_JUGGLER_SHAWN ===
-Name: Barry
+Name: Israel
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -3458,7 +3458,7 @@ Machoke @ Black Belt
 Level: 55
 
 === TRAINER_BLACK_BELT_AARON ===
-Name: Aaron
+Name: Alecrán
 Class: Black Belt Frlg
 Pic: Black Belt Frlg
 Gender: Male
@@ -3515,7 +3515,7 @@ Machoke @ Black Belt
 Level: 59
 
 === TRAINER_BLACK_BELT_TAKASHI ===
-Name: Elan & Ida
+Name: Elan e Ida
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -4035,7 +4035,7 @@ Level: 41
 IVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe
 
 === TRAINER_LEADER_GIOVANNI ===
-Name: Blue
+Name: Azul
 Class: Leader Frlg
 Pic: Champion Rival Frlg
 Gender: Male
@@ -4093,7 +4093,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mirror Move
 
 === TRAINER_TEAM_ROCKET_GRUNT ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4110,7 +4110,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_2 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4131,7 +4131,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_3 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4148,7 +4148,7 @@ Level: 11
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_4 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4165,7 +4165,7 @@ Level: 13
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_5 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4182,7 +4182,7 @@ Level: 17
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_6 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4199,7 +4199,7 @@ Level: 15
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_7 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4216,7 +4216,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_8 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4233,7 +4233,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_9 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4250,7 +4250,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_10 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4281,7 +4281,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Poison Gas
 
 === TRAINER_TEAM_ROCKET_GRUNT_11 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4306,7 +4306,7 @@ Level: 19
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_12 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4331,7 +4331,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Poison Gas
 
 === TRAINER_TEAM_ROCKET_GRUNT_13 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4379,7 +4379,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Tackle
 
 === TRAINER_TEAM_ROCKET_GRUNT_14 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4400,7 +4400,7 @@ Level: 20
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_15 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4417,7 +4417,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_16 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4438,7 +4438,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_17 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4459,7 +4459,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_18 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4476,7 +4476,7 @@ Level: 21
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_19 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4497,7 +4497,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_20 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4514,7 +4514,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_21 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4539,7 +4539,7 @@ Level: 23
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_22 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4556,7 +4556,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_23 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4573,7 +4573,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_24 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4602,7 +4602,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_25 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4623,7 +4623,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_26 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4640,7 +4640,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_27 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4661,7 +4661,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_28 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4674,7 +4674,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_29 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4687,7 +4687,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_30 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4704,7 +4704,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_31 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4725,7 +4725,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_32 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4766,7 +4766,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Supersonic
 
 === TRAINER_TEAM_ROCKET_GRUNT_33 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4783,7 +4783,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_34 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4800,7 +4800,7 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_35 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4825,7 +4825,7 @@ Level: 26
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_36 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4846,7 +4846,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_37 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4867,7 +4867,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_38 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4888,7 +4888,7 @@ Level: 28
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_39 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4901,7 +4901,7 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_40 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -4930,7 +4930,7 @@ Level: 25
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_41 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -5574,7 +5574,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Double Team
 
 === TRAINER_ELITE_FOUR_LORELEI ===
-Name: Will
+Name: Mento
 Class: Elite Four Frlg
 Pic: Elite Four Will
 Gender: Male
@@ -5870,7 +5870,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ice Beam
 
 === TRAINER_LEADER_LT_SURGE ===
-Name: Lt. Surge
+Name: Tte. Surge
 Class: Leader Frlg
 Pic: Leader Lt Surge Frlg
 Gender: Male
@@ -5962,7 +5962,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Solar Beam
 
 === TRAINER_LEADER_KOGA ===
-Name: Janine
+Name: Sachiko
 Class: Leader Frlg
 Pic: Leader Janine
 Gender: Female
@@ -7106,7 +7106,7 @@ Pidgey
 Level: 51
 
 === TRAINER_PICNICKER_ARIANA ===
-Name: Ariana
+Name: Atenea
 Class: Picnicker Frlg
 Pic: Picnicker Frlg
 Gender: Male
@@ -7244,7 +7244,7 @@ Ponyta
 Level: 50
 
 === TRAINER_TWINS_ELI_ANNE ===
-Name: Eli & Anne
+Name: Eli y Anne
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -7259,7 +7259,7 @@ Jigglypuff
 Level: 51
 
 === TRAINER_COOL_COUPLE_RAY_TYRA ===
-Name: Ray & Tyra
+Name: Ray y Tyra
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -7274,7 +7274,7 @@ Nidoking
 Level: 60
 
 === TRAINER_YOUNG_COUPLE_GIA_JES ===
-Name: Vic & Tera
+Name: Vic y Tera
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -7289,7 +7289,7 @@ Sunflora
 Level: 55
 
 === TRAINER_TWINS_KIRI_JAN ===
-Name: Kiri & Jan
+Name: Kiri y Jan
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -7304,7 +7304,7 @@ Squirtle
 Level: 54
 
 === TRAINER_CRUSH_KIN_RON_MYA ===
-Name: Ron & Mya
+Name: Ron y Mya
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -7319,7 +7319,7 @@ Hitmonlee @ Black Belt
 Level: 54
 
 === TRAINER_YOUNG_COUPLE_LEA_JED ===
-Name: Lea & Jed
+Name: Lea y Jed
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -7334,7 +7334,7 @@ Ninetales
 Level: 54
 
 === TRAINER_SIS_AND_BRO_LIA_LUC ===
-Name: Lia & Luc
+Name: Lia y Luc
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -7349,7 +7349,7 @@ Seaking
 Level: 54
 
 === TRAINER_SIS_AND_BRO_LIL_IAN ===
-Name: Lil & Ian
+Name: Lil e Ian
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -7563,7 +7563,7 @@ Level: 5
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_42 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -7730,7 +7730,7 @@ Ribombee @ Stardust
 Level: 61
 
 === TRAINER_PAINTER_DAISY ===
-Name: Daisy
+Name: Dalia
 Class: Painter Frlg
 Pic: Painter Frlg
 Gender: Male
@@ -7742,7 +7742,7 @@ Shiinotic
 Level: 61
 
 === TRAINER_BIKER_GOON ===
-Name: Goon
+Name: Matón
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -7757,7 +7757,7 @@ Grimer
 Level: 57
 
 === TRAINER_BIKER_GOON_2 ===
-Name: Goon
+Name: Matón
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -7769,7 +7769,7 @@ Koffing
 Level: 57
 
 === TRAINER_BIKER_GOON_3 ===
-Name: Goon
+Name: Matón
 Class: Biker Frlg
 Pic: Biker Frlg
 Gender: Male
@@ -7808,7 +7808,7 @@ Butterfree
 Level: 57
 
 === TRAINER_TWINS_ELI_ANNE_2 ===
-Name: Eli & Anne
+Name: Eli y Anne
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -7874,7 +7874,7 @@ Flareon
 Level: 56
 
 === TRAINER_TEAM_ROCKET_GRUNT_43 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7891,7 +7891,7 @@ Level: 37
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_44 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7916,7 +7916,7 @@ Level: 35
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_45 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7937,7 +7937,7 @@ Level: 38
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_46 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7958,7 +7958,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_47 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7979,7 +7979,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_48 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -7996,7 +7996,7 @@ Level: 49
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_ADMIN ===
-Name: Admin
+Name: Comand.
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -8030,7 +8030,7 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Stun Spore
 
 === TRAINER_TEAM_ROCKET_ADMIN_2 ===
-Name: Admin
+Name: Comand.
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -8277,7 +8277,7 @@ Shiinotic
 Level: 56
 
 === TRAINER_CRUSH_KIN_MIK_KIA ===
-Name: Mik & Kia
+Name: Mik y Kia
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -8331,7 +8331,7 @@ Sandygast
 Level: 56
 
 === TRAINER_TWINS_JOY_MEG ===
-Name: Joy & Meg
+Name: Joy y Meg
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -8434,7 +8434,7 @@ Golisopod
 Level: 61
 
 === TRAINER_TEAM_ROCKET_GRUNT_49 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -8455,7 +8455,7 @@ Level: 48
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TEAM_ROCKET_GRUNT_50 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt M Frlg
 Gender: Male
@@ -8480,7 +8480,7 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 - Self Destruct
 
 === TRAINER_TEAM_ROCKET_GRUNT_51 ===
-Name: Grunt
+Name: Recluta
 Class: Team Rocket Frlg
 Pic: Rocket Grunt F Frlg
 Gender: Male
@@ -8501,7 +8501,7 @@ Level: 48
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_BIRD_KEEPER_MILO ===
-Name: Milo
+Name: Percy
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -8588,7 +8588,7 @@ Golisopod
 Level: 61
 
 === TRAINER_SIS_AND_BRO_AVA_GEB ===
-Name: Ava & Geb
+Name: Ava y Geb
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -8645,7 +8645,7 @@ Toxapex
 Level: 61
 
 === TRAINER_TWINS_MIU_MIA ===
-Name: Miu & Mia
+Name: Miu y Mia
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -8687,7 +8687,7 @@ Mudsdale
 Level: 61
 
 === TRAINER_RUIN_MANIAC_LARRY ===
-Name: Larry
+Name: Laureano
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -8774,7 +8774,7 @@ Lurantis
 Level: 61
 
 === TRAINER_YOUNG_COUPLE_EVE_JON ===
-Name: Eve & Jon
+Name: Eve y Jon
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -8993,7 +8993,7 @@ Mimikyu
 Level: 61
 
 === TRAINER_COOL_COUPLE_LEX_NYA ===
-Name: Lex & Nya
+Name: Lex y Nya
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -9009,7 +9009,7 @@ Tsareena
 Level: 62
 
 === TRAINER_RUIN_MANIAC_BRANDON ===
-Name: Brandon
+Name: Valente
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -9272,7 +9272,7 @@ Snubbull
 Level: 61
 
 === TRAINER_CAMPER_RILEY ===
-Name: Riley
+Name: Quino
 Class: Camper Frlg
 Pic: Camper Frlg
 Gender: Male
@@ -10118,7 +10118,7 @@ Volbeat
 Level: 63
 
 === TRAINER_CRUSH_KIN_RON_MYA_2 ===
-Name: Ron & Mya
+Name: Ron y Mya
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -10133,7 +10133,7 @@ Hitmonlee @ Black Belt
 Level: 57
 
 === TRAINER_CRUSH_KIN_RON_MYA_3 ===
-Name: Ron & Mya
+Name: Ron y Mya
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -10148,7 +10148,7 @@ Hitmonlee @ Black Belt
 Level: 60
 
 === TRAINER_CRUSH_KIN_RON_MYA_4 ===
-Name: Ron & Mya
+Name: Ron y Mya
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -10346,7 +10346,7 @@ Poliwhirl
 Level: 56
 
 === TRAINER_SIS_AND_BRO_LIL_IAN_2 ===
-Name: Lil & Ian
+Name: Lil e Ian
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -10361,7 +10361,7 @@ Dewgong
 Level: 58
 
 === TRAINER_SIS_AND_BRO_LIL_IAN_3 ===
-Name: Lil & Ian
+Name: Lil e Ian
 Class: Sis And Bro Frlg
 Pic: Sis And Bro Frlg
 Gender: Male
@@ -10508,7 +10508,7 @@ Crabominable @ Black Belt
 Level: 63
 
 === TRAINER_CRUSH_KIN_MIK_KIA_2 ===
-Name: Mik & Kia
+Name: Mik y Kia
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -10523,7 +10523,7 @@ Crabominable @ Black Belt
 Level: 60
 
 === TRAINER_CRUSH_KIN_MIK_KIA_3 ===
-Name: Mik & Kia
+Name: Mik y Kia
 Class: Crush Kin Frlg
 Pic: Crush Kin Frlg
 Gender: Male
@@ -10556,7 +10556,7 @@ Wishiwashi
 Level: 59
 
 === TRAINER_TWINS_JOY_MEG_2 ===
-Name: Joy & Meg
+Name: Joy y Meg
 Class: Twins Frlg
 Pic: Twins Frlg
 Gender: Male
@@ -10616,7 +10616,7 @@ Hakamo-o
 Level: 64
 
 === TRAINER_YOUNG_COUPLE_GIA_JES_2 ===
-Name: Vic & Tera
+Name: Vic y Tera
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -10631,7 +10631,7 @@ Sunflora
 Level: 58
 
 === TRAINER_YOUNG_COUPLE_GIA_JES_3 ===
-Name: Vic & Tera
+Name: Vic y Tera
 Class: Young Couple Frlg
 Pic: Young Couple Frlg
 Gender: Male
@@ -10646,7 +10646,7 @@ Sunflora
 Level: 61
 
 === TRAINER_BIRD_KEEPER_MILO_2 ===
-Name: Milo
+Name: Percy
 Class: Bird Keeper Frlg
 Pic: Bird Keeper Frlg
 Gender: Male
@@ -10748,7 +10748,7 @@ Palossand
 Level: 64
 
 === TRAINER_RUIN_MANIAC_LARRY_2 ===
-Name: Larry
+Name: Laureano
 Class: Ruin Maniac Frlg
 Pic: Ruin Maniac Frlg
 Gender: Male
@@ -10979,7 +10979,7 @@ Lycanroc
 Level: 64
 
 === TRAINER_COOL_COUPLE_LEX_NYA_2 ===
-Name: Lex & Nya
+Name: Lex y Nya
 Class: Cool Couple Frlg
 Pic: Cool Couple Frlg
 Gender: Male
@@ -11085,7 +11085,7 @@ Goldeen
 Level: 56
 
 === TRAINER_SWIMMER_FEMALE_MELISSA_2 ===
-Name: Mina
+Name: Rika
 Class: Swimmer F Frlg
 Pic: Swimmer F Frlg
 Gender: Female
@@ -11103,7 +11103,7 @@ Luvdisc
 Level: 57
 
 === TRAINER_ELITE_FOUR_LORELEI_2 ===
-Name: Will
+Name: Mento
 Class: Elite Four Frlg
 Pic: Elite Four Will
 Gender: Male
@@ -12118,7 +12118,7 @@ Baxcalibur
 Level: 61
 
 === TRAINER_HAU_PRACTICE ===
-Name: Hau
+Name: Tilo
 Class: Pkmn Trainer 1
 Pic: SE Hau
 Gender: Male
@@ -12149,7 +12149,7 @@ Ability: Surge Surfer
 - Nasty Plot
 
 === TRAINER_CAPTAIN_MALLOW ===
-Name: Mallow
+Name: Lulú
 Class: Captain
 Pic: SE Mallow
 Gender: Female
@@ -12182,7 +12182,7 @@ Ability: Contrary
 - Synthesis
 
 === TRAINER_CAPTAIN_LANA ===
-Name: Lana
+Name: Nereida
 Class: Captain
 Pic: SE Lana
 Gender: Female
@@ -12215,7 +12215,7 @@ Ability: Water Bubble
 - Mirror Coat
 
 === TRAINER_KAHUNA_OLIVIA ===
-Name: Olivia
+Name: Mayla
 Class: Kahuna
 Pic: SE Olivia
 Gender: Female
@@ -12256,7 +12256,7 @@ Ability: No Guard
 - Swords Dance
 
 === TRAINER_CAPTAIN_MINA ===
-Name: Mina
+Name: Rika
 Class: Captain
 Pic: SE Mina
 Gender: Female
@@ -12330,7 +12330,7 @@ Level: 65
 - Tailwind
 
 === TRAINER_PROF_BURNET ===
-Name: Burnet
+Name: Pimpinela
 Class: Pkmn Prof Frlg
 Pic: SE Burnet
 Gender: Female
@@ -12365,7 +12365,7 @@ Ability: Snow Warning
 - Encore
 
 === TRAINER_LUSAMINE_CAPE ===
-Name: Lusamine
+Name: Samina
 Class: Aether President
 Pic: SE Lusamine
 Gender: Female
@@ -12415,7 +12415,7 @@ Ability: Marvel Scale
 - Recover
 
 === TRAINER_GLADION_FIVE_ISLAND ===
-Name: Gladion
+Name: Gladio
 Class: Pkmn Trainer 1
 Pic: SE Gladion
 Gender: Male
@@ -12454,7 +12454,7 @@ Level: 66
 - Swords Dance
 
 === TRAINER_CAPTAIN_ILIMA ===
-Name: Ilima
+Name: Liam
 Class: Captain
 Pic: SE Ilima
 Gender: Male
@@ -12538,7 +12538,7 @@ Ability: Lightning Rod
 - Swords Dance
 
 === TRAINER_CAPTAIN_SOPHOCLES ===
-Name: Sophocles
+Name: Chris
 Class: Captain
 Pic: SE Sophocles
 Gender: Male
@@ -12580,7 +12580,7 @@ Ability: Levitate
 - Sticky Web
 
 === TRAINER_ELITE_FOUR_MOLAYNE ===
-Name: Molayne
+Name: Lario
 Class: Elite Four
 Pic: SE Molayne
 Gender: Male

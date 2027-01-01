@@ -7,20 +7,20 @@ BlackthornMart_EventScript_BlackBelt::
 	end
 
 BlackthornMart_Text_BlackBelt::
-	.string "MAX REPEL keeps weak Pokémon away\n"
-	.string "from you.\p"
-	.string "It's the longest lasting of the\n"
-	.string "REPEL sprays.$"
+	.string "MÁXIMO REPELENTE mantiene lejos\n"
+	.string "a los Pokémon débiles.\p"
+	.string "Es el repelente que más tiempo\n"
+	.string "dura.$"
 
 BlackthornMart_EventScript_CoolTrainerM::
 	msgbox BlackthornMart_Text_CooltrainerM, MSGBOX_NPC
 	end
 
 BlackthornMart_Text_CooltrainerM::
-	.string "You can't buy MAX REVIVE, but it\n"
-	.string "fully restores a fainted Pokémon.\p"
-	.string "Beware--it won't restore PP, the\n"
-	.string "POWER POINTS needed for moves.$"
+	.string "No puedes comprar REVIVIR MÁXIMO,\n"
+	.string "pero cura del todo a un Pokémon.\p"
+	.string "Ojo, no recupera los PP, los PUNTOS\n"
+	.string "DE PODER de los movimientos.$"
 
 SE_J_BlackthornCity_Mart_hns_Cherrygrove_Pokemart_EventScript_Clerk::
 	setvar VAR_0x8004, 5 @ Blackthorn stock

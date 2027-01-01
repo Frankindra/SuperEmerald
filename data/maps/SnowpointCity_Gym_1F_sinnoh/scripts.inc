@@ -47,11 +47,11 @@ SnowpointCity_Gym_1F_EventScript_Leader::
 	end
 
 SnowpointCity_Gym_1F_Text_LeaderPostBattle::
-	.string "Do you think I should try to act more\n"
-	.string "like an Ice-type gym leader?\p"
-	.string "Like, do you think I should be more cool\n"
-	.string "and distant?\p"
-	.string "That sort of thing I have trouble with.$"
+	.string "¿Crees que debería actuar más como\n"
+	.string "una Líder de Gimnasio de tipo Hielo?\p"
+	.string "O sea, ¿debería ser más fría y\n"
+	.string "distante?\p"
+	.string "Ese tipo de cosas se me dan mal.$"
 
 SnowpointCity_Gym_1F_EventScript_GiveTM::
 	giveitem ITEM_TM72
@@ -62,11 +62,11 @@ SnowpointCity_Gym_1F_EventScript_GiveTM::
 	end
 
 SnowpointCity_Gym_1F_Text_ExplainTM::
-	.string "TM72 contains the move AVALANCHE.\p"
-	.string "If the user takes damage, the move's\n"
-	.string "power is doubled!\p"
-	.string "Can you imagine what sort of focus\n"
-	.string "you'd need to pull it off?$"
+	.string "La MT72 contiene el movimiento ALUD.\p"
+	.string "¡Si el usuario recibe daño, su\n"
+	.string "potencia se duplica!\p"
+	.string "¿Te imaginas la concentración que\n"
+	.string "hace falta para lograrlo?$"
 
 SnowpointCity_Gym_1F_EventScript_LeaderDefeated::
 	setflag FLAG_SN_DEFEATED_SOOTOPOLIS_GYM
@@ -84,34 +84,34 @@ SnowpointCity_Gym_1F_EventScript_LeaderDefeated::
 	goto SnowpointCity_Gym_1F_EventScript_GiveTM
 
 SnowpointCity_Gym_1F_Text_ExplainBadge::
-	.string "That Icicle badge I just gave you?\p"
-	.string "Because you have it, you can use the\n"
-	.string "hidden move ROCK CLIMB anytime, even\p"
-	.string "when you're not in a battle.\p"
-	.string "Oh, and take this, too.$"
+	.string "¿La Medalla Carámbano que te di?\p"
+	.string "Gracias a ella, puedes usar la MO\n"
+	.string "TREPARROCAS en cualquier momento,\p"
+	.string "incluso fuera de combate.\p"
+	.string "Ah, y toma esto también.$"
 
 SnowpointCity_Gym_1F_Text_ReceivedBadge::
-	.string "{PLAYER} received the Icicle badge\n"
-	.string "from Candice.$"
+	.string "{PLAYER} recibió la Medalla\n"
+	.string "Carámbano de Inverna.$"
 
 SnowpointCity_Gym_1F_Text_LeaderDefeat::
-	.string "Wow! You're great! You've earned my\n"
-	.string "respect!\p"
-	.string "I think your focus and will bowled us\n"
-	.string "over totally.\p"
-	.string "Oh, that's right! I'm supposed to give\n"
-	.string "you this!$"
+	.string "¡Guau! ¡Eres genial! ¡Te has ganado\n"
+	.string "mi respeto!\p"
+	.string "Creo que tu concentración y voluntad\n"
+	.string "nos superaron por completo.\p"
+	.string "¡Ah, es verdad! ¡Tengo que darte\n"
+	.string "esto!$"
 
 SnowpointCity_Gym_1F_Text_LeaderIntro::
-	.string "You want to challenge Candice?\p"
-	.string "Sure thing! I was waiting for someone\n"
-	.string "tough!\p"
-	.string "But I should tell you, I'm tough\n"
-	.string "because I know how to focus.\p"
-	.string "Pokémon, fashion, romance… It's all\n"
-	.string "about focus!\p"
-	.string "I'll show you just what I mean. Get\n"
-	.string "ready to lose!$"
+	.string "¿Quieres desafiar a Inverna?\p"
+	.string "¡Claro! ¡Estaba esperando a alguien\n"
+	.string "fuerte!\p"
+	.string "Pero te advierto que soy fuerte\n"
+	.string "porque sé concentrarme.\p"
+	.string "Pokémon, moda, amor… ¡Todo se basa\n"
+	.string "en la concentración!\p"
+	.string "Te enseñaré a qué me refiero.\n"
+	.string "¡Prepárate para perder!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch::
 	lock
@@ -126,14 +126,14 @@ SnowpointCity_Gym_1F_EventScript_SNRematch::
 	end
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_After::
-	.string "That was a great battle! Come back\n"
-	.string "anytime for another match!$"
+	.string "¡Ha sido un gran combate! ¡Vuelve\n"
+	.string "cuando quieras a por la revancha!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_Defeat::
-	.string "Amazing… You really are the CHAMPION!$"
+	.string "Increíble… ¡De verdad eres CAMPEÓN!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_Go::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Then I won't hold back this time!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Entonces esta vez no me contendré!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_No::
 	msgbox SnowpointCity_Gym_1F_EventScript_SNRematch_NoT, MSGBOX_DEFAULT
@@ -141,14 +141,14 @@ SnowpointCity_Gym_1F_EventScript_SNRematch_No::
 	end
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_NoT::
-	.string "Come back whenever you're ready!$"
+	.string "¡Vuelve cuando estés listo!$"
 
 SnowpointCity_Gym_1F_EventScript_SNRematch_Ask::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You became the champion!\n"
-	.string "Welcome back!\p"
-	.string "I've been training even harder since\n"
-	.string "our last battle.\p"
-	.string "Will you battle me again?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te convertiste en Campeón!\n"
+	.string "¡Bienvenido de nuevo!\p"
+	.string "He entrenado aún más duro desde\n"
+	.string "nuestro último combate.\p"
+	.string "¿Quieres volver a combatir conmigo?$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymGuide::
 	lock
@@ -160,30 +160,30 @@ SnowpointCity_Gym_1F_EventScript_PtGymGuide::
 	end
 
 SnowpointCity_Gym_1F_Text_SNGuideInfo::
-	.string "Let me tell you about this gym!\p"
-	.string "The gym leader is Candice, the Diamond\n"
-	.string "Dust Girl, who is all about focus!\p"
-	.string "She uses Ice-type Pokémon like\n"
-	.string "Sneasel, Piloswine, Abomasnow and\l"
+	.string "¡Déjame hablarte de este Gimnasio!\p"
+	.string "¡La Líder es Inverna, la Chica del\n"
+	.string "Polvo Diamante, pura concentración!\p"
+	.string "Usa Pokémon de tipo Hielo como\n"
+	.string "Sneasel, Piloswine, Abomasnow y\l"
 	.string "Froslass.\p"
-	.string "Ice types are weak to Fire, Fighting,\n"
-	.string "Rock and Steel moves!\p"
-	.string "Candice waits on the ice platform in\n"
-	.string "the middle of the rink.\p"
-	.string "Once you slide, only a snow mound, the\n"
-	.string "snowbank or firm ground stops you.\p"
-	.string "Her platform can only be climbed from\n"
-	.string "below. Line up under it, then slide up!\p"
-	.string "Try the gap on the left first. If you\n"
-	.string "slide wrong, aim for a gap in the bank\l"
-	.string "and you're back on the walkway.\p"
-	.string "Her trainers train in the basement.\n"
-	.string "Take the ladder over there!$"
+	.string "¡El tipo Hielo es débil ante Fuego,\n"
+	.string "Lucha, Roca y Acero!\p"
+	.string "Inverna aguarda en la plataforma de\n"
+	.string "hielo del centro de la pista.\p"
+	.string "Al deslizarte, solo te frenarán los\n"
+	.string "montones, muros de nieve o el suelo.\p"
+	.string "A su plataforma solo se sube por\n"
+	.string "abajo. ¡Alinéate y deslízate arriba!\p"
+	.string "Prueba primero el hueco izquierdo.\n"
+	.string "Si fallas, busca un hueco en el muro\l"
+	.string "y volverás al camino.\p"
+	.string "Sus Entrenadores están en el sótano.\n"
+	.string "¡Baja por esa escalera!$"
 
 SnowpointCity_Gym_1F_Text_PtGymGuide::
-	.string "Hey there, champion!\p"
-	.string "I'm the gym guide! I help out trainers\n"
-	.string "who come to challenge the gym leader.$"
+	.string "¡Hola, futuro Campeón!\p"
+	.string "¡Soy el guía del Gimnasio! Ayudo a\n"
+	.string "quienes desafían a la Líder.$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymGuideAfter::
 	msgbox SnowpointCity_Gym_1F_Text_PtGymGuideAfter, MSGBOX_DEFAULT
@@ -191,10 +191,10 @@ SnowpointCity_Gym_1F_EventScript_PtGymGuideAfter::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymGuideAfter::
-	.string "Oh! {PLAYER}! You've beaten the gym\n"
-	.string "leader!\p"
-	.string "You were more focused than her, and\n"
-	.string "your Pokémon picked up on it!$"
+	.string "¡Vaya! ¡{PLAYER}! ¡Has vencido a la\n"
+	.string "Líder del Gimnasio!\p"
+	.string "Te concentraste mejor que ella, ¡y\n"
+	.string "tus Pokémon lo notaron!$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymStatue::
 	lockall
@@ -204,10 +204,10 @@ SnowpointCity_Gym_1F_EventScript_PtGymStatue::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymStatue::
-	.string "Snowpoint City POKéMON GYM\n"
-	.string "Leader: Candice\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas$"
+	.string "GIMNASIO POKéMON Ciudad Puntaneva\n"
+	.string "Líder: Inverna\p"
+	.string "ENTRENADORES CERTIFICADOS:\n"
+	.string "Israel, León$"
 
 SnowpointCity_Gym_1F_EventScript_PtGymStatueWon::
 	msgbox SnowpointCity_Gym_1F_Text_PtGymStatueWon, MSGBOX_DEFAULT
@@ -215,7 +215,7 @@ SnowpointCity_Gym_1F_EventScript_PtGymStatueWon::
 	end
 
 SnowpointCity_Gym_1F_Text_PtGymStatueWon::
-	.string "Snowpoint City POKéMON GYM\n"
-	.string "Leader: Candice\p"
-	.string "Certified TRAINERS:\n"
-	.string "Barry, Lucas, {PLAYER}$"
+	.string "GIMNASIO POKéMON Ciudad Puntaneva\n"
+	.string "Líder: Inverna\p"
+	.string "ENTRENADORES CERTIFICADOS:\n"
+	.string "Israel, León, {PLAYER}$"

@@ -258,87 +258,88 @@ SSTidalCorridor_Movement_SailorReturn:
 	step_end
 
 SSTidalCorridor_Text_ScottBattleFrontierInvite:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Scott:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, hi, hi!\n"
-	.string "{PLAYER}{KUN}, {PLAYER}{KUN}!\p"
-	.string "Something's come up, so I have to\n"
-	.string "disembark, but am I glad to see you!\p"
-	.string "Congratulations, League champion!\p"
-	.string "There's a place I'd like to invite\n"
-	.string "someone like you.\p"
-	.string "It's the…\n"
-	.string "Battle Frontier!\p"
-	.string "What's the place like?\n"
-	.string "You'll understand when you see it!\p"
-	.string "I've spoken with the ship's CAPTAIN\n"
-	.string "about this.\p"
-	.string "The next time you take a ferry,\n"
-	.string "you should be able to sail to\l"
-	.string "the Battle Frontier.\p"
-	.string "Okay, {PLAYER}{KUN}, I'll be waiting for you\n"
-	.string "at the Battle Frontier!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Treto:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, hola!\n"
+	.string "¡{PLAYER}{KUN}, {PLAYER}{KUN}!\p"
+	.string "Me ha surgido algo y tengo que\n"
+	.string "desembarcar, ¡pero qué alegría verte!\p"
+	.string "¡Enhorabuena por ganar la Liga!\p"
+	.string "Hay un sitio al que me gustaría\n"
+	.string "invitar a alguien como tú.\p"
+	.string "Se trata del…\n"
+	.string "¡Frente de Batalla!\p"
+	.string "¿Que cómo es el lugar?\n"
+	.string "¡Lo entenderás cuando lo veas!\p"
+	.string "Ya he hablado de esto con el\n"
+	.string "CAPITÁN del barco.\p"
+	.string "La próxima vez que tomes un ferry,\n"
+	.string "podrás navegar hasta el Frente de\l"
+	.string "Batalla.\p"
+	.string "¡Muy bien, {PLAYER}{KUN}, te estaré\n"
+	.string "esperando en el Frente de Batalla!$"
 
 SSTidal_Text_FastCurrentsHopeYouEnjoyVoyage:
-	.string "This ferry is built to plow through\n"
-	.string "fast-running currents.\p"
-	.string "We hope you enjoy your voyage with us.\n"
-	.string "Feel free to explore the ship.$"
+	.string "Este ferry está diseñado para\n"
+	.string "surcar corrientes muy rápidas.\p"
+	.string "Esperamos que disfrute del viaje.\n"
+	.string "Siéntase libre de explorar el barco.$"
 
 SSTidal_Text_HopeYouEnjoyVoyage:
-	.string "We hope you enjoy your voyage on\n"
-	.string "our ferry.$"
+	.string "Esperamos que disfrute de su\n"
+	.string "travesía en nuestro ferry.$"
 
 SSTidal_Text_MadeLandInSlateport:
-	.string "We have made land in Slateport City.\n"
-	.string "Thank you for sailing with us.$"
+	.string "Hemos atracado en Ciudad Portual.\n"
+	.string "Gracias por navegar con nosotros.$"
 
 SSTidal_Text_MadeLandInLilycove:
-	.string "We have made land in Lilycove City.\n"
-	.string "Thank you for sailing with us.$"
+	.string "Hemos atracado en Ciudad Calagua.\n"
+	.string "Gracias por navegar con nosotros.$"
 
 SSTidalCorridor_Text_CanRestInCabin2:
-	.string "It'll be some time before we make land,\n"
-	.string "I reckon.\p"
-	.string "You can rest up in your cabin if you'd\n"
-	.string "like. Your cabin's No. 2.\p"
-	.string "The bed in there is soft and plushy.\n"
-	.string "I can attest to how comfy it is!$"
+	.string "Aún tardaremos un rato en llegar\n"
+	.string "a tierra, me temo.\p"
+	.string "Si quieres, puedes descansar en\n"
+	.string "tu camarote. Es el número 2.\p"
+	.string "La cama es mullida y blandita.\n"
+	.string "¡Te aseguro que es comodísima!$"
 
 SSTidalCorridor_Text_WeveArrived:
-	.string "We've arrived!$"
+	.string "¡Hemos llegado!$"
 
 SSTidalCorridor_Text_VisitOtherCabins:
-	.string "Go visit other cabins.\n"
-	.string "Trainers bored of the boat trip will\l"
-	.string "be itching to battle.$"
+	.string "Visita los demás camarotes.\n"
+	.string "Los Entrenadores aburridos del\l"
+	.string "viaje estarán deseando combatir.$"
 
 SSTidalCorridor_Text_EnjoyYourCruise:
-	.string "Enjoy your cruise!$"
+	.string "¡Disfruta del crucero!$"
 
 SSTidalCorridor_Text_HorizonSpreadsBeyondPorthole:
-	.string "The horizon spreads beyond\n"
-	.string "the porthole.$"
+	.string "El horizonte se extiende más allá\n"
+	.string "del ojo de buey.$"
 
 SSTidalCorridor_Text_BrineyWelcomeAboard:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mr. Briney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome aboard, {PLAYER}{KUN}!\p"
-	.string "They made me honorary captain of\n"
-	.string "the S.S. Tidal!\p"
-	.string "You can call me CAPTAIN Briney now!\p"
-	.string "You know, I retired once before,\n"
-	.string "but when I saw this majestic ship…\p"
-	.string "Let me just say, it stirred my sleeping\n"
-	.string "soul as a sailor!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sr. Arenque:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Te doy la bienvenida a bordo,\n"
+	.string "{PLAYER}{KUN}!\p"
+	.string "¡Me han nombrado capitán honorario\n"
+	.string "del S.S. Marea!\p"
+	.string "¡Ya puedes llamarme CAPITÁN Arenque!\p"
+	.string "Sabes, me jubilé hace tiempo,\n"
+	.string "pero al ver este majestuoso barco…\p"
+	.string "¡Digamos que despertó mi alma de\n"
+	.string "marinero dormida!$"
 
 SSTidalCorridor_Text_Peeko:
 	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Peeko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pihyo pihyohyo…$"
 
 SSTidalCorridor_Text_Cabin1:
-	.string "Cabin 1$"
+	.string "Camarote 1$"
 
 SSTidalCorridor_Text_Cabin2:
-	.string "Cabin 2$"
+	.string "Camarote 2$"
 
 SSTidalCorridor_Text_Cabin3:
-	.string "Cabin 3$"
+	.string "Camarote 3$"
 
 SSTidalCorridor_Text_Cabin4:
-	.string "Cabin 4$"
+	.string "Camarote 4$"

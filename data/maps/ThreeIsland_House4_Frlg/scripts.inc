@@ -10,12 +10,12 @@ ThreeIsland_House4_EventScript_LittleBoy::
 	end
 
 ThreeIsland_House4_Text_GhostsInBerryForest::
-	.string "You must never, ever go out to\n"
-	.string "the Berry Forest alone.\p"
-	.string "Why?\n"
-	.string "There are ghosts there.$"
+	.string "Nunca, jamás vayas solo al\n"
+	.string "Bosque Baya.\p"
+	.string "¿Por qué?\n"
+	.string "Porque allí hay fantasmas.$"
 
 ThreeIsland_House4_Text_PapaKeepsLyingToMe::
-	.string "Papa keeps lying to me, and won't\n"
-	.string "let me go out and play!$"
+	.string "¡Papá no deja de mentirme y no\n"
+	.string "me deja salir a jugar!$"
 

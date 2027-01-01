@@ -12,7 +12,7 @@ SafariZoneGate_EventScript_Silent::
 
 SafariZone_Text_SilentNPC::
 	.string "………………\p"
-	.string "(I am not a talker.)$"
+	.string "(No soy muy hablador.)$"
 
 SE_J_SafariZoneGate_hns_SafariZoneGate_EventScript_IncenseClerk::
 	lock
@@ -61,8 +61,8 @@ SafariZoneGate_Pokemart_VitaminGuru::
 	end
 
 SafariZoneGate_Text_VitaminGuruSellWhatYouNeed::
-	.string "I'm the ENERGY GURU! I'll go for it and\n"
-	.string "sell you what you need!$"
+	.string "¡Soy el GURÚ DE LA ENERGÍA! ¡Me\n"
+	.string "lanzo y te vendo lo que necesites!$"
 
 SafariZoneGate_EventScript_SlowpokeLady::
 	lock
@@ -73,10 +73,10 @@ SafariZoneGate_EventScript_SlowpokeLady::
 	end
 
 SafariZone_Text_SlowpokeFan::
-	.string "There are many Pokémon to choose from,\n"
-	.string "but nothing beats the cuteness of\l"
+	.string "Hay muchos Pokémon para elegir,\n"
+	.string "pero ninguno supera la ternura de\l"
 	.string "Slowpoke.\p"
-	.string "People often say that I look like one!$"
+	.string "¡Muchos dicen que me parezco a uno!$"
 
 SafariZoneGate_EventScript_WorkerM::
 	lock
@@ -87,10 +87,10 @@ SafariZoneGate_EventScript_WorkerM::
 	end
 
 SafariZone_Text_ForeignFeeling::
-	.string "Safari Zone…\n"
-	.string "It makes me feel like I am in a\l"
-	.string "foreign country.\p"
-	.string "It brings up a strange feeling.$"
+	.string "La Zona Safari…\n"
+	.string "Me hace sentir como si estuviera\l"
+	.string "en un país extranjero.\p"
+	.string "Me produce una sensación extraña.$"
 
 SafariZoneGate_EventScript_Girl::
 	lock
@@ -101,8 +101,8 @@ SafariZoneGate_EventScript_Girl::
 	end
 
 SafariZone_Text_FirstCatch::
-	.string "I have always wanted to catch my first\n"
-	.string "Pokémon at the Safari Zone.$"
+	.string "Siempre he querido atrapar mi primer\n"
+	.string "Pokémon en la Zona Safari.$"
 
 SafariZoneGate_EventScript_Kangaskhan::
 	lock
@@ -126,6 +126,6 @@ SafariZoneGate_EventScript_Engineer::
 	end
 
 SafariZone_Text_JigglypuffTrainer::
-	.string "This Safari Zone is great!\n"
-	.string "I just kept going after Pokémon!\p"
-	.string "That made my Jigglypuff upset though.$"
+	.string "¡Esta Zona Safari es genial!\n"
+	.string "¡No paraba de ir tras los Pokémon!\p"
+	.string "Aunque eso enfadó a mi Jigglypuff.$"

@@ -10,12 +10,12 @@ SolaceonTown_House3_EventScript_PtNpc1::
 	end
 
 SolaceonTown_House3_Text_PtNpc1_0::
-	.string "Every so often, an egg will be found at\n"
-	.string "the Pokémon Day Care.\p"
-	.string "And they're found without anyone\n"
-	.string "knowing how they got there.\p"
-	.string "It's an enduring mystery. Is someone\n"
-	.string "leaving them there?$"
+	.string "De vez en cuando aparece un Huevo en\n"
+	.string "la Guardería Pokémon.\p"
+	.string "Y aparecen sin que nadie sepa cómo\n"
+	.string "han llegado hasta allí.\p"
+	.string "Es todo un misterio. ¿Los dejará\n"
+	.string "alguien ahí?$"
 
 SolaceonTown_House3_EventScript_PtNpc2::
 	lock
@@ -25,7 +25,7 @@ SolaceonTown_House3_EventScript_PtNpc2::
 	end
 
 SolaceonTown_House3_Text_PtNpc2_0::
-	.string "They say no one has ever seen a\n"
-	.string "Pokémon actually lay an egg.\p"
-	.string "So, it hasn't been proven that Pokémon\n"
-	.string "actually lay eggs.$"
+	.string "Dicen que nadie ha visto nunca a un\n"
+	.string "Pokémon poner un Huevo.\p"
+	.string "Así que no está demostrado que los\n"
+	.string "Pokémon pongan Huevos de verdad.$"

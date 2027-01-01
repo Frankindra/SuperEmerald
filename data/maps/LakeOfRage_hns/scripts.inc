@@ -27,10 +27,10 @@ LakeOfRage_EventScript_Lass::
 	end
 
 LakeOfRage_Text_CooltrainerF::
-    .string "Did my eyes deceive me? I saw a\n"
-    .string "red Gyarados in the LAKE…\p"
-    .string "But I thought Gyarados were\n"
-    .string "usually blue?$"
+	.string "¿Me engañó la vista? Vi un\n"
+	.string "Gyarados rojo en el LAGO…\p"
+	.string "¿Pero los Gyarados no suelen ser\n"
+	.string "azules?$"
 
 LakeOfRage_EventScript_Andre::
 	trainerbattle_single TRAINER_ANDRE_HNS, LakeOfRage_Text_FisherAndreSeen, LakeOfRage_Text_FisherAndreBeaten
@@ -38,21 +38,22 @@ LakeOfRage_EventScript_Andre::
 	end
 
 LakeOfRage_Text_FisherAndreAfter::
-    .string "I won't lose as an angler! I catch\n"
-    .string "Pokémon all day.$"
+	.string "¡Como pescador no pierdo! Me paso\n"
+	.string "el día pescando Pokémon.$"
 
 LakeOfRage_Text_FisherAndreBeaten::
-    .string "I might be an expert angler, but\n"
-    .string "I stink as a Pokémon trainer…$"
+	.string "Seré un experto pescador, pero\n"
+	.string "como Entrenador Pokémon doy pena…$"
 
 LakeOfRage_Text_FisherAndreSeen::
-    .string "Let me battle with the Pokémon I\n"
-    .string "just caught!$"
+	.string "¡Déjame combatir con el Pokémon que\n"
+	.string "acabo de pescar!$"
 
 LakeOfRage_Text_Gramps::
-	.string "The Gyarados here went on a\n"
-	.string "rampage once. A bad omen, it was!\p"
-	.string "Thankfully, the LAKE is calm again.$"
+	.string "Una vez los Gyarados se pusieron\n"
+	.string "furiosos. ¡Fue un mal augurio!\p"
+	.string "Por suerte, el LAGO vuelve a estar\n"
+	.string "en calma.$"
 
 SE_J_LakeOfRage_hns_LakeOfRage_EventScript_Gramps::
 	msgbox LakeOfRage_Text_Gramps, MSGBOX_NPC
@@ -64,20 +65,20 @@ LakeOfRage_EventScript_Raymond::
 	end
 
 LakeOfRage_Text_FisherRaymondAfter::
-    .string "Why can't I catch any good\n"
-    .string "Pokémon?$"
+	.string "¿Por qué no pesco ningún Pokémon\n"
+	.string "bueno?$"
 
 LakeOfRage_Text_FisherRaymondBeaten::
-    .string "My line's all tangled up…$"
+	.string "Se me ha enredado el sedal…$"
 
 LakeOfRage_Text_FisherRaymondSeen::
-    .string "No matter what I do, all I catch\n"
-    .string "are the same Pokémon…$"
+	.string "Haga lo que haga, siempre pesco los\n"
+	.string "mismos Pokémon…$"
 
 LakeOfRage_Text_MeetWesley::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wesley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, how do you do?\p"
-    .string "I'm a member of the WEEKDAY family!\n"
-    .string "Can you guess my favorite day?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wesley:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¿Cómo estás?\p"
+	.string "¡Soy de la familia de los DÍAS DE LA\n"
+	.string "SEMANA! ¿Adivinas mi día favorito?$"
 
 SE_J_LakeOfRage_hns_LakeOfRage_EventScript_Wesley::
 	msgbox LakeOfRage_Text_MeetWesley, MSGBOX_NPC
@@ -89,22 +90,21 @@ LakeOfRage_EventScript_Lois::
 	end
 
 LakeOfRage_Text_CooltrainerfLoisAfter::
-    .string "Come to think of it, I've seen a\n"
-    .string "pink Butterfree.$"
+	.string "Ahora que lo pienso, una vez vi un\n"
+	.string "Butterfree rosa.$"
 
 LakeOfRage_Text_CooltrainerfLoisBeaten::
-    .string "Good going!$"
+	.string "¡Bien hecho!$"
 
 LakeOfRage_Text_CooltrainerfLoisSeen::
-    .string "What happened to the red\n"
-    .string "Gyarados?\p"
-    .string "It's gone?\p"
-    .string "Oh, darn. I came here for\n"
-    .string "nothing?\p"
-    .string "I know--let's battle!$"
+	.string "¿Qué ha pasado con el Gyarados\n"
+	.string "rojo?\p"
+	.string "¿Que ya no está?\p"
+	.string "¡Vaya faena! ¿He venido para nada?\p"
+	.string "¡Ya sé! ¡Echemos un combate!$"
 
 LakeOfRage_Text_GyaradosCry::
-    .string "{TEXT_COLORS RED LIGHT_RED WHITE}Gyarados:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyashaa!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gyarados:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gyashaa!$"
 
 SE_J_LakeOfRage_hns_LakeOfRage_EventScript_Gyarados::
 	msgbox LakeOfRage_Text_GyaradosCry, MSGBOX_NPC
@@ -116,16 +116,16 @@ LakeOfRage_EventScript_Aaron::
 	end
 
 LakeOfRage_Text_CooltrainermAaronAfter::
-    .string "Pokémon and their trainer become\n"
-    .string "powerful through constant battling.$"
+	.string "Los Pokémon y su Entrenador se\n"
+	.string "vuelven fuertes luchando sin parar.$"
 
 LakeOfRage_Text_CooltrainermAaronBeaten::
-    .string "Whew… Good battle.$"
+	.string "Uf… Buen combate.$"
 
 LakeOfRage_Text_CooltrainermAaronSeen::
-    .string "If a trainer spots another trainer,\n"
-    .string "he has to make a challenge.\p"
-    .string "That is our destiny.$"
+	.string "Si un Entrenador ve a otro, tiene\n"
+	.string "que retarlo a un combate.\p"
+	.string "Ese es nuestro destino.$"
 
 LakeOfRage_EventScript_Item_Full_Restore::
 	finditem ITEM_FULL_RESTORE
@@ -144,21 +144,21 @@ LakeOfRage_EventScript_Nerd::
 	end
 
 LakeOfRage_Text_SuperNerd::
-	.string "I heard this lake was made by\n"
-	.string "rampaging Gyarados.\p"
-	.string "I wonder if that's really true?$"
+	.string "Dicen que este lago lo crearon unos\n"
+	.string "Gyarados enfurecidos.\p"
+	.string "¿Será verdad?$"
 
 LakeOfRage_EventScript_Sign1::
 	msgbox LakeOfRage_Text_Sign, MSGBOX_SIGN
 	end
 
 LakeOfRage_Text_Sign::
-    .string "Lake of Rage,\n"
-    .string "also known as Gyarados LAKE.$"
+	.string "Lago de la Furia,\n"
+	.string "también llamado LAGO Gyarados.$"
 
 LakeOfRage_EventScript_Sign2::
 	msgbox LakeOfRage_Text_FishingGuruSign, MSGBOX_SIGN
 	end
 
 LakeOfRage_Text_FishingGuruSign::
-    .string "FISHING GURU'S HOUSE$"
+	.string "CASA DEL GURÚ PESCADOR$"

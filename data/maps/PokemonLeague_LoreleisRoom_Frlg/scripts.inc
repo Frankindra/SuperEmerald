@@ -102,31 +102,32 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	end
 
 PokemonLeague_LoreleisRoom_Text_Intro::
-	.string "Welcome to the Pokémon League,\n"
-	.string "{PLAYER}.\p"
-	.string "Allow me to introduce myself.\n"
-	.string "I am Will of the Elite Four.\p"
-	.string "I trained my psychic powers all\n"
-	.string "over the world.\p"
-	.string "I can sense it… You've come a long\n"
-	.string "way from Hoenn, haven't you?\p"
-	.string "Losing is not an option for me.\n"
-	.string "Let's begin!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Te doy la bienvenida a la Liga\n"
+	.string "Pokémon, {PLAYER}.\p"
+	.string "Permíteme presentarme.\n"
+	.string "Soy Mento, del Alto Mando.\p"
+	.string "Entrené mis poderes psíquicos\n"
+	.string "por todo el mundo.\p"
+	.string "Lo percibo… Has venido desde muy\n"
+	.string "lejos, desde Hoenn, ¿verdad?\p"
+	.string "Perder no es una opción para mí.\n"
+	.string "¡Empecemos!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
-	.string "So you've returned, {PLAYER}.\p"
-	.string "Since our last battle, I have\n"
-	.string "sharpened my mind even further.\p"
-	.string "My Pokémon foresaw this moment.\n"
-	.string "This time, I will not lose!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "Así que has vuelto, {PLAYER}.\p"
+	.string "Desde nuestro último combate, he\n"
+	.string "afilado aún más mi mente.\p"
+	.string "Mis Pokémon previeron este momento.\n"
+	.string "¡Esta vez no perderé!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LoreleisRoom_Text_Defeat::
-	.string "I… I can't…\n"
-	.string "believe it…$"
+	.string "No… no puedo…\n"
+	.string "creérmelo…$"
 
 PokemonLeague_LoreleisRoom_Text_PostBattle::
-	.string "I can't accept defeat so easily…\p"
-	.string "But you are strong. Go on.\p"
-	.string "Three more of the Elite Four are\n"
-	.string "waiting for you ahead.$"
+	.string "No puedo aceptar la derrota tan\n"
+	.string "fácilmente…\p"
+	.string "Pero eres fuerte. Adelante.\p"
+	.string "Tres miembros más del Alto Mando\n"
+	.string "te esperan más allá.$"
 

@@ -284,155 +284,157 @@ LittlerootTown_BrendansHouse_1F_Movement_BrendanGoUpstairs2:
 	step_end
 
 PlayersHouse_1F_Text_IsntItNiceInHere:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} See, {PLAYER}?\n"
-	.string "Isn't it nice in here, too?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ves, {PLAYER}?\n"
+	.string "¿A que por dentro también es bonita?$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The mover's Pokémon do all the work\n"
-	.string "of moving us in and cleaning up after.\l"
-	.string "This is so convenient!\p"
-	.string "{PLAYER}, your room is upstairs.\n"
-	.string "Go check it out, dear!\p"
-	.string "Dad bought you a new clock to mark\n"
-	.string "our move here.\l"
-	.string "Don't forget to set it!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon de la mudanza\n"
+	.string "se encargan de todo y luego limpian.\l"
+	.string "¡Es comodísimo!\p"
+	.string "{PLAYER}, tu habitación está arriba.\n"
+	.string "¡Ve a verla, cariño!\p"
+	.string "Papá te ha comprado un reloj nuevo\n"
+	.string "por la mudanza.\l"
+	.string "¡No te olvides de ponerlo en hora!$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, {PLAYER}?\p"
-	.string "Aren't you interested in seeing your\n"
-	.string "very own room?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Y bien, {PLAYER}?\p"
+	.string "¿No tienes ganas de ver tu\n"
+	.string "propia habitación?$"
 
 PlayersHouse_1F_Text_GoSetTheClock:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}.\p"
-	.string "Go set the clock in your room, honey.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}.\p"
+	.string "Ve a poner en hora el reloj de tu\n"
+	.string "habitación, cariño.$"
 
 PlayersHouse_1F_Text_OhComeQuickly:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh! {PLAYER}, {PLAYER}!\n"
-	.string "Quick! Come quickly!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ay! ¡{PLAYER}, {PLAYER}!\n"
+	.string "¡Rápido, ven enseguida!$"
 
 PlayersHouse_1F_Text_MaybeDadWillBeOn:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look! It's Petalburg Gym!\n"
-	.string "Maybe Dad will be on!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mira! ¡Es el Gimnasio Petalia!\n"
+	.string "¡A lo mejor sale Papá!$"
 
 PlayersHouse_1F_Text_ItsOverWeMissedHim:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… It's over.\p"
-	.string "I think Dad was on, but we missed him.\n"
-	.string "Too bad.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Se acabó.\p"
+	.string "Creo que salía Papá, pero nos lo\n"
+	.string "hemos perdido. Qué pena.$"
 
 PlayersHouse_1F_Text_GoIntroduceYourselfNextDoor:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes.\n"
-	.string "One of Dad's friends lives in town.\p"
-	.string "Prof. Birch is his name.\p"
-	.string "He lives right next door, so you should\n"
-	.string "go over and introduce yourself.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, sí.\n"
+	.string "Un amigo de Papá vive aquí.\p"
+	.string "Se llama Prof. Abedul.\p"
+	.string "Vive justo aquí al lado, así que\n"
+	.string "deberías ir a presentarte.$"
 
 PlayersHouse_1F_Text_SeeYouHoney:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} See you, honey!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hasta luego, cariño!$"
 
 PlayersHouse_1F_Text_DidYouMeetProfBirch:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Did you introduce yourself to\n"
-	.string "Prof. Birch?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Ya te has presentado al\n"
+	.string "Prof. Abedul?$"
 
 PlayersHouse_1F_Text_YouShouldRestABit:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How are you doing, {PLAYER}?\n"
-	.string "You look a little tired.\p"
-	.string "I think you should rest a bit.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo estás, {PLAYER}?\n"
+	.string "Tienes cara de cansancio.\p"
+	.string "Creo que deberías descansar un poco.$"
 
 PlayersHouse_1F_Text_TakeCareHoney:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Take care, honey!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Cuídate, cariño!$"
 
 PlayersHouse_1F_Text_GotDadsBadgeHeresSomethingFromMom:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh? Did Dad give you that badge?\p"
-	.string "Then here's something from your Mom!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Anda? ¿Esa medalla te la dio Papá?\p"
+	.string "¡Pues toma un regalito de tu Mamá!$"
 
 PlayersHouse_1F_Text_DontPushYourselfTooHard:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Don't push yourself too hard, dear.\n"
-	.string "You can always come home.\p"
-	.string "Go for it, honey!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No te esfuerces demasiado, cielo.\n"
+	.string "Siempre puedes volver a casa.\p"
+	.string "¡Ánimo, cariño!$"
 
 PlayersHouse_1F_Text_IsThatAPokenav:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} What is that, honey? A PokéNav?\n"
-	.string "Someone from Devon gave it to you?\p"
-	.string "Well, honey, how about registering\n"
-	.string "your mom?\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Qué es eso? ¿Un PokéNav?\n"
+	.string "¿Te lo dio alguien de Devon?\p"
+	.string "Pues oye, ¿qué tal si registras\n"
+	.string "a tu madre?\p"
 	.string "… … …$"
 
 PlayersHouse_1F_Text_RegisteredMom:
-	.string "Registered Mom\n"
-	.string "in the PokéNav.$"
+	.string "Has registrado a Mamá\n"
+	.string "en el PokéNav.$"
 
 PlayersHouse_1F_Text_Vigoroth1:
-	.string "Fugiiiiih!$"
+	.string "¡Fugiiiiih!$"
 
 PlayersHouse_1F_Text_Vigoroth2:
 	.string "Huggoh, uggo uggo…$"
 
 PlayersHouse_1F_Text_ReportFromPetalburgGym:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Interviewer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …We brought you this\n"
-	.string "report from in front of Petalburg Gym.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Reportero:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} … Les ofrecimos esta\n"
+	.string "crónica desde el Gimnasio Petalia.$"
 
 PlayersHouse_1F_Text_TheresAMovieOnTV:
-	.string "There is a movie on TV.\p"
-	.string "Two men are dancing on a big piano\n"
-	.string "keyboard.\p"
-	.string "Better get going!$"
+	.string "Echan una película en la tele.\p"
+	.string "Dos hombres bailan sobre un teclado\n"
+	.string "de piano gigante.\p"
+	.string "¡Es hora de ponerse en marcha!$"
 
 PlayersHouse_1F_Text_RunningShoesManual:
-	.string "It's the instruction booklet for the\n"
-	.string "RUNNING SHOES.\p"
-	.string "“Press the B Button to run while\n"
-	.string "wearing your RUNNING SHOES.\p"
-	.string "“Lace up your RUNNING SHOES and hit\n"
-	.string "the road running!”$"
+	.string "Es el manual de instrucciones de las\n"
+	.string "DEPORTIVAS.\p"
+	.string "“Pulsa el Botón B mientras llevas las\n"
+	.string "DEPORTIVAS para correr.\p"
+	.string "“¡Átate las DEPORTIVAS y sal\n"
+	.string "corriendo a la aventura!”$"
 
 PlayersHouse_1F_Text_TicketFromBrineyCameForYou:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dad:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm?\p"
-	.string "Hey, it's {PLAYER}!\p"
-	.string "It's been a while since I saw you,\n"
-	.string "but you look…stronger, somehow.\p"
-	.string "That's the impression I get.\n"
-	.string "But your old man hasn't given up yet!\p"
-	.string "Oh, yes, I have something for you.\n"
-	.string "This came to you from someone named\l"
-	.string "Mr. Briney.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mmm?\p"
+	.string "¡Anda, si es {PLAYER}!\p"
+	.string "Hace tiempo que no nos vemos, pero\n"
+	.string "pareces… más fuerte, la verdad.\p"
+	.string "Esa impresión me das.\n"
+	.string "¡Pero tu padre aún no se rinde!\p"
+	.string "Ah, sí, tengo algo para ti.\n"
+	.string "Llegó a tu nombre de parte de un tal\l"
+	.string "Sr. Arenque.$"
 
 PlayersHouse_1F_Text_PortsInSlateportLilycove:
-	.string "Hm, a TICKET for a ferry?\p"
-	.string "If I recall, there are ferry ports in\n"
-	.string "Slateport and Lilycove.$"
+	.string "Mmm, ¿un TICKET para un ferry?\p"
+	.string "Si no recuerdo mal, hay puertos en\n"
+	.string "Ciudad Portual y Ciudad Calagua.$"
 
 PlayersHouse_1F_Text_BetterGetBackToGym:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dad:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'd better get back to Petalburg Gym.\p"
-	.string "{PLAYER}, come and see me there.\n"
-	.string "I have something for you, too.\p"
-	.string "Mom, thanks for looking after the house\n"
-	.string "while I'm away.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Será mejor que vuelva al\n"
+	.string "Gimnasio Petalia.\p"
+	.string "{PLAYER}, ven a verme allí.\n"
+	.string "Yo también tengo algo para ti.\p"
+	.string "Mamá, gracias por cuidar la casa\n"
+	.string "mientras estoy fuera.$"
 
 PlayersHouse_1F_Text_DadShouldStayLonger:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That Dad of yours…\p"
-	.string "He comes home for the first time in a\n"
-	.string "while, but all he talks about is Pokémon.\p"
-	.string "He should relax and stay a little longer.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ay, tu padre…\p"
+	.string "Después de tanto tiempo sin venir,\n"
+	.string "solo sabe hablar de Pokémon.\p"
+	.string "Debería descansar y quedarse más.$"
 
 PlayersHouse_1F_Text_IsThatABreakingStory:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Is that a breaking news story?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Es una noticia de última hora?$"
 
 PlayersHouse_1F_Text_LatiEmergencyNewsFlash:
-	.string "We bring you this emergency\n"
-	.string "news flash!\p"
-	.string "In various Hoenn locales, there have\n"
-	.string "been reports of a BZZT…colored\l"
-	.string "Pokémon in flight.\p"
-	.string "The identity of this Pokémon is\n"
-	.string "currently unknown.\p"
-	.string "We now return you to the regular\n"
-	.string "movie program.$"
+	.string "¡Les ofrecemos este boletín\n"
+	.string "informativo de última hora!\p"
+	.string "En varios puntos de Hoenn se ha\n"
+	.string "avistado volando a un Pokémon de\l"
+	.string "color BZZT…\p"
+	.string "Se desconoce por el momento la\n"
+	.string "identidad de este Pokémon.\p"
+	.string "Volvemos ahora con la programación\n"
+	.string "habitual de cine.$"
 
 PlayersHouse_1F_Text_WhatColorDidTheySay:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, did you catch that?\p"
-	.string "What color did the announcer say\n"
-	.string "that Pokémon was?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, ¿lo has oído?\p"
+	.string "¿De qué color dijo el locutor\n"
+	.string "que era ese Pokémon?$"
 
 PlayersHouse_1F_Text_StillUnknownPokemon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Well, isn't that something!\n"
-	.string "There are still unknown Pokémon.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pues mira qué curioso!\n"
+	.string "Aún quedan Pokémon desconocidos.$"

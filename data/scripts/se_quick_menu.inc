@@ -77,28 +77,34 @@ SE_EventScript_QuickMenuRepelDisable::
 	end
 
 SE_Text_QuickMenuPC:
-	.string "PC BOXES$"
+	.string "CAJAS DEL PC$"
 SE_Text_QuickMenuRunOff:
-	.string "AUTO RUN: OFF$"
+	.string "AUTOCORRER: NO$"
 SE_Text_QuickMenuRunOn:
-	.string "AUTO RUN: ON$"
+	.string "AUTOCORRER: SÍ$"
 SE_Text_QuickMenuRepelOff:
-	.string "INF. REPEL: OFF$"
+	.string "REPEL. INF.: NO$"
 SE_Text_QuickMenuRepelOn:
-	.string "INF. REPEL: ON$"
+	.string "REPEL. INF.: SÍ$"
 SE_Text_QuickMenuFly:
-	.string "FLY$"
+	.string "VUELO$"
 SE_Text_QuickMenuExit:
-	.string "EXIT$"
+	.string "SALIR$"
 SE_Text_QuickMenuNoPC:
-	.string "The PC can't be reached from here.$"
+	.string "No se puede acceder al PC desde\n"
+	.string "aquí.$"
 SE_Text_QuickMenuRunEnabled:
-	.string "Auto Run is on.\nHold B to walk.$"
+	.string "Autocorrer activado.\n"
+	.string "Mantén pulsado B para andar.$"
 SE_Text_QuickMenuRunDisabled:
-	.string "Auto Run is off.\nHold B to run.$"
+	.string "Autocorrer desactivado.\n"
+	.string "Mantén pulsado B para correr.$"
 SE_Text_QuickMenuRepelEnabled:
-	.string "Infinite Repel is on. Wild Pokémon\nweaker than your lead won't appear.$"
+	.string "Repelente Infinito activado. No\n"
+	.string "saldrán Pokémon salvajes más\l"
+	.string "débiles que tu líder.$"
 SE_Text_QuickMenuNoShoes:
-	.string "You need Running Shoes to run.$"
+	.string "Necesitas las Deportivas para\n"
+	.string "correr.$"
 SE_Text_QuickMenuRepelDisabled:
-	.string "Infinite Repel is off.$"
+	.string "Repelente Infinito desactivado.$"

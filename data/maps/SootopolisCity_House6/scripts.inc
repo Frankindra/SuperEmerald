@@ -32,22 +32,23 @@ SootopolisCity_House6_EventScript_NoRoomForWailmerDoll::
 	end
 
 SootopolisCity_House6_Text_FirstGuestInWhileTakeDoll:
-	.string "Hello! You're our first guest in\n"
-	.string "a good while.\p"
-	.string "You've brightened up my day, so I'll\n"
-	.string "give you a big Wailmer DOLL.$"
+	.string "¡Hola! Eres nuestra primera visita\n"
+	.string "en muchísimo tiempo.\p"
+	.string "Me has alegrado el día, así que te\n"
+	.string "voy a regalar un gran MUÑECO\l"
+	.string "WAILMER.$"
 
 SootopolisCity_House6_Text_TakeGoodCareOfIt:
-	.string "Take good care of it!$"
+	.string "¡Cuídalo mucho!$"
 
 SootopolisCity_House6_Text_IllHoldItForYou:
-	.string "Oh, you want it, but not right now?\n"
-	.string "Okay, then I'll hold it for you.$"
+	.string "¿Ah, lo quieres, pero ahora no?\n"
+	.string "Vale, pues te lo guardo yo.$"
 
 SootopolisCity_House6_Text_DontWantThisDoll:
-	.string "Are you sure?\n"
-	.string "You don't want this DOLL?$"
+	.string "¿Seguro?\n"
+	.string "¿No quieres este MUÑECO?$"
 
 SootopolisCity_House6_Text_LovePlushDolls:
-	.string "I love plush DOLLS!$"
+	.string "¡Me encantan los MUÑECOS de felpa!$"
 

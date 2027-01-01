@@ -12,14 +12,15 @@ Route32_EventScript_BaldingMan::
 	end
 
 Route32_Text_CooltrainerM_Experiences::
-	.string "VIOLET CITY is just up the road.\p"
-	.string "The trainers there can teach you\n"
-	.string "a thing or two about Pokémon.$"
+	.string "CIUDAD MALVA está ahí delante.\p"
+	.string "Los Entrenadores de allí pueden\n"
+	.string "enseñarte un par de cosas sobre\l"
+	.string "los Pokémon.$"
 
 Route32_Text_RoarIntro::
-	.string "WROOOOAR! PEOPLE RUN WHEN I\n"
-	.string "ROAR! BUT YOU CAME LOOKING!\p"
-	.string "THAT PLEASES ME! NOW TAKE THIS!$"
+	.string "¡GRRRROAR! ¡LA GENTE HUYE CUANDO\n"
+	.string "RUGO! ¡PERO TÚ HAS VENIDO A VER!\p"
+	.string "¡ESO ME GUSTA! ¡TOMA ESTO!$"
 
 SE_J_Route32_hns_Route32_EventScript_Roar::
 	lock
@@ -35,9 +36,9 @@ Route32_EventScript_RoarAfter::
 	end
 
 Route32_Text_RoarAfter::
-	.string "WROOOAR! IT'S ROAR!\p"
-	.string "EVEN A Pokémon HAS TO ROAR TO\n"
-	.string "SCARE OFF ITS FOES!$"
+	.string "¡GRRROAR! ¡ES RUGIDO!\p"
+	.string "¡HASTA UN Pokémon TIENE QUE RUGIR\n"
+	.string "PARA ASUSTAR A SUS RIVALES!$"
 
 Route32_EventScript_SuperPotion::
 	finditem ITEM_SUPER_POTION
@@ -57,17 +58,17 @@ Route32_EventScript_YoungsterAlbert::
 	end
 
 Route32_Text_YoungsterAlbert_After::
-	.string "I'm going to try to be the\n"
-	.string "best with my favorites.\p"
-	.string "I'm not using the same tough\n"
-	.string "Pokémon as everyone else.$"
+	.string "Voy a intentar ser el mejor con\n"
+	.string "mis favoritos.\p"
+	.string "No uso los mismos Pokémon fuertes\n"
+	.string "que todo el mundo.$"
 
 Route32_Text_YoungsterAlbert_Beaten::
-	.string "You're strong!$"
+	.string "¡Eres fuerte!$"
 
 Route32_Text_YoungsterAlbert_Seen::
-	.string "I haven't seen you around before.\n"
-	.string "So you think you are pretty tough?$"
+	.string "No te había visto por aquí antes.\n"
+	.string "¿Así que te crees bastante duro?$"
 
 Route32_EventScript_PicnickerLiz::
 	trainerbattle_single TRAINER_LIZ_HNS, Route32_Text_PicnickerLiz1_Seen, Route32_Text_PicnickerLiz1_Beaten, Route32_EventScript_RegisterLiz
@@ -77,7 +78,8 @@ Route32_EventScript_PicnickerLiz::
 	end
 
 Route32_Text_PicnickerLiz1_After::
-	.string "I was having a nice chat too.$"
+	.string "Y eso que estaba teniendo una\n"
+	.string "charla de lo más agradable.$"
 
 Route32_EventScript_RematchLiz::
 	trainerbattle_rematch TRAINER_LIZ_HNS, Route32_Text_LizRematchIntro, Route32_Text_LizRematchDefeat
@@ -85,16 +87,17 @@ Route32_EventScript_RematchLiz::
 	end
 
 Route32_Text_LizPostRematch::
-	.string "I was having a nice chat too.$"
+	.string "Y eso que estaba teniendo una\n"
+	.string "charla de lo más agradable.$"
 
 Route32_Text_LizRematchDefeat::
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "¡Ay! ¡Tengo que desahogar\n"
+	.string "mi rabia!$"
 
 Route32_Text_LizRematchIntro::
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "Ajá. Sí, y ya sabes…\p"
+	.string "¿Perdón? ¿Combatir? Estoy al\n"
+	.string "teléfono. Vale, pero date prisa.$"
 
 Route32_EventScript_RegisterLiz::
 	special PlayerFaceTrainerAfterBattle
@@ -104,16 +107,17 @@ Route32_EventScript_RegisterLiz::
 	end
 
 Route32_Text_LizRegister::
-	.string "I was having a nice chat too.$"
+	.string "Y eso que estaba teniendo una\n"
+	.string "charla de lo más agradable.$"
 
 Route32_Text_PicnickerLiz1_Beaten::
-	.string "Oh! I've got to relieve\n"
-	.string "my anger!$"
+	.string "¡Ay! ¡Tengo que desahogar\n"
+	.string "mi rabia!$"
 
 Route32_Text_PicnickerLiz1_Seen::
-	.string "Uh-huh. Yeah, and you know…\p"
-	.string "Pardon? Battle? I'm on the phone.\n"
-	.string "Oh, all right. But make it fast.$"
+	.string "Ajá. Sí, y ya sabes…\p"
+	.string "¿Perdón? ¿Combatir? Estoy al\n"
+	.string "teléfono. Vale, pero date prisa.$"
 
 Route32_EventScript_CamperRoland::
 	trainerbattle_single TRAINER_ROLAND_HNS, Route32_Text_CamperRoland_Seen, Route32_Text_CamperRoland_Beaten
@@ -121,14 +125,14 @@ Route32_EventScript_CamperRoland::
 	end
 
 Route32_Text_CamperRoland_After::
-	.string "If you don't want to battle,\n"
-	.string "just avoid eye contact.$"
+	.string "Si no quieres combatir, evita el\n"
+	.string "contacto visual.$"
 
 Route32_Text_CamperRoland_Beaten::
-	.string "Hmmm. This is disappointing.$"
+	.string "Mmm. Qué decepción.$"
 
 Route32_Text_CamperRoland_Seen::
-	.string "That glance… It's intriguing.$"
+	.string "Esa mirada… Qué intrigante.$"
 
 Route32_EventScript_FisherRalph::
 	trainerbattle_single TRAINER_RALPH_HNS, Route32_Text_FisherRalph1_Seen, Route32_Text_FisherRalph1_Beaten, Route32_EventScript_RegisterRalph
@@ -138,9 +142,10 @@ Route32_EventScript_FisherRalph::
 	end
 
 Route32_Text_FisherRalph1_After::
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "Pokémon are lifelong friends!$"
+	.string "La pesca es una pasión para toda\n"
+	.string "la vida.\p"
+	.string "¡Los Pokémon son amigos para\n"
+	.string "siempre!$"
 
 Route32_EventScript_RematchRalph::
 	trainerbattle_rematch TRAINER_RALPH_HNS, Route32_Text_RalphRematchIntro, Route32_Text_RalphRematchDefeat
@@ -148,18 +153,19 @@ Route32_EventScript_RematchRalph::
 	end
 
 Route32_Text_RalphPostRematch::
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "Pokémon are lifelong friends!$"
+	.string "La pesca es una pasión para toda\n"
+	.string "la vida.\p"
+	.string "¡Los Pokémon son amigos para\n"
+	.string "siempre!$"
 
 Route32_Text_RalphRematchDefeat::
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "¡Tch! Intenté hacer las cosas\n"
+	.string "con prisas…$"
 
 Route32_Text_RalphRematchIntro::
-	.string "I'm really good at both\n"
-	.string "fishing and Pokémon.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "Se me dan muy bien tanto la pesca\n"
+	.string "como los Pokémon.\p"
+	.string "¡No pienso perder contra un crío!$"
 
 Route32_EventScript_RegisterRalph::
 	special PlayerFaceTrainerAfterBattle
@@ -169,18 +175,19 @@ Route32_EventScript_RegisterRalph::
 	end
 
 Route32_Text_RalphRegister::
-	.string "Fishing is a lifelong\n"
-	.string "passion.\p"
-	.string "Pokémon are lifelong friends!$"
+	.string "La pesca es una pasión para toda\n"
+	.string "la vida.\p"
+	.string "¡Los Pokémon son amigos para\n"
+	.string "siempre!$"
 
 Route32_Text_FisherRalph1_Beaten::
-	.string "Tch! I tried to rush\n"
-	.string "things…$"
+	.string "¡Tch! Intenté hacer las cosas\n"
+	.string "con prisas…$"
 
 Route32_Text_FisherRalph1_Seen::
-	.string "I'm really good at both\n"
-	.string "fishing and Pokémon.\p"
-	.string "I'm not about to lose to any kid!$"
+	.string "Se me dan muy bien tanto la pesca\n"
+	.string "como los Pokémon.\p"
+	.string "¡No pienso perder contra un crío!$"
 
 Route32_EventScript_FisherHenry::
 	trainerbattle_single TRAINER_HENRY_HNS, Route32_Text_FisherHenry_Seen, Route32_Text_FisherHenry_Beaten
@@ -188,14 +195,14 @@ Route32_EventScript_FisherHenry::
 	end
 
 Route32_Text_FisherHenry_After::
-	.string "Freshly caught Pokémon are\n"
-	.string "no match for properly raised ones.$"
+	.string "Los Pokémon recién pescados no\n"
+	.string "son rival para los bien criados.$"
 
 Route32_Text_FisherHenry_Beaten::
-	.string "SPLASH?$"
+	.string "¿SALPICADURA?$"
 
 Route32_Text_FisherHenry_Seen::
-	.string "My Pokémon? Freshly caught!$"
+	.string "¿Mis Pokémon? ¡Recién pescados!$"
 
 Route32_EventScript_FisherJustin::
 	trainerbattle_single TRAINER_JUSTIN_HNS, Route32_Text_FisherJustin_Seen, Route32_Text_FisherJustin_Beaten
@@ -203,15 +210,15 @@ Route32_EventScript_FisherJustin::
 	end
 
 Route32_Text_FisherJustin_After::
-	.string "Calm, collected… The essence of\n"
-	.string "fishing and Pokémon is the same.$"
+	.string "Calma y temple… La esencia de la\n"
+	.string "pesca y de los Pokémon es igual.$"
 
 Route32_Text_FisherJustin_Beaten::
-	.string "Sploosh!$"
+	.string "¡Chof!$"
 
 Route32_Text_FisherJustin_Seen::
-	.string "Whoa!\p"
-	.string "You made me lose that fish!$"
+	.string "¡Eh!\p"
+	.string "¡Me has hecho perder ese pez!$"
 
 Route32_EventScript_YoungsterGordon::
 	trainerbattle_single TRAINER_GORDON_HNS, Route32_Text_YoungsterGordon_Seen, Route32_Text_YoungsterGordon_Beaten
@@ -219,16 +226,16 @@ Route32_EventScript_YoungsterGordon::
 	end
 
 Route32_Text_YoungsterGordon_After::
-	.string "The grass is full of\n"
-	.string "clingy things.$"
+	.string "La hierba está llena de cosas\n"
+	.string "que se pegan.$"
 
 Route32_Text_YoungsterGordon_Beaten::
-	.string "Darn. I thought I could win.$"
+	.string "Maldita sea. Creía que ganaría.$"
 
 Route32_Text_YoungsterGordon_Seen::
-	.string "I found some good Pokémon\n"
-	.string "in the grass!\p"
-	.string "I think they'll do it for me!$"
+	.string "¡He encontrado buenos Pokémon\n"
+	.string "en la hierba!\p"
+	.string "¡Creo que me bastarán!$"
 
 Route32_EventScript_SlowpokeTail::
 	lock
@@ -241,8 +248,8 @@ Route32_EventScript_SlowpokeTail::
 	end
 
 Route32_Text_RefusedSlowpokeTail::
-	.string "You don't want it?\n"
-	.string "Then scram. Shoo!$"
+	.string "¿No la quieres?\n"
+	.string "Pues lárgate. ¡Fuera!$"
 
 Route32_EventScript_SlowpokeTail2::
 	msgbox Route32_Text_ThoughtKidsLoaded, MSGBOX_DEFAULT
@@ -251,15 +258,15 @@ Route32_EventScript_SlowpokeTail2::
 	end
 
 Route32_Text_ThoughtKidsLoaded::
-	.string "Tch! I thought kids\n"
-	.string "these days were loaded…$"
+	.string "¡Tch! Creía que los chavales\n"
+	.string "de hoy iban forrados…$"
 
 Route32_Text_SlowpokeTailOffer::
-	.string "How would you like to have this\n"
-	.string "tasty, nutritious SLOWPOKETAIL?\p"
-	.string "For you right now, just\n"
-	.string "¥1,000,000!\p"
-	.string "You'll want this!$"
+	.string "¿Qué te parecería tener esta rica\n"
+	.string "y nutritiva COLA SLOWPOKE?\p"
+	.string "¡Solo para ti, ahora mismo,\n"
+	.string "por 1.000.000 ¥!\p"
+	.string "¡Seguro que la quieres!$"
 
 Route32_EventScript_GreatBallII::
 	finditem ITEM_GREAT_BALL
@@ -271,21 +278,22 @@ Route32_EventScript_BirdkeeperPeter::
 	end
 
 Route32_Text_BirdKeeperPeter_After::
-	.string "I should train again at the\n"
-	.string "gym in Violet City.$"
+	.string "Debería volver a entrenar en el\n"
+	.string "Gimnasio de Ciudad Malva.$"
 
 Route32_Text_BirdKeeperPeter_Beaten::
-	.string "I know what my weaknesses are.$"
+	.string "Ya sé cuáles son mis puntos\n"
+	.string "débiles.$"
 
 Route32_Text_BirdKeeperPeter_Seen::
-	.string "Look at all those badges!\n"
-	.string "Let's see how you handle my\l"
-	.string "bird Pokémon!$"
+	.string "¡Mira cuántas Medallas!\n"
+	.string "¡A ver qué haces contra mis\l"
+	.string "Pokémon pájaro!$"
 
 Route32_Text_MeetFrieda::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Frieda:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yahoo! Friday at last!\p"
-    .string "After a long week, I like to come\n"
-    .string "down here and watch the anglers.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Viernes:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Yuju! ¡Por fin es viernes!\p"
+	.string "Tras una larga semana, me gusta\n"
+	.string "venir aquí a ver a los pescadores.$"
 
 SE_J_Route32_hns_Route32_EventScript_Frieda::
 	msgbox Route32_Text_MeetFrieda, MSGBOX_NPC
@@ -299,8 +307,8 @@ Route32_EventScript_Sign1::
 	end
 
 Route32_Text_Sign1::
-	.string "Route 32\p"
-	.string "Violet City - Azalea Town$"
+	.string "Ruta 32\p"
+	.string "Ciudad Malva - Pueblo Azalea$"
 
 Route32_EventScript_Sign2::
 	lock
@@ -310,8 +318,8 @@ Route32_EventScript_Sign2::
 	end
 
 Route32_Text_Sign2::
-	.string "Ruins of Alph\n"
-	.string "EAST ENTRANCE$"
+	.string "Ruinas Alfa\n"
+	.string "ENTRADA ESTE$"
 
 Route32_EventScript_Sign3::
 	lock
@@ -321,5 +329,5 @@ Route32_EventScript_Sign3::
 	end
 
 Route32_Text_Sign3::
-	.string "Union Cave\n"
-	.string "AHEAD$"
+	.string "Cueva Unión\n"
+	.string "ADELANTE$"

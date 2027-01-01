@@ -24,13 +24,13 @@ MossdeepCity_PokemonCenter_1F_EventScript_Girl::
 	end
 
 MossdeepCity_PokemonCenter_1F_Text_GymLeaderDuoFormidable:
-	.string "The gym leaders in this town are\n"
-	.string "a formidable duo.\p"
-	.string "Their combination attacks are, like,\n"
-	.string "excellent and wow!$"
+	.string "Los Líderes de Gimnasio de esta\n"
+	.string "ciudad son un dúo formidable.\p"
+	.string "¡Sus ataques combinados son, vamos,\n"
+	.string "una auténtica pasada!$"
 
 MossdeepCity_PokemonCenter_1F_Text_AbilitiesMightChangeMoves:
-	.string "Depending on the special abilities of\n"
-	.string "Pokémon, some moves might change\l"
-	.string "or not work at all.$"
+	.string "Según las habilidades especiales\n"
+	.string "de los Pokémon, algunos movimientos\l"
+	.string "pueden cambiar o no hacer efecto.$"
 

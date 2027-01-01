@@ -10,9 +10,9 @@ CanalaveCity_Mart_EventScript_PtNpc1::
 	end
 
 CanalaveCity_Mart_Text_PtNpc1_0::
-	.string "A Poké Ball that makes it easy to\n"
-	.string "catch the same kinds of Pokémon…\p"
-	.string "Well, that's the REPEAT BALL!$"
+	.string "Una Poké Ball que facilita capturar\n"
+	.string "a Pokémon de la misma especie…\p"
+	.string "¡Pues esa es la ACOPIO BALL!$"
 
 CanalaveCity_Mart_EventScript_PtNpc2::
 	lock
@@ -22,8 +22,8 @@ CanalaveCity_Mart_EventScript_PtNpc2::
 	end
 
 CanalaveCity_Mart_Text_PtNpc2_0::
-	.string "I should take a REVIVE out to everyone\n"
-	.string "training on Iron Island.\p"
-	.string "I'm sure they'd appreciate it.\p"
-	.string "It can be rough out there, especially\n"
-	.string "since there's no Pokémon Center.$"
+	.string "Debería llevar algún REVIVIR a los\n"
+	.string "que entrenan en Isla Hierro.\p"
+	.string "Seguro que me lo agradecen.\p"
+	.string "Puede ser duro estar allí, sobre\n"
+	.string "todo sin ningún Centro Pokémon.$"

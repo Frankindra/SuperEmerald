@@ -2,33 +2,33 @@
 @ but that other scripts still use (Pokémon Trainer Fan Club, Double-Edge tutor).
 
 SaffronCity_Text_HowCanClubNotRecognizeLance::
-	.string "This FAN CLUB…\n"
-	.string "No one here has a clue!\p"
-	.string "How could they not recognize\n"
-	.string "the brilliance that is Lance?\p"
-	.string "He stands for justice!\n"
-	.string "He's cool, and yet passionate!\l"
-	.string "He's the greatest, Lance!$"
+	.string "Este CLUB DE FANS…\n"
+	.string "¡Aquí nadie tiene ni idea!\p"
+	.string "¿Cómo pueden no reconocer la\n"
+	.string "genialidad de Lance?\p"
+	.string "¡Defiende la justicia!\n"
+	.string "¡Es sereno, pero apasionado!\l"
+	.string "¡Es el mejor, ese Lance!$"
 
 Text_DoubleEdgeTeach::
-	.string "You should be proud of yourself,\n"
-	.string "having battled your way through\l"
-	.string "Victory Road so courageously.\p"
-	.string "In recognition of your feat,\n"
-	.string "I'll teach you DOUBLE-EDGE.\p"
-	.string "Would you like me to teach that\n"
-	.string "technique?$"
+	.string "Puedes presumir de haber\n"
+	.string "superado la Calle Victoria\l"
+	.string "con tanto valor.\p"
+	.string "En reconocimiento a tu hazaña,\n"
+	.string "te enseñaré DOBLE FILO.\p"
+	.string "¿Quieres que te enseñe esa\n"
+	.string "técnica?$"
 
 Text_DoubleEdgeWhichMon::
-	.string "Which Pokémon should I teach\n"
-	.string "DOUBLE-EDGE?$"
+	.string "¿A qué Pokémon le enseño\n"
+	.string "DOBLE FILO?$"
 
 Text_DoubleEdgeDeclined::
-	.string "I'll teach you the technique\n"
-	.string "anytime.$"
+	.string "Te enseñaré esta técnica\n"
+	.string "cuando quieras.$"
 
 Text_DoubleEdgeTaught::
-	.string "Keep that drive going for the\n"
-	.string "Pokémon League!\p"
-	.string "Take a run at them and knock 'em\n"
-	.string "out!$"
+	.string "¡Mantén ese ímpetu para la\n"
+	.string "Liga Pokémon!\p"
+	.string "¡Lánzate a por ellos y déjalos\n"
+	.string "fuera de combate!$"

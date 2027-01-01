@@ -20,15 +20,15 @@ LostTower_5F_EventScript_PtNpc1_FantinaIsARegularVisitor::
 	end
 
 LostTower_5F_Text_PtNpc1_2::
-	.string "That Fantina… It's hard to tell what\n"
-	.string "she's thinking.\p"
-	.string "But she has a compassionate heart. You\n"
-	.string "know, she's a regular visitor.$"
+	.string "Esa Fantina… Cuesta saber lo que\n"
+	.string "está pensando.\p"
+	.string "Pero tiene un corazón compasivo.\n"
+	.string "Suele venir por aquí muy a menudo.$"
 
 LostTower_5F_Text_PtNpc1_0::
-	.string "So you made it all the way up here.\p"
-	.string "Thank you for paying your respects.\n"
-	.string "I'd like you to have this.$"
+	.string "Así que has llegado hasta aquí.\p"
+	.string "Gracias por presentar tus respetos.\n"
+	.string "Quiero que te quedes con esto.$"
 
 LostTower_5F_EventScript_PtNpc2::
 	lock
@@ -48,13 +48,13 @@ LostTower_5F_EventScript_PtNpc2_PokemonFindSolaceHere::
 	end
 
 LostTower_5F_Text_PtNpc2_2::
-	.string "The Lost Tower is where the spirits of\n"
-	.string "departed Pokémon are put to rest.\p"
-	.string "Those that enjoyed long lives… Those\n"
-	.string "whose times were short…\p"
-	.string "All the departed Pokémon shall find\n"
-	.string "solace here…$"
+	.string "La Torre Perdida es donde descansan\n"
+	.string "los espíritus de los Pokémon.\p"
+	.string "Los que vivieron muchos años…\n"
+	.string "Y los que tuvieron una vida breve…\p"
+	.string "Todos los Pokémon que partieron\n"
+	.string "hallarán consuelo aquí…$"
 
 LostTower_5F_Text_PtNpc2_0::
-	.string "Let me make your journey out of this\n"
-	.string "place less frightening. Take this.$"
+	.string "Deja que te haga menos inquietante\n"
+	.string "la salida de este lugar. Toma esto.$"

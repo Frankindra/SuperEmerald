@@ -47,43 +47,45 @@ SE_TERA_EventScript_ParadoxLater::
 	end
 
 SE_TERA_Text_ParadoxReturn:
-	.string "I'm going back to the Safari Zone\n"
-	.string "to study some reports from Paldea.\p"
-	.string "Come see me at the gate.$"
+	.string "Vuelvo a la Zona Safari para\n"
+	.string "estudiar unos informes de Paldea.\p"
+	.string "Ven a verme a la entrada.$"
 
 SE_TERA_Text_ParadoxNeedDonphan:
-	.string "Have you heard of Paradox Pokémon?\n"
-	.string "Some resemble familiar species.\p"
-	.string "I'd like to compare one of them\n"
-	.string "with a Donphan from Johto.\p"
-	.string "Could you show me a Donphan\n"
-	.string "in your party?$"
+	.string "¿Has oído hablar de los Pokémon\n"
+	.string "Paradoja? Algunos se parecen a\l"
+	.string "especies ya conocidas.\p"
+	.string "Me gustaría comparar uno de ellos\n"
+	.string "con un Donphan de Johto.\p"
+	.string "¿Podrías enseñarme un Donphan\n"
+	.string "de tu equipo?$"
 
 SE_TERA_Text_ParadoxPast:
-	.string "Your Donphan's tusks are much\n"
-	.string "shorter than a Great Tusk's.\p"
-	.string "I've been caring for one from\n"
-	.string "Paldea. Would you take it along\l"
-	.string "and observe how it behaves?$"
+	.string "Los colmillos de tu Donphan son\n"
+	.string "mucho más cortos que los de un\l"
+	.string "Colmilargo.\p"
+	.string "He estado cuidando a uno de Paldea.\n"
+	.string "¿Te lo llevarías contigo para\l"
+	.string "observar cómo se comporta?$"
 
 SE_TERA_Text_ParadoxBringTusk:
-	.string "Bring a Great Tusk in your party\n"
-	.string "when you're ready to compare it\l"
-	.string "with another Paradox Pokémon.$"
+	.string "Trae un Colmilargo en tu equipo\n"
+	.string "cuando quieras compararlo con\l"
+	.string "otro Pokémon Paradoja.$"
 
 SE_TERA_Text_ParadoxIron:
-	.string "See how Great Tusk walks?\n"
-	.string "Iron Treads rolls instead.\p"
-	.string "Both resemble Donphan, but they're\n"
-	.string "each a species in their own right.\p"
-	.string "Would you care for Iron Treads\n"
-	.string "and observe it, too?$"
+	.string "¿Ves cómo camina Colmilargo?\n"
+	.string "Ferrodada, en cambio, rueda.\p"
+	.string "Ambos se parecen a Donphan, pero\n"
+	.string "cada uno es una especie aparte.\p"
+	.string "¿Te gustaría cuidar de Ferrodada\n"
+	.string "y observarlo también?$"
 
 SE_TERA_Text_ParadoxComplete:
-	.string "Thank you for helping with my\n"
-	.string "research. Now you can observe both\l"
-	.string "Pokémon for yourself.$"
+	.string "Gracias por ayudar en mi\n"
+	.string "investigación. Ahora puedes\l"
+	.string "observar a ambos Pokémon.$"
 
 SE_TERA_Text_ParadoxLater:
-	.string "Of course. Come back when you're\n"
-	.string "ready to take it with you.$"
+	.string "Claro. Vuelve cuando quieras\n"
+	.string "llevártelo contigo.$"

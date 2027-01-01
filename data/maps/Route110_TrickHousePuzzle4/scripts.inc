@@ -28,43 +28,43 @@ Route110_TrickHousePuzzle4_EventScript_Paula::
 	end
 
 Route110_TrickHousePuzzle4_Text_WroteSecretCodeLockOpened:
-	.string "{PLAYER} wrote down the secret code\n"
-	.string "on the door.\p"
-	.string "“Trick Master is cool.”\n"
+	.string "{PLAYER} escribió el código secreto\n"
+	.string "en la puerta.\p"
+	.string "“El Maestro Treta es genial.”\n"
 	.string "… … … … … … … …\p"
-	.string "The lock clicked open!$"
+	.string "¡La cerradura se abrió!$"
 
 Route110_TrickHousePuzzle4_Text_CoraIntro:
-	.string "It's too much bother to think this out.\n"
-	.string "I only wanted to battle!$"
+	.string "Pensar todo esto es un rollo.\n"
+	.string "¡Yo solo quería combatir!$"
 
 Route110_TrickHousePuzzle4_Text_CoraDefeat:
-	.string "Even though I lost, I still like battling\n"
-	.string "the best!$"
+	.string "Aunque haya perdido, ¡lo que más\n"
+	.string "me gusta es combatir!$"
 
 Route110_TrickHousePuzzle4_Text_CoraPostBattle:
-	.string "Wouldn't you agree? You would go\n"
-	.string "anywhere if trainers were there.$"
+	.string "¿No crees? Irías a cualquier parte\n"
+	.string "si hubiera Entrenadores allí.$"
 
 Route110_TrickHousePuzzle4_Text_YujiIntro:
-	.string "Heh! Boulders like this, I can brush\n"
-	.string "aside with one finger!$"
+	.string "¡Je! ¡Rocas como esta las aparto\n"
+	.string "yo con un dedo!$"
 
 Route110_TrickHousePuzzle4_Text_YujiDefeat:
-	.string "I can push boulders, but I can't solve\n"
-	.string "the puzzle…$"
+	.string "Sé empujar rocas, pero no sé\n"
+	.string "resolver el puzle…$"
 
 Route110_TrickHousePuzzle4_Text_YujiPostBattle:
-	.string "It's not good enough to be brawny…\n"
-	.string "You have to use your head. Be brainy!$"
+	.string "No basta con tener fuerza bruta…\n"
+	.string "¡Hay que usar la cabeza y el coco!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaIntro:
-	.string "The Trick House is getting trickier,\n"
-	.string "isn't it?$"
+	.string "La Casa Treta se está complicando,\n"
+	.string "¿verdad?$"
 
 Route110_TrickHousePuzzle4_Text_PaulaDefeat:
-	.string "Aaak!$"
+	.string "¡Aaah!$"
 
 Route110_TrickHousePuzzle4_Text_PaulaPostBattle:
-	.string "Has anyone made it to the end?$"
+	.string "¿Habrá llegado alguien al final?$"
 

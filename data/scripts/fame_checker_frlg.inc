@@ -50,12 +50,12 @@ Route4_EventScript_BoyNoBoulderBadge::
 	end
 
 Route4_Text_BrockIsCool::
-	.string "Have you met Brock, the gym leader\n"
-	.string "of Pewter City?\p"
-	.string "Brock is cool. He's not just tough.\n"
-	.string "People like and respect him.\p"
-	.string "I want to become a gym leader\n"
-	.string "like him.$"
+	.string "¿Conoces a Brock, el Líder del\n"
+	.string "Gimnasio de Ciudad Plateada?\p"
+	.string "Brock es genial. No solo es fuerte,\n"
+	.string "la gente lo quiere y lo respeta.\p"
+	.string "Quiero llegar a ser Líder de\n"
+	.string "Gimnasio como él.$"
 
 MtMoon_1F_EventScript_BaldingMan::
 	lock

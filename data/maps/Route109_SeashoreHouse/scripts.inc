@@ -102,81 +102,83 @@ Route109_SeashoreHouse_EventScript_TrainersNotCompleted::
 	end
 
 Route109_SeashoreHouse_Text_SeashoreHouseIntro:
-	.string "I'm the owner of the SEASHORE HOUSE.\n"
-	.string "But you can call me MR. SEA!\p"
-	.string "What I love above all is to see hot\n"
-	.string "Pokémon battles.\p"
-	.string "Let me see that your heart burns hot!\p"
-	.string "If you can defeat all the trainers\n"
-	.string "here, I'll reward your efforts.$"
+	.string "Soy el dueño de la CASA DE LA PLAYA,\n"
+	.string "¡pero puedes llamarme SR. MAR!\p"
+	.string "Lo que más me gusta en este mundo\n"
+	.string "es ver combates Pokémon ardientes.\p"
+	.string "¡Demuéstrame que tu corazón arde!\p"
+	.string "Si vences a todos los Entrenadores\n"
+	.string "de aquí, te daré una recompensa.$"
 
 Route109_SeashoreHouse_Text_ShowMeSomeHotMatches:
-	.string "Show me some hot matches!\p"
-	.string "I run this SEASHORE HOUSE just for\n"
-	.string "that reason alone!$"
+	.string "¡Enséñame combates bien ardientes!\p"
+	.string "¡Regento la CASA DE LA PLAYA\n"
+	.string "precisamente por eso!$"
 
 Route109_SeashoreHouse_Text_TakeTheseSodaPopBottles:
-	.string "You're scorching hot!\n"
-	.string "Those battles blazed!\l"
-	.string "I'm more than just satisfied!\p"
-	.string "As thanks for showing me your hot\n"
-	.string "streak, I want you to take these.\p"
-	.string "It's half a dozen bottles of SODA POP!$"
+	.string "¡Estás que echas chispas!\n"
+	.string "¡Qué combates más apasionantes!\l"
+	.string "¡Estoy más que satisfecho!\p"
+	.string "En agradecimiento por tu racha,\n"
+	.string "quiero que te quedes con esto.\p"
+	.string "¡Es media docena de REFRESCOS!$"
 
 Route109_SeashoreHouse_Text_BagFull:
-	.string "Oh, but hey, your Bag's jammed full.\n"
-	.string "I'll hang on to these for you.$"
+	.string "Vaya, pero si tienes la Mochila\n"
+	.string "llena. Te los guardo de momento.$"
 
 Route109_SeashoreHouse_Text_WantToBuySodaPop:
-	.string "Want to buy some SODA POP?\n"
-	.string "Pokémon love it!\p"
-	.string "Just ¥300 a bottle!\n"
-	.string "Buy some!$"
+	.string "¿Quieres comprar algún REFRESCO?\n"
+	.string "¡A los Pokémon les chifla!\p"
+	.string "¡Solo 300¥ la botella!\n"
+	.string "¡Llévate alguno!$"
 
 Route109_SeashoreHouse_Text_HereYouGo:
-	.string "Here you go!$"
+	.string "¡Aquí tienes!$"
 
 Route109_SeashoreHouse_Text_NotEnoughMoney:
-	.string "You don't have the money.$"
+	.string "No tienes suficiente dinero.$"
 
 Route109_SeashoreHouse_Text_ThatsTooBad:
-	.string "No?\n"
-	.string "That's too bad.$"
+	.string "¿No?\n"
+	.string "Qué lástima.$"
 
 Route109_SeashoreHouse_Text_DwayneIntro:
-	.string "If you're looking for a battle in the\n"
-	.string "SEASHORE HOUSE, you'll find no\l"
-	.string "hotter trainer than me, matey!$"
+	.string "Si buscas un combate en la CASA DE\n"
+	.string "LA PLAYA, no hallarás Entrenador\l"
+	.string "más ardiente que yo, ¡grumete!$"
 
 Route109_SeashoreHouse_Text_DwayneDefeated:
-	.string "That was a hot battle!\n"
-	.string "I can accept that loss, matey!$"
+	.string "¡Qué combate más ardiente!\n"
+	.string "¡Acepto la derrota, grumete!$"
 
 Route109_SeashoreHouse_Text_DwaynePostBattle:
-	.string "Whenever I'm in Slateport, I enjoy\n"
-	.string "hot battles and ice-cold SODA POP!$"
+	.string "Siempre que vengo a Ciudad Portual,\n"
+	.string "disfruto de combates ardientes y\l"
+	.string "un REFRESCO bien frío.$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
-	.string "Boring battles aren't worth the effort.\p"
-	.string "Fiery hot battles are what toughen up\n"
-	.string "trainers and Pokémon!$"
+	.string "Los combates aburridos no merecen\n"
+	.string "la pena.\p"
+	.string "¡Los combates apasionantes son los\n"
+	.string "que curten a Entrenadores y Pokémon!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
-	.string "That's hot!$"
+	.string "¡Qué calor!$"
 
 Route109_SeashoreHouse_Text_JohannaPostBattle:
-	.string "Whew, I'm all thirsty.\n"
-	.string "Maybe I'll have a SODA POP.$"
+	.string "Uf, qué sed me ha entrado.\n"
+	.string "Igual me tomo un REFRESCO.$"
 
 Route109_SeashoreHouse_Text_SimonIntro:
-	.string "I'm going to show you how great\n"
-	.string "my Pokémon are, but don't cry!$"
+	.string "Te voy a enseñar lo fuertes que\n"
+	.string "son mis Pokémon, ¡pero no llores!$"
 
 Route109_SeashoreHouse_Text_SimonDefeated:
-	.string "…I lost, but I won't cry…$"
+	.string "…He perdido, pero no lloraré…$"
 
 Route109_SeashoreHouse_Text_SimonPostBattle:
-	.string "If one of my Pokémon knew the move\n"
-	.string "for carrying me across water on its\l"
-	.string "back, I could get rid of this inner tube.$"
+	.string "Si alguno de mis Pokémon supiera\n"
+	.string "el movimiento para llevarme por el\l"
+	.string "agua, dejaría este flotador.$"
 

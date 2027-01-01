@@ -8,7 +8,7 @@ EternaCity_PokemonCenter_F2_EventScript_PtNpc1::
 	end
 
 EternaCity_PokemonCenter_F2_Text_PtNpc1::
-	.string "Multi Battles are the ultimate in\n"
-	.string "pulse-pounding action!\p"
-	.string "You won't know how exciting they are\n"
-	.string "until you've actually experienced one!$"
+	.string "¡Los Combates Múltiples son lo\n"
+	.string "máximo en emoción y adrenalina!\p"
+	.string "¡No sabrás lo apasionantes que son\n"
+	.string "hasta que pruebes uno!$"

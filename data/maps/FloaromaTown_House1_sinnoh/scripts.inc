@@ -7,15 +7,17 @@ FloaromaTown_House1_EventScript_PtNpc1::
 	end
 
 FloaromaTown_House1_Text_PtNpc1::
-	.string "Floaroma Town was a barren, desolate\n"
-	.string "hill long ago, avoided even by Pokémon.\p"
-	.string "People started planting flowers on it\n"
-	.string "because it was such a sad place.\p"
-	.string "But nothing would grow… People didn't\n"
-	.string "know what to do…\p"
-	.string "And then one day, someone expressed\n"
-	.string "thanks for the blessings of nature.\p"
-	.string "Then, the whole hill burst into bloom.$"
+	.string "Pueblo Aromaflor fue hace mucho una\n"
+	.string "colina árida que evitaban hasta\l"
+	.string "los Pokémon.\p"
+	.string "La gente empezó a plantar flores\n"
+	.string "porque era un lugar muy triste.\p"
+	.string "Pero nada crecía… La gente no\n"
+	.string "sabía qué hacer…\p"
+	.string "Hasta que un día, alguien dio las\n"
+	.string "gracias por los dones de la\l"
+	.string "naturaleza.\p"
+	.string "Y entonces toda la colina floreció.$"
 
 FloaromaTown_House1_EventScript_PtNpc2::
 	lock
@@ -27,9 +29,9 @@ FloaromaTown_House1_EventScript_PtNpc2::
 	end
 
 FloaromaTown_House1_Text_PtNpc2_Yes::
-	.string "Yes! You agreed!\p"
-	.string "Pokémon look so happy when they\n"
-	.string "pluck Berries off the trees!$"
+	.string "¡Sí! ¡Estás de acuerdo!\p"
+	.string "¡Los Pokémon parecen tan felices al\n"
+	.string "coger Bayas de los árboles!$"
 
 FloaromaTown_House1_EventScript_PtNpc2_No::
 	msgbox FloaromaTown_House1_Text_PtNpc2_No, MSGBOX_DEFAULT
@@ -37,11 +39,12 @@ FloaromaTown_House1_EventScript_PtNpc2_No::
 	end
 
 FloaromaTown_House1_Text_PtNpc2_No::
-	.string "Oh… I guess I just like weird things…$"
+	.string "Oh… Supongo que me gustan cosas\n"
+	.string "raras…$"
 
 FloaromaTown_House1_Text_PtNpc2::
-	.string "Do you think it's cute how Pokémon\n"
-	.string "pluck Berries?$"
+	.string "¿No te parece mono cómo recogen\n"
+	.string "Bayas los Pokémon?$"
 
 FloaromaTown_House1_EventScript_PtNpc3::
 	lock
@@ -54,7 +57,7 @@ FloaromaTown_House1_EventScript_PtNpc3::
 	end
 
 FloaromaTown_House1_Text_PtNpc3::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Rii?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Clefairy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Rii?$"
 
 FloaromaTown_House1_EventScript_TMGirl::
 	lock
@@ -70,9 +73,9 @@ FloaromaTown_House1_EventScript_TMGirl::
 	end
 
 FloaromaTown_House1_Text_TMGirlYes::
-	.string "Yay! Then you should have this!\n"
-	.string "Flying Pokémon love pecking at\l"
-	.string "berries!$"
+	.string "¡Bien! ¡Pues quédate con esto!\n"
+	.string "¡A los Pokémon voladores les encanta\l"
+	.string "picotear bayas!$"
 
 FloaromaTown_House1_EventScript_TMGirlNo::
 	msgbox FloaromaTown_House1_Text_TMGirlNo, MSGBOX_DEFAULT
@@ -80,12 +83,12 @@ FloaromaTown_House1_EventScript_TMGirlNo::
 	end
 
 FloaromaTown_House1_Text_TMGirlNo::
-	.string "Aww… Berries are the best,\n"
-	.string "though!$"
+	.string "Jo… ¡Pero si las bayas son lo\n"
+	.string "mejor!$"
 
 FloaromaTown_House1_Text_TMGirl::
-	.string "Do you like berries? I love them!\n"
-	.string "They're so sweet!$"
+	.string "¿Te gustan las bayas? ¡A mí me\n"
+	.string "encantan! ¡Son tan dulces!$"
 
 FloaromaTown_House1_EventScript_TMGirlAfter::
 	msgbox FloaromaTown_House1_Text_TMGirlAfter, MSGBOX_DEFAULT
@@ -93,5 +96,5 @@ FloaromaTown_House1_EventScript_TMGirlAfter::
 	end
 
 FloaromaTown_House1_Text_TMGirlAfter::
-	.string "Plant berries and they'll grow\n"
-	.string "into big berry trees!$"
+	.string "¡Planta bayas y crecerán grandes\n"
+	.string "árboles de bayas!$"

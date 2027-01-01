@@ -8,19 +8,19 @@ Route212_North_EventScript_Jason::
 	end
 
 Route212_North_Text_JasonPost::
-	.string "Oh, no. My Pokémon is worn out.\p"
-	.string "I'd better let it sleep it off in the\n"
-	.string "bed I had sent from overseas.$"
+	.string "Ay, no. Mi Pokémon está agotado.\p"
+	.string "Será mejor que descanse en la cama\n"
+	.string "que mandé traer del extranjero.$"
 
 Route212_North_Text_JasonDefeat::
-	.string "What? Over already? Well, that's fine.\p"
-	.string "Rich people like me don't fight.$"
+	.string "¿Qué? ¿Ya se acabó? Bueno, da igual.\p"
+	.string "Los ricos como yo no peleamos.$"
 
 Route212_North_Text_JasonIntro::
-	.string "My Pokémon sleeps in a bed I got from\n"
-	.string "overseas.\p"
-	.string "I'm very well off, if you haven't\n"
-	.string "noticed!$"
+	.string "Mi Pokémon duerme en una cama traída\n"
+	.string "del extranjero.\p"
+	.string "¡Tengo mucho dinero, por si no lo\n"
+	.string "habías notado!$"
 
 Route212_North_EventScript_Melissa::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_7_SINNOH, Route212_North_Text_MelissaIntro, Route212_North_Text_MelissaDefeat
@@ -30,8 +30,8 @@ Route212_North_EventScript_Melissa::
 	end
 
 Route212_North_Text_MelissaPost::
-	.string "You… You must have one fantastic\n"
-	.string "teacher to be so good.$"
+	.string "Tú… Debes de tener un maestro\n"
+	.string "fantástico para ser tan bueno.$"
 
 Route212_North_EventScript_Melissa_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_AQUA_HIDEOUT_7_SINNOH, Route212_North_Text_MelissaIntro, Route212_North_Text_MelissaDefeat
@@ -39,11 +39,11 @@ Route212_North_EventScript_Melissa_Rematch::
 	end
 
 Route212_North_Text_MelissaDefeat::
-	.string "Oh! How terrible of you…$"
+	.string "¡Oh! Qué crueldad la tuya…$"
 
 Route212_North_Text_MelissaIntro::
-	.string "I'd like to begin now. Are you quite\n"
-	.string "prepared?$"
+	.string "Me gustaría empezar ya. ¿Estás\n"
+	.string "preparado?$"
 
 Route212_North_EventScript_Jeremy::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_8_SINNOH, Route212_North_Text_JeremyIntro, Route212_North_Text_JeremyDefeat
@@ -53,10 +53,10 @@ Route212_North_EventScript_Jeremy::
 	end
 
 Route212_North_Text_JeremyPost::
-	.string "Hahaha! I was invited by the master of\n"
-	.string "the Pokémon Mansion.\p"
-	.string "He's promised to show me through his\n"
-	.string "prized garden of Pokémon.$"
+	.string "¡Jajaja! Me ha invitado el dueño de\n"
+	.string "la Mansión Pokémon.\p"
+	.string "Me prometió enseñarme su preciado\n"
+	.string "jardín lleno de Pokémon.$"
 
 Route212_North_EventScript_Jeremy_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_AQUA_HIDEOUT_8_SINNOH, Route212_North_Text_JeremyIntro, Route212_North_Text_JeremyDefeat
@@ -64,12 +64,12 @@ Route212_North_EventScript_Jeremy_Rematch::
 	end
 
 Route212_North_Text_JeremyDefeat::
-	.string "Bravo! Your technique is impeccable\n"
-	.string "for someone so young.$"
+	.string "¡Bravo! Tu técnica es impecable\n"
+	.string "para alguien tan joven.$"
 
 Route212_North_Text_JeremyIntro::
-	.string "If it pleases you, may I challenge you\n"
-	.string "to a battle?$"
+	.string "Si no es molestia, ¿me permites\n"
+	.string "retarte a un combate?$"
 
 Route212_North_EventScript_Reina::
 	trainerbattle_single TRAINER_DREW_SINNOH, Route212_North_Text_ReinaIntro, Route212_North_Text_ReinaDefeat
@@ -79,8 +79,8 @@ Route212_North_EventScript_Reina::
 	end
 
 Route212_North_Text_ReinaPost::
-	.string "Usually, I'll have matches with\n"
-	.string "members of my social club.$"
+	.string "Normalmente combato con los socios\n"
+	.string "de mi club social.$"
 
 Route212_North_EventScript_Reina_Rematch::
 	trainerbattle_rematch TRAINER_DREW_SINNOH, Route212_North_Text_ReinaIntro, Route212_North_Text_ReinaDefeat
@@ -88,13 +88,12 @@ Route212_North_EventScript_Reina_Rematch::
 	end
 
 Route212_North_Text_ReinaDefeat::
-	.string "Oh, dear… That wasn't anything like\n"
-	.string "battling with my friends.$"
+	.string "Ay, madre… Esto no se parece nada\n"
+	.string "a combatir con mis amigas.$"
 
 Route212_North_Text_ReinaIntro::
-	.string "I've never battled a young trainer\n"
-	.string "like yourself. It's quite nerve\l"
-	.string "wracking.$"
+	.string "Nunca había combatido contra alguien\n"
+	.string "tan joven. Me pone muy nerviosa.$"
 
 Route212_North_EventScript_Bobby::
 	trainerbattle_single TRAINER_BEAU_SINNOH, Route212_North_Text_BobbyIntro, Route212_North_Text_BobbyDefeat
@@ -102,16 +101,16 @@ Route212_North_EventScript_Bobby::
 	end
 
 Route212_North_Text_BobbyPost::
-	.string "Out so late? Does your mother know\n"
-	.string "you're out so late?$"
+	.string "¿A estas horas por ahí? ¿Sabe tu\n"
+	.string "madre que sales tan tarde?$"
 
 Route212_North_Text_BobbyDefeat::
-	.string "You've got tough partners with you.\n"
-	.string "Carry on, citizen. Carry on.$"
+	.string "Llevas unos compañeros muy fuertes.\n"
+	.string "Continúa, ciudadano. Continúa.$"
 
 Route212_North_Text_BobbyIntro::
-	.string "Hold it right there, citizen! Walking\n"
-	.string "around at night is unsafe!$"
+	.string "¡Alto ahí, ciudadano! ¡Caminar de\n"
+	.string "noche no es seguro!$"
 
 Route212_North_EventScript_Alex::
 	trainerbattle_single TRAINER_LARRY_SINNOH, Route212_North_Text_AlexIntro, Route212_North_Text_AlexDefeat
@@ -119,16 +118,16 @@ Route212_North_EventScript_Alex::
 	end
 
 Route212_North_Text_AlexPost::
-	.string "Don't go hanging out with any\n"
-	.string "shady-looking characters! You hear?$"
+	.string "¡No te juntes con gente de aspecto\n"
+	.string "sospechoso! ¿Me oyes?$"
 
 Route212_North_Text_AlexDefeat::
-	.string "Now, just hold on. I didn't say that\n"
-	.string "you were shady looking!$"
+	.string "¡Un momento! ¡Yo no he dicho que\n"
+	.string "tuvieras pinta sospechosa!$"
 
 Route212_North_Text_AlexIntro::
-	.string "I'm keeping my eyes open for crime.\n"
-	.string "Anyone arousing suspicion here?$"
+	.string "Vigilo que no se cometan delitos.\n"
+	.string "¿Ves a alguien sospechoso por aquí?$"
 
 Route212_North_EventScript_Dylan::
 	trainerbattle_single TRAINER_SHANE_SINNOH, Route212_North_Text_DylanIntro, Route212_North_Text_DylanDefeat
@@ -136,16 +135,16 @@ Route212_North_EventScript_Dylan::
 	end
 
 Route212_North_Text_DylanPost::
-	.string "Oops, I'd better get back to my beat\n"
-	.string "before the boss radios me…$"
+	.string "Uy, mejor vuelvo a mi ronda antes\n"
+	.string "de que me llame el jefe por radio…$"
 
 Route212_North_Text_DylanDefeat::
-	.string "I need to explain, all right? It was\n"
-	.string "too dark and hard to see.$"
+	.string "¿Puedo explicarme, vale? Estaba\n"
+	.string "muy oscuro y casi no se veía.$"
 
 Route212_North_Text_DylanIntro::
-	.string "Let's enjoy a fierce battle in the\n"
-	.string "chilly night winds! Brrrr! Refreshing!$"
+	.string "¡Disfrutemos de un intenso combate\n"
+	.string "con este frío nocturno! ¡Qué fresco!$"
 
 Route212_North_EventScript_Caleb::
 	trainerbattle_single TRAINER_JUSTIN_SINNOH, Route212_North_Text_CalebIntro, Route212_North_Text_CalebDefeat
@@ -153,38 +152,37 @@ Route212_North_EventScript_Caleb::
 	end
 
 Route212_North_Text_CalebPost::
-	.string "Your toughness is too much! I'm in\n"
-	.string "serious trouble!$"
+	.string "¡Eres demasiado fuerte! ¡Estoy en\n"
+	.string "un buen lío!$"
 
 Route212_North_Text_CalebDefeat::
-	.string "Big trouble! Officer in need of\n"
-	.string "assistance!$"
+	.string "¡Menudo problema! ¡Agente necesita\n"
+	.string "refuerzos!$"
 
 Route212_North_Text_CalebIntro::
-	.string "Whether there are problems or not, or\n"
-	.string "if crimes have been committed or not,\l"
-	.string "I still go out on patrol.$"
+	.string "Haya problemas o no, o se hayan\n"
+	.string "cometido delitos o no, yo salgo\l"
+	.string "a patrullar igualmente.$"
 
 Route212_North_EventScript_PtNpc1::
 	msgbox Route212_North_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route212_North_Text_PtNpc1::
-	.string "Mr. Backlot in the Pokémon Mansion\n"
-	.string "looks forward to seeing visitors.\p"
-	.string "He must be able to wait around\n"
-	.string "because he wants to brag about\l"
-	.string "something.$"
+	.string "El Sr. Fortuny, de la Mansión\n"
+	.string "Pokémon, espera recibir visitas.\p"
+	.string "Seguro que puede esperar tanto\n"
+	.string "porque quiere presumir de algo.$"
 
 Route212_North_EventScript_PtNpc2::
 	msgbox Route212_North_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route212_North_Text_PtNpc2::
-	.string "There are good trees that you can\n"
-	.string "smear with HONEY, and some you can't.\p"
-	.string "If you want to lure rare Pokémon, you\n"
-	.string "have to find an attractive tree.$"
+	.string "Hay árboles buenos que puedes untar\n"
+	.string "con MIEL y otros que no.\p"
+	.string "Si quieres atraer Pokémon raros,\n"
+	.string "tienes que buscar un buen árbol.$"
 
 Route212_North_EventScript_SNHoneyTree::
 	lock
@@ -228,20 +226,21 @@ Route212_North_EventScript_PtSign1::
 	end
 
 Route212_North_Text_PtSign1::
-	.string "Rt. 212 Hearthome City$"
+	.string "Ruta 212 - Ciudad Corazón$"
 
 Route212_North_EventScript_PtSign2::
 	msgbox Route212_North_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route212_North_Text_PtSign2::
-	.string "POKéMON Mansion Please Visit for\n"
-	.string "POKéMON Viewings$"
+	.string "Mansión POKéMON\n"
+	.string "¡Ven a contemplar nuestros POKéMON!$"
 
 Route212_North_EventScript_PtSign3::
 	msgbox Route212_North_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route212_North_Text_PtSign3::
-	.string "TRAINER Tips The items in the Bag can\n"
-	.string "be reorganized by pressing SELECT.$"
+	.string "Consejos para ENTRENADORES:\n"
+	.string "Pulsa SELECT para ordenar objetos\l"
+	.string "de la Mochila.$"

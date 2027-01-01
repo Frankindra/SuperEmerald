@@ -343,90 +343,91 @@ PewterCity_EventScript_CitySign::
 	end
 
 Text_DreamEaterTeach::
-	.string "Yawn!\n"
-	.string "I must have dozed off in the sun.\p"
-	.string "I had this weird dream about\n"
-	.string "a Drowzee eating my dream.\p"
-	.string "And…\n"
-	.string "I learned how to eat dreams…\p"
-	.string "Oogh, this is too spooky!\p"
-	.string "Let me teach it to a Pokémon so\n"
-	.string "I can forget about it!$"
+	.string "¡Bostezo!\n"
+	.string "Me debo de haber quedado dormido\n"
+	.string "al sol.\p"
+	.string "Tuve un sueño rarísimo en el que\n"
+	.string "un Drowzee se comía mi sueño.\p"
+	.string "Y…\n"
+	.string "aprendí a comer sueños…\p"
+	.string "¡Uf, qué mal rollo da esto!\p"
+	.string "¡Deja que se lo enseñe a un Pokémon\n"
+	.string "para poder olvidarlo!$"
 
 Text_DreamEaterDeclined::
-	.string "…Snore…$"
+	.string "… Ronquido…$"
 
 Text_DreamEaterWhichMon::
-	.string "Which Pokémon wants to learn\n"
-	.string "DREAM EATER?$"
+	.string "¿Qué Pokémon quiere aprender\n"
+	.string "COMESUEÑOS?$"
 
 Text_DreamEaterTaught::
-	.string "…ZZZ…\n"
-	.string "I…can't eat…anymore…$"
+	.string "… ZZZ…\n"
+	.string "Ya… no puedo comer… más…$"
 
 PewterCity_Text_ClefairyCameFromMoon::
-	.string "Clefairy came from the moon.\n"
-	.string "That's what the rumor is.\p"
-	.string "They appeared after MOON STONES\n"
-	.string "fell on Mt. Moon.$"
+	.string "Clefairy vino de la luna.\n"
+	.string "Eso es lo que se rumorea.\p"
+	.string "Aparecieron después de que cayeran\n"
+	.string "PIEDRAS LUNARES en el Mt. Moon.$"
 
 PewterCity_Text_BrockOnlySeriousTrainerHere::
-	.string "There aren't many serious Pokémon\n"
-	.string "trainers here.\p"
-	.string "They're all like BUG CATCHERS,\n"
-	.string "you know, just hobbyists.\p"
-	.string "But Pewter GYM's Brock isn't like\n"
-	.string "that, not one bit.$"
+	.string "Aquí no hay muchos Entrenadores\n"
+	.string "Pokémon serios.\p"
+	.string "Son casi todos CAZABICHOS, ya\n"
+	.string "sabes, simples aficionados.\p"
+	.string "Pero Brock, el del GIMNASIO de\n"
+	.string "Plateada, no es así en absoluto.$"
 
 PewterCity_Text_DidYouCheckOutMuseum::
-	.string "Did you check out the MUSEUM?$"
+	.string "¿Has visitado ya el MUSEO?$"
 
 PewterCity_Text_WerentThoseFossilsAmazing::
-	.string "Weren't those fossils from Mt. Moon\n"
-	.string "amazing?$"
+	.string "¿A que eran alucinantes esos\n"
+	.string "fósiles del Mt. Moon?$"
 
 PewterCity_Text_ReallyYouHaveToGo::
-	.string "Really?\n"
-	.string "You absolutely have to go!$"
+	.string "¿En serio?\n"
+	.string "¡Pues tienes que ir sin falta!$"
 
 PewterCity_Text_ThisIsTheMuseum::
-	.string "This is it, the MUSEUM.\p"
-	.string "You have to pay to get in, but it's\n"
-	.string "worth it. See you around!$"
+	.string "Esto es el MUSEO.\p"
+	.string "Hay que pagar entrada, pero merece\n"
+	.string "la pena. ¡Hasta otra!$"
 
 PewterCity_Text_DoYouKnowWhatImDoing::
-	.string "Psssst!\n"
-	.string "Do you know what I'm doing?$"
+	.string "¡Pssst!\n"
+	.string "¿Sabes lo que estoy haciendo?$"
 
 PewterCity_Text_ThatsRightItsHardWork::
-	.string "That's right!\n"
-	.string "It's hard work!$"
+	.string "¡Exacto!\n"
+	.string "¡Es un trabajo duro!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut::
-	.string "I'm spraying REPEL to keep wild\n"
-	.string "Pokémon out of my garden!$"
+	.string "¡Estoy echando REPELENTE para que\n"
+	.string "no entren Pokémon salvajes al jardín!$"
 
 PewterCity_Text_TrainerTipsEarningEXP::
-	.string "TRAINER TIPS\p"
-	.string "All POKéMON that appear in battle,\n"
-	.string "however briefly, earn EXP Points.$"
+	.string "CONSEJOS PARA ENTRENADORES\p"
+	.string "Todos los POKéMON que participen en\n"
+	.string "un combate ganarán Puntos EXP.$"
 
 PewterCity_Text_CallPoliceIfInfoOnThieves::
-	.string "NOTICE!\p"
-	.string "Thieves have been stealing POKéMON\n"
-	.string "fossils from Mt. Moon.\p"
-	.string "Please call the Pewter POLICE if\n"
-	.string "you have any information.$"
+	.string "¡AVISO!\p"
+	.string "Unos ladrones están robando fósiles\n"
+	.string "POKéMON del Mt. Moon.\p"
+	.string "Si tiene alguna pista, avise a la\n"
+	.string "POLICÍA de Ciudad Plateada.$"
 
 PewterCity_Text_MuseumOfScience::
-	.string "Pewter Museum OF SCIENCE$"
+	.string "MUSEO DE LA CIENCIA de Plateada$"
 
 PewterCity_Text_GymSign::
-	.string "Pewter City POKéMON GYM\n"
-	.string "Leader: Brock\l"
-	.string "The Rock-Solid POKéMON TRAINER!$"
+	.string "GIMNASIO POKéMON de Ciudad Plateada\n"
+	.string "Líder: Brock\l"
+	.string "¡El ENTRENADOR duro como una roca!$"
 
 PewterCity_Text_CitySign::
-	.string "Pewter City\n"
-	.string "A Stone Gray City$"
+	.string "Ciudad Plateada\n"
+	.string "Una ciudad gris como la piedra$"
 

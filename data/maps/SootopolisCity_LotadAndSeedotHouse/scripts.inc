@@ -104,99 +104,100 @@ SootopolisCity_LotadAndSeedotHouse_EventScript_LotadSizeRecord::
 	end
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigSeedot:
-	.string "Do you know the Pokémon Seedot?\n"
-	.string "It's hardly ever seen in Sootopolis.\p"
-	.string "Anyway, I love big Seedot.\n"
-	.string "The bigger the better.\p"
-	.string "But my younger brother, he says that\n"
-	.string "Lotad is bigger.\p"
-	.string "That's silly.\n"
-	.string "Seedot has to be bigger than that!\p"
-	.string "Huh? Do you have a Seedot with you?\n"
-	.string "P-p-please, show me!$"
+	.string "¿Conoces al Pokémon Seedot?\n"
+	.string "En Arrecípolis casi nunca se ve.\p"
+	.string "El caso es que me chiflan los Seedot\n"
+	.string "grandes. Cuanto más grandes, mejor.\p"
+	.string "Pero mi hermano pequeño dice que\n"
+	.string "Lotad es más grande.\p"
+	.string "Qué tontería.\n"
+	.string "¡Seedot tiene que ser mayor!\p"
+	.string "¿Eh? ¿Llevas un Seedot contigo?\n"
+	.string "¡P-p-por favor, enséñamelo!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_GoshMightBeBiggerThanLotad:
-	.string "{STR_VAR_2}!\n"
-	.string "Oh, my gosh, this is a big one!\p"
-	.string "It might even beat the big Lotad\n"
-	.string "my younger brother saw!\p"
-	.string "Thanks for showing me.\n"
-	.string "This is my thanks!$"
+	.string "¡{STR_VAR_2}!\n"
+	.string "¡Madre mía, qué pedazo de ejemplar!\p"
+	.string "¡Puede que supere al gran Lotad\n"
+	.string "que vio mi hermano pequeño!\p"
+	.string "Gracias por enseñármelo.\n"
+	.string "¡Acepta esto como agradecimiento!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion1:
-	.string "{PLAYER} received a POTION.$"
+	.string "{PLAYER} recibió una POCIÓN.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull1:
-	.string "Hunh?\n"
-	.string "Your Bag is crammed full.$"
+	.string "¿Eh?\n"
+	.string "Tienes la Mochila hasta los topes.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerSeedot:
-	.string "{STR_VAR_2}, is it?\p"
-	.string "Hmm… I've seen a bigger Seedot\n"
-	.string "than this one.$"
+	.string "¿{STR_VAR_2}, dices?\p"
+	.string "Mmm… He visto Seedot más grandes\n"
+	.string "que este.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotSeedot:
-	.string "Oh, now this is quite something…\n"
-	.string "But it's not a Seedot!$"
+	.string "Vaya, sí que llama la atención…\n"
+	.string "¡Pero esto no es un Seedot!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigSeedot:
-	.string "You don't have a big Seedot?\n"
-	.string "That's too bad…\p"
-	.string "If you get a big Seedot, please\n"
-	.string "come show me.$"
+	.string "¿No tienes un Seedot grande?\n"
+	.string "Qué lástima…\p"
+	.string "Si consigues un Seedot grande,\n"
+	.string "ven a enseñármelo, por favor.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestSeedotInHistory:
-	.string "The biggest Seedot in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3} giant!\p"
-	.string "A Seedot bigger than a Lotad\n"
-	.string "always wanted!$"
+	.string "¡El mayor Seedot de la historia!\n"
+	.string "¡El gigante de {STR_VAR_3} de {STR_VAR_2}!\p"
+	.string "¡Un Seedot mayor que un Lotad,\n"
+	.string "como siempre quise ver!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_PleaseShowMeBigLotad:
-	.string "Do you know the Pokémon Lotad?\n"
-	.string "It's rarely seen in Sootopolis.\p"
-	.string "I love, I mean love, big Lotad!\p"
-	.string "My big brother says that Seedot is\n"
-	.string "bigger.\p"
-	.string "But that's wrong! Everyone knows that\n"
-	.string "Lotad is a lot bigger.\p"
-	.string "Hunh? Do you have a Lotad?\n"
-	.string "P-p-please show me!$"
+	.string "¿Conoces al Pokémon Lotad?\n"
+	.string "Casi nunca se ve por Arrecípolis.\p"
+	.string "¡Me encantan los Lotad grandes,\n"
+	.string "pero muchísimo!\p"
+	.string "Mi hermano mayor dice que Seedot\n"
+	.string "es más grande.\p"
+	.string "¡Pero se equivoca! Todo el mundo\n"
+	.string "sabe que Lotad es mucho mayor.\p"
+	.string "¿Eh? ¿Tienes un Lotad?\n"
+	.string "¡P-p-por favor, enséñamelo!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_WowMightBeBiggerThanSeedot:
-	.string "{STR_VAR_2}!\n"
-	.string "Wow, that is big!\p"
-	.string "It might be even bigger than the huge\n"
-	.string "Seedot my big brother saw.\p"
-	.string "Thanks for showing me!\n"
-	.string "This is my thanks!$"
+	.string "¡{STR_VAR_2}!\n"
+	.string "¡Hala, sí que es grande!\p"
+	.string "Puede que sea aún mayor que el\n"
+	.string "enorme Seedot que vio mi hermano.\p"
+	.string "¡Gracias por enseñármelo!\n"
+	.string "¡Toma esto en agradecimiento!$"
 
 @ Unused
 SootopolisCity_LotadAndSeedotHouse_Text_ReceivedPotion2:
-	.string "{PLAYER} received a POTION.$"
+	.string "{PLAYER} recibió una POCIÓN.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BagCrammedFull2:
-	.string "Hunh?\n"
-	.string "Your Bag is crammed full.$"
+	.string "¿Eh?\n"
+	.string "Tienes la Mochila hasta los topes.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeenBiggerLotad:
-	.string "{STR_VAR_2}?\p"
-	.string "Hmm… I've seen a bigger Lotad\n"
-	.string "than this one here.$"
+	.string "¿{STR_VAR_2}?\p"
+	.string "Mmm… He visto Lotad más grandes\n"
+	.string "que este de aquí.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_ThatsNotLotad:
-	.string "Well, isn't this something!\n"
-	.string "But it's no Lotad!$"
+	.string "¡Vaya, pues sí que es curioso!\n"
+	.string "¡Pero no es un Lotad!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_DontHaveBigLotad:
-	.string "Don't you have a big Lotad?\n"
-	.string "How disappointing…\p"
-	.string "If you get a big Lotad, please\n"
-	.string "come show me!$"
+	.string "¿No tienes un Lotad grande?\n"
+	.string "Qué decepción…\p"
+	.string "Si consigues un Lotad grande,\n"
+	.string "¡ven a enseñármelo, por favor!$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_BiggestLotadInHistory:
-	.string "The biggest Lotad in history!\n"
-	.string "{STR_VAR_2}'s {STR_VAR_3} colossus!\p"
-	.string "A Lotad bigger than a Seedot\n"
-	.string "always wanted!$"
+	.string "¡El mayor Lotad de la historia!\n"
+	.string "¡El coloso de {STR_VAR_3} de {STR_VAR_2}!\p"
+	.string "¡Un Lotad mayor que un Seedot,\n"
+	.string "como siempre quise ver!$"
 

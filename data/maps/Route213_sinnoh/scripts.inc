@@ -7,16 +7,16 @@ Route213_EventScript_Sheltin::
 	end
 
 Route213_Text_SheltinPost::
-	.string "When you're out at sea, Water-type\n"
-	.string "Pokémon look more lively.$"
+	.string "En alta mar, los Pokémon de tipo\n"
+	.string "Agua parecen más animados.$"
 
 Route213_Text_SheltinDefeat::
-	.string "I lost at sea! But I swim here the\n"
-	.string "whole year round!$"
+	.string "¡He perdido en el mar! ¡Pero nado\n"
+	.string "aquí durante todo el año!$"
 
 Route213_Text_SheltinIntro::
-	.string "I swim the whole year round. I'm not\n"
-	.string "losing a battle at sea!$"
+	.string "Nado aquí todo el año. ¡No pienso\n"
+	.string "perder un combate en el mar!$"
 
 Route213_EventScript_Evan::
 	trainerbattle_single TRAINER_GEORGIA_SINNOH, Route213_Text_EvanIntro, Route213_Text_EvanDefeat
@@ -24,17 +24,18 @@ Route213_EventScript_Evan::
 	end
 
 Route213_Text_EvanPost::
-	.string "Look at my lips… They're the color of\n"
-	.string "prunes!$"
+	.string "Mírame los labios… ¡Tienen color\n"
+	.string "de ciruela pasa!$"
 
 Route213_Text_EvanDefeat::
-	.string "The chill of the sea, and the coldness\n"
-	.string "of defeat…\p"
-	.string "It's a double whammy.$"
+	.string "El frío del mar y la frialdad de\n"
+	.string "la derrota…\p"
+	.string "Menudo golpe doble.$"
 
 Route213_Text_EvanIntro::
-	.string "Brr… I'm starting to get chilly. I\n"
-	.string "could use a win to get warmed up.$"
+	.string "Brr… Empiezo a tener frío. Me\n"
+	.string "vendría bien ganar para entrar en\l"
+	.string "calor.$"
 
 Route213_EventScript_Mary::
 	trainerbattle_single TRAINER_KATE_AND_JOY_SINNOH, Route213_Text_MaryIntro, Route213_Text_MaryDefeat
@@ -42,16 +43,17 @@ Route213_EventScript_Mary::
 	end
 
 Route213_Text_MaryPost::
-	.string "There aren't many sea routes that you\n"
-	.string "can swim in Sinnoh.\p"
-	.string "It makes me want to take a vacation in\n"
-	.string "the Hoenn region.$"
+	.string "No hay muchas rutas marítimas donde\n"
+	.string "nadar en Sinnoh.\p"
+	.string "Me entran ganas de irme de\n"
+	.string "vacaciones a la región de Hoenn.$"
 
 Route213_Text_MaryDefeat::
-	.string "What's saltier? My tears or the sea…$"
+	.string "¿Qué es más salado? ¿Mis lágrimas\n"
+	.string "o el mar?$"
 
 Route213_Text_MaryIntro::
-	.string "Hello, there! Aren't you going to swim?$"
+	.string "¡Hola! ¿No vas a darte un baño?$"
 
 Route213_EventScript_Haley::
 	trainerbattle_single TRAINER_VICTOR_SINNOH, Route213_Text_HaleyIntro, Route213_Text_HaleyDefeat
@@ -59,15 +61,15 @@ Route213_EventScript_Haley::
 	end
 
 Route213_Text_HaleyPost::
-	.string "Maybe I should switch to surfing,\n"
-	.string "too…$"
+	.string "Quizá debería pasarme también a\n"
+	.string "hacer surf…$"
 
 Route213_Text_HaleyDefeat::
-	.string "You sure schooled me there.$"
+	.string "Me has dado toda una lección.$"
 
 Route213_Text_HaleyIntro::
-	.string "Hi, wave-riding trainer! How about a\n"
-	.string "battle on the sea?$"
+	.string "¡Hola, Entrenador sobre las olas!\n"
+	.string "¿Qué tal un combate en el mar?$"
 
 Route213_EventScript_Jared::
 	trainerbattle_single TRAINER_COLTON_SINNOH, Route213_Text_JaredIntro, Route213_Text_JaredDefeat
@@ -77,8 +79,8 @@ Route213_EventScript_Jared::
 	end
 
 Route213_Text_JaredPost::
-	.string "Mom blew up my inflatable tube for me.\n"
-	.string "I ran out of breath just opening it!$"
+	.string "Mamá me hinchó el flotador.\n"
+	.string "¡Me quedé sin aire solo al abrirlo!$"
 
 Route213_EventScript_Jared_Rematch::
 	trainerbattle_rematch TRAINER_COLTON_SINNOH, Route213_Text_JaredIntro, Route213_Text_JaredDefeat
@@ -86,12 +88,12 @@ Route213_EventScript_Jared_Rematch::
 	end
 
 Route213_Text_JaredDefeat::
-	.string "It's not easy trying to move holding\n"
-	.string "on to this inflatable tube.$"
+	.string "No es fácil intentar moverse\n"
+	.string "agarrado a este flotador.$"
 
 Route213_Text_JaredIntro::
-	.string "Isn't this nice? I love my inflatable\n"
-	.string "tube!$"
+	.string "¿A que está genial? ¡Me encanta\n"
+	.string "mi flotador!$"
 
 Route213_EventScript_Chelsea::
 	trainerbattle_single TRAINER_VICTORIA_SINNOH, Route213_Text_ChelseaIntro, Route213_Text_ChelseaDefeat
@@ -101,8 +103,8 @@ Route213_EventScript_Chelsea::
 	end
 
 Route213_Text_ChelseaPost::
-	.string "That cloud looks like giant ice cream!\n"
-	.string "I bet it tastes yummy!$"
+	.string "¡Esa nube parece un helado gigante!\n"
+	.string "¡Seguro que está riquísima!$"
 
 Route213_EventScript_Chelsea_Rematch::
 	trainerbattle_rematch TRAINER_VICTORIA_SINNOH, Route213_Text_ChelseaIntro, Route213_Text_ChelseaDefeat
@@ -110,10 +112,10 @@ Route213_EventScript_Chelsea_Rematch::
 	end
 
 Route213_Text_ChelseaDefeat::
-	.string "Losing made me all hungry now.$"
+	.string "Perder me ha dado un hambre…$"
 
 Route213_Text_ChelseaIntro::
-	.string "Ehehe… I can battle, too!$"
+	.string "Je, je… ¡Yo también sé combatir!$"
 
 Route213_EventScript_Cyndy::
 	trainerbattle_single TRAINER_VANESSA_SINNOH, Route213_Text_CyndyIntro, Route213_Text_CyndyDefeat
@@ -123,8 +125,8 @@ Route213_EventScript_Cyndy::
 	end
 
 Route213_Text_CyndyPost::
-	.string "You're so much more of a trainer than\n"
-	.string "you look!$"
+	.string "¡Eres mucho mejor Entrenador de lo\n"
+	.string "que pareces!$"
 
 Route213_EventScript_Cyndy_Rematch::
 	trainerbattle_rematch TRAINER_VANESSA_SINNOH, Route213_Text_CyndyIntro, Route213_Text_CyndyDefeat
@@ -132,12 +134,12 @@ Route213_EventScript_Cyndy_Rematch::
 	end
 
 Route213_Text_CyndyDefeat::
-	.string "Oh, my gosh! You attack that\n"
-	.string "savagely?$"
+	.string "¡Madre mía! ¿Atacas así de\n"
+	.string "salvajemente?$"
 
 Route213_Text_CyndyIntro::
-	.string "Let me demonstrate my technique. It's\n"
-	.string "how this grown-up battles.$"
+	.string "Déjame mostrarte mi técnica. Así\n"
+	.string "combate esta adulta.$"
 
 Route213_EventScript_Kenneth::
 	trainerbattle_single TRAINER_VICKY_SINNOH, Route213_Text_KennethIntro, Route213_Text_KennethDefeat
@@ -145,18 +147,18 @@ Route213_EventScript_Kenneth::
 	end
 
 Route213_Text_KennethPost::
-	.string "Go on. Don't be shy about going up to\n"
-	.string "people to hear what they have to\l"
-	.string "say…\p"
-	.string "Just don't you talk to me.$"
+	.string "Anda, no te cortes en acercarte a\n"
+	.string "la gente para oír lo que tienen\l"
+	.string "que decir…\p"
+	.string "Pero a mí no me hables.$"
 
 Route213_Text_KennethDefeat::
-	.string "You need to have more respect for a\n"
-	.string "grown-up…$"
+	.string "Tendrías que respetar más a los\n"
+	.string "mayores…$"
 
 Route213_Text_KennethIntro::
-	.string "Waah! Now! Just now! I was just about\n"
-	.string "to reel it in!$"
+	.string "¡Aaah! ¡Ahora! ¡Justo ahora!\n"
+	.string "¡Estaba a punto de sacarlo!$"
 
 Route213_EventScript_Paul::
 	trainerbattle_single TRAINER_QUINCY_SINNOH, Route213_Text_PaulIntro, Route213_Text_PaulDefeat
@@ -164,47 +166,47 @@ Route213_EventScript_Paul::
 	end
 
 Route213_Text_PaulPost::
-	.string "Maybe I'll go work out down at the\n"
-	.string "restaurant again.\p"
-	.string "That place gets different people in\n"
-	.string "every day, and they all like battles.$"
+	.string "Igual vuelvo a entrenarme otra vez\n"
+	.string "en el restaurante.\p"
+	.string "Allí va gente distinta cada día y a\n"
+	.string "todos les gustan los combates.$"
 
 Route213_Text_PaulDefeat::
-	.string "You're good, pip-squeak!$"
+	.string "¡Qué fuerza tienes, renacuajo!$"
 
 Route213_Text_PaulIntro::
-	.string "Traveling alone, are you? That's\n"
-	.string "impressive! How about we battle?$"
+	.string "¿Viajas a solas? ¡Qué mérito!\n"
+	.string "¿Qué tal si libramos un combate?$"
 
 Route213_EventScript_PtNpc1::
 	msgbox Route213_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route213_Text_PtNpc1::
-	.string "There's a fancy hotel in a fancy place\n"
-	.string "with a fancy restaurant.\p"
-	.string "The fancy restaurant's filled with\n"
-	.string "fancy people who think of themselves\l"
-	.string "as being too fancy to battle alone.$"
+	.string "Hay un hotel lujoso en un sitio\n"
+	.string "lujoso con un restaurante lujoso.\p"
+	.string "El restaurante lujoso está lleno\n"
+	.string "de gente estirada que se cree\l"
+	.string "demasiado fina para luchar sola.$"
 
 Route213_EventScript_PtNpc2::
 	msgbox Route213_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route213_Text_PtNpc2::
-	.string "I'd rather be in a pool than the sea.\p"
-	.string "The salty tang of the sea tastes like\n"
-	.string "my tears after a hard day at work…$"
+	.string "Prefiero la piscina al mar.\p"
+	.string "El sabor salado del mar me recuerda\n"
+	.string "a mis lágrimas tras trabajar duro…$"
 
 Route213_EventScript_PtNpc3::
 	msgbox Route213_Text_PtNpc3, MSGBOX_NPC
 	end
 
 Route213_Text_PtNpc3::
-	.string "There's something on top of this big\n"
-	.string "cliff here!\p"
-	.string "My instincts tell me that, but how am I\n"
-	.string "supposed to climb up?$"
+	.string "¡Seguro que hay algo encima de este\n"
+	.string "acantilado enorme!\p"
+	.string "Me lo dice el instinto, pero ¿cómo\n"
+	.string "voy a subir hasta allí?$"
 
 Route213_EventScript_SNHoneyTree::
 	lock
@@ -248,20 +250,20 @@ Route213_EventScript_PtSign1::
 	end
 
 Route213_Text_PtSign1::
-	.string "Rt. 213 Pastoria City$"
+	.string "Ruta 213 - Ciudad Pradera$"
 
 Route213_EventScript_PtSign2::
 	msgbox Route213_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route213_Text_PtSign2::
-	.string "Dr. Footstep's House Footprints\n"
-	.string "Reveal All$"
+	.string "Casa del Dr. Pisadas:\n"
+	.string "Las huellas lo revelan todo$"
 
 Route213_EventScript_PtSign3::
 	msgbox Route213_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route213_Text_PtSign3::
-	.string "Hotel Grand Lake Another World on\n"
-	.string "Lake Valor$"
+	.string "Hotel Gran Lago:\n"
+	.string "Otro mundo junto al Lago Valor$"

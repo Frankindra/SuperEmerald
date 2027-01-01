@@ -30,19 +30,23 @@ SE_LisiaTour_LisiaAfter:
 	end
 
 SE_LisiaTour_Text_LisiaBefore:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Juan's helping me put on a\n"
-	.string "Contest tour. Ask him about the\l"
-	.string "first show in Lilycove City!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariadna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Galano me ayuda a organizar\n"
+	.string "una gira de Concursos. ¡Pregúntale\l"
+	.string "por el primer espectáculo en Ciudad\l"
+	.string "Calagua!$"
 
 SE_LisiaTour_Text_LisiaInvite:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You made it! Altaria and I\n"
-	.string "have been practicing since Lilycove.\p"
-	.string "Take first place in this Cuteness\n"
-	.string "Contest to finish the tour.\p"
-	.string "Ready to go on stage?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariadna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has venido! Altaria y yo\n"
+	.string "llevamos practicando desde Calagua.\p"
+	.string "Queda en primer lugar en este\n"
+	.string "Concurso de Dulzura para acabar\l"
+	.string "la gira.\p"
+	.string "¿Todo listo para subir al escenario?$"
 
 SE_LisiaTour_Text_LisiaAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lisia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The crowd loved your finale!\n"
-	.string "I'm writing to Juan about it tonight.\p"
-	.string "Come back for a regular Contest.\n"
-	.string "We'd love to share the stage again!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ariadna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Al público le encantó tu\n"
+	.string "gran final! Esta noche le escribo a\l"
+	.string "Galano para contárselo.\p"
+	.string "Vuelve para un Concurso normal.\n"
+	.string "¡Nos encantaría volver a compartir\l"
+	.string "escenario contigo!$"

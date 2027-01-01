@@ -17,35 +17,35 @@ PokemonTower_4F_EventScript_Jody::
 	end
 
 PokemonTower_4F_Text_PaulaIntro::
-	.string "Ghost! No!\n"
-	.string "Kwaaah!$"
+	.string "¡Un fantasma! ¡No!\n"
+	.string "¡Kuaaah!$"
 
 PokemonTower_4F_Text_PaulaDefeat::
-	.string "Where is the ghost?$"
+	.string "¿Dónde está el fantasma?$"
 
 PokemonTower_4F_Text_PaulaPostBattle::
-	.string "I must have been dreaming…$"
+	.string "Debo de haber estado soñando…$"
 
 PokemonTower_4F_Text_LaurelIntro::
-	.string "Be cursed with me!\n"
-	.string "Kwaaah!$"
+	.string "¡Cae bajo mi maldición!\n"
+	.string "¡Kuaaah!$"
 
 PokemonTower_4F_Text_LaurelDefeat::
-	.string "What!$"
+	.string "¡¿Qué?!$"
 
 PokemonTower_4F_Text_LaurelPostBattle::
-	.string "The spirits here are so restless…\n"
-	.string "What could be keeping them here?$"
+	.string "Los espíritus están muy agitados…\n"
+	.string "¿Qué los retendrá aquí?$"
 
 PokemonTower_4F_Text_JodyIntro::
-	.string "Huhuhu…\n"
-	.string "Beat me not!$"
+	.string "Jujuju…\n"
+	.string "¡No me venzas!$"
 
 PokemonTower_4F_Text_JodyDefeat::
-	.string "Huh?\n"
-	.string "Who? What?$"
+	.string "¿Eh?\n"
+	.string "¿Quién? ¿Qué?$"
 
 PokemonTower_4F_Text_JodyPostBattle::
-	.string "May the departed Pokémon rest in\n"
-	.string "peace…$"
+	.string "Que los Pokémon difuntos descansen\n"
+	.string "en paz…$"
 

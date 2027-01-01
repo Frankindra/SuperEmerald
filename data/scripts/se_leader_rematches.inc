@@ -8,14 +8,14 @@ SE_EventScript_LeaderRematch_BROCK::
 	end
 
 SE_Text_LeaderRematchIntro_BROCK:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}! You came back!\p"
-	.string "My rock-hard Pokémon have trained\n"
-	.string "harder than ever.\p"
-	.string "Let's test them!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Brock:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}! ¡Has vuelto!\p"
+	.string "Mis Pokémon duros como la roca han\n"
+	.string "entrenado más que nunca.\p"
+	.string "¡Vamos a probarlos!$"
 
 SE_Text_LeaderRematchDefeat_BROCK:
-	.string "My defense crumbled…\n"
-	.string "You're as solid as ever!$"
+	.string "Mi defensa se ha desmoronado…\n"
+	.string "¡Sigues siendo imbatible!$"
 
 SE_EventScript_LeaderRematch_MISTY::
 	trainerbattle_rematch TRAINER_LEADER_MISTY, SE_Text_LeaderRematchIntro_MISTY, SE_Text_LeaderRematchDefeat_MISTY
@@ -23,13 +23,14 @@ SE_EventScript_LeaderRematch_MISTY::
 	end
 
 SE_Text_LeaderRematchIntro_MISTY:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, it's you! Perfect timing!\p"
-	.string "I've been training Water Pokémon\n"
-	.string "from all over the world.\p"
-	.string "Get ready to make a splash!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Misty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Oh, eres tú! ¡Qué buen\n"
+	.string "momento!\p"
+	.string "He entrenado Pokémon de tipo Agua\n"
+	.string "de todo el mundo.\p"
+	.string "¡Prepárate para el chapuzón!$"
 
 SE_Text_LeaderRematchDefeat_MISTY:
-	.string "You're still way too strong!$"
+	.string "¡Sigues siendo demasiado fuerte!$"
 
 SE_EventScript_LeaderRematch_LT_SURGE::
 	trainerbattle_rematch TRAINER_LEADER_LT_SURGE, SE_Text_LeaderRematchIntro_LT_SURGE, SE_Text_LeaderRematchDefeat_LT_SURGE
@@ -37,13 +38,13 @@ SE_EventScript_LeaderRematch_LT_SURGE::
 	end
 
 SE_Text_LeaderRematchIntro_LT_SURGE:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, Champion!\n"
-	.string "Ready for another round?\p"
-	.string "My Electric troops are charged up\n"
-	.string "like never before! Let's rumble!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lt. Surge:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, Campeón!\n"
+	.string "¿Listo para otro asalto?\p"
+	.string "¡Mis tropas Eléctricas están más\n"
+	.string "cargadas que nunca! ¡Al ataque!$"
 
 SE_Text_LeaderRematchDefeat_LT_SURGE:
-	.string "Whoa! You zapped us good!$"
+	.string "¡Uau! ¡Nos has dado una descarga!$"
 
 SE_EventScript_LeaderRematch_ERIKA::
 	trainerbattle_rematch TRAINER_LEADER_ERIKA, SE_Text_LeaderRematchIntro_ERIKA, SE_Text_LeaderRematchDefeat_ERIKA
@@ -51,13 +52,13 @@ SE_EventScript_LeaderRematch_ERIKA::
 	end
 
 SE_Text_LeaderRematchIntro_ERIKA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, welcome back…\p"
-	.string "My garden has grown with flowers\n"
-	.string "from many lands.\p"
-	.string "Please, let me show you.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Erika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, bienvenido de nuevo…\p"
+	.string "Mi jardín ha florecido con flores\n"
+	.string "de muchas tierras.\p"
+	.string "Por favor, permíteme enseñártelas.$"
 
 SE_Text_LeaderRematchDefeat_ERIKA:
-	.string "Oh my… Splendid, as always.$"
+	.string "Oh, vaya… Espléndido, como siempre.$"
 
 SE_EventScript_LeaderRematch_KOGA::
 	trainerbattle_rematch TRAINER_LEADER_KOGA, SE_Text_LeaderRematchIntro_KOGA, SE_Text_LeaderRematchDefeat_KOGA
@@ -65,14 +66,14 @@ SE_EventScript_LeaderRematch_KOGA::
 	end
 
 SE_Text_LeaderRematchIntro_KOGA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Janine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu… The Champion has\n"
-	.string "come back!\p"
-	.string "My father trained me even harder.\n"
-	.string "Face my new techniques!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sachiko:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fufufu… ¡El Campeón ha\n"
+	.string "regresado!\p"
+	.string "Mi padre me ha entrenado aún más.\n"
+	.string "¡Enfréntate a mis nuevas técnicas!$"
 
 SE_Text_LeaderRematchDefeat_KOGA:
-	.string "Hmph… I still have a long\n"
-	.string "way to go!$"
+	.string "Jumm… ¡Aún me queda mucho camino\n"
+	.string "por recorrer!$"
 
 SE_EventScript_LeaderRematch_SABRINA::
 	trainerbattle_rematch TRAINER_LEADER_SABRINA, SE_Text_LeaderRematchIntro_SABRINA, SE_Text_LeaderRematchDefeat_SABRINA
@@ -80,13 +81,13 @@ SE_EventScript_LeaderRematch_SABRINA::
 	end
 
 SE_Text_LeaderRematchIntro_SABRINA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I foresaw your return.\p"
-	.string "My psychic powers have grown\n"
-	.string "stronger still. Let us battle.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Sabrina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Preví tu regreso.\p"
+	.string "Mis poderes psíquicos son aún más\n"
+	.string "fuertes. Combatamos.$"
 
 SE_Text_LeaderRematchDefeat_SABRINA:
-	.string "Even my visions could not\n"
-	.string "foresee this outcome…$"
+	.string "Ni siquiera mis visiones pudieron\n"
+	.string "prever este resultado…$"
 
 SE_EventScript_LeaderRematch_BLAINE::
 	trainerbattle_rematch TRAINER_LEADER_BLAINE, SE_Text_LeaderRematchIntro_BLAINE, SE_Text_LeaderRematchDefeat_BLAINE
@@ -94,14 +95,14 @@ SE_EventScript_LeaderRematch_BLAINE::
 	end
 
 SE_Text_LeaderRematchIntro_BLAINE:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah! The Champion is back!\p"
-	.string "My fiery Pokémon burn hotter than\n"
-	.string "any volcano!\p"
-	.string "Get ready to be scorched!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja! ¡Ha vuelto el Campeón!\p"
+	.string "¡Mis Pokémon arden con más fuerza\n"
+	.string "que ningún volcán!\p"
+	.string "¡Prepárate para quemarte!$"
 
 SE_Text_LeaderRematchDefeat_BLAINE:
-	.string "I've burned out!\n"
-	.string "You're a true flame, kid!$"
+	.string "¡Me has apagado!\n"
+	.string "¡Eres una verdadera llama, chaval!$"
 
 SE_EventScript_LeaderRematch_GIOVANNI::
 	trainerbattle_rematch TRAINER_LEADER_GIOVANNI, SE_Text_LeaderRematchIntro_GIOVANNI, SE_Text_LeaderRematchDefeat_GIOVANNI
@@ -109,13 +110,13 @@ SE_EventScript_LeaderRematch_GIOVANNI::
 	end
 
 SE_Text_LeaderRematchIntro_GIOVANNI:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blue:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you came back, huh?\p"
-	.string "Heh. I've been training too.\n"
-	.string "Let's see who's stronger now!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Azul:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que has vuelto, ¿eh?\p"
+	.string "Je. Yo también he estado entrenando.\n"
+	.string "¡Veamos quién es más fuerte ahora!$"
 
 SE_Text_LeaderRematchDefeat_GIOVANNI:
-	.string "…Tch. Still can't beat you.\n"
-	.string "Next time, for sure!$"
+	.string "…Tch. Sigo sin poder ganarte.\n"
+	.string "¡La próxima vez, seguro!$"
 
 SE_EventScript_LeaderRematch_FALKNER::
 	trainerbattle_rematch TRAINER_SE_LEADER_FALKNER, SE_Text_LeaderRematchIntro_FALKNER, SE_Text_LeaderRematchDefeat_FALKNER
@@ -123,12 +124,12 @@ SE_EventScript_LeaderRematch_FALKNER::
 	end
 
 SE_Text_LeaderRematchIntro_FALKNER:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Falkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My birds and I have\n"
-	.string "been soaring higher than ever!\p"
-	.string "Take on my new team!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pegaso:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mis aves y yo hemos volado\n"
+	.string "más alto que nunca!\p"
+	.string "¡Enfréntate a mi nuevo equipo!$"
 
 SE_Text_LeaderRematchDefeat_FALKNER:
-	.string "My birds… still not enough.$"
+	.string "Mis aves… siguen sin bastar.$"
 
 SE_EventScript_LeaderRematch_BUGSY::
 	trainerbattle_rematch TRAINER_SE_LEADER_BUGSY, SE_Text_LeaderRematchIntro_BUGSY, SE_Text_LeaderRematchDefeat_BUGSY
@@ -136,13 +137,13 @@ SE_EventScript_LeaderRematch_BUGSY::
 	end
 
 SE_Text_LeaderRematchIntro_BUGSY:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bugsy:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I've studied Bug Pokémon\n"
-	.string "even more since our battle.\p"
-	.string "Let me show you my research!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Antón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He estudiado aún más a los\n"
+	.string "Pokémon Bicho desde el combate.\p"
+	.string "¡Déjame mostrarte mi investigación!$"
 
 SE_Text_LeaderRematchDefeat_BUGSY:
-	.string "Your team is amazing!\n"
-	.string "I have to study more.$"
+	.string "¡Tu equipo es increíble!\n"
+	.string "Tengo que estudiar más.$"
 
 SE_EventScript_LeaderRematch_WHITNEY::
 	trainerbattle_rematch TRAINER_SE_LEADER_WHITNEY, SE_Text_LeaderRematchIntro_WHITNEY, SE_Text_LeaderRematchDefeat_WHITNEY
@@ -150,14 +151,13 @@ SE_EventScript_LeaderRematch_WHITNEY::
 	end
 
 SE_Text_LeaderRematchIntro_WHITNEY:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Whitney:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm not gonna cry\n"
-	.string "this time!\p"
-	.string "My team's way tougher now!\n"
-	.string "Let's battle!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Blanca:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Esta vez no voy a llorar!\p"
+	.string "¡Mi equipo es mucho más duro ahora!\n"
+	.string "¡A combatir!$"
 
 SE_Text_LeaderRematchDefeat_WHITNEY:
-	.string "Waaah! …No, no, I'm not crying!\n"
-	.string "That was fun!$"
+	.string "¡Buaa! …¡No, no estoy llorando!\n"
+	.string "¡Ha sido divertido!$"
 
 SE_EventScript_LeaderRematch_MORTY::
 	trainerbattle_rematch TRAINER_SE_LEADER_MORTY, SE_Text_LeaderRematchIntro_MORTY, SE_Text_LeaderRematchDefeat_MORTY
@@ -165,12 +165,12 @@ SE_EventScript_LeaderRematch_MORTY::
 	end
 
 SE_Text_LeaderRematchIntro_MORTY:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I have seen a new future\n"
-	.string "in my training.\p"
-	.string "Let us battle once more.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Morti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He visto un nuevo futuro en\n"
+	.string "mi entrenamiento.\p"
+	.string "Combatamos una vez más.$"
 
 SE_Text_LeaderRematchDefeat_MORTY:
-	.string "I still couldn't see past you.$"
+	.string "Sigo sin ver más allá de ti.$"
 
 SE_EventScript_LeaderRematch_CHUCK::
 	trainerbattle_rematch TRAINER_SE_LEADER_CHUCK, SE_Text_LeaderRematchIntro_CHUCK, SE_Text_LeaderRematchDefeat_CHUCK
@@ -178,14 +178,13 @@ SE_EventScript_LeaderRematch_CHUCK::
 	end
 
 SE_Text_LeaderRematchIntro_CHUCK:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chuck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Wahahah! I've been\n"
-	.string "training under the waterfall\l"
-	.string "day and night!\p"
-	.string "Fight me again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aníbal:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buajaja! ¡He entrenado bajo\n"
+	.string "la cascada día y noche!\p"
+	.string "¡Lucha conmigo otra vez!$"
 
 SE_Text_LeaderRematchDefeat_CHUCK:
-	.string "Hoo! You're stronger than a\n"
-	.string "waterfall!$"
+	.string "¡Jo! ¡Eres más fuerte que una\n"
+	.string "cascada!$"
 
 SE_EventScript_LeaderRematch_JASMINE::
 	trainerbattle_rematch TRAINER_SE_LEADER_JASMINE, SE_Text_LeaderRematchIntro_JASMINE, SE_Text_LeaderRematchDefeat_JASMINE
@@ -193,12 +192,12 @@ SE_EventScript_LeaderRematch_JASMINE::
 	end
 
 SE_Text_LeaderRematchIntro_JASMINE:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jasmine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I… I've grown stronger\n"
-	.string "too, like steel.\p"
-	.string "Please, battle me again.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Yasmina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yo… también me he vuelto\n"
+	.string "más fuerte, como el acero.\p"
+	.string "Por favor, lucha conmigo otra vez.$"
 
 SE_Text_LeaderRematchDefeat_JASMINE:
-	.string "You are truly strong…$"
+	.string "Eres fuerte de verdad…$"
 
 SE_EventScript_LeaderRematch_PRYCE::
 	trainerbattle_rematch TRAINER_SE_LEADER_PRYCE, SE_Text_LeaderRematchIntro_PRYCE, SE_Text_LeaderRematchDefeat_PRYCE
@@ -206,12 +205,12 @@ SE_EventScript_LeaderRematch_PRYCE::
 	end
 
 SE_Text_LeaderRematchIntro_PRYCE:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pryce:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Even an old man keeps\n"
-	.string "learning. My ice is colder now.\p"
-	.string "Show me your fire once more!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fredo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Incluso un viejo sigue\n"
+	.string "aprendiendo. Mi hielo es más frío.\p"
+	.string "¡Enséñame tu fuego una vez más!$"
 
 SE_Text_LeaderRematchDefeat_PRYCE:
-	.string "Your fire melted my ice again.$"
+	.string "Tu fuego ha derretido mi hielo.$"
 
 SE_EventScript_LeaderRematch_CLAIR::
 	trainerbattle_rematch TRAINER_SE_LEADER_CLAIR, SE_Text_LeaderRematchIntro_CLAIR, SE_Text_LeaderRematchDefeat_CLAIR
@@ -219,14 +218,13 @@ SE_EventScript_LeaderRematch_CLAIR::
 	end
 
 SE_Text_LeaderRematchIntro_CLAIR:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Clair:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I won't lose to you\n"
-	.string "again!\p"
-	.string "My dragons have grown even\n"
-	.string "mightier! Accept my challenge!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Débora:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No volveré a perder ante ti!\p"
+	.string "¡Mis dragones son aún más poderosos!\n"
+	.string "¡Acepta mi desafío!$"
 
 SE_Text_LeaderRematchDefeat_CLAIR:
-	.string "…I admit it. You're the\n"
-	.string "stronger trainer.$"
+	.string "…Lo admito. Eres un entrenador\n"
+	.string "más fuerte.$"
 
 SE_EventScript_LeaderRematch_ROARK::
 	trainerbattle_rematch TRAINER_SE_LEADER_ROARK, SE_Text_LeaderRematchIntro_ROARK, SE_Text_LeaderRematchDefeat_ROARK
@@ -234,12 +232,12 @@ SE_EventScript_LeaderRematch_ROARK::
 	end
 
 SE_Text_LeaderRematchIntro_ROARK:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roark:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here goes! These are my\n"
-	.string "rocking Pokémon, my pride and joy!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Roco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Allá vamos! ¡Estos son mis\n"
+	.string "Pokémon de Roca, mi gran orgullo!$"
 
 SE_Text_LeaderRematchDefeat_ROARK:
-	.string "…We lost control there.\n"
-	.string "You're as tough as bedrock!$"
+	.string "…Perdimos el control.\n"
+	.string "¡Eres duro como la roca madre!$"
 
 SE_EventScript_LeaderRematch_GARDENIA::
 	trainerbattle_rematch TRAINER_SE_LEADER_GARDENIA, SE_Text_LeaderRematchIntro_GARDENIA, SE_Text_LeaderRematchDefeat_GARDENIA
@@ -247,14 +245,13 @@ SE_EventScript_LeaderRematch_GARDENIA::
 	end
 
 SE_Text_LeaderRematchIntro_GARDENIA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, that's right!\p"
-	.string "A battle will tell you if someone\n"
-	.string "you haven't seen's been keeping\l"
-	.string "well!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Gardenia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí, eso es!\p"
+	.string "¡Un combate te dice si alguien a\n"
+	.string "quien no ves está en forma!$"
 
 SE_Text_LeaderRematchDefeat_GARDENIA:
-	.string "Aww… My Grass Pokémon wilted.\n"
-	.string "You're still amazing!$"
+	.string "Ay… Mis Pokémon se marchitaron.\n"
+	.string "¡Sigues siendo increíble!$"
 
 SE_EventScript_LeaderRematch_MAYLENE::
 	trainerbattle_rematch TRAINER_SE_LEADER_MAYLENE, SE_Text_LeaderRematchIntro_MAYLENE, SE_Text_LeaderRematchDefeat_MAYLENE
@@ -262,14 +259,13 @@ SE_EventScript_LeaderRematch_MAYLENE::
 	end
 
 SE_Text_LeaderRematchIntro_MAYLENE:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Maylene:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! Rei! Oh, that's my\n"
-	.string "bow before a match.\p"
-	.string "{PLAYER}, I'm throwing everything\n"
-	.string "I have at you!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Brega:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! ¡Rei! Oh, ese es mi\n"
+	.string "saludo antes de combatir.\p"
+	.string "¡{PLAYER}, voy a darlo todo!$"
 
 SE_Text_LeaderRematchDefeat_MAYLENE:
-	.string "I gave it everything…\n"
-	.string "Thank you for the match!$"
+	.string "Lo he dado todo…\n"
+	.string "¡Gracias por el combate!$"
 
 SE_EventScript_LeaderRematch_WAKE::
 	trainerbattle_rematch TRAINER_SE_LEADER_WAKE, SE_Text_LeaderRematchIntro_WAKE, SE_Text_LeaderRematchDefeat_WAKE
@@ -277,14 +273,13 @@ SE_EventScript_LeaderRematch_WAKE::
 	end
 
 SE_Text_LeaderRematchIntro_WAKE:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Wake:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Pokémon have new\n"
-	.string "Water-type moves under their belts!\p"
-	.string "Let's see how you bear up\n"
-	.string "under them!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Mananti:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mis Pokémon dominan nuevos\n"
+	.string "ataques de tipo Agua!\p"
+	.string "¡A ver cómo los aguantas!$"
 
 SE_Text_LeaderRematchDefeat_WAKE:
-	.string "Gwahahaha! You swept me away\n"
-	.string "again!$"
+	.string "¡Guajajaja! ¡Me has vuelto a\n"
+	.string "arrastrar con la corriente!$"
 
 SE_EventScript_LeaderRematch_FANTINA::
 	trainerbattle_rematch TRAINER_SE_LEADER_FANTINA, SE_Text_LeaderRematchIntro_FANTINA, SE_Text_LeaderRematchDefeat_FANTINA
@@ -292,13 +287,14 @@ SE_EventScript_LeaderRematch_FANTINA::
 	end
 
 SE_Text_LeaderRematchIntro_FANTINA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ohohoho! You come to\n"
-	.string "see me again!\p"
-	.string "My Pokémon and I, we 'ave been\n"
-	.string "practicing. Now, we dance!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Fantina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ojojó! ¡Vienes a verme\n"
+	.string "de nuevo!\p"
+	.string "Mis Pokémon y yo hemos practicado.\n"
+	.string "¡Ahora, a bailar!$"
 
 SE_Text_LeaderRematchDefeat_FANTINA:
-	.string "Non! You are still too strong!$"
+	.string "¡Non! ¡Sigues siendo demasiado\n"
+	.string "fuerte!$"
 
 SE_EventScript_LeaderRematch_BYRON::
 	trainerbattle_rematch TRAINER_SE_LEADER_BYRON, SE_Text_LeaderRematchIntro_BYRON, SE_Text_LeaderRematchDefeat_BYRON
@@ -306,13 +302,13 @@ SE_EventScript_LeaderRematch_BYRON::
 	end
 
 SE_Text_LeaderRematchIntro_BYRON:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Byron:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We are tempered and\n"
-	.string "honed by battling the strong.\p"
-	.string "Here's to our showdown!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Acerón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Nos templamos y afilamos\n"
+	.string "luchando contra los fuertes.\p"
+	.string "¡Por nuestro duelo!$"
 
 SE_Text_LeaderRematchDefeat_BYRON:
-	.string "Bwahahaha! Splendid!\n"
-	.string "You've tempered yourself well!$"
+	.string "¡Buajajaja! ¡Espléndido!\n"
+	.string "¡Te has templado muy bien!$"
 
 SE_EventScript_LeaderRematch_CANDICE::
 	trainerbattle_rematch TRAINER_SE_LEADER_CANDICE, SE_Text_LeaderRematchIntro_CANDICE, SE_Text_LeaderRematchDefeat_CANDICE
@@ -320,12 +316,11 @@ SE_EventScript_LeaderRematch_CANDICE::
 	end
 
 SE_Text_LeaderRematchIntro_CANDICE:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Candice:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This time, Candice is\n"
-	.string "going to push through on willpower!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Inverna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Esta vez Inverna resistirá\n"
+	.string "a base de pura voluntad!$"
 
 SE_Text_LeaderRematchDefeat_CANDICE:
-	.string "Wow! My willpower wasn't\n"
-	.string "enough!$"
+	.string "¡Uau! ¡Mi voluntad no ha bastado!$"
 
 SE_EventScript_LeaderRematch_VOLKNER::
 	trainerbattle_rematch TRAINER_SE_LEADER_VOLKNER, SE_Text_LeaderRematchIntro_VOLKNER, SE_Text_LeaderRematchDefeat_VOLKNER
@@ -333,14 +328,12 @@ SE_EventScript_LeaderRematch_VOLKNER::
 	end
 
 SE_Text_LeaderRematchIntro_VOLKNER:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Volkner:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yeah! It's electric, this\n"
-	.string "feeling of anticipation!\p"
-	.string "Let's do it! We're going to make\n"
-	.string "some sparks fly!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lectro:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Sí! ¡Es electrizante esta\n"
+	.string "sensación de expectación!\p"
+	.string "¡Vamos! ¡Haremos saltar chispas!$"
 
 SE_Text_LeaderRematchDefeat_VOLKNER:
-	.string "…Heh. That's what I call a\n"
-	.string "battle!$"
+	.string "…Je. ¡A esto lo llamo yo combatir!$"
 
 SE_EventScript_LeaderRematch_MALLOW::
 	trainerbattle_rematch TRAINER_CAPTAIN_MALLOW, SE_Text_LeaderRematchIntro_MALLOW, SE_Text_LeaderRematchDefeat_MALLOW
@@ -348,12 +341,12 @@ SE_EventScript_LeaderRematch_MALLOW::
 	end
 
 SE_Text_LeaderRematchIntro_MALLOW:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mallow:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Alola again, {PLAYER}!\p"
-	.string "I've cooked up a brand-new team\n"
-	.string "just for you! Dig in!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lulú:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Alola de nuevo, {PLAYER}!\p"
+	.string "¡He cocinado un equipo nuevo solo\n"
+	.string "para ti! ¡A comer!$"
 
 SE_Text_LeaderRematchDefeat_MALLOW:
-	.string "That was one spicy battle!$"
+	.string "¡Qué combate tan picante!$"
 
 SE_EventScript_LeaderRematch_LANA::
 	trainerbattle_rematch TRAINER_CAPTAIN_LANA, SE_Text_LeaderRematchIntro_LANA, SE_Text_LeaderRematchDefeat_LANA
@@ -361,12 +354,12 @@ SE_EventScript_LeaderRematch_LANA::
 	end
 
 SE_Text_LeaderRematchIntro_LANA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Lana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}. Hello…\p"
-	.string "I fished up some new strategies.\n"
-	.string "Let's battle!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nereida:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}. Hola…\p"
+	.string "He pescado nuevas estrategias.\n"
+	.string "¡Combatamos!$"
 
 SE_Text_LeaderRematchDefeat_LANA:
-	.string "You reeled me in again…$"
+	.string "Me has vuelto a pescar…$"
 
 SE_EventScript_LeaderRematch_OLIVIA::
 	trainerbattle_rematch TRAINER_KAHUNA_OLIVIA, SE_Text_LeaderRematchIntro_OLIVIA, SE_Text_LeaderRematchDefeat_OLIVIA
@@ -374,14 +367,14 @@ SE_EventScript_LeaderRematch_OLIVIA::
 	end
 
 SE_Text_LeaderRematchIntro_OLIVIA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Olivia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Back on the islands, are\n"
-	.string "you? Good!\p"
-	.string "My rock-solid team is ready.\n"
-	.string "Let's rumble!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mayla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿De vuelta en las islas?\n"
+	.string "¡Estupendo!\p"
+	.string "Mi equipo duro como la roca está\n"
+	.string "listo. ¡A darle caña!$"
 
 SE_Text_LeaderRematchDefeat_OLIVIA:
-	.string "Ha! Rock-hard and still not\n"
-	.string "enough!$"
+	.string "¡Ja! ¡Duro como una roca y aun\n"
+	.string "así no ha bastado!$"
 
 SE_EventScript_LeaderRematch_MINA::
 	trainerbattle_rematch TRAINER_CAPTAIN_MINA, SE_Text_LeaderRematchIntro_MINA, SE_Text_LeaderRematchDefeat_MINA
@@ -389,13 +382,13 @@ SE_EventScript_LeaderRematch_MINA::
 	end
 
 SE_Text_LeaderRematchIntro_MINA:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mina:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, you again. Good timing.\p"
-	.string "My Fairy team needs a model.\n"
-	.string "Let's battle while I sketch!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Rika:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, tú otra vez. Qué bien.\p"
+	.string "Mi equipo Hada necesita un modelo.\n"
+	.string "¡Luchemos mientras dibujo!$"
 
 SE_Text_LeaderRematchDefeat_MINA:
-	.string "Nice colors…\n"
-	.string "I'll paint this battle.$"
+	.string "Bonitos colores…\n"
+	.string "Pintaré este combate.$"
 
 SE_EventScript_LeaderRematch_SOPHOCLES::
 	trainerbattle_rematch TRAINER_CAPTAIN_SOPHOCLES, SE_Text_LeaderRematchIntro_SOPHOCLES, SE_Text_LeaderRematchDefeat_SOPHOCLES
@@ -403,13 +396,13 @@ SE_EventScript_LeaderRematch_SOPHOCLES::
 	end
 
 SE_Text_LeaderRematchIntro_SOPHOCLES:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sophocles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I upgraded my whole\n"
-	.string "team since our last battle!\p"
-	.string "Time to run a new test!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Chris:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡He mejorado todo mi equipo\n"
+	.string "desde nuestro último combate!\p"
+	.string "¡Hora de una nueva prueba!$"
 
 SE_Text_LeaderRematchDefeat_SOPHOCLES:
-	.string "Error, error!\n"
-	.string "Back to the lab…$"
+	.string "¡Error, error!\n"
+	.string "De vuelta al laboratorio…$"
 
 SE_EventScript_LeaderRematch_ILIMA::
 	trainerbattle_rematch TRAINER_CAPTAIN_ILIMA, SE_Text_LeaderRematchIntro_ILIMA, SE_Text_LeaderRematchDefeat_ILIMA
@@ -417,12 +410,12 @@ SE_EventScript_LeaderRematch_ILIMA::
 	end
 
 SE_Text_LeaderRematchIntro_ILIMA:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ilima:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, {PLAYER}! Splendid!\p"
-	.string "My Normal types have become\n"
-	.string "anything but normal. Let's begin!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Liam:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ah, {PLAYER}! ¡Espléndido!\p"
+	.string "Mis Pokémon Normal son de todo\n"
+	.string "menos normales. ¡Empecemos!$"
 
 SE_Text_LeaderRematchDefeat_ILIMA:
-	.string "Splendid… Truly splendid!$"
+	.string "Espléndido… ¡Muy espléndido!$"
 
 SE_EventScript_LeaderRematch_KIAWE::
 	trainerbattle_rematch TRAINER_CAPTAIN_KIAWE, SE_Text_LeaderRematchIntro_KIAWE, SE_Text_LeaderRematchDefeat_KIAWE
@@ -430,10 +423,10 @@ SE_EventScript_LeaderRematch_KIAWE::
 	end
 
 SE_Text_LeaderRematchIntro_KIAWE:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The fire in my heart\n"
-	.string "burns brighter than ever!\p"
-	.string "Let's battle, {PLAYER}!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kiawe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡El fuego de mi corazón arde\n"
+	.string "con más intensidad que nunca!\p"
+	.string "¡Luchemos, {PLAYER}!$"
 
 SE_Text_LeaderRematchDefeat_KIAWE:
-	.string "Your fire outshines mine…$"
+	.string "Tu fuego eclipsa al mío…$"
 

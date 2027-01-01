@@ -115,7 +115,7 @@ static const struct SeWtPhase sPhases[SE_WT_COUNT][3] = {
 };
 
 static const u8 sOtNames[][PLAYER_NAME_LENGTH + 1] = {
-    _("ALEX"), _("MIA"), _("KAI"), _("NORA"), _("LEO"), _("IRIS"), _("SAM"), _("LUNA"),
+    _("ÁLEX"), _("MÍA"), _("KAI"), _("NORA"), _("LEO"), _("IRIS"), _("SAM"), _("LUNA"),
 };
 
 static u32 CountBadges(u32 first)
@@ -214,7 +214,7 @@ u16 SE_WonderTradeState(void)
     {
         u32 left = SE_WT_BATTLES_TO_RENEW - BattlesSince(fan);
         u8 *dst = ConvertIntToDecimalStringN(gStringVar1, left, STR_CONV_MODE_LEFT_ALIGN, 2);
-        StringCopy(dst, left == 1 ? COMPOUND_STRING(" more battle") : COMPOUND_STRING(" more battles"));
+        StringCopy(dst, left == 1 ? COMPOUND_STRING(" combate más") : COMPOUND_STRING(" combates más"));
     }
     return state;
 }

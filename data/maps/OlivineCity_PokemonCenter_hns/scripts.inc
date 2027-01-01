@@ -16,11 +16,11 @@ OlivineCity_EventScript_Fisher::
 	end
 
 OlivineCity_Text_PokecenterFisher::
-	.string "The sailor in the Olivine Cafe\n"
-	.string "next door is really generous.\p"
-	.string "He showed me how to use STRENGTH.\p"
-	.string "Now it can move big boulders\n"
-	.string "without breaking a sweat.$"
+	.string "El marinero de la Cafetería Olivo\n"
+	.string "de al lado es muy generoso.\p"
+	.string "Me enseñó a usar FUERZA.\p"
+	.string "Ahora puede mover grandes rocas\n"
+	.string "sin despeinarse.$"
 
 OlivineCity_EventScript_Teacher::
 	lock
@@ -31,7 +31,7 @@ OlivineCity_EventScript_Teacher::
 	end
 
 OlivineCity_Text_PokecenterTeacher::
-	.string "There's a person in Cianwood\n"
-	.string "CITY across the sea.\p"
-	.string "I heard him bragging about his\n"
-	.string "rare Pokémon all the time.$"
+	.string "Al otro lado del mar, en CIUDAD\n"
+	.string "ORQUÍDEA, vive una persona.\p"
+	.string "Siempre la oía presumir de sus\n"
+	.string "Pokémon raros.$"

@@ -10,9 +10,8 @@ RadioTower1F_EventScript_Youngster::
 	end
 
 RadioTower1F_Text_Youngster::
-    .string "I love Mary, from Pokémon TALK.\p"
-    .string "I only know what she sounds like,\n"
-    .string "though.$"
+	.string "Me encanta Rosa, de LA HORA Pokémon.\p"
+	.string "Aunque solo conozco su voz.$"
 
 RadioTower1F_EventScript_Lass::
 	lock
@@ -23,16 +22,17 @@ RadioTower1F_EventScript_Lass::
 	end
 
 RadioTower1F_Text_Lass::
-    .string "Ben is a fabulous DJ.\p"
-    .string "His sweet voice makes me melt!$"
+	.string "Beni es un DJ fabuloso.\p"
+	.string "¡Su dulce voz me derrite!$"
 
 GoldenrodCity_RadioTower_1F_Text_LotteryCornerDrawTicket::
-	.string "This is the Pokémon LOTTERY CORNER.\p"
-	.string "If the LOTO TICKET's number matches\n"
-	.string "the ID number of any of your Pokémon,\l"
-	.string "you will receive a fabulous gift.\p"
-	.string "Would you like to draw a Pokémon\n"
-	.string "LOTO TICKET?$"
+	.string "Este es el RINCÓN DE LA LOTERÍA\n"
+	.string "Pokémon.\p"
+	.string "Si el número del BOLETO LOTO\n"
+	.string "coincide con el ID de alguno de tus\l"
+	.string "Pokémon, recibirás un gran regalo.\p"
+	.string "¿Quieres sacar un BOLETO LOTO\n"
+	.string "Pokémon?$"
 
 SE_J_GoldenrodCity_RadioTower_1F_hns_GoldenrodCity_RadioTower_1F_EventScript_LotteryClerk::
 	lock
@@ -45,7 +45,7 @@ SE_J_GoldenrodCity_RadioTower_1F_hns_GoldenrodCity_RadioTower_1F_EventScript_Lot
 	end
 
 RadioTower1F_Text_ReceptionistWelcome::
-    .string "Welcome!$"
+	.string "¡Te damos la bienvenida!$"
 
 SE_J_GoldenrodCity_RadioTower_1F_hns_RadioTower1F_EventScript_Reception::
 	msgbox RadioTower1F_Text_ReceptionistWelcome, MSGBOX_NPC
@@ -59,8 +59,8 @@ GoldenrodCity_RadioTower_1F_EventScript_Sign::
 	end
 
 RadioTower1F_Text_Directory::
-    .string "1F RECEPTION\n"
-    .string "2F SALES\p"
-    .string "3F PERSONNEL\n"
-    .string "4F PRODUCTION\p"
-    .string "5F DIRECTOR'S OFFICE$"
+	.string "P1 RECEPCIÓN\n"
+	.string "P2 VENTAS\p"
+	.string "P3 PERSONAL\n"
+	.string "P4 PRODUCCIÓN\p"
+	.string "P5 DESPACHO DIRECTOR$"

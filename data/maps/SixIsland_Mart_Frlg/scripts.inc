@@ -30,14 +30,14 @@ SixIsland_Mart_EventScript_Picnicker::
 	end
 
 SixIsland_Mart_Text_AgathaOldestEverEliteFourMember::
-	.string "Play with Pokémon lots and live\n"
-	.string "a long life!\p"
-	.string "Take Agatha, for example.\p"
-	.string "She set a record for being the\n"
-	.string "oldest-ever Elite Four member.\p"
-	.string "She spurs me to do bigger things.$"
+	.string "¡Juega mucho con tus Pokémon y\n"
+	.string "vivirás muchos años!\p"
+	.string "Fíjate en Agatha, por ejemplo.\p"
+	.string "Tiene el récord de ser el miembro\n"
+	.string "más veterano del Alto Mando.\p"
+	.string "Me anima a aspirar a grandes cosas.$"
 
 SixIsland_Mart_Text_ShouldBuyMailAndWriteLetter::
-	.string "I should buy some MAIL and write\n"
-	.string "him a letter…$"
+	.string "Debería comprar una CARTA y\n"
+	.string "escribirle…$"
 

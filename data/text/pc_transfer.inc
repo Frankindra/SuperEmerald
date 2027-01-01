@@ -1,50 +1,42 @@
 gText_PkmnTransferredSomeonesPC::
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "SOMEONE'S PC.\p"
-	.string "It was placed in \n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "{STR_VAR_2} fue transferido al\n"
+	.string "PC de ALGUIEN.\p"
+	.string "Se ha guardado en la\n"
+	.string "CAJA “{STR_VAR_1}”.$"
 
 gText_PkmnTransferredLanettesPC::
-	.string "{STR_VAR_2} was transferred to\n"
-#if IS_FRLG
-	.string "Bill's PC.\p"
-#else
-	.string "Lanette's PC.\p"
-#endif
-	.string "It was placed in \n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "{STR_VAR_2} fue transferido al\n"
+	.string "PC de Aredia.\p"
+	.string "Se ha guardado en la\n"
+	.string "CAJA “{STR_VAR_1}”.$"
 
 gText_PkmnTransferredSomeonesPCBoxFull::
-	.string "BOX “{STR_VAR_3}” on\n"
-	.string "SOMEONE'S PC was full.\p"
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "La CAJA “{STR_VAR_3}” del\n"
+	.string "PC de ALGUIEN estaba llena.\p"
+	.string "{STR_VAR_2} fue transferido a\n"
+	.string "la CAJA “{STR_VAR_1}”.$"
 
 gText_PkmnTransferredLanettesPCBoxFull::
-	.string "BOX “{STR_VAR_3}” on\n"
-#if IS_FRLG
-	.string "Bill's PC was full.\p"
-#else
-	.string "Lanette's PC was full.\p"
-#endif
-	.string "{STR_VAR_2} was transferred to\n"
-	.string "BOX “{STR_VAR_1}.”$"
+	.string "La CAJA “{STR_VAR_3}” del\n"
+	.string "PC de Aredia estaba llena.\p"
+	.string "{STR_VAR_2} fue transferido a\n"
+	.string "la CAJA “{STR_VAR_1}”.$"
 
 gText_PkmnSentToPCAfterCatch::
-	.string "{STR_VAR_2} was sent to\n"
-	.string "{B_PC_CREATOR_NAME} PC.\p"
-	.string "It was placed in \n"
-	.string "BOX “{STR_VAR_1}”.$"
+	.string "{STR_VAR_2} fue enviado al\n"
+	.string "PC de {B_PC_CREATOR_NAME}.\p"
+	.string "Se ha guardado en la\n"
+	.string "CAJA “{STR_VAR_1}”.$"
 
 gText_PlayerObtainedTheMon::
-	.string "{PLAYER} obtained\n"
-	.string "the {STR_VAR_1}!$"
+	.string "¡{PLAYER} obtuvo a\n"
+	.string "{STR_VAR_1}!$"
 
 gText_NoMoreRoomForPokemon::
-	.string "There's no more room for Pokémon!\p"
-	.string "The Pokémon BOXES are full and\n"
-	.string "can't accept any more!$"
+	.string "¡No queda sitio para más Pokémon!\p"
+	.string "¡Las CAJAS Pokémon están llenas y\n"
+	.string "no caben más!$"
 
 gText_NicknameThisPokemon::
-	.string "Do you want to give a nickname to\n"
-	.string "this {STR_VAR_1}?$"
+	.string "¿Quieres ponerle un mote a\n"
+	.string "este {STR_VAR_1}?$"

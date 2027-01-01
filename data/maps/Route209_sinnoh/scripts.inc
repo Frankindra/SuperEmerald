@@ -10,8 +10,8 @@ Route209_EventScript_Albert::
 	end
 
 Route209_Text_AlbertPost::
-	.string "It's obvious you raise your Pokémon\n"
-	.string "with a lot of love.$"
+	.string "Se nota que crías a tus Pokémon con\n"
+	.string "mucho cariño.$"
 
 Route209_EventScript_Albert_Rematch::
 	trainerbattle_rematch TRAINER_SHEILA_SINNOH, Route209_Text_AlbertIntro, Route209_Text_AlbertDefeat
@@ -19,12 +19,12 @@ Route209_EventScript_Albert_Rematch::
 	end
 
 Route209_Text_AlbertDefeat::
-	.string "Good stuff! Your Pokémon are in\n"
-	.string "impeccable condition.$"
+	.string "¡Buen trabajo! Tus Pokémon están en\n"
+	.string "un estado impecable.$"
 
 Route209_Text_AlbertIntro::
-	.string "Let me see how much you've raised your\n"
-	.string "Pokémon.$"
+	.string "Déjame ver cuánto has entrenado a\n"
+	.string "tus Pokémon.$"
 
 Route209_EventScript_Jennifer::
 	trainerbattle_single TRAINER_SHIRLEY_SINNOH, Route209_Text_JenniferIntro, Route209_Text_JenniferDefeat
@@ -34,8 +34,8 @@ Route209_EventScript_Jennifer::
 	end
 
 Route209_Text_JenniferPost::
-	.string "Raise your Pokémon with lots of love,\n"
-	.string "and they'll bond closely with you.$"
+	.string "Cría a tus Pokémon con mucho amor\n"
+	.string "y crearán un vínculo fuerte contigo.$"
 
 Route209_EventScript_Jennifer_Rematch::
 	trainerbattle_rematch TRAINER_SHIRLEY_SINNOH, Route209_Text_JenniferIntro, Route209_Text_JenniferDefeat
@@ -43,12 +43,12 @@ Route209_EventScript_Jennifer_Rematch::
 	end
 
 Route209_Text_JenniferDefeat::
-	.string "Giggle… They're raised with a lot of\n"
-	.string "care!$"
+	.string "Jiji… ¡Están criados con muchísimo\n"
+	.string "mimo!$"
 
 Route209_Text_JenniferIntro::
-	.string "Please, let me battle the Pokémon\n"
-	.string "you've raised!$"
+	.string "¡Por favor, déjame combatir contra\n"
+	.string "los Pokémon que has criado!$"
 
 Route209_EventScript_Shelley::
 	trainerbattle_single TRAINER_MOLLIE_SINNOH, Route209_Text_ShelleyIntro, Route209_Text_ShelleyDefeat
@@ -56,17 +56,17 @@ Route209_EventScript_Shelley::
 	end
 
 Route209_Text_ShelleyPost::
-	.string "While working the ranch, I get to raise\n"
-	.string "my Pokémon, too.\p"
-	.string "I'd say it's the best of both worlds!$"
+	.string "Mientras trabajo en la granja,\n"
+	.string "también puedo criar a mis Pokémon.\p"
+	.string "¡Es lo mejor de los dos mundos!$"
 
 Route209_Text_ShelleyDefeat::
-	.string "Fancy folks like you have fancy\n"
-	.string "Pokémon too, it looks like.$"
+	.string "Por lo visto, la gente elegante como\n"
+	.string "tú también tiene Pokémon elegantes.$"
 
 Route209_Text_ShelleyIntro::
-	.string "Say, honey, where'd you come from?\n"
-	.string "What kinds of Pokémon are you with?$"
+	.string "Dime, cielo, ¿de dónde vienes? ¿Qué\n"
+	.string "clase de Pokémon llevas contigo?$"
 
 Route209_EventScript_Richard::
 	trainerbattle_single TRAINER_GARRET_SINNOH, Route209_Text_RichardIntro, Route209_Text_RichardDefeat
@@ -74,16 +74,16 @@ Route209_EventScript_Richard::
 	end
 
 Route209_Text_RichardPost::
-	.string "Nothing beats being fit and healthy!\p"
-	.string "Come on, won't you run with me? To a\n"
-	.string "better tomorrow!$"
+	.string "¡Nada supera estar sano y en forma!\p"
+	.string "Venga, ¿no corres conmigo? ¡Hacia un\n"
+	.string "mañana mejor!$"
 
 Route209_Text_RichardDefeat::
-	.string "Oops! You threw off my running rhythm.$"
+	.string "¡Uy! Me has cortado el ritmo.$"
 
 Route209_Text_RichardIntro::
-	.string "I jog every morning to keep my\n"
-	.string "Pokémon fit.$"
+	.string "Salgo a correr cada mañana para\n"
+	.string "mantener en forma a mis Pokémon.$"
 
 Route209_EventScript_Raul::
 	trainerbattle_single TRAINER_MARK_SINNOH, Route209_Text_RaulIntro, Route209_Text_RaulDefeat
@@ -91,15 +91,15 @@ Route209_EventScript_Raul::
 	end
 
 Route209_Text_RaulPost::
-	.string "If I get out of rhythm, I can't get my\n"
-	.string "act together.$"
+	.string "Si pierdo el ritmo, no doy pie con\n"
+	.string "bola.$"
 
 Route209_Text_RaulDefeat::
-	.string "It's a goal of sorts, I'd say!$"
+	.string "¡Es una meta, en cierto modo!$"
 
 Route209_Text_RaulIntro::
-	.string "Jogging is about rhythm. Battling is\n"
-	.string "about rhythm, too!$"
+	.string "Correr es cuestión de ritmo.\n"
+	.string "¡Combatir también es puro ritmo!$"
 
 Route209_EventScript_Danielle::
 	trainerbattle_single TRAINER_GRUNT_MT_CHIMNEY_1_SINNOH, Route209_Text_DanielleIntro, Route209_Text_DanielleDefeat
@@ -109,8 +109,8 @@ Route209_EventScript_Danielle::
 	end
 
 Route209_Text_DaniellePost::
-	.string "I don't want to be a trainer. I want to\n"
-	.string "be a Pokémon!$"
+	.string "No quiero ser Entrenadora. ¡Quiero\n"
+	.string "ser un Pokémon!$"
 
 Route209_EventScript_Danielle_Rematch::
 	trainerbattle_rematch TRAINER_GRUNT_MT_CHIMNEY_1_SINNOH, Route209_Text_DanielleIntro, Route209_Text_DanielleDefeat
@@ -118,10 +118,10 @@ Route209_EventScript_Danielle_Rematch::
 	end
 
 Route209_Text_DanielleDefeat::
-	.string "So sad… So bitter…$"
+	.string "Qué triste… Qué amargo…$"
 
 Route209_Text_DanielleIntro::
-	.string "Hi, hi! I'm a Pokémon!$"
+	.string "¡Hola, hola! ¡Soy un Pokémon!$"
 
 Route209_EventScript_EmmaLil::
 	trainerbattle_double TRAINER_LUIS_SINNOH, Route209_Text_EmmaLilIntro, Route209_Text_EmmaLilDefeat, Route209_Text_EmmaLilNotEnough
@@ -129,20 +129,20 @@ Route209_EventScript_EmmaLil::
 	end
 
 Route209_Text_EmmaLilPost::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} That was awesome! Are you maybe\n"
-	.string "a Pokémon genius?\p"
-	.string "You're well deserving of respect!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ha sido alucinante!\n"
+	.string "¿Acaso eres un genio Pokémon?\p"
+	.string "¡Mereces todo nuestro respeto!$"
 
 Route209_Text_EmmaLilNotEnough::
-	.string "We won't talk to people who have only\n"
-	.string "one Pokémon!$"
+	.string "¡No hablamos con quien solo tenga\n"
+	.string "un Pokémon!$"
 
 Route209_Text_EmmaLilDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Waaah!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buaaa!$"
 
 Route209_Text_EmmaLilIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} We're tough because we battle\n"
-	.string "together!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Emma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Somos fuertes porque\n"
+	.string "combatimos juntas!$"
 
 Route209_EventScript_TySue::
 	trainerbattle_double TRAINER_DOMINIK_SINNOH, Route209_Text_TySueIntro, Route209_Text_TySueDefeat, Route209_Text_TySueNotEnough
@@ -150,29 +150,29 @@ Route209_EventScript_TySue::
 	end
 
 Route209_Text_TySuePost::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sue, even in defeat, you're so\n"
-	.string "beautiful…!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sue, incluso derrotada,\n"
+	.string "¡eres tan hermosa…!$"
 
 Route209_Text_TySueNotEnough::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I don't want to do anything\n"
-	.string "without Sue…\p"
-	.string "Bring two Pokémon at least, OK?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No quiero hacer nada\n"
+	.string "sin Sue…\p"
+	.string "Trae dos Pokémon al menos, ¿vale?$"
 
 Route209_Text_TySueDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I only have eyes for Sue. Maybe\n"
-	.string "that's why we lost?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Solo tengo ojos para Sue.\n"
+	.string "¿Será por eso por lo que perdimos?$"
 
 Route209_Text_TySueIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're not supposed to intrude on\n"
-	.string "my time with Sue!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Ty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡No deberías interrumpir\n"
+	.string "mi momento a solas con Sue!$"
 
 Route209_EventScript_PtNpc1::
 	msgbox Route209_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route209_Text_PtNpc1::
-	.string "Where departed Pokémon sleep… This\n"
-	.string "is the Lost Tower.$"
+	.string "Donde descansan los Pokémon que ya\n"
+	.string "no están… Esta es la Torre Perdida.$"
 
 Route209_EventScript_SNFisher_Done::
 	msgbox Route209_EventScript_SNFisher_After, MSGBOX_DEFAULT
@@ -193,15 +193,15 @@ Route209_EventScript_SNFisher::
 	goto Route209_EventScript_SNFisher_Done
 
 Route209_EventScript_SNFisher_Ask::
-	.string "Hmm! GOOD ROD is really good!\p"
-	.string "Wouldn't you agree?$"
+	.string "¡Mmm! ¡La CAÑA BUENA es buenísima!\p"
+	.string "¿No te parece?$"
 
 Route209_EventScript_SNFisher_After::
-	.string "First, you face any body of water, then\n"
-	.string "you use your fishing rod.\p"
-	.string "Next, you must focus! If a Pokémon\n"
-	.string "bites, “!” appears.\p"
-	.string "That's your cue to reel it in!$"
+	.string "Primero ponte frente al agua y\n"
+	.string "utiliza la caña de pescar.\p"
+	.string "¡Luego concéntrate! Si pica un\n"
+	.string "Pokémon, aparecerá “!”.\p"
+	.string "¡Ese es el momento de tirar!$"
 
 Route209_EventScript_SNHoneyTree::
 	lock
@@ -245,25 +245,25 @@ Route209_EventScript_PtSign1::
 	end
 
 Route209_Text_PtSign1::
-	.string "Rt. 209 Hearthome City$"
+	.string "Ruta 209 - Ciudad Corazón$"
 
 Route209_EventScript_PtSign2::
 	msgbox Route209_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route209_Text_PtSign2::
-	.string "Rt. 209 Solaceon Town$"
+	.string "Ruta 209 - Pueblo Sosiego$"
 
 Route209_EventScript_PtSign3::
 	msgbox Route209_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route209_Text_PtSign3::
-	.string "TRAINER Tips You may register one of\n"
-	.string "the Key Items in your Bag for instant\l"
-	.string "use.\p"
-	.string "Simply press the Y Button to use the\n"
-	.string "registered item instantly.$"
+	.string "PISTAS ENTRENADOR Puedes asignar un\n"
+	.string "Objeto clave de tu Mochila para\l"
+	.string "usarlo al instante.\p"
+	.string "Pulsa el botón Y para usar el\n"
+	.string "objeto asignado al momento.$"
 
 Route209_EventScript_SNTower::
 	lock
@@ -306,16 +306,16 @@ Route209_EventScript_SNTowerEnd::
 	end
 
 Route209_Text_SNPutKeystone::
-	.string "It's the Hallowed Tower.\p"
-	.string "The ODD KEYSTONE seems to fit in the\n"
-	.string "gap.\p"
-	.string "Would you like to put it in?$"
+	.string "Es la Torre Sagrada.\p"
+	.string "Parece que la PIEDRA ESPÍRITU\n"
+	.string "encaja en el hueco.\p"
+	.string "¿Quieres colocarla ahí?$"
 
 Route209_EventScript_SNTowerText::
 	msgbox Route209_Text_SNTower, MSGBOX_DEFAULT
 	goto Route209_EventScript_SNTowerEnd
 
 Route209_Text_SNTower::
-	.string "It's the Hallowed Tower.\p"
-	.string "…Is that crying coming from inside the\n"
-	.string "tower?$"
+	.string "Es la Torre Sagrada.\p"
+	.string "… ¿Esos llantos vienen del interior\n"
+	.string "de la torre?$"

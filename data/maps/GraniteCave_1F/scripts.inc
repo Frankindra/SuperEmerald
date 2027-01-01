@@ -20,22 +20,22 @@ GraniteCave_1F_EventScript_ReceivedFlash::
 	end
 
 GraniteCave_1F_Text_GetsDarkAheadHereYouGo:
-	.string "Hey, you.\n"
-	.string "It gets awfully dark ahead.\l"
-	.string "It'll be tough trying to explore.\p"
-	.string "That guy who came by earlier…\n"
-	.string "Steven, I think it was.\p"
-	.string "He knew how to use FLASH, so he ought\n"
-	.string "to be all right, but…\p"
-	.string "Well, for us HIKERS, helping out those\n"
-	.string "that we meet is our motto.\p"
-	.string "Here you go, I'll pass this on to you.$"
+	.string "Oye, tú.\n"
+	.string "Más adelante está muy oscuro.\l"
+	.string "Te va a costar explorar la zona.\p"
+	.string "Ese chico que pasó antes…\n"
+	.string "Máximo, creo que se llamaba.\p"
+	.string "Sabía usar DESTELLO, así que\n"
+	.string "no tendrá problemas, pero…\p"
+	.string "Bueno, el lema de los MONTAÑEROS\n"
+	.string "es ayudar a quien nos encontramos.\p"
+	.string "Toma, te paso esto.$"
 
 GraniteCave_1F_Text_ExplainFlash:
-	.string "FLASH lights up dark caves.\p"
-	.string "Bring a Pokémon that can learn it.\n"
-	.string "You can use it from FIELD MOVES\l"
-	.string "without teaching it the move.\p"
-	.string "You'll need the badge from\n"
-	.string "Dewford's gym first.$"
+	.string "DESTELLO ilumina cuevas oscuras.\p"
+	.string "Lleva un Pokémon que pueda\n"
+	.string "aprenderlo. Puedes usarlo desde\l"
+	.string "MOV. DE CAMPO sin enseñárselo.\p"
+	.string "Antes necesitarás la medalla\n"
+	.string "del Gimnasio de Pueblo Azuliza.$"
 

@@ -10,16 +10,15 @@ VerdanturfTown_House_EventScript_Woman2::
 	end
 
 VerdanturfTown_House_Text_TrainersGatherAtPokemonLeague:
-	.string "Far away, deep in Ever Grande City,\n"
-	.string "is the Pokémon League.\p"
-	.string "The trainers who gather there are\n"
-	.string "all frighteningly well skilled.$"
+	.string "Muy lejos, en Ciudad Colosalia,\n"
+	.string "se encuentra la Liga Pokémon.\p"
+	.string "Todos los Entrenadores que van\n"
+	.string "allí tienen un nivel temible.$"
 
 VerdanturfTown_House_Text_DefeatEliteFourInARow:
-	.string "In the Pokémon League, I think the\n"
-	.string "rules say that you have to battle the\l"
-	.string "Elite Four all in a row.\p"
-	.string "If you lose to any of them, you have\n"
-	.string "to begin your challenge again from the\l"
-	.string "first one.$"
+	.string "En la Liga Pokémon, creo que las\n"
+	.string "normas dicen que debes luchar contra\l"
+	.string "el Alto Mando sin descanso.\p"
+	.string "Si pierdes ante alguno, tendrás que\n"
+	.string "volver a empezar desde el primero.$"
 

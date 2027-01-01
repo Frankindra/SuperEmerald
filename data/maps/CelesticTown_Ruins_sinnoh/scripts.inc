@@ -42,35 +42,36 @@ SE_Coronet_CynthiaAfter:
 	goto SE_EventScript_PlatesCynthia
 
 SE_Coronet_Text_CynthiaIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Looker has closed his case,\n"
-	.string "but Cyrus left us with a question.\p"
-	.string "Why did he choose Spear Pillar?\p"
-	.string "My grandmother noticed the same sign\n"
-	.string "in this painting and in two other\l"
-	.string "places: the altar on Mt. Coronet,\l"
-	.string "and the stones in Turnback Cave.\p"
-	.string "Could you read them both? The Journal\n"
-	.string "will help you keep track.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Handsome cerró el caso,\n"
+	.string "pero Helio nos dejó una incógnita.\p"
+	.string "¿Por qué eligió la Columna Lanza?\p"
+	.string "Mi abuela vio el mismo símbolo en\n"
+	.string "esta pintura y en otros dos sitios:\l"
+	.string "el altar del Monte Corona y las\l"
+	.string "piedras de la Cueva Retorno.\p"
+	.string "¿Podrías leerlos ambos? El Diario\n"
+	.string "te ayudará a llevar la cuenta.$"
 
 SE_Coronet_Text_CynthiaPillar:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look at the altar high up\n"
-	.string "on Spear Pillar, on Mt. Coronet.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Examina el altar en lo alto\n"
+	.string "de la Columna Lanza, en el Monte\l"
+	.string "Corona.$"
 
 SE_Coronet_Text_CynthiaCave:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Check the stones in the\n"
-	.string "deepest room of Turnback Cave, near\n"
-	.string "Sendoff Spring.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Revisa las piedras en la\n"
+	.string "sala más profunda de la Cueva\l"
+	.string "Retorno, junto a Fuente Despedida.$"
 
 SE_Coronet_Text_CynthiaConclusion:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The altar speaks of two\n"
-	.string "forces holding the world together.\p"
-	.string "The cave remembers a third, on the\n"
-	.string "other side. See the same shape here?\p"
-	.string "Cyrus read the altar as instructions.\n"
-	.string "I think the people who carved it\n"
-	.string "meant it as a warning.\p"
-	.string "I'll make sure both accounts stay\n"
-	.string "here in Celestic. Thank you.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El altar habla de dos\n"
+	.string "fuerzas que sostienen el mundo.\p"
+	.string "La cueva recuerda una tercera, al\n"
+	.string "otro lado. ¿Ves aquí la misma forma?\p"
+	.string "Helio leyó el altar como órdenes.\n"
+	.string "Creo que quienes lo tallaron\l"
+	.string "quisieron dejar una advertencia.\p"
+	.string "Me aseguraré de que ambos relatos\n"
+	.string "se guarden en Caelestis. Gracias.$"
 
 CelesticTown_Ruins_EventScript_SNElder::
 	call CelesticTown_Ruins_EventScript_SNCharm
@@ -82,14 +83,15 @@ CelesticTown_Ruins_EventScript_SNElder::
 	end
 
 CelesticTown_Ruins_Text_PtNpc1_0::
-	.string "That cave painting isn't protected\n"
-	.string "simply because it's old.\p"
-	.string "We've preserved it because we value\n"
-	.string "the memories that it represents.\p"
-	.string "It is a legacy of people and Pokémon\n"
-	.string "beyond measure.\p"
-	.string "A man who fails to understand that…\n"
-	.string "What world could he dream of?$"
+	.string "Esta pintura rupestre no se protege\n"
+	.string "solo por ser antigua.\p"
+	.string "La conservamos porque valoramos los\n"
+	.string "recuerdos que representa.\p"
+	.string "Es un legado de personas y Pokémon\n"
+	.string "de valor incalculable.\p"
+	.string "Alguien que no entienda eso…\n"
+	.string "¿Con qué clase de mundo podría\l"
+	.string "soñar?$"
 
 CelesticTown_Ruins_EventScript_SNCharmEnd::
 	return
@@ -107,57 +109,57 @@ CelesticTown_Ruins_EventScript_SNCharm::
 	goto CelesticTown_Ruins_EventScript_SNCharmEnd
 
 CelesticTown_Ruins_Text_SNCharm3::
-	.string "This Old CHARM is something made in\n"
-	.string "Celestic Town long, long ago.\p"
-	.string "It was made in honor of a mythical\n"
-	.string "deity said to have created Sinnoh.\p"
-	.string "These Old Charms are still discovered\n"
-	.string "now and again.\p"
-	.string "Since you're in Celestic Town, why not\n"
-	.string "look around inside the ruins?$"
+	.string "Este TALISMÁN se fabricó en Pueblo\n"
+	.string "Caelestis hace muchísimo tiempo.\p"
+	.string "Se creó en honor a una deidad mítica\n"
+	.string "de la que dicen que creó Sinnoh.\p"
+	.string "Aún se siguen encontrando estos\n"
+	.string "Talismanes de vez en cuando.\p"
+	.string "Ya que estás en Pueblo Caelestis,\n"
+	.string "¿por qué no miras las ruinas?$"
 
 CelesticTown_Ruins_Text_SNCharm2::
-	.string "{PLAYER} handed over the Old CHARM to\n"
-	.string "the elder.$"
+	.string "{PLAYER} entregó el TALISMÁN a la\n"
+	.string "anciana.$"
 
 CelesticTown_Ruins_Text_SNCharm::
-	.string "Oh, you were magnificent! Aren't you\n"
-	.string "quite the trainer?\p"
-	.string "As the elder of Celestic Town, I give\n"
-	.string "you my thanks.\p"
-	.string "Oh? That Old CHARM… May I see that,\n"
-	.string "dear?\p"
-	.string "… What's that?\p"
-	.string "You say Cynthia entrusted you with it\n"
-	.string "to deliver to me?\p"
-	.string "That Cynthia… She's my granddaughter.$"
+	.string "¡Oh, has estado genial! Qué gran\n"
+	.string "Entrenador eres, ¿verdad?\p"
+	.string "Como anciana de Pueblo Caelestis,\n"
+	.string "te doy las gracias.\p"
+	.string "¿Oh? Ese TALISMÁN… ¿Me dejas verlo,\n"
+	.string "cielo?\p"
+	.string "… ¿Cómo dices?\p"
+	.string "¿Que te lo confió Cintia para que\n"
+	.string "me lo entregaras?\p"
+	.string "Esa Cintia… Es mi nieta.$"
 
 CelesticTown_Ruins_EventScript_PtSign1::
 	msgbox CelesticTown_Ruins_Text_PtSign1, MSGBOX_SIGN
 	end
 
 CelesticTown_Ruins_Text_PtSign1::
-	.string "{PLAYER} examined the ancient cave\n"
-	.string "painting.\p"
-	.string "Mysterious designs cover a whole\n"
-	.string "section of the wall.\p"
-	.string "There are three strange things forming\n"
-	.string "a triangle.\p"
-	.string "In the middle of them, a shining\n"
-	.string "sphere?\p"
-	.string "What is this all about?$"
+	.string "{PLAYER} examinó la antigua\n"
+	.string "pintura rupestre.\p"
+	.string "Unos misteriosos dibujos cubren gran\n"
+	.string "parte de la pared.\p"
+	.string "Hay tres extrañas figuras que\n"
+	.string "forman un triángulo.\p"
+	.string "En medio de ellas, ¿una esfera\n"
+	.string "brillante?\p"
+	.string "¿Qué significará todo esto?$"
 
 CelesticTown_Ruins_EventScript_PtSign2::
 	msgbox CelesticTown_Ruins_Text_PtSign2, MSGBOX_SIGN
 	end
 
 CelesticTown_Ruins_Text_PtSign2::
-	.string "{PLAYER} examined the ancient cave\n"
-	.string "painting.\p"
-	.string "Mysterious designs cover a whole\n"
-	.string "section of the wall.\p"
-	.string "There are three strange things forming\n"
-	.string "a triangle.\p"
-	.string "In the middle of them, a shining\n"
-	.string "sphere?\p"
-	.string "What is this all about?$"
+	.string "{PLAYER} examinó la antigua\n"
+	.string "pintura rupestre.\p"
+	.string "Unos misteriosos dibujos cubren gran\n"
+	.string "parte de la pared.\p"
+	.string "Hay tres extrañas figuras que\n"
+	.string "forman un triángulo.\p"
+	.string "En medio de ellas, ¿una esfera\n"
+	.string "brillante?\p"
+	.string "¿Qué significará todo esto?$"

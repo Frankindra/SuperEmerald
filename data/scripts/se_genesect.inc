@@ -58,34 +58,34 @@ SE_EventScript_GenesectScientistDone::
 	end
 
 SE_Text_GenesectScientistSealed:
-	.string "We revived an ancient Bug-type\n"
-	.string "fossil, 300 million years old.\p"
-	.string "But an old research team gave it\n"
-	.string "armor and a cannon on its back…\p"
-	.string "It's sealed in that capsule for now.\n"
-	.string "Only a true Champion could calm\l"
-	.string "it down.$"
+	.string "Revivimos un fósil de tipo Bicho\n"
+	.string "de hace 300 millones de años.\p"
+	.string "Pero un viejo equipo le puso una\n"
+	.string "coraza y un cañón en la espalda…\p"
+	.string "Está sellado en esa cápsula.\n"
+	.string "Solo un verdadero Campeón podría\l"
+	.string "calmarlo.$"
 
 SE_Text_GenesectScientistAwake:
-	.string "The Champion of Kanto! Perfect\n"
-	.string "timing!\p"
-	.string "Genesect has woken up, and it won't\n"
-	.string "let anyone near the equipment.\p"
-	.string "Please, calm it down before it\n"
-	.string "fires that cannon!$"
+	.string "¡El Campeón de Kanto! ¡Justo a\n"
+	.string "tiempo!\p"
+	.string "Genesect ha despertado y no deja\n"
+	.string "acercarse a nadie al equipo.\p"
+	.string "¡Por favor, cálmalo antes de que\n"
+	.string "dispare ese cañón!$"
 
 SE_Text_GenesectScientistThanks:
-	.string "You caught Genesect! The lab is\n"
-	.string "safe again, thank you!\p"
-	.string "Please take these. They're the\n"
-	.string "Drives the old team made for it.$"
+	.string "¡Atrapaste a Genesect! ¡El\n"
+	.string "laboratorio está a salvo, gracias!\p"
+	.string "Toma esto. Son las ROM que creó\n"
+	.string "el antiguo equipo para él.$"
 
 SE_Text_GenesectScientistDrives:
-	.string "Let Genesect hold a Drive, and\n"
-	.string "its Techno Blast changes type.\p"
-	.string "Its cannon changes color too!$"
+	.string "Si Genesect lleva una ROM, su\n"
+	.string "Tecno Shock cambia de tipo.\p"
+	.string "¡Su cañón también cambia de color!$"
 
 SE_Text_GenesectScientistDone:
-	.string "Genesect is a living fossil with\n"
-	.string "modern armor. Science is amazing,\l"
-	.string "and a little scary too!$"
+	.string "Genesect es un fósil viviente con\n"
+	.string "coraza moderna. ¡La ciencia es\l"
+	.string "asombrosa, y da algo de miedo!$"

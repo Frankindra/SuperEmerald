@@ -7,18 +7,18 @@ Route226_House_EventScript_PtNpc1::
 	end
 
 Route226_House_Text_PtNpc1::
-	.string "Because there are Pokémon, I can make\n"
-	.string "friends anywhere in the world.\p"
-	.string "It so inspires me knowing that. It's so\n"
-	.string "wonderful in a wonderful way!$"
+	.string "Gracias a los Pokémon, puedo hacer\n"
+	.string "amigos en cualquier parte del mundo.\p"
+	.string "Saber eso me inspira tanto… ¡Es tan\n"
+	.string "maravilloso a su manera!$"
 
 Route226_House_EventScript_PtSign1::
 	msgbox Route226_House_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route226_House_Text_PtSign1::
-	.string "There is something scribbled on this\n"
-	.string "notice.\p"
-	.string "“The world-traveling Meister has\n"
-	.string "visited over 150 countries!\p"
-	.string "“But the world remains as big as ever!”$"
+	.string "Hay algo garabateado en esta nota.\p"
+	.string "“¡El trotamundos Maestro ha\n"
+	.string "visitado más de 150 países!\p"
+	.string "“¡Pero el mundo sigue siendo igual\n"
+	.string "de grande!”$"

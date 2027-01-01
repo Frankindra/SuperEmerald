@@ -40,8 +40,9 @@ CeruleanCity_House3_EventScript_AlreadyTraded::
 	end
 
 CeruleanCity_House3_Text_PleaseTradeWithMyHusband::
-	.string "My husband likes trading Pokémon.\p"
-	.string "You're collecting Pokémon for your\n"
-	.string "Pokédex, aren't you?\p"
-	.string "Would you please trade with him?$"
+	.string "A mi marido le gusta intercambiar\n"
+	.string "Pokémon.\p"
+	.string "¿Estás reuniendo Pokémon para tu\n"
+	.string "Pokédex, verdad?\p"
+	.string "¿Podrías intercambiar con él?$"
 

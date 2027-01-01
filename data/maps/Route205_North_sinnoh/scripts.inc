@@ -9,15 +9,16 @@ Route205_North_EventScript_Andrew::
 
 Route205_North_Text_AndrewPost::
 	.string "!\p"
-	.string "Yank your fishing rod when that\n"
-	.string "appears. That's how you fish.$"
+	.string "Tira de la caña cuando aparezca eso.\n"
+	.string "Así es como se pesca.$"
 
 Route205_North_Text_AndrewDefeat::
-	.string "Well, that didn't do anything for me…$"
+	.string "Bueno, pues no me ha servido de\n"
+	.string "nada…$"
 
 Route205_North_Text_AndrewIntro::
-	.string "Nothing's biting… I could use a break,\n"
-	.string "I suppose.$"
+	.string "No pica nada… Supongo que me vendría\n"
+	.string "bien un descanso.$"
 
 Route205_North_EventScript_Joseph::
 	trainerbattle_single TRAINER_PATRICIA_SINNOH, Route205_North_Text_JosephIntro, Route205_North_Text_JosephDefeat
@@ -27,8 +28,8 @@ Route205_North_EventScript_Joseph::
 	end
 
 Route205_North_Text_JosephPost::
-	.string "Do you have a fishing rod? Catch some\n"
-	.string "big ones!$"
+	.string "¿Tienes una caña de pescar? ¡Pesca\n"
+	.string "ejemplares bien grandes!$"
 
 Route205_North_EventScript_Joseph_Rematch::
 	trainerbattle_rematch TRAINER_PATRICIA_SINNOH, Route205_North_Text_JosephIntro, Route205_North_Text_JosephDefeat
@@ -36,11 +37,11 @@ Route205_North_EventScript_Joseph_Rematch::
 	end
 
 Route205_North_Text_JosephDefeat::
-	.string "I let a big win slip away…$"
+	.string "Se me escapó una gran victoria…$"
 
 Route205_North_Text_JosephIntro::
-	.string "How about that! I've netted me a\n"
-	.string "feisty trainer!$"
+	.string "¡Mira tú por dónde! ¡He pescado a un\n"
+	.string "Entrenador con ganas de guerra!$"
 
 Route205_North_EventScript_Zachary::
 	trainerbattle_single TRAINER_SAMUEL_SINNOH, Route205_North_Text_ZacharyIntro, Route205_North_Text_ZacharyDefeat
@@ -48,23 +49,24 @@ Route205_North_EventScript_Zachary::
 	end
 
 Route205_North_Text_ZacharyPost::
-	.string "My feet are tangled, too! Ouch! Ouch!$"
+	.string "¡Se me han enredado los pies! ¡Ay,\n"
+	.string "ay!$"
 
 Route205_North_Text_ZacharyDefeat::
-	.string "Losing to a kid has me gasping like a\n"
-	.string "Magikarp…$"
+	.string "Perder contra alguien tan joven me\n"
+	.string "tiene boqueando como un Magikarp…$"
 
 Route205_North_Text_ZacharyIntro::
-	.string "I fished up some tough Pokémon! Let's\n"
-	.string "have ourselves a battle!$"
+	.string "¡He pescado Pokémon muy duros!\n"
+	.string "¡Echemos un combate!$"
 
 Route205_North_EventScript_PtNpc1::
 	msgbox Route205_North_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route205_North_Text_PtNpc1::
-	.string "To sit back and fish casually… It's a\n"
-	.string "grown-up's hobby.$"
+	.string "Sentarse a pescar tranquilamente…\n"
+	.string "Es una afición de adultos.$"
 
 Route205_North_EventScript_SNHoneyTree::
 	lock
@@ -108,20 +110,20 @@ Route205_North_EventScript_Sign3::
 	end
 
 Route205_North_Text_Sign3::
-	.string "Route 205\p"
-	.string "Eterna Forest / Eterna City$"
+	.string "Ruta 205\p"
+	.string "Bosque Vetusto / Ciudad Vetusta$"
 
 Route205_North_EventScript_Sign2::
 	msgbox Route205_North_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route205_North_Text_Sign2::
-	.string "Route 205$"
+	.string "Ruta 205$"
 
 Route205_North_EventScript_Sign1::
 	msgbox Route205_North_Text_Sign1, MSGBOX_SIGN
 	end
 
 Route205_North_Text_Sign1::
-	.string "Route 205\p"
-	.string "Eterna Forest / Eterna City$"
+	.string "Ruta 205\p"
+	.string "Bosque Vetusto / Ciudad Vetusta$"

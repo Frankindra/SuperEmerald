@@ -11,16 +11,16 @@ AbandonedShip_Corridors_1F_EventScript_Charlie::
 	end
 
 AbandonedShip_Corridors_1F_Text_CharlieIntro:
-	.string "What's so funny about having my inner\n"
-	.string "tube aboard the ship?$"
+	.string "¿Qué tiene de gracioso llevar mi\n"
+	.string "flotador a bordo del barco?$"
 
 AbandonedShip_Corridors_1F_Text_CharlieDefeat:
-	.string "Whoa, you overwhelmed me!$"
+	.string "¡Vaya, me has superado!$"
 
 AbandonedShip_Corridors_1F_Text_CharliePostBattle:
-	.string "It's not easy throwing Poké Balls\n"
-	.string "while hanging on to an inner tube!$"
+	.string "¡No es fácil lanzar Poké Balls\n"
+	.string "sujetándose a un flotador!$"
 
 AbandonedShip_Corridors_1F_Text_IsntItFunHere:
-	.string "Isn't it fun here?\n"
-	.string "I get excited just being here!$"
+	.string "¿A que es divertido esto?\n"
+	.string "¡Me emociono solo de estar aquí!$"

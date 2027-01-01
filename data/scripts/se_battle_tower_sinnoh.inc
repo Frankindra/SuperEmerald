@@ -113,53 +113,59 @@ SE_BattleTowerSinnoh_BrainReadyMessage_Palmer:
 	return
 
 SE_Text_PalmerOnHisWay:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Excuse me, but…\p"
-	.string "Our TOWER TYCOON, Palmer, is on his\n"
-	.string "way here in hopes of battling you.\p"
-	.string "He should be arriving very shortly.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Disculpa, pero…\p"
+	.string "Nuestro AMO DE LA TORRE, Jericor,\n"
+	.string "viene de camino para combatir\l"
+	.string "contigo.\p"
+	.string "Llegará muy pronto.$"
 
 SE_Text_PalmerReady:
-	.string "You will be facing the TOWER TYCOON.\n"
-	.string "Are you prepared?$"
+	.string "Vas a enfrentarte al AMO DE LA\n"
+	.string "TORRE. ¿Lo tienes todo listo?$"
 
 SE_Text_PalmerGreeting:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey! I'm Palmer, the TOWER TYCOON!\p"
-	.string "I keep hearing about a trainer who\n"
-	.string "came all the way from Hoenn.\p"
-	.string "Is that really you? Ha! Then I can't\n"
-	.string "wait any longer!\p"
-	.string "Trainers who've come this far always\n"
-	.string "make my heart pound!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh! ¡Soy Jericor,\n"
+	.string "el AMO DE LA TORRE!\p"
+	.string "No dejo de oír hablar de alguien\n"
+	.string "que ha venido desde Hoenn.\p"
+	.string "¿Eres tú? ¡Ja! ¡Entonces no puedo\n"
+	.string "esperar ni un segundo más!\p"
+	.string "¡Los Entrenadores que llegan tan\n"
+	.string "lejos me aceleran el corazón!$"
 
 SE_Text_PalmerLetsGo:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Show me everything you've got!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Demuéstrame todo lo\n"
+	.string "que tienes!$"
 
 SE_Text_PalmerSilverWon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha! That was a fantastic\n"
-	.string "battle! You earned this.\p"
-	.string "Let me see your FRONTIER PASS!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja! ¡Ha sido un\n"
+	.string "combate fantástico! Te lo has\l"
+	.string "ganado.\p"
+	.string "¡Déjame ver tu PASE DEL FRENTE!$"
 
 SE_Text_PalmerUntilNextTime:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Keep on winning, and I'll be back\n"
-	.string "with my true team.\p"
-	.string "See you at the top of the TOWER!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigue ganando y\n"
+	.string "volveré con mi verdadero equipo.\p"
+	.string "¡Nos vemos en lo más alto de\n"
+	.string "la TORRE!$"
 
 SE_Text_PalmerGoldIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You came back! I knew you\n"
-	.string "would!\p"
-	.string "This time I'm using my strongest\n"
-	.string "Pokémon. No holding back!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Has vuelto! ¡Sabía\n"
+	.string "que lo harías!\p"
+	.string "Esta vez usaré a mis Pokémon más\n"
+	.string "fuertes. ¡No pienso contenerme!$"
 
 SE_Text_PalmerLetsGoGold:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Here I come!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Allá voy!$"
 
 SE_Text_PalmerGoldWon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bravo! You're the strongest\n"
-	.string "trainer I've ever faced!\p"
-	.string "Your FRONTIER PASS, please!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bravo! ¡Nunca me había\n"
+	.string "enfrentado a nadie tan fuerte!\p"
+	.string "¡Tu PASE DEL FRENTE, por favor!$"
 
 SE_Text_PalmerWishBattleAgain:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Palmer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ha ha! My son Barry is going to be\n"
-	.string "so jealous when I tell him about this!\p"
-	.string "Come back anytime. I'd love to battle\n"
-	.string "you again!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jericor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja, ja! ¡Mi hijo\n"
+	.string "Israel se va a morir de envidia\l"
+	.string "cuando le cuente esto!\p"
+	.string "Vuelve cuando quieras.\n"
+	.string "¡Me encantaría volver a combatir!$"

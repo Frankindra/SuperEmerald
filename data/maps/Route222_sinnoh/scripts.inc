@@ -8,15 +8,16 @@ Route222_EventScript_Brett::
 	end
 
 Route222_Text_BrettPost::
-	.string "I've gone down in defeat. Whatever\n"
-	.string "more is there to say?$"
+	.string "He caído derrotado. ¿Qué más se\n"
+	.string "puede decir?$"
 
 Route222_Text_BrettDefeat::
-	.string "A bittersweet smile is on my lips.$"
+	.string "Una sonrisa agridulce asoma en\n"
+	.string "mis labios.$"
 
 Route222_Text_BrettIntro::
-	.string "Well, I am fishing, but…\p"
-	.string "Very well! I accept your challenge!$"
+	.string "Bueno, estoy pescando, pero…\p"
+	.string "¡Muy bien! ¡Acepto tu desafío!$"
 
 Route222_EventScript_Alec::
 	trainerbattle_single TRAINER_KARA_SINNOH, Route222_Text_AlecIntro, Route222_Text_AlecDefeat
@@ -26,8 +27,10 @@ Route222_EventScript_Alec::
 	end
 
 Route222_Text_AlecPost::
-	.string "I like to fish. You're a traveler.\p"
-	.string "Farewell, until we meet again!$"
+	.string "A mí me gusta pescar. Tú eres\n"
+	.string "viajero.\p"
+	.string "¡Adiós, hasta que volvamos a\n"
+	.string "vernos!$"
 
 Route222_EventScript_Alec_Rematch::
 	trainerbattle_rematch TRAINER_KARA_SINNOH, Route222_Text_AlecIntro, Route222_Text_AlecDefeat
@@ -35,12 +38,12 @@ Route222_EventScript_Alec_Rematch::
 	end
 
 Route222_Text_AlecDefeat::
-	.string "You've bested this fisherman\n"
-	.string "traveler.$"
+	.string "Has vencido a este pescador,\n"
+	.string "viajero.$"
 
 Route222_Text_AlecIntro::
-	.string "Hi, traveler! How would you like to\n"
-	.string "battle?$"
+	.string "¡Hola, viajero! ¿Qué te parece si\n"
+	.string "combatimos?$"
 
 Route222_EventScript_George::
 	trainerbattle_single TRAINER_DANA_SINNOH, Route222_Text_GeorgeIntro, Route222_Text_GeorgeDefeat
@@ -48,15 +51,15 @@ Route222_EventScript_George::
 	end
 
 Route222_Text_GeorgePost::
-	.string "Thanks for that! It was a good change\n"
-	.string "of pace for me.$"
+	.string "¡Gracias! Me ha venido bien para\n"
+	.string "cambiar de aires.$"
 
 Route222_Text_GeorgeDefeat::
-	.string "I've been done in…$"
+	.string "Me han vencido…$"
 
 Route222_Text_GeorgeIntro::
-	.string "I'm getting bored of fishing. Let's\n"
-	.string "have a quick battle!$"
+	.string "Me estoy aburriendo de pescar.\n"
+	.string "¡Echemos un combate rápido!$"
 
 Route222_EventScript_Cole::
 	trainerbattle_single TRAINER_SIENNA_SINNOH, Route222_Text_ColeIntro, Route222_Text_ColeDefeat
@@ -64,15 +67,16 @@ Route222_EventScript_Cole::
 	end
 
 Route222_Text_ColePost::
-	.string "Oh, right… I was fishing, wasn't I?$"
+	.string "Ah, es verdad… Estaba pescando,\n"
+	.string "¿no?$"
 
 Route222_Text_ColeDefeat::
-	.string "I don't know how, but I lost!$"
+	.string "¡No sé cómo, pero he perdido!$"
 
 Route222_Text_ColeIntro::
-	.string "If I stare at the water's surface for\n"
-	.string "too long, I begin to forget what I was\l"
-	.string "doing in the first place.$"
+	.string "Si miro mucho rato la superficie\n"
+	.string "del agua, se me olvida qué estaba\l"
+	.string "haciendo al principio.$"
 
 Route222_EventScript_Nicola::
 	trainerbattle_single TRAINER_DEBRA_SINNOH, Route222_Text_NicolaIntro, Route222_Text_NicolaDefeat
@@ -80,16 +84,16 @@ Route222_EventScript_Nicola::
 	end
 
 Route222_Text_NicolaPost::
-	.string "Personally, I would much rather pamper\n"
-	.string "Pokémon than make them battle.$"
+	.string "Personalmente, prefiero mimar a los\n"
+	.string "Pokémon antes que hacerlos luchar.$"
 
 Route222_Text_NicolaDefeat::
-	.string "Enchanting.$"
+	.string "Encantador.$"
 
 Route222_Text_NicolaIntro::
-	.string "After enjoying a meal at the hotel\n"
-	.string "restaurant, one has a battle.\p"
-	.string "That's the social etiquette.$"
+	.string "Tras disfrutar de una comida en el\n"
+	.string "restaurante del hotel, toca luchar.\p"
+	.string "Es cuestión de etiqueta.$"
 
 Route222_EventScript_Conner::
 	trainerbattle_single TRAINER_LINDA_SINNOH, Route222_Text_ConnerIntro, Route222_Text_ConnerDefeat
@@ -97,16 +101,17 @@ Route222_EventScript_Conner::
 	end
 
 Route222_Text_ConnerPost::
-	.string "Pools are OK, but I like the sea\n"
-	.string "because Pokémon live there.$"
+	.string "Las piscinas están bien, pero el\n"
+	.string "mar me gusta más porque ahí viven\l"
+	.string "los Pokémon.$"
 
 Route222_Text_ConnerDefeat::
-	.string "Wowee! I had to hold on tight to my\n"
-	.string "inflatable tube!$"
+	.string "¡Guau! ¡Tuve que agarrarme fuerte\n"
+	.string "a mi flotador!$"
 
 Route222_Text_ConnerIntro::
-	.string "Look, look! Look at my Pokémon! It's\n"
-	.string "really cool!$"
+	.string "¡Mira, mira! ¡Mira mi Pokémon!\n"
+	.string "¡Mola un montón!$"
 
 Route222_EventScript_Trey::
 	trainerbattle_single TRAINER_KAYLEE_SINNOH, Route222_Text_TreyIntro, Route222_Text_TreyDefeat
@@ -116,8 +121,8 @@ Route222_EventScript_Trey::
 	end
 
 Route222_Text_TreyPost::
-	.string "I'm going back to the hotel to rest! I\n"
-	.string "find you exceedingly tiresome!$"
+	.string "¡Vuelvo al hotel a descansar! ¡Me\n"
+	.string "resultas sumamente cargante!$"
 
 Route222_EventScript_Trey_Rematch::
 	trainerbattle_rematch TRAINER_KAYLEE_SINNOH, Route222_Text_TreyIntro, Route222_Text_TreyDefeat
@@ -125,12 +130,12 @@ Route222_EventScript_Trey_Rematch::
 	end
 
 Route222_Text_TreyDefeat::
-	.string "That did liberate me from the\n"
-	.string "doldrums, but at what price…$"
+	.string "Eso me ha sacado del hastío, pero\n"
+	.string "¿a qué precio…?$"
 
 Route222_Text_TreyIntro::
-	.string "I need to escape these doldrums… You\n"
-	.string "can keep me company.$"
+	.string "Necesito salir de este hastío…\n"
+	.string "Puedes hacerme compañía.$"
 
 Route222_EventScript_Luther::
 	trainerbattle_single TRAINER_LAUREL_SINNOH, Route222_Text_LutherIntro, Route222_Text_LutherDefeat
@@ -138,17 +143,17 @@ Route222_EventScript_Luther::
 	end
 
 Route222_Text_LutherPost::
-	.string "Listen, you! Whatever happens, never\n"
-	.string "lose sight of your dream!$"
+	.string "¡Escúchame bien! Pase lo que pase,\n"
+	.string "¡no pierdas de vista tu sueño!$"
 
 Route222_Text_LutherDefeat::
-	.string "I lost, but I am one step closer to\n"
-	.string "realizing my dream!$"
+	.string "¡Perdí, pero estoy un paso más\n"
+	.string "cerca de cumplir mi sueño!$"
 
 Route222_Text_LutherIntro::
-	.string "My dream's a big one!\p"
-	.string "I want to battle every kind of\n"
-	.string "Pokémon from around the world!$"
+	.string "¡Mi sueño es muy grande!\p"
+	.string "¡Quiero combatir contra toda clase\n"
+	.string "de Pokémon de todo el mundo!$"
 
 Route222_EventScript_Thomas::
 	trainerbattle_single TRAINER_CARLEE_SINNOH, Route222_Text_ThomasIntro, Route222_Text_ThomasDefeat
@@ -156,16 +161,16 @@ Route222_EventScript_Thomas::
 	end
 
 Route222_Text_ThomasPost::
-	.string "I'm easy to scare, and yet here I am on\n"
-	.string "patrol. Funny how things go.$"
+	.string "Me asusto con facilidad y aun así\n"
+	.string "patrullo. Qué cosas tiene la vida.$"
 
 Route222_Text_ThomasDefeat::
-	.string "I happen to be rather jumpy, so\n"
-	.string "everyone looks suspicious to me.$"
+	.string "Resulta que soy muy asustadizo y\n"
+	.string "todo el mundo me parece sospechoso.$"
 
 Route222_Text_ThomasIntro::
-	.string "Who's there?! What do you think you're\n"
-	.string "doing?!$"
+	.string "¡¿Quién anda ahí?! ¡¿Qué te crees\n"
+	.string "que estás haciendo?!$"
 
 Route222_EventScript_Holly::
 	trainerbattle_single TRAINER_HEIDI_SINNOH, Route222_Text_HollyIntro, Route222_Text_HollyDefeat
@@ -173,15 +178,15 @@ Route222_EventScript_Holly::
 	end
 
 Route222_Text_HollyPost::
-	.string "I want to hang on to a Buizel and just\n"
-	.string "bob around.$"
+	.string "Quiero agarrarme a un Buizel y\n"
+	.string "flotar a la deriva.$"
 
 Route222_Text_HollyDefeat::
-	.string "You're so tough. I'm stunned…$"
+	.string "Eres muy fuerte. Me dejas helada…$"
 
 Route222_Text_HollyIntro::
-	.string "Listen, listen! Can you tell me what\n"
-	.string "kind of Pokémon you have?$"
+	.string "¡Oye, oye! ¿Me dices qué clase de\n"
+	.string "Pokémon tienes?$"
 
 Route222_EventScript_Marc::
 	trainerbattle_single TRAINER_BECKY_SINNOH, Route222_Text_MarcIntro, Route222_Text_MarcDefeat
@@ -191,10 +196,10 @@ Route222_EventScript_Marc::
 	end
 
 Route222_Text_MarcPost::
-	.string "You ought to think about becoming a\n"
-	.string "Sailor yourself.\p"
-	.string "It's been great to be able to visit\n"
-	.string "different places around the world.$"
+	.string "Deberías plantearte hacerte\n"
+	.string "Marinero tú también.\p"
+	.string "Ha sido genial poder visitar\n"
+	.string "distintos lugares del mundo.$"
 
 Route222_EventScript_Marc_Rematch::
 	trainerbattle_rematch TRAINER_BECKY_SINNOH, Route222_Text_MarcIntro, Route222_Text_MarcDefeat
@@ -202,24 +207,25 @@ Route222_EventScript_Marc_Rematch::
 	end
 
 Route222_Text_MarcDefeat::
-	.string "Your Pokémon… They're looking good!$"
+	.string "Tus Pokémon… ¡Tienen buena pinta!$"
 
 Route222_Text_MarcIntro::
-	.string "Oh, we'll ride upon the sea, in a boat,\n"
-	.string "just you and me!\p"
-	.string "That's the way of the Sailor! Way of\n"
-	.string "the Sailor. Sing it!$"
+	.string "¡Oh, surcaremos la mar, en un barco\n"
+	.string "tú y yo a navegar!\p"
+	.string "¡Así es la vida del Marinero! Vida\n"
+	.string "de Marinero. ¡Cántala!$"
 
 Route222_EventScript_PtNpc1::
 	msgbox Route222_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route222_Text_PtNpc1::
-	.string "When I first started fishing, catching\n"
-	.string "anything made me happy.\p"
-	.string "But those days are long gone now…\p"
-	.string "Now I get annoyed if I can't beat my\n"
-	.string "record by even an inch…$"
+	.string "Cuando empecé a pescar, cualquier\n"
+	.string "captura me hacía feliz.\p"
+	.string "Pero aquellos días ya quedaron\n"
+	.string "atrás…\p"
+	.string "Ahora me enfado si no bato mi\n"
+	.string "récord ni por un centímetro…$"
 
 Route222_EventScript_SNHoneyTree::
 	lock
@@ -263,27 +269,29 @@ Route222_EventScript_PtSign1::
 	end
 
 Route222_Text_PtSign1::
-	.string "Rt. 222 Sunyshore City$"
+	.string "Ruta 222\n"
+	.string "Ciudad Marina$"
 
 Route222_EventScript_PtSign2::
 	msgbox Route222_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route222_Text_PtSign2::
-	.string "Rt. 222 Hotel Grand Lake$"
+	.string "Ruta 222\n"
+	.string "Hotel Gran Lago$"
 
 Route222_EventScript_PtSign3::
 	msgbox Route222_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route222_Text_PtSign3::
-	.string "Pikachu Fan Club Pikapikapikah!\n"
-	.string "Pikapika?$"
+	.string "Club de Fans de Pikachu\n"
+	.string "¡Pikapikapikah! ¿Pikapika?$"
 
 Route222_EventScript_PtSign4::
 	msgbox Route222_Text_PtSign4, MSGBOX_SIGN
 	end
 
 Route222_Text_PtSign4::
-	.string "POKéMON Size CONTEST Big POKéMON\n"
-	.string "Wanted!$"
+	.string "CONCURSO DE TAMAÑO POKéMON\n"
+	.string "¡Se buscan POKéMON grandes!$"

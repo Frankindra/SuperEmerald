@@ -10,8 +10,8 @@ SolaceonTown_EventScript_PtNpc1::
 	end
 
 SolaceonTown_Text_PtNpc1::
-	.string "Howdy, traveling trainer. Take it easy,\n"
-	.string "slow, and casual.$"
+	.string "Buenas, Entrenador viajero.\n"
+	.string "Tómatelo con calma, sin prisas.$"
 
 SolaceonTown_EventScript_PtNpc1_SNVar0::
 	msgbox SolaceonTown_Text_PtNpc1_SNVar0, MSGBOX_DEFAULT
@@ -19,59 +19,60 @@ SolaceonTown_EventScript_PtNpc1_SNVar0::
 	end
 
 SolaceonTown_Text_PtNpc1_SNVar0::
-	.string "Howdy, traveling trainer. There's\n"
-	.string "nothing here.\p"
-	.string "Well, nothing but plenty of time to\n"
-	.string "think, anyway.\p"
-	.string "Oh, right. We have the ruins here. Why\n"
-	.string "not take a tour through that?$"
+	.string "Buenas, Entrenador viajero.\n"
+	.string "Aquí no hay nada.\p"
+	.string "Bueno, nada salvo tiempo de sobra\n"
+	.string "para pensar.\p"
+	.string "Ah, claro. Tenemos las ruinas.\n"
+	.string "¿Por qué no les echas un vistazo?$"
 
 SolaceonTown_EventScript_PtNpc2::
 	msgbox SolaceonTown_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SolaceonTown_Text_PtNpc2::
-	.string "I'm too little, so I don't know how to\n"
-	.string "battle very good.\p"
-	.string "The nice Day-Care Lady is raising my\n"
-	.string "Pokémon for me.$"
+	.string "Soy muy peque, así que aún no sé\n"
+	.string "combatir muy bien.\p"
+	.string "La amable señora de la Guardería\n"
+	.string "me está criando a mis Pokémon.$"
 
 SolaceonTown_EventScript_PtNpc3::
 	msgbox SolaceonTown_Text_PtNpc3, MSGBOX_NPC
 	end
 
 SolaceonTown_Text_PtNpc3::
-	.string "Breathing in this refreshing air… It\n"
-	.string "perks up Pokémon, don't you think?$"
+	.string "Respirar este aire tan puro…\n"
+	.string "Anima mucho a los Pokémon, ¿verdad?$"
 
 SolaceonTown_EventScript_PtNpc4::
 	msgbox SolaceonTown_Text_PtNpc4, MSGBOX_NPC
 	end
 
 SolaceonTown_Text_PtNpc4::
-	.string "Every Sunday, I visit the Lost Tower…$"
+	.string "Todos los domingos visito la Torre\n"
+	.string "Perdida…$"
 
 SolaceonTown_EventScript_PtNpc5::
 	msgbox SolaceonTown_Text_PtNpc5, MSGBOX_NPC
 	end
 
 SolaceonTown_Text_PtNpc5::
-	.string "Your encounters with Pokémon can be\n"
-	.string "considered your shared history.\p"
-	.string "Your Pokédex records the species\n"
-	.string "you've caught.\p"
-	.string "I like to keep a journal of where\n"
-	.string "I met each of my partners, too.$"
+	.string "Tus encuentros con Pokémon forman\n"
+	.string "parte de vuestra historia común.\p"
+	.string "La Pokédex registra las especies\n"
+	.string "que has atrapado.\p"
+	.string "A mí también me gusta anotar dónde\n"
+	.string "conocí a cada compañero.$"
 
 SolaceonTown_EventScript_PtNpc6::
 	msgbox SolaceonTown_Text_PtNpc6, MSGBOX_NPC
 	end
 
 SolaceonTown_Text_PtNpc6::
-	.string "There used to be nothing here but a\n"
-	.string "road that went straight through.\p"
-	.string "Over time, Pokémon and people just\n"
-	.string "gathered, and the town came to be.$"
+	.string "Antes aquí no había más que un\n"
+	.string "camino recto.\p"
+	.string "Con el tiempo se juntaron personas\n"
+	.string "y Pokémon, y así nació el pueblo.$"
 
 SolaceonTown_EventScript_SNMon1Buneary::
 	lock
@@ -84,7 +85,7 @@ SolaceonTown_EventScript_SNMon1Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon1Buneary_Text::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bun! ¡Buneary!$"
 
 SolaceonTown_EventScript_SNMon2Buneary::
 	lock
@@ -97,7 +98,7 @@ SolaceonTown_EventScript_SNMon2Buneary::
 	end
 
 SolaceonTown_EventScript_SNMon2Buneary_Text::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bun! Buneary!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Buneary:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Bun! ¡Buneary!$"
 
 SolaceonTown_EventScript_SNMonPachirisu::
 	lock
@@ -110,27 +111,28 @@ SolaceonTown_EventScript_SNMonPachirisu::
 	end
 
 SolaceonTown_EventScript_SNMonPachirisu_Text::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pachi! Pachiri!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Pachirisu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pachi! ¡Pachiri!$"
 
 SolaceonTown_EventScript_PtSign1::
 	msgbox SolaceonTown_Text_PtSign1, MSGBOX_SIGN
 	end
 
 SolaceonTown_Text_PtSign1::
-	.string "Solaceon Town Free of Worry!$"
+	.string "Pueblo Sosiego\n"
+	.string "¡Vive sin preocupaciones!$"
 
 SolaceonTown_EventScript_PtSign2::
 	msgbox SolaceonTown_Text_PtSign2, MSGBOX_SIGN
 	end
 
 SolaceonTown_Text_PtSign2::
-	.string "POKéMON Day Care Let Us Raise Your\n"
-	.string "POKéMON$"
+	.string "GUARDERÍA POKéMON\n"
+	.string "¡Cuidamos de tus POKéMON!$"
 
 SolaceonTown_EventScript_PtSign3::
 	msgbox SolaceonTown_Text_PtSign3, MSGBOX_SIGN
 	end
 
 SolaceonTown_Text_PtSign3::
-	.string "POKéMON News Press Wanted: Pro\n"
-	.string "POKéMON Catcher!$"
+	.string "PRENSA POKéMON\n"
+	.string "¡Se busca capturador experto!$"

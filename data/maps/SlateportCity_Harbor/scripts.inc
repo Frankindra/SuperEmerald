@@ -368,160 +368,160 @@ SlateportCity_Harbor_EventScript_TradedScanner::
 	end
 
 SlateportCity_Harbor_Text_FerryServiceUnavailable:
-	.string "I beg your pardon?\n"
-	.string "You're looking for a ship?\p"
-	.string "I'm sorry, the ferry service isn't\n"
-	.string "available at present…$"
+	.string "¿Perdona?\n"
+	.string "¿Buscas un barco?\p"
+	.string "Lo siento, el servicio de ferry\n"
+	.string "no está disponible por ahora…$"
 
 SlateportCity_Harbor_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Hola, ¿vienes a por el ferry?\n"
+	.string "¿Puedo ver tu TICKET?$"
 
 SlateportCity_Harbor_Text_YouMustHaveTicket:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} no tiene el TICKET…\p"
+	.string "Lo siento muchísimo.\p"
+	.string "Debes tener un TICKET para subir\n"
+	.string "al ferry.$"
 
 SlateportCity_Harbor_Text_FlashedTicketWhereTo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} enseñó el TICKET.\p"
+	.string "¡Perfecto! ¡Eso es todo!\p"
+	.string "¿Y adónde te gustaría ir?$"
 
 SlateportCity_Harbor_Text_SailAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "¡Navega con nosotros otro día!$"
 
 SlateportCity_Harbor_Text_LilycoveItIs:
-	.string "Lilycove City it is, then!$"
+	.string "¡Pues rumbo a Ciudad Calagua!$"
 
 SlateportCity_Harbor_Text_BattleFrontierItIs:
-	.string "Battle Frontier it is, then!$"
+	.string "¡Pues rumbo al Frente de Batalla!$"
 
 SlateportCity_Harbor_Text_PleaseBoardFerry:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Por favor, sube al ferry y espera\n"
+	.string "a la salida.$"
 
 SlateportCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Entonces, ¿adónde te gustaría ir?$"
 
 SlateportCity_Harbor_Text_LoveToGoDeepUnderwaterSomeday:
-	.string "A journey to the bottom of the sea…\n"
-	.string "I wonder what it'd be like?\p"
-	.string "I'd love to go deep underwater like\n"
-	.string "that someday.$"
+	.string "Un viaje al fondo del mar…\n"
+	.string "¿Cómo sería?\p"
+	.string "Algún día me encantaría bajar tan\n"
+	.string "hondo bajo el agua.$"
 
 SlateportCity_Harbor_Text_AbnormalWeather:
-	.string "For a ship to sail safely, we need to\n"
-	.string "know about the weather!\p"
-	.string "Speaking of weather, I heard something\n"
-	.string "from a guy at the Weather Institute.\p"
-	.string "He was saying abnormal weather has\n"
-	.string "been reported all over the place!\p"
-	.string "You should visit the Weather Institute\n"
-	.string "and ask around!$"
+	.string "Para que un barco navegue seguro,\n"
+	.string "¡hay que saber el tiempo que hace!\p"
+	.string "Hablando del tiempo, oí algo de un\n"
+	.string "chico del Instituto Meteorológico.\p"
+	.string "¡Decía que se ha detectado un clima\n"
+	.string "anómalo por todas partes!\p"
+	.string "¡Deberías ir al Instituto\n"
+	.string "Meteorológico a preguntar!$"
 
 SlateportCity_Harbor_Text_SubTooSmallForMe:
-	.string "I wanted to go with Capt. Stern on\n"
-	.string "the ocean floor exploration.\p"
-	.string "But the sub's too small for me.\p"
-	.string "If I squeezed in, there wouldn't be\n"
-	.string "any room for the CAPTAIN…$"
+	.string "Quería ir con el Cap. Babor a\n"
+	.string "explorar el fondo marino.\p"
+	.string "Pero el submarino es muy pequeño.\p"
+	.string "Si me metiera yo, no quedaría\n"
+	.string "espacio para el CAPITÁN…$"
 
 SlateportCity_Harbor_Text_SameThugsTriedToRobAtMuseum:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Those thugs…\p"
-	.string "They're the same lot who tried to rob\n"
-	.string "the DEVON GOODS at the MUSEUM.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esos matones…\p"
+	.string "Son los mismos que intentaron robar\n"
+	.string "las PIEZAS DEVON en el MUSEO.$"
 
 SlateportCity_Harbor_Text_ArchieYouAgainHideoutInLilycove:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Archie:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\n"
-	.string "Not you again…\p"
-	.string "You are tenacious to track us here,\n"
-	.string "that much I will give you.\p"
-	.string "But now…\n"
-	.string "No one can stop us! No one!\p"
-	.string "Or, will you follow us back to our\n"
-	.string "HIDEOUT in Lilycove City?\p"
-	.string "Fwahahahaha…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Aquiles:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Oh?\n"
+	.string "¿Otra vez tú…?\p"
+	.string "Hay que reconocer tu empeño por\n"
+	.string "seguirnos hasta aquí.\p"
+	.string "Pero ahora…\n"
+	.string "¡Nadie puede pararnos! ¡Nadie!\p"
+	.string "¿O acaso nos seguirás hasta nuestra\n"
+	.string "GUARIDA en Ciudad Calagua?\p"
+	.string "¡Buajajajaja…!$"
 
 SlateportCity_Harbor_Text_CaptSternWhyStealMySubmarine:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Why…\p"
-	.string "Why would Team Aqua steal my\n"
-	.string "SUBMARINE EXPLORER 1?\p"
-	.string "They can't be after the slumbering\n"
-	.string "Pokémon at the bottom of the sea…\p"
-	.string "But even if I were to chase them,\n"
-	.string "I don't stand a chance against them…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Por qué…\p"
+	.string "¿Por qué robaría el Team Aqua mi\n"
+	.string "SUBMARINO EXPLORADOR 1?\p"
+	.string "No irán tras el Pokémon que duerme\n"
+	.string "en el fondo del mar…\p"
+	.string "Pero aunque los persiguiera,\n"
+	.string "no puedo hacer nada contra ellos…$"
 
 SlateportCity_Harbor_Text_TeamAquaLeftNeedDive:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}{KUN}…\p"
-	.string "Okay… So Team Aqua left before you\n"
-	.string "could stop them…\p"
-	.string "Oh, no, don't blame yourself.\n"
-	.string "You're not responsible for this.\p"
-	.string "Trying to catch a submarine…\n"
-	.string "It's impossible for most people.\p"
-	.string "You would need a Pokémon that knows\n"
-	.string "how to DIVE…\p"
-	.string "Perhaps if you went out to\n"
-	.string "Mossdeep City…\p"
-	.string "A lot of divers live out there, so\n"
-	.string "someone might teach you…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, {PLAYER}{KUN}…\p"
+	.string "Ya veo… Así que el Team Aqua se\n"
+	.string "fue antes de que pudieras pararlos…\p"
+	.string "Oh, no te culpes.\n"
+	.string "No es responsabilidad tuya.\p"
+	.string "Intentar alcanzar un submarino…\n"
+	.string "Es imposible para casi cualquiera.\p"
+	.string "Necesitarías un Pokémon que sepa\n"
+	.string "usar BUCEO…\p"
+	.string "Quizá si fueras hasta\n"
+	.string "Ciudad Algaria…\p"
+	.string "Allí viven muchos buceadores, así\n"
+	.string "que alguien podría enseñarte…$"
 
 SlateportCity_Harbor_Text_NeedDiveToCatchSub:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Trying to catch a\n"
-	.string "submarine… It's impossible.\p"
-	.string "You would need a Pokémon that knows\n"
-	.string "how to DIVE…\p"
-	.string "Perhaps if you went out to\n"
-	.string "Mossdeep City…\p"
-	.string "A lot of divers live out there, so\n"
-	.string "someone might teach you…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Intentar alcanzar\n"
+	.string "un submarino… Es imposible.\p"
+	.string "Necesitarías un Pokémon que sepa\n"
+	.string "usar BUCEO…\p"
+	.string "Quizá si fueras hasta\n"
+	.string "Ciudad Algaria…\p"
+	.string "Allí viven muchos buceadores, así\n"
+	.string "que alguien podría enseñarte…$"
 
 SlateportCity_Harbor_Text_WontBeLongBeforeWeFinishFerry:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, yes.\n"
-	.string "Mr. Briney came to our SHIPYARD.\p"
-	.string "It won't be long now before we finish\n"
-	.string "making the ferry!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ah, sí.\n"
+	.string "El Sr. Arenque vino al ASTILLERO.\p"
+	.string "¡Ya falta muy poco para que\n"
+	.string "terminemos de construir el ferry!$"
 
 SlateportCity_Harbor_Text_FinishedMakingFerry:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}!\p"
-	.string "We finally finished making the ferry\n"
-	.string "S.S. Tidal!\p"
-	.string "We couldn't have done it without\n"
-	.string "your friend Mr. Briney.\p"
-	.string "Please go for a short cruise on it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}{KUN}!\p"
+	.string "¡Por fin hemos terminado el ferry\n"
+	.string "S.S. Marea!\p"
+	.string "No lo habríamos logrado sin\n"
+	.string "tu amigo el Sr. Arenque.\p"
+	.string "¡Por favor, date una vuelta en él!$"
 
 SlateportCity_Harbor_Text_WouldYouTradeScanner:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh?\n"
-	.string "{PLAYER}{KUN}, that item you have…\p"
-	.string "That's a SCANNER! That would sure\n"
-	.string "help us on our explorations.\p"
-	.string "{PLAYER}{KUN}, would you trade your\n"
-	.string "SCANNER for something?\p"
-	.string "Like, say, a DEEPSEATOOTH or\n"
-	.string "a DEEPSEASCALE that I have?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eh?\n"
+	.string "{PLAYER}{KUN}, ese objeto que llevas…\p"
+	.string "¡Es un ESCÁNER! Nos vendría genial\n"
+	.string "para nuestras exploraciones.\p"
+	.string "{PLAYER}{KUN}, ¿me cambiarías tu\n"
+	.string "ESCÁNER por alguna cosa?\p"
+	.string "Por ejemplo, ¿un DIENTE MARINO\n"
+	.string "o una ESCAMA MARINA que tengo?$"
 
 SlateportCity_Harbor_Text_IfYouWantToTradeLetMeKnow:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Are you certain?\n"
-	.string "It's useless to you, {PLAYER}{KUN}…\p"
-	.string "Well, okay, then. If you want to trade\n"
-	.string "your SCANNER, let me know.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Estás seguro?\n"
+	.string "A ti no te sirve, {PLAYER}{KUN}…\p"
+	.string "Bueno, vale. Si quieres cambiar\n"
+	.string "el ESCÁNER, avísame.$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaTooth:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you'll trade it for\n"
-	.string "my DEEPSEATOOTH?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entonces, ¿lo cambias\n"
+	.string "por mi DIENTE MARINO?$"
 
 SlateportCity_Harbor_Text_TradeForDeepSeaScale:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you'll trade it for\n"
-	.string "my DEEPSEASCALE?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Entonces, ¿lo cambias\n"
+	.string "por mi ESCAMA MARINA?$"
 
 SlateportCity_Harbor_Text_WhichOneDoYouWant:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Which one do you want?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cuál quieres?$"
 
 SlateportCity_Harbor_Text_HandedScannerToStern:
-	.string "{PLAYER} handed the SCANNER to\n"
-	.string "Capt. Stern.$"
+	.string "{PLAYER} le entregó el ESCÁNER\n"
+	.string "al Cap. Babor.$"
 
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Capt. Stern:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Thanks, {PLAYER}{KUN}!\n"
-	.string "This will help our research a lot!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cap. Babor:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Gracias, {PLAYER}{KUN}!\n"
+	.string "¡Esto ayudará mucho a investigar!$"

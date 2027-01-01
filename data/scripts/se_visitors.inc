@@ -57,60 +57,61 @@ SE_EventScript_BattleParkPlans::
 	end
 
 SE_Text_VisitorKabu:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm Kabu, the Gym Leader of\n"
-	.string "Motostoke, in the Galar region.\p"
-	.string "I came to Kanto to run along\n"
-	.string "Cycling Road, west of this city.\p"
-	.string "After a long run, a good meal is\n"
-	.string "part of the training!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Naboru:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy Naboru, el Líder de\n"
+	.string "Gimnasio de Ciudad Pistón, Galar.\p"
+	.string "Vine a Kanto para correr por el\n"
+	.string "Camino de Bicis, al oeste de aquí.\p"
+	.string "Tras una buena carrera, ¡comer bien\n"
+	.string "es parte del entrenamiento!$"
 
 SE_Text_VisitorKabuNoPwt:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} They say leaders from all over\n"
-	.string "meet at a tournament in Johto.\l"
-	.string "I'll go there when I'm ready.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Naboru:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Dicen que Líderes de todo\n"
+	.string "el mundo se reúnen en un torneo\l"
+	.string "en Johto. Iré cuando esté listo.$"
 
 SE_Text_VisitorKabuPwt:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kabu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you've seen the PWT too.\n"
-	.string "I'll be in the Galar Leaders Cup.\l"
-	.string "My flames won't hold back!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Naboru:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que ya conoces el PWT.\n"
+	.string "Estaré en la Copa Líderes de Galar.\l"
+	.string "¡Mis llamas no se contendrán!$"
 
 SE_Text_VisitorKofu:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vamonos! I'm Kofu, Gym Leader of\n"
-	.string "Cascarrafa, and a chef from Paldea!\p"
-	.string "This store in Veilstone sells\n"
-	.string "spices from every corner of Sinnoh.\p"
-	.string "With these, my seafood dishes will\n"
-	.string "be a whole new taste!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fuco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vámonos! Soy Fuco, Líder de\n"
+	.string "Pueblo Cántaro y chef de Paldea.\p"
+	.string "Esta tienda de Rocavelo vende\n"
+	.string "especias de toda Sinnoh.\p"
+	.string "¡Con ellas, mis platos de marisco\n"
+	.string "tendrán un sabor nunca visto!$"
 
 SE_Text_VisitorKofuNoPwt:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next, I'm off to a tournament in\n"
-	.string "Johto. Leaders from every region\l"
-	.string "will be there!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fuco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora voy a un torneo en\n"
+	.string "Johto. ¡Habrá Líderes de todas\l"
+	.string "las regiones!$"
 
 SE_Text_VisitorKofuPwt:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Kofu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You've been to the PWT? Find me\n"
-	.string "in the Paldea Leaders Cup. I'll\l"
-	.string "serve you a spicy battle!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fuco:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Has ido al PWT? Búscame en\n"
+	.string "la Copa Líderes de Paldea. ¡Te\l"
+	.string "serviré un combate bien picante!$"
 
 SE_Text_VisitorIono:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey-hey! Iono here, streamer\n"
-	.string "and Gym Leader from Paldea!\p"
-	.string "I'm making a report on Sinnoh's\n"
-	.string "Contests for my channel.\p"
-	.string "Cute moves, cool moves… Contests\n"
-	.string "are made for streaming!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}e-Nigma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Buenas! ¡Aquí e-Nigma,\n"
+	.string "streamer y Líder de Paldea!\p"
+	.string "Estoy haciendo un reportaje sobre\n"
+	.string "los Concursos de Sinnoh.\p"
+	.string "Movimientos dulces, carismáticos…\n"
+	.string "¡Los Concursos son puro directo!$"
 
 SE_Text_VisitorIonoNoPwt:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} After this, I'm off to a big\n"
-	.string "tournament in Johto. Stay tuned!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}e-Nigma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Luego me marcho a un gran\n"
+	.string "torneo en Johto. ¡No os lo perdáis!$"
 
 SE_Text_VisitorIonoPwt:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Iono:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next stream: The Paldea Leaders\n"
-	.string "Cup at the PWT! Come and battle me\l"
-	.string "live, okay?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}e-Nigma:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Próximo directo: ¡la Copa\n"
+	.string "Líderes de Paldea en el PWT! ¡Ven\l"
+	.string "a luchar conmigo en vivo, ¿vale?$"
 
 SE_Text_BattleParkPlans:
-	.string "I heard there are plans to expand\n"
-	.string "this Battle Park.\p"
-	.string "The PWT site in Johto too! Both\n"
-	.string "could become Battle Frontiers!$"
+	.string "Oí que planean ampliar este\n"
+	.string "Parque Batalla.\p"
+	.string "¡También la sede del PWT en Johto!\n"
+	.string "¡Ambos podrían ser Frentes de\l"
+	.string "Batalla!$"

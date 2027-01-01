@@ -113,125 +113,133 @@ SE_Pwt_ExplainCups::
 	return
 
 SE_Text_CupKanto:
-	.string "KANTO LEADERS$"
+	.string "LÍDERES KANTO$"
 SE_Text_CupJohto:
-	.string "JOHTO LEADERS$"
+	.string "LÍDERES JOHTO$"
 SE_Text_CupHoenn:
-	.string "HOENN LEADERS$"
+	.string "LÍDERES HOENN$"
 SE_Text_CupSinnoh:
-	.string "SINNOH LEADERS$"
+	.string "LÍDERES SINNOH$"
 SE_Text_CupKalos:
-	.string "KALOS LEADERS$"
+	.string "LÍDERES KALOS$"
 SE_Text_CupGalar:
-	.string "GALAR LEADERS$"
+	.string "LÍDERES GALAR$"
 SE_Text_CupPaldea:
-	.string "PALDEA LEADERS$"
+	.string "LÍDERES PALDEA$"
 SE_Text_CupAlola:
-	.string "ALOLA TRIALS$"
+	.string "PRUEBAS ALOLA$"
 SE_Text_CupChampions:
-	.string "CHAMPIONS CUP$"
+	.string "COPA CAMPEONES$"
 SE_Text_CupWorld:
-	.string "WORLD CUP$"
+	.string "COPA MUNDIAL$"
 
 SE_Text_FormatStandard:
-	.string "STANDARD$"
+	.string "ESTÁNDAR$"
 SE_Text_FormatTactical:
-	.string "TACTICAL$"
+	.string "TÁCTICO$"
 SE_Text_FormatFree:
-	.string "FREE$"
+	.string "LIBRE$"
 SE_Text_FormatRules:
-	.string "RULES$"
+	.string "REGLAS$"
 
 SE_Text_PwtWhichFormat:
-	.string "And which rules would you like\n"
-	.string "to battle under?$"
+	.string "¿Y con qué reglas te gustaría\n"
+	.string "combatir?$"
 
 SE_Text_PwtExplainFormats:
-	.string "STANDARD: The usual rules. Mega\n"
-	.string "Evolution and Z-Moves, no Dynamax\l"
-	.string "or Terastallization.\p"
-	.string "TACTICAL: Mega Evolution, Z-Move,\n"
-	.string "Dynamax or Terastallization. Each\l"
-	.string "Trainer may use only one of them\l"
-	.string "per battle.\p"
-	.string "In Double Battles, both your\n"
-	.string "Pokémon share that one use.\p"
-	.string "FREE: One Mega Evolution, one\n"
-	.string "Z-Move, one Dynamax and one\l"
-	.string "Terastallization per battle, each\l"
-	.string "on a different Pokémon.\p"
-	.string "Your opponents follow the same\n"
-	.string "rules, and every match starts\l"
-	.string "afresh.$"
+	.string "ESTÁNDAR: Las reglas habituales.\n"
+	.string "Megaevolución y movimientos Z, sin\l"
+	.string "Dinamax ni Teracristalización.\p"
+	.string "TÁCTICO: Megaevolución,\n"
+	.string "movimiento Z, Dinamax o\l"
+	.string "Teracristalización. Cada Entrenador\l"
+	.string "solo puede usar uno por combate.\p"
+	.string "En Combates Dobles, tus dos\n"
+	.string "Pokémon comparten ese único uso.\p"
+	.string "LIBRE: Una Megaevolución, un\n"
+	.string "movimiento Z, un Dinamax y una\l"
+	.string "Teracristalización por combate,\l"
+	.string "cada uno en un Pokémon distinto.\p"
+	.string "Tus rivales siguen las mismas\n"
+	.string "reglas y cada duelo empieza de\l"
+	.string "cero.$"
 
 SE_Text_PwtSummaryStandard:
-	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
-	.string "Mega Evolution and Z-Moves are\n"
-	.string "allowed. Dynamax and\l"
-	.string "Terastallization are not.$"
+	.string "{STR_VAR_3}, reglas: {STR_VAR_1}.\p"
+	.string "Se permiten Megaevolución y\n"
+	.string "movimientos Z. Dinamax y\l"
+	.string "Teracristalización, no.$"
 
 SE_Text_PwtSummaryTactical:
-	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
-	.string "One Mega Evolution, Z-Move,\n"
-	.string "Dynamax or Terastallization per\l"
-	.string "Trainer and battle. Choose wisely!$"
+	.string "{STR_VAR_3}, reglas: {STR_VAR_1}.\p"
+	.string "Una Megaevolución, movimiento Z,\n"
+	.string "Dinamax o Teracristalización por\l"
+	.string "Entrenador y combate. ¡Elige bien!$"
 
 SE_Text_PwtSummaryFree:
-	.string "{STR_VAR_3}, {STR_VAR_1} rules.\p"
-	.string "One Mega Evolution, one Z-Move,\n"
-	.string "one Dynamax and one Terastallization\l"
-	.string "per Trainer and battle.$"
+	.string "{STR_VAR_3}, reglas: {STR_VAR_1}.\p"
+	.string "Una Megaevolución, un movimiento Z,\n"
+	.string "un Dinamax y una Teracristalización\l"
+	.string "por Entrenador y combate.$"
 
 SE_Text_PwtSummaryMissing:
-	.string "To use them yourself, you'll\n"
-	.string "need these:\p"
+	.string "Para usarlas tú, necesitarás\n"
+	.string "esto:\p"
 	.string "{STR_VAR_2}.\p"
-	.string "Your opponents can still use them.$"
+	.string "Tus rivales sí podrán usarlas.$"
 
 SE_Text_PwtConfirmFormat:
-	.string "Enter with these rules?$"
+	.string "¿Participar con estas reglas?$"
 
 SE_Text_PwtWhichCup:
-	.string "Which tournament would you like\n"
-	.string "to enter?$"
+	.string "¿En qué torneo te gustaría\n"
+	.string "participar?$"
 
 SE_Text_PwtCupChosen:
-	.string "The {STR_VAR_3}!\p"
-	.string "In the Pokémon World Tournament,\n"
-	.string "every Pokémon battles at level 50.$"
+	.string "¡{STR_VAR_3}!\p"
+	.string "En el Pokémon World Tournament,\n"
+	.string "todos los Pokémon combaten al\l"
+	.string "nivel 50.$"
 
 SE_Text_PwtExplainCups:
-	.string "At the Pokémon World Tournament,\n"
-	.string "you face the gym leaders, Elite Four\l"
-	.string "and champions of every region!\p"
-	.string "In the LEADERS CUPS you battle seven\n"
-	.string "gym leaders of Kanto, Johto, Hoenn,\l"
-	.string "Sinnoh, Kalos, Galar or Paldea.\p"
-	.string "Once Burnet files her Sevii report,\n"
-	.string "the ALOLA TRIALS CUP opens, with\l"
-	.string "captains, a kahuna and Elite Four.\p"
-	.string "The CHAMPIONS CUP gathers seven\n"
-	.string "champions.\p"
-	.string "Win three matches to take one\n"
-	.string "of these cups.\p"
-	.string "In the WORLD CUP, sixteen trainers\n"
-	.string "compete: Gym leaders, Elite Four,\l"
-	.string "champions and famous trainers.\p"
-	.string "It takes four wins!\p"
-	.string "Every Pokémon is set to level 50\n"
-	.string "while battling, whatever its level.\p"
-	.string "Win the tournament to earn\n"
-	.string "battle POINTS!$"
+	.string "¡En el Pokémon World Tournament te\n"
+	.string "enfrentas a Líderes de Gimnasio,\l"
+	.string "Alto Mando y Campeones de todas\l"
+	.string "las regiones!\p"
+	.string "En las COPAS DE LÍDERES combates\n"
+	.string "contra siete Líderes de Kanto,\l"
+	.string "Johto, Hoenn, Sinnoh, Kalos, Galar\l"
+	.string "o Paldea.\p"
+	.string "Cuando Pimpinela envíe su informe\n"
+	.string "de Sete, abrirá la COPA PRUEBAS\l"
+	.string "ALOLA, con Capitanes, un Kahuna y\l"
+	.string "el Alto Mando.\p"
+	.string "La COPA CAMPEONES reúne a siete\n"
+	.string "Campeones.\p"
+	.string "Gana tres combates para conquistar\n"
+	.string "una de estas copas.\p"
+	.string "En la COPA MUNDIAL compiten\n"
+	.string "dieciséis Entrenadores: Líderes,\l"
+	.string "Alto Mando, Campeones y célebres\l"
+	.string "Entrenadores.\p"
+	.string "¡Hacen falta cuatro victorias!\p"
+	.string "Todos los Pokémon se ajustan al\n"
+	.string "nivel 50 al combatir, sea cual sea\l"
+	.string "su nivel.\p"
+	.string "¡Gana el torneo para conseguir\n"
+	.string "PUNTOS de batalla!$"
 
 SE_Text_PwtCupNotEnoughTrainers:
-	.string "I'm sorry, this tournament can't be\n"
-	.string "held: There aren't enough trainers.$"
+	.string "Lo siento, este torneo no puede\n"
+	.string "celebrarse: no hay suficientes\l"
+	.string "Entrenadores.$"
 
 SE_Text_PwtFirstWinPrize:
-	.string "This is your first win in the\n"
+	.string "¡Es tu primera victoria en\n"
 	.string "{STR_VAR_3}!\p"
-	.string "Please accept this special prize!$"
+	.string "¡Acepta este premio especial!$"
 
 SE_Text_PwtPrizeBagFull:
-	.string "Oh, your Bag is full…\n"
-	.string "Win this cup again to get your prize!$"
+	.string "Oh, tienes la Mochila llena…\n"
+	.string "¡Vuelve a ganar esta copa para\l"
+	.string "llevarte tu premio!$"

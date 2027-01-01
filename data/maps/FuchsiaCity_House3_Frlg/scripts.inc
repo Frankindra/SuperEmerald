@@ -53,37 +53,37 @@ FuchsiaCity_House3_EventScript_CancelForgetMove::
 	end
 
 FuchsiaCity_House3_Text_WouldYouLikeToForgetMove::
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the move DELETER.\p"
-	.string "I can make Pokémon forget their\n"
-	.string "moves.\p"
-	.string "Would you like me to do that?$"
+	.string "Eh…\n"
+	.string "Ah, sí, soy el QUITA-MOVIMIENTOS.\p"
+	.string "Puedo hacer que los Pokémon\n"
+	.string "olviden sus movimientos.\p"
+	.string "¿Quieres que haga eso?$"
 
 FuchsiaCity_House3_Text_WhichMonShouldForgetMove::
-	.string "Which Pokémon should forget a\n"
-	.string "move?$"
+	.string "¿Qué Pokémon debería olvidar un\n"
+	.string "movimiento?$"
 
 FuchsiaCity_House3_Text_WhichMoveShouldBeForgotten::
-	.string "Which move should be forgotten?$"
+	.string "¿Qué movimiento debería olvidar?$"
 
 FuchsiaCity_House3_Text_MonOnlyKnowsOneMove::
-	.string "{STR_VAR_1} seems to know only one\n"
-	.string "move…$"
+	.string "{STR_VAR_1} parece conocer solo un\n"
+	.string "movimiento…$"
 
 FuchsiaCity_House3_Text_MonsMoveShouldBeForgotten::
-	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
-	.string "That move should be forgotten?$"
+	.string "¡Mmm! ¿{STR_VAR_2} de {STR_VAR_1}?\n"
+	.string "¿Debería olvidar ese movimiento?$"
 
 FuchsiaCity_House3_Text_MonHasForgottenMoveCompletely::
-	.string "It worked to perfection!\p"
-	.string "{STR_VAR_1} has forgotten\n"
-	.string "{STR_VAR_2} completely.$"
+	.string "¡Ha salido a la perfección!\p"
+	.string "{STR_VAR_1} ha olvidado\n"
+	.string "{STR_VAR_2} por completo.$"
 
 FuchsiaCity_House3_Text_ComeAgainToForgetOtherMoves::
-	.string "Come again if there are other\n"
-	.string "moves to be forgotten.$"
+	.string "Vuelve cuando quieras que olvide\n"
+	.string "otros movimientos.$"
 
 FuchsiaCity_House3_Text_NoEggShouldKnowMoves::
-	.string "What?\n"
-	.string "No egg should know any moves.$"
+	.string "¿Cómo?\n"
+	.string "Ningún huevo conoce movimientos.$"
 

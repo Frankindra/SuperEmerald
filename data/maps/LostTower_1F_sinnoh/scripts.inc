@@ -10,8 +10,8 @@ LostTower_1F_EventScript_PtNpc1::
 	end
 
 LostTower_1F_Text_PtNpc1_0::
-	.string "This is where spirits rest. Please be\n"
-	.string "quiet and respectful.$"
+	.string "Aquí descansan los espíritus. Por\n"
+	.string "favor, guarda silencio y respeto.$"
 
 LostTower_1F_EventScript_PtNpc2::
 	lock
@@ -21,8 +21,8 @@ LostTower_1F_EventScript_PtNpc2::
 	end
 
 LostTower_1F_Text_PtNpc2_0::
-	.string "This is the Lost Tower.\p"
-	.string "You can take the stairs all the\n"
-	.string "way to the top.\p"
-	.string "Watch your step. Some holes in the\n"
-	.string "floor lead down to the rooms below.$"
+	.string "Esta es la Torre Perdida.\p"
+	.string "Puedes subir por las escaleras\n"
+	.string "hasta lo más alto.\p"
+	.string "Mira por dónde pisas. Algunos hoyos\n"
+	.string "del suelo llevan a pisos de abajo.$"

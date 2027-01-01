@@ -10,9 +10,9 @@ CanalaveCity_House4_EventScript_PtNpc1::
 	end
 
 CanalaveCity_House4_Text_PtNpc1_0::
-	.string "Somewhere far beyond the vast sea…\p"
-	.string "There are other lands populated by\n"
-	.string "Pokémon and trainers.$"
+	.string "Más allá del vasto mar…\p"
+	.string "Existen otras tierras habitadas por\n"
+	.string "Pokémon y Entrenadores.$"
 
 CanalaveCity_House4_EventScript_PtNpc2::
 	lock
@@ -32,18 +32,18 @@ CanalaveCity_House4_EventScript_PtNpc2_ExplainSkillSwap::
 	end
 
 CanalaveCity_House4_Text_PtNpc2_1::
-	.string "You know how Pokémon have their own\n"
-	.string "abilities?\p"
-	.string "Well, the move SKILL SWAP exchanges the\n"
-	.string "user's ability with that of its\p"
-	.string "target Pokémon.\p"
-	.string "How you use SKILL SWAP is a measure of\n"
-	.string "your expertise as a trainer.$"
+	.string "¿Sabes que los Pokémon tienen sus\n"
+	.string "propias habilidades?\p"
+	.string "Pues el movimiento INTERCAMBIO\n"
+	.string "cambia la habilidad del usuario por\p"
+	.string "la del objetivo.\p"
+	.string "La forma en que uses INTERCAMBIO\n"
+	.string "demuestra tu destreza al entrenar.$"
 
 CanalaveCity_House4_Text_PtNpc2_0::
-	.string "Hello, trainer! This is something I\n"
-	.string "found.\p"
-	.string "It was mixed in with a load of cargo\n"
-	.string "from another country.\p"
-	.string "It's not anything that I can use, so I\n"
-	.string "think you should take it.$"
+	.string "¡Hola, Entrenador! Mira lo que me he\n"
+	.string "encontrado.\p"
+	.string "Venía mezclado con un cargamento\n"
+	.string "procedente de otro país.\p"
+	.string "Yo no le voy a dar uso, así que\n"
+	.string "mejor quédatelo tú.$"

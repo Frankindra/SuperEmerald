@@ -28,42 +28,43 @@ Route18_EventScript_CyclingRoadSign::
 	end
 
 Route18_Text_WiltonIntro::
-	.string "I always check every grassy area\n"
-	.string "for new Pokémon.$"
+	.string "Siempre busco Pokémon nuevos en\n"
+	.string "cada zona de hierba.$"
 
 Route18_Text_WiltonDefeat::
-	.string "Tch!$"
+	.string "¡Tch!$"
 
 Route18_Text_WiltonPostBattle::
-	.string "I wish I had a BIKE!$"
+	.string "¡Ojalá tuviera una BICI!$"
 
 Route18_Text_RamiroIntro::
-	.string "Kurukkoo!\n"
-	.string "How do you like my birdcall?$"
+	.string "¡Currucucú!\n"
+	.string "¿Qué te parece mi reclamo de ave?$"
 
 Route18_Text_RamiroDefeat::
-	.string "I had to bug you!$"
+	.string "¡Tenía que incordiarte!$"
 
 Route18_Text_RamiroPostBattle::
-	.string "I collect sea Pokémon on weekends\n"
-	.string "because the sea is so close.$"
+	.string "Los fines de semana colecciono\n"
+	.string "Pokémon marinos, ya que el mar\l"
+	.string "está muy cerca.$"
 
 Route18_Text_JacobIntro::
-	.string "This is my turf!\n"
-	.string "Get out of here!$"
+	.string "¡Este es mi territorio!\n"
+	.string "¡Lárgate de aquí!$"
 
 Route18_Text_JacobDefeat::
-	.string "Darn!$"
+	.string "¡Maldita sea!$"
 
 Route18_Text_JacobPostBattle::
-	.string "This is my fave area for catching\n"
-	.string "Pokémon.$"
+	.string "Esta es mi zona favorita para\n"
+	.string "atrapar Pokémon.$"
 
 Route18_Text_RouteSign::
-	.string "Route 18\n"
-	.string "Celadon City - Fuchsia City$"
+	.string "Ruta 18\n"
+	.string "Ciudad Azulona - Ciudad Fucsia$"
 
 Route18_Text_CyclingRoadSign::
-	.string "Cycling Road\n"
-	.string "No pedestrians permitted!$"
+	.string "Camino de Bicis\n"
+	.string "¡Prohibido el paso a peatones!$"
 

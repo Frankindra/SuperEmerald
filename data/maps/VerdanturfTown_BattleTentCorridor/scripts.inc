@@ -43,32 +43,33 @@ VerdanturfTown_BattleTentCorridor_Movement_AttendantEnterDoor:
 @ Leftover text from when this was a Contest Hall in R/S
 @ Unused
 VerdanturfTown_ContestHall_Text_WhichContestYouEntering:
-	.string "Which contest are you entering?\n"
-	.string "Want a piece of advice?\p"
-	.string "In any contest, for example, a CUTE\n"
-	.string "contest, I don't think they judge you\l"
-	.string "only on cuteness in the first round.\p"
-	.string "You need to work out ways for raising\n"
-	.string "Pokémon better.$"
+	.string "¿En qué concurso vas a participar?\n"
+	.string "¿Quieres un consejo?\p"
+	.string "En un concurso de DULZURA, por\n"
+	.string "ejemplo, no creo que solo juzguen\l"
+	.string "la dulzura en la primera ronda.\p"
+	.string "Tienes que buscar formas de criar\n"
+	.string "mejor a tus Pokémon.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_RaisedMonToBeCute:
-	.string "I raised my Pokémon to be cute.\p"
-	.string "I found out you can put Pokémon in\n"
-	.string "a contest for cuteness!\p"
-	.string "I'm so glad I raised my Pokémon with\n"
-	.string "loving care…$"
+	.string "He criado a mi Pokémon para que\n"
+	.string "sea muy dulce.\p"
+	.string "¡Y descubrí que hay concursos\n"
+	.string "de dulzura para Pokémon!\p"
+	.string "Me alegra tanto haberlo criado\n"
+	.string "con tanto cariño…$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_MyMonRules:
-	.string "My Pokémon rules!\p"
-	.string "It's cool, tough yet beautiful, cute,\n"
-	.string "and smart. It's complete!\p"
-	.string "I may as well go for wins in every\n"
-	.string "single contest.$"
+	.string "¡Mi Pokémon es lo más!\p"
+	.string "Tiene carisma, dureza, belleza,\n"
+	.string "dulzura e ingenio. ¡Es perfecto!\p"
+	.string "Bien podría intentar ganar en\n"
+	.string "todos los concursos.$"
 
 @ Unused
 VerdanturfTown_ContestHall_Text_NormalRankStage:
-	.string "Pokémon contests\n"
-	.string "NORMAL RANK STAGE!$"
+	.string "¡Concursos Pokémon,\n"
+	.string "NIVEL NORMAL!$"
 

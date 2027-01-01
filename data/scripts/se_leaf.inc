@@ -159,87 +159,86 @@ ViridianCity_Leaf_House_EventScript_Leaf::
 
 @ ---------------------------------------------------------------------------
 SE_Text_LeafVermilionIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! So you're the Trainer\n"
-	.string "Prof. Oak was waiting for.\p"
-	.string "I'm Leaf, from Viridian City. Years\n"
-	.string "ago, I set off from Pallet Town\l"
-	.string "with Red and Blue.\p"
-	.string "Red went off to train somewhere,\n"
-	.string "and Blue runs the Viridian Gym now.\p"
-	.string "But I'm still traveling all over\n"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! Así que tú eres\n"
+	.string "quien esperaba el Prof. Oak.\p"
+	.string "Soy Hoja, de Ciudad Verde. Hace\n"
+	.string "años partí de Pueblo Paleta\l"
+	.string "junto a Rojo y Azul.\p"
+	.string "Rojo se fue a entrenar por ahí,\n"
+	.string "y Azul dirige ahora el Gimnasio\l"
+	.string "de Ciudad Verde.\p"
+	.string "¡Pero yo sigo viajando por todo\n"
 	.string "Kanto!\p"
-	.string "You just got a Kanto starter, right?\n"
-	.string "Let me show you how strong one can\l"
-	.string "get!$"
+	.string "Acabas de conseguir un inicial de\n"
+	.string "Kanto, ¿no? ¡Deja que te enseñe\l"
+	.string "hasta dónde puede llegar!$"
 
 SE_Text_LeafVermilionDefeat:
-	.string "Wow… You're the real deal!$"
+	.string "Vaya… ¡Eres increíble de verdad!$"
 
 SE_Text_LeafVermilionAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kanto has eight Gyms.\n"
-	.string "Collect all their Badges, and I'll\l"
-	.string "be waiting at Indigo Plateau.\p"
-	.string "See you there!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kanto tiene ocho Gimnasios.\n"
+	.string "Consigue todas sus Medallas y te\l"
+	.string "esperaré en la Meseta Añil.\p"
+	.string "¡Nos vemos allí!$"
 
 SE_Text_LeafIndigoIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} There you are! Eight\n"
-	.string "Kanto Badges, just like I thought.\p"
-	.string "Before you take on the League, let's\n"
-	.string "see how much you've grown. Ready?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ahí estás! Las ocho\n"
+	.string "Medallas de Kanto, tal como pensé.\p"
+	.string "Antes de afrontar la Liga, veamos\n"
+	.string "cuánto has crecido. ¿Todo listo?$"
 
 SE_Text_LeafIndigoDefeat:
-	.string "That's it… You're ready for the\n"
-	.string "League!$"
+	.string "Eso es… ¡Ya estás a punto para\n"
+	.string "la Liga!$"
 
 SE_Text_LeafIndigoAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Go on, the Elite Four\n"
-	.string "are waiting.\p"
-	.string "When you're done, come to Pallet\n"
-	.string "Town. I'll be there.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Adelante, el Alto Mando\n"
+	.string "te espera.\p"
+	.string "Cuando acabes, pásate por Pueblo\n"
+	.string "Paleta. Estaré allí.$"
 
 SE_Text_LeafNotNow:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} OK! Come back when\n"
-	.string "you're ready.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale! Vuelve cuando\n"
+	.string "lo tengas todo listo.$"
 
 SE_Text_LeafPalletIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Champion of Kanto…\n"
-	.string "Red and Blue would be impressed.\p"
-	.string "This is where my journey started.\n"
-	.string "One last battle, here. Ready?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Campeón de Kanto…\n"
+	.string "Rojo y Azul alucinarían.\p"
+	.string "Aquí empezó mi viaje. Un último\n"
+	.string "combate, en este lugar. ¿Vamos?$"
 
 SE_Text_LeafPalletDefeat:
-	.string "I gave it everything… Thank you!$"
+	.string "Lo he dado todo… ¡Gracias!$"
 
 SE_Text_LeafPalletAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think it's time I\n"
-	.string "went home for a while. My dad must\l"
-	.string "miss me.\p"
-	.string "If you're ever in Viridian City,\n"
-	.string "come and say hi!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creo que ya va siendo\n"
+	.string "hora de volver a casa un tiempo.\l"
+	.string "Mi padre me echará de menos.\p"
+	.string "Si algún día pasas por Ciudad\n"
+	.string "Verde, ¡ven a saludar!$"
 
 ViridianCity_Text_LeafHouseSign:
-	.string "Leaf's House$"
+	.string "Casa de Hoja$"
 
 ViridianCity_Leaf_House_Text_DadWaiting:
-	.string "Years ago, my daughter left on a\n"
-	.string "journey with two boys from Pallet\l"
-	.string "Town.\p"
-	.string "She still hasn't come home. She's\n"
-	.string "out there somewhere in Kanto,\l"
-	.string "traveling and battling.\p"
-	.string "If you meet her, tell her that her\n"
-	.string "dad misses her. Ha ha!$"
+	.string "Hace años, mi hija partió de viaje\n"
+	.string "con dos chicos de Pueblo Paleta.\p"
+	.string "Todavía no ha vuelto a casa. Anda\n"
+	.string "por algún lugar de Kanto,\l"
+	.string "viajando y combatiendo.\p"
+	.string "Si te la encuentras, dile que su\n"
+	.string "padre la echa de menos. ¡Ja, ja!$"
 
 ViridianCity_Leaf_House_Text_DadHome:
-	.string "Leaf finally came home! The house\n"
-	.string "feels full again.\p"
-	.string "She says you beat her fair and\n"
-	.string "square. Thank you for sending her\l"
-	.string "back to us!$"
+	.string "¡Por fin ha vuelto Hoja a casa! El\n"
+	.string "hogar vuelve a llenarse de vida.\p"
+	.string "Dice que la venciste en buena lid.\n"
+	.string "¡Gracias por traerla de vuelta!$"
 
 ViridianCity_Leaf_House_Text_Leaf:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Leaf:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Welcome! My dad still\n"
-	.string "can't believe I'm back.\p"
-	.string "I bet Red is still training on\n"
-	.string "Mt. Silver. Some things never\l"
-	.string "change!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Hoja:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Qué alegría verte! Mi padre\n"
+	.string "aún no se cree que haya vuelto.\p"
+	.string "Seguro que Rojo sigue entrenando\n"
+	.string "en el Monte Plateado. ¡Hay cosas\l"
+	.string "que nunca cambian!$"

@@ -11,8 +11,8 @@ SproutTower_1F_EventScript_Teacher::
 	end
 
 SproutTower_Text_1F_Teacher::
-	.string "See the pillar shaking?\p"
-	.string "People are training upstairs.$"
+	.string "¿Ves cómo tiembla la columna?\p"
+	.string "Arriba hay gente entrenando.$"
 
 SproutTower_1F_EventScript_Sage2::
 	lock
@@ -23,8 +23,8 @@ SproutTower_1F_EventScript_Sage2::
 	end
 
 SproutTower_Text_1F_Sage2::
-	.string "Sprout Tower was built long ago\n"
-	.string "as a place for Pokémon training.$"
+	.string "La Torre Bellsprout se construyó\n"
+	.string "hace mucho para entrenar Pokémon.$"
 
 SproutTower_1F_EventScript_Sage1::
 	lock
@@ -35,8 +35,8 @@ SproutTower_1F_EventScript_Sage1::
 	end
 
 SproutTower_Text_1F_Sage1::
-	.string "The ELDER at the top tests the bond\n"
-	.string "between trainers and Pokémon.$"
+	.string "El ANCIANO de arriba evalúa el lazo\n"
+	.string "entre Entrenadores y Pokémon.$"
 
 SproutTower_1F_EventScript_SageChow::
 	trainerbattle_single TRAINER_CHOW_HNS, SproutTower_Text_SageChow_Seen, SproutTower_Text_SageChow_Beaten
@@ -44,18 +44,18 @@ SproutTower_1F_EventScript_SageChow::
 	end
 
 SproutTower_Text_SageChow_AfterBattle::
-	.string "All living beings coexist\n"
-	.string "through cooperation.\p"
-	.string "We must always be thankful\n"
-	.string "for this.$"
+	.string "Todos los seres vivos coexisten\n"
+	.string "gracias a la cooperación.\p"
+	.string "Debemos estar siempre agradecidos\n"
+	.string "por ello.$"
 
 SproutTower_Text_SageChow_Beaten::
-	.string "Th-Thank you!$"
+	.string "¡G-gracias!$"
 
 SproutTower_Text_SageChow_Seen::
-	.string "We stand guard in this tower.\p"
-	.string "Here, we express our gratitude\n"
-	.string "to honor all Pokémon.$"
+	.string "Custodiamos esta torre.\p"
+	.string "Aquí mostramos nuestra gratitud\n"
+	.string "para honrar a todos los Pokémon.$"
 
 SproutTower_1F_EventScript_Granny::
 	lock
@@ -66,10 +66,10 @@ SproutTower_1F_EventScript_Granny::
 	end
 
 SproutTower_Text_1F_Granny::
-	.string "A Bellsprout over 100 feet\n"
-	.string "tall…\p"
-	.string "People say that it became the\n"
-	.string "center pillar here.$"
+	.string "Un Bellsprout de más de 30\n"
+	.string "metros…\p"
+	.string "Dicen que acabó convirtiéndose en\n"
+	.string "la columna central de la torre.$"
 
 SproutTower_1F_EventScript_ItemParalyzeHeal::
 	finditem ITEM_PARALYZE_HEAL

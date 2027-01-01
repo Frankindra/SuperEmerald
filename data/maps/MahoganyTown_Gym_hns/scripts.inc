@@ -8,14 +8,14 @@ MahoganyTown_Gym_EventScript_Clarissa::
 	end
 
 MahoganyTown_Gym_Text_SkierClarissaAfter::
-    .string "I shouldn't have been bragging\n"
-    .string "about my skiing…$"
+	.string "No debería haber presumido tanto\n"
+	.string "de mi estilo esquiando…$"
 
 MahoganyTown_Gym_Text_SkierClarissaBeaten::
-    .string "No! You made me wipe out!$"
+	.string "¡No! ¡Me has hecho caer!$"
 
 MahoganyTown_Gym_Text_SkierClarissaSeen::
-    .string "Check out my parallel turn!$"
+	.string "¡Mira mi giro en paralelo!$"
 
 MahoganyTown_Gym_EventScript_Brad::
 	trainerbattle_single TRAINER_BRAD_HNS, MahoganyTown_Gym_Text_BoarderBradSeen, MahoganyTown_Gym_Text_BoarderBradBeaten
@@ -23,18 +23,20 @@ MahoganyTown_Gym_EventScript_Brad::
 	end
 
 MahoganyTown_Gym_Text_BoarderBradAfter::
-    .string "This gym is great.\n"
-    .string "I love boarding with my\l"
-    .string "Pokémon!$"
+	.string "Este gimnasio es genial.\n"
+	.string "¡Me encanta hacer snowboard con\l"
+	.string "mis Pokémon!$"
 
 MahoganyTown_Gym_Text_BoarderBradBeaten::
-    .string "Do you see how serious we are?$"
+	.string "¿Ves lo en serio que nos lo\n"
+	.string "tomamos?$"
 
 MahoganyTown_Gym_Text_BoarderBradSeen::
-    .string "This gym has a slippery floor.\p"
-    .string "It's fun, isn't it?\p"
-    .string "But hey--we're not playing\n"
-    .string "games here!$"
+	.string "Este gimnasio tiene el suelo muy\n"
+	.string "resbaladizo.\p"
+	.string "Es divertido, ¿a que sí?\p"
+	.string "¡Pero oye, aquí no hemos venido a\n"
+	.string "jugar!$"
 
 MahoganyTown_Gym_EventScript_Ronald::
 	trainerbattle_single TRAINER_RONALD_HNS, MahoganyTown_Gym_Text_BoarderRonaldSeen, MahoganyTown_Gym_Text_BoarderRonaldBeaten
@@ -42,16 +44,16 @@ MahoganyTown_Gym_EventScript_Ronald::
 	end
 
 MahoganyTown_Gym_Text_BoarderRonaldAfter::
-    .string "I think there's a move a\n"
-    .string "Pokémon can use while it's\l"
-    .string "frozen.$"
+	.string "Creo que hay un movimiento que un\n"
+	.string "Pokémon puede usar incluso\l"
+	.string "congelado.$"
 
 MahoganyTown_Gym_Text_BoarderRonaldBeaten::
-    .string "Darn. I couldn't do a thing.$"
+	.string "Maldición. No he podido hacer nada.$"
 
 MahoganyTown_Gym_Text_BoarderRonaldSeen::
-    .string "I'll freeze your Pokémon,\n"
-    .string "so you can't do a thing!$"
+	.string "¡Congelaré a tus Pokémon para que\n"
+	.string "no puedas hacer nada!$"
 
 MahoganyTown_Gym_EventScript_Douglas::
 	trainerbattle_single TRAINER_DOUGLAS_HNS, MahoganyTown_Gym_Text_BoarderDouglasSeen, MahoganyTown_Gym_Text_BoarderDouglasBeaten
@@ -59,16 +61,17 @@ MahoganyTown_Gym_EventScript_Douglas::
 	end
 
 MahoganyTown_Gym_Text_BoarderDouglasAfter::
-    .string "The secret behind Pryce's power…\p"
-    .string "He meditates under a waterfall\n"
-    .string "daily to strengthen his mind\l"
-    .string "and body.$"
+	.string "El secreto del poder de Fredo…\p"
+	.string "Medita bajo una cascada a diario\n"
+	.string "para fortalecer su mente y su\l"
+	.string "cuerpo.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasBeaten::
-    .string "OK. I'll tell you Pryce's secret.$"
+	.string "Vale. Te contaré el secreto de\n"
+	.string "Fredo.$"
 
 MahoganyTown_Gym_Text_BoarderDouglasSeen::
-    .string "I know Pryce's secret.$"
+	.string "Sé cuál es el secreto de Fredo.$"
 
 MahoganyTown_Gym_EventScript_Roxanne::
 	trainerbattle_single TRAINER_ROXANNE_HNS, MahoganyTown_Gym_Text_SkierRoxanneSeen, MahoganyTown_Gym_Text_SkierRoxanneBeaten
@@ -76,28 +79,29 @@ MahoganyTown_Gym_EventScript_Roxanne::
 	end
 
 MahoganyTown_Gym_Text_SkierRoxanneAfter::
-    .string "If you don't skate with precision,\n"
-    .string "you won't get far in this gym.$"
+	.string "Si no patinas con precisión, no\n"
+	.string "llegarás lejos en este gimnasio.$"
 
 MahoganyTown_Gym_Text_SkierRoxanneBeaten::
-    .string "I wouldn't lose to you in skiing!$"
+	.string "¡Esquiando no perdería contra ti!$"
 
 MahoganyTown_Gym_Text_SkierRoxanneSeen::
-    .string "To get to Pryce, our gym leader,\n"
-    .string "you need to think before you skate.$"
+	.string "Para llegar hasta Fredo, nuestro\n"
+	.string "Líder, piensa antes de patinar.$"
 
 MahoganyTown_Gym_Text_PryceIntro::
-    .string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pryce:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pokémon have many experiences\n"
-    .string "in their lives, just like we do.\p"
-    .string "I, too, have seen and suffered\n"
-    .string "much in my life.\p"
-    .string "Since I am your elder, let me\n"
-    .string "show you what I mean.\p"
-    .string "I have been with Pokémon since\n"
-    .string "before you were born.\p"
-    .string "I do not lose easily.\p"
-    .string "I, PRYCE--the winter trainer--\n"
-    .string "shall demonstrate my power!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Fredo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los Pokémon viven muchas\n"
+	.string "experiencias en su vida, igual que\l"
+	.string "nosotros.\p"
+	.string "Yo también he visto y sufrido mucho\n"
+	.string "a lo largo de mi vida.\p"
+	.string "Como soy mayor que tú, deja que te\n"
+	.string "enseñe lo que quiero decir.\p"
+	.string "Llevo con los Pokémon desde antes\n"
+	.string "de que nacieras.\p"
+	.string "No pierdo fácilmente.\p"
+	.string "¡Yo, FREDO, el entrenador del\n"
+	.string "invierno, te mostraré mi poder!$"
 
 SE_J_MahoganyTown_Gym_hns_MahoganyTown_Gym_EventScript_Pryce::
 	msgbox MahoganyTown_Gym_Text_PryceIntro, MSGBOX_NPC
@@ -113,13 +117,13 @@ MahoganyTown_GymEventScript_GymGuy::
 	end
 
 MahoganyTown_Gym_Text_Guide::
-    .string "Pryce is a veteran who has\n"
-    .string "trained Pokémon for some 50 years.\p"
-    .string "He's got a solid lineup of\n"
-    .string "Pokémon to cover whatever\l"
-    .string "you bring his way.\p"
-    .string "Thinking of using FIRE? Watch out\n"
-    .string "for Dewgong and Walrein's SURF!$"
+	.string "Fredo es un veterano que lleva\n"
+	.string "entrenando Pokémon unos 50 años.\p"
+	.string "Tiene un equipo sólido para cubrir\n"
+	.string "cualquier estrategia que le\l"
+	.string "lances.\p"
+	.string "¿Piensas usar tipo FUEGO? ¡Cuidado\n"
+	.string "con el SURF de Dewgong y Walrein!$"
 
 MahoganyTown_Gym_EventScript_GymGuy2::
 	msgbox MahoganyTown_Gym_Text_GuideWin, MSGBOX_DEFAULT
@@ -127,10 +131,10 @@ MahoganyTown_Gym_EventScript_GymGuy2::
 	end	
 
 MahoganyTown_Gym_Text_GuideWin::
-    .string "Pryce is something, but you're\n"
-    .string "something else!\p"
-    .string "That was a hot battle that\n"
-    .string "bridged the generation gap!$"
+	.string "Fredo es increíble, ¡pero tú aún\n"
+	.string "lo eres más!\p"
+	.string "¡Ha sido un combate candente que\n"
+	.string "ha superado la brecha generacional!$"
 
 MahoganyTown_Gym_EventScript_Statue::
 	lock
@@ -141,9 +145,9 @@ MahoganyTown_Gym_EventScript_Statue::
 	end
 
 MahoganyTown_Gym_Text_GymStatue::
-	.string "Mahogany Town POKéMON GYM\p"
-	.string "Pryce's Certified Trainers:\n"
-	.string "Gold$"
+	.string "GIMNASIO POKéMON de Pueblo Caoba\p"
+	.string "Entrenadores certificados por\n"
+	.string "Fredo: Gold$"
 
 MahoganyTown_Gym_EventScript_Statue2::
 	msgbox MahoganyTown_Gym_Text_GymStatueCertified, MSGBOX_DEFAULT
@@ -152,6 +156,6 @@ MahoganyTown_Gym_EventScript_Statue2::
 	end
 
 MahoganyTown_Gym_Text_GymStatueCertified::
-	.string "Mahogany Town POKéMON GYM\p"
-	.string "Pryce's Certified Trainers:\n"
-	.string "Gold, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Pueblo Caoba\p"
+	.string "Entrenadores certificados por\n"
+	.string "Fredo: Gold, {PLAYER}$"

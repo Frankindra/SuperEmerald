@@ -7,18 +7,19 @@ Route205_South_EventScript_Daniel::
 	end
 
 Route205_South_Text_DanielPost::
-	.string "You can find the same kinds of\n"
-	.string "Pokémon in all sorts of places.\p"
-	.string "There's no law saying a Hiker can't go\n"
-	.string "searching off in the mountains!$"
+	.string "Se pueden encontrar los mismos tipos\n"
+	.string "de Pokémon en todo tipo de lugares.\p"
+	.string "¡Ninguna ley dice que un Montañero\n"
+	.string "no pueda buscar por la montaña!$"
 
 Route205_South_Text_DanielDefeat::
-	.string "Oh, yeah! A refreshing battle that\n"
-	.string "was!$"
+	.string "¡Oh, sí! ¡Qué combate más\n"
+	.string "refrescante!$"
 
 Route205_South_Text_DanielIntro::
-	.string "There's no mountain here, but I'm\n"
-	.string "dressed to hike! Gahaha! Here goes!$"
+	.string "Aquí no hay montañas, ¡pero vengo\n"
+	.string "equipado para la ruta! ¡Gajaja!\l"
+	.string "¡Allá voy!$"
 
 Route205_South_EventScript_Elizabeth::
 	trainerbattle_single TRAINER_FELIX_SINNOH, Route205_South_Text_ElizabethIntro, Route205_South_Text_ElizabethDefeat
@@ -28,8 +29,8 @@ Route205_South_EventScript_Elizabeth::
 	end
 
 Route205_South_Text_ElizabethPost::
-	.string "If you plant lots of Berries, you can\n"
-	.string "be surrounded by sweet scents.$"
+	.string "Si plantas muchas Bayas, podrás\n"
+	.string "rodearte de dulces aromas.$"
 
 Route205_South_EventScript_Elizabeth_Rematch::
 	trainerbattle_rematch TRAINER_FELIX_SINNOH, Route205_South_Text_ElizabethIntro, Route205_South_Text_ElizabethDefeat
@@ -37,12 +38,12 @@ Route205_South_EventScript_Elizabeth_Rematch::
 	end
 
 Route205_South_Text_ElizabethDefeat::
-	.string "Did you understand what I meant?\n"
-	.string "Didn't my Pokémon smell nice?$"
+	.string "¿Has entendido lo que decía?\n"
+	.string "¿A que mis Pokémon olían genial?$"
 
 Route205_South_Text_ElizabethIntro::
-	.string "I love Pokémon that smell sweet. Like\n"
-	.string "this one--get a whiff of this!$"
+	.string "Me encantan los Pokémon de dulce\n"
+	.string "aroma. ¡Como este, huélelo bien!$"
 
 Route205_South_EventScript_Jacob::
 	trainerbattle_single TRAINER_VIOLET_SINNOH, Route205_South_Text_JacobIntro, Route205_South_Text_JacobDefeat
@@ -50,16 +51,16 @@ Route205_South_EventScript_Jacob::
 	end
 
 Route205_South_Text_JacobPost::
-	.string "I heard that really tough Pokémon\n"
-	.string "appear in Eterna Forest.\p"
-	.string "I need to be more prepared than this!$"
+	.string "He oído que en el Bosque Vetusto\n"
+	.string "salen Pokémon muy fuertes.\p"
+	.string "¡Tengo que prepararme mucho mejor!$"
 
 Route205_South_Text_JacobDefeat::
-	.string "That really dampened my spirits.$"
+	.string "Eso sí que me ha bajado los ánimos.$"
 
 Route205_South_Text_JacobIntro::
-	.string "Hey, how about you and me battle\n"
-	.string "before I go into Eterna Forest?$"
+	.string "Oye, ¿qué te parece si combatimos\n"
+	.string "antes de entrar al Bosque Vetusto?$"
 
 Route205_South_EventScript_Siena::
 	trainerbattle_single TRAINER_CHIP_SINNOH, Route205_South_Text_SienaIntro, Route205_South_Text_SienaDefeat
@@ -67,17 +68,17 @@ Route205_South_EventScript_Siena::
 	end
 
 Route205_South_Text_SienaPost::
-	.string "I know all sorts of things about\n"
+	.string "¡Sé un montón de cosas sobre los\n"
 	.string "Pokémon!\p"
-	.string "Let's see… There are males and\n"
-	.string "females, and some aren't either!$"
+	.string "A ver… Hay machos y hembras,\n"
+	.string "¡y algunos no son ni uno ni otro!$"
 
 Route205_South_Text_SienaDefeat::
-	.string "I'm shocked! How did I lose?$"
+	.string "¡Qué sorpresa! ¿Cómo he perdido?$"
 
 Route205_South_Text_SienaIntro::
-	.string "What kinds of Pokémon live around\n"
-	.string "here, I wonder?$"
+	.string "¿Qué clase de Pokémon vivirán por\n"
+	.string "aquí?$"
 
 Route205_South_EventScript_Nicholas::
 	trainerbattle_single TRAINER_FOSTER_SINNOH, Route205_South_Text_NicholasIntro, Route205_South_Text_NicholasDefeat
@@ -85,15 +86,15 @@ Route205_South_EventScript_Nicholas::
 	end
 
 Route205_South_Text_NicholasPost::
-	.string "From being lost in the mountains so\n"
-	.string "long, I became a Hiker…$"
+	.string "De tanto perderme en la montaña,\n"
+	.string "acabé haciéndome Montañero…$"
 
 Route205_South_Text_NicholasDefeat::
-	.string "Having lost his way, the trainer lost\n"
-	.string "the battle too…$"
+	.string "Tras perder el camino, el Entrenador\n"
+	.string "también perdió el combate…$"
 
 Route205_South_Text_NicholasIntro::
-	.string "I've lost my way… Here of all places…$"
+	.string "Me he perdido… Y precisamente aquí…$"
 
 Route205_South_EventScript_Kelsey::
 	trainerbattle_single TRAINER_AUSTINA_SINNOH, Route205_South_Text_KelseyIntro, Route205_South_Text_KelseyDefeat
@@ -101,16 +102,15 @@ Route205_South_EventScript_Kelsey::
 	end
 
 Route205_South_Text_KelseyPost::
-	.string "Hiyah! You put me in my place! I\n"
-	.string "appreciate it!$"
+	.string "¡Jiyaa! ¡Me has puesto en mi sitio!\n"
+	.string "¡Te lo agradezco!$"
 
 Route205_South_Text_KelseyDefeat::
-	.string "I… I concede! I think you're on a\n"
-	.string "different level…$"
+	.string "¡Me… me rindo! Creo que estás a\n"
+	.string "otro nivel…$"
 
 Route205_South_Text_KelseyIntro::
-	.string "Hiyah! There's no holding anything\n"
-	.string "back!$"
+	.string "¡Jiyaa! ¡No pienso contenerme nada!$"
 
 Route205_South_EventScript_Karina::
 	trainerbattle_single TRAINER_GWEN_SINNOH, Route205_South_Text_KarinaIntro, Route205_South_Text_KarinaDefeat
@@ -120,8 +120,8 @@ Route205_South_EventScript_Karina::
 	end
 
 Route205_South_Text_KarinaPost::
-	.string "Listen very closely… Can you hear the\n"
-	.string "cries of Pokémon?$"
+	.string "Escucha con mucha atención… ¿Oyes\n"
+	.string "los gritos de los Pokémon?$"
 
 Route205_South_EventScript_Karina_Rematch::
 	trainerbattle_rematch TRAINER_GWEN_SINNOH, Route205_South_Text_KarinaIntro, Route205_South_Text_KarinaDefeat
@@ -129,11 +129,10 @@ Route205_South_EventScript_Karina_Rematch::
 	end
 
 Route205_South_Text_KarinaDefeat::
-	.string "Oh, boo! How insulting!$"
+	.string "¡Buuu! ¡Qué ofensa!$"
 
 Route205_South_Text_KarinaIntro::
-	.string "Oh, I don't know. Should I play a\n"
-	.string "little?$"
+	.string "Ay, no sé. ¿Debería jugar un poco?$"
 
 Route205_South_EventScript_Zackary::
 	trainerbattle_single TRAINER_SIMON_SINNOH, Route205_South_Text_ZackaryIntro, Route205_South_Text_ZackaryDefeat
@@ -143,8 +142,8 @@ Route205_South_EventScript_Zackary::
 	end
 
 Route205_South_Text_ZackaryPost::
-	.string "Camping with Pokémon! Do you have any\n"
-	.string "idea how fun that is?$"
+	.string "¡Acampar con Pokémon! ¿Te haces una\n"
+	.string "idea de lo divertido que es?$"
 
 Route205_South_EventScript_Zackary_Rematch::
 	trainerbattle_rematch TRAINER_SIMON_SINNOH, Route205_South_Text_ZackaryIntro, Route205_South_Text_ZackaryDefeat
@@ -152,23 +151,23 @@ Route205_South_EventScript_Zackary_Rematch::
 	end
 
 Route205_South_Text_ZackaryDefeat::
-	.string "Wawawaah! I'm out of Pokémon that can\n"
-	.string "go!$"
+	.string "¡Buahhh! ¡Me he quedado sin Pokémon\n"
+	.string "para luchar!$"
 
 Route205_South_Text_ZackaryIntro::
-	.string "It's a long way between Floaroma and\n"
-	.string "Eterna City. So, let's battle!$"
+	.string "Hay un buen trecho entre Aromaflor\n"
+	.string "y Ciudad Vetusta. ¡Así que a luchar!$"
 
 Route205_South_EventScript_PtNpc1::
 	msgbox Route205_South_Text_PtNpc1, MSGBOX_NPC
 	end
 
 Route205_South_Text_PtNpc1::
-	.string "Many Poison-type Pokémon make the\n"
-	.string "Eterna Forest their home.\p"
-	.string "But I didn't buy any Antidotes. What\n"
-	.string "should I do?\p"
-	.string "Do I press on, or do I go back?$"
+	.string "Muchos Pokémon de tipo Veneno viven\n"
+	.string "en el Bosque Vetusto.\p"
+	.string "Pero no he comprado Antídotos. ¿Qué\n"
+	.string "hago ahora?\p"
+	.string "¿Sigo adelante o doy media vuelta?$"
 
 Route205_South_EventScript_SNHoneyTree::
 	lock
@@ -212,22 +211,22 @@ Route205_South_EventScript_Sign1::
 	end
 
 Route205_South_Text_Sign1::
-	.string "Route 205\p"
-	.string "Floaroma Town / Eterna Forest$"
+	.string "Ruta 205\p"
+	.string "Pueblo Aromaflor / Bosque Vetusto$"
 
 Route205_South_EventScript_Sign2::
 	msgbox Route205_South_Text_Sign2, MSGBOX_SIGN
 	end
 
 Route205_South_Text_Sign2::
-	.string "TRAINER TIPS\p"
-	.string "Some trees can be cut down with\n"
-	.string "the HM move CUT.$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "Algunos árboles se pueden talar con\n"
+	.string "el movimiento de MO CORTE.$"
 
 Route205_South_EventScript_Sign3::
 	msgbox Route205_South_Text_Sign3, MSGBOX_SIGN
 	end
 
 Route205_South_Text_Sign3::
-	.string "Route 205\p"
-	.string "Floaroma Town / Eterna Forest$"
+	.string "Ruta 205\p"
+	.string "Pueblo Aromaflor / Bosque Vetusto$"

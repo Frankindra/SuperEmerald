@@ -10,8 +10,8 @@ Route33_EventScript_HikerAnthony::
 	end
 
 Route33_Text_HikerAnthony2After::
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Los MONTAÑEROS estamos en nuestro\n"
+	.string "elemento en la montaña.$"
 
 Route33_EventScript_RematchAnthony::
 	trainerbattle_rematch TRAINER_ANTHONY_HNS, Route33_Text_AnthonyRematchIntro, Route33_Text_AnthonyRematchDefeat
@@ -19,17 +19,16 @@ Route33_EventScript_RematchAnthony::
 	end
 
 Route33_Text_AnthonyPostRematch::
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Los MONTAÑEROS estamos en nuestro\n"
+	.string "elemento en la montaña.$"
 
 Route33_Text_AnthonyRematchDefeat::
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "¡Vaya! ¡Tienes más energía\n"
+	.string "que yo!$"
 
 Route33_Text_AnthonyRematchIntro::
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "He atravesado el túnel, pero\n"
+	.string "aún me queda energía de sobra.$"
 
 Route33_EventScript_RegisterAnthony::
 	special PlayerFaceTrainerAfterBattle
@@ -39,17 +38,16 @@ Route33_EventScript_RegisterAnthony::
 	end
 
 Route33_Text_AnthonyRegister::
-	.string "We HIKERS are at our best\n"
-	.string "in the mountains.$"
+	.string "Los MONTAÑEROS estamos en nuestro\n"
+	.string "elemento en la montaña.$"
 
 Route33_Text_HikerAnthony2Beaten::
-	.string "Whoa! You've got more zip\n"
-	.string "than me!$"
+	.string "¡Vaya! ¡Tienes más energía\n"
+	.string "que yo!$"
 
 Route33_Text_HikerAnthony2Seen::
-	.string "I came through the tunnel,\n"
-	.string "but I still have plenty\l"
-	.string "of energy left.$"
+	.string "He atravesado el túnel, pero\n"
+	.string "aún me queda energía de sobra.$"
 
 Route33_EventScript_Lass::
 	lock
@@ -60,8 +58,8 @@ Route33_EventScript_Lass::
 	end
 
 Route33_Text_Lass::
-	.string "Pant, pant…\p"
-	.string "That cave was bigger than\n"
-	.string "I'd expected.\p"
-	.string "I got too tired exploring\n"
-	.string "for Marill, so I came outside.$"
+	.string "Uf, uf…\p"
+	.string "Esa cueva era más grande de lo\n"
+	.string "que esperaba.\p"
+	.string "Me cansé demasiado buscando a\n"
+	.string "Marill, así que salí fuera.$"

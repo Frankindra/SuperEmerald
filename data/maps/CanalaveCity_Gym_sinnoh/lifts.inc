@@ -9,8 +9,8 @@ CanalaveCity_Gym_EventScript_Lift1A::
 	end
 
 CanalaveCity_Gym_Text_Lift1A::
-	.string "LIFT 1: To the WEST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 1: A la PASARELA OESTE.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift1B::
 	lockall
@@ -22,8 +22,8 @@ CanalaveCity_Gym_EventScript_Lift1B::
 	end
 
 CanalaveCity_Gym_Text_Lift1B::
-	.string "LIFT 1: To the WORKSHOP FLOOR.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 1: Al TALLER.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift2A::
 	lockall
@@ -35,8 +35,8 @@ CanalaveCity_Gym_EventScript_Lift2A::
 	end
 
 CanalaveCity_Gym_Text_Lift2A::
-	.string "LIFT 2: To the EAST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 2: A la PASARELA ESTE.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift2B::
 	lockall
@@ -48,8 +48,8 @@ CanalaveCity_Gym_EventScript_Lift2B::
 	end
 
 CanalaveCity_Gym_Text_Lift2B::
-	.string "LIFT 2: To the WORKSHOP FLOOR.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 2: Al TALLER.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift3A::
 	lockall
@@ -61,8 +61,8 @@ CanalaveCity_Gym_EventScript_Lift3A::
 	end
 
 CanalaveCity_Gym_Text_Lift3A::
-	.string "LIFT 3: To the BALCONY.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 3: Al BALCÓN.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift3B::
 	lockall
@@ -74,8 +74,8 @@ CanalaveCity_Gym_EventScript_Lift3B::
 	end
 
 CanalaveCity_Gym_Text_Lift3B::
-	.string "LIFT 3: To the WEST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 3: A la PASARELA OESTE.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift4A::
 	lockall
@@ -87,8 +87,8 @@ CanalaveCity_Gym_EventScript_Lift4A::
 	end
 
 CanalaveCity_Gym_Text_Lift4A::
-	.string "LIFT 4: To the Byron's FLOOR.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 4: Al PISO de Acerón.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift4B::
 	lockall
@@ -100,8 +100,8 @@ CanalaveCity_Gym_EventScript_Lift4B::
 	end
 
 CanalaveCity_Gym_Text_Lift4B::
-	.string "LIFT 4: To the EAST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 4: A la PASARELA ESTE.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift5A::
 	lockall
@@ -113,8 +113,8 @@ CanalaveCity_Gym_EventScript_Lift5A::
 	end
 
 CanalaveCity_Gym_Text_Lift5A::
-	.string "LIFT 5: To the EAST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 5: A la PASARELA ESTE.\n"
+	.string "¿Subes?$"
 
 CanalaveCity_Gym_EventScript_Lift5B::
 	lockall
@@ -126,6 +126,6 @@ CanalaveCity_Gym_EventScript_Lift5B::
 	end
 
 CanalaveCity_Gym_Text_Lift5B::
-	.string "LIFT 5: To the WEST CATWALK.\n"
-	.string "Ride it?$"
+	.string "ASCENSOR 5: A la PASARELA OESTE.\n"
+	.string "¿Subes?$"
 

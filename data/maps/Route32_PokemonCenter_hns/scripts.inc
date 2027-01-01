@@ -20,7 +20,7 @@ Route32_PokemonCenter_EventScript_FishingGuru::
 	end
 
 Route32_Pokecenter_Text_FishingGuruNo::
-	.string "Oh. That's rather disappointing…$"
+	.string "Vaya. Qué decepción…$"
 
 Route32_PokemonCenter_EventScript_FishingGuru2::
 	msgbox Route32_Pokecenter_Text_FishingGuruYes, MSGBOX_DEFAULT
@@ -32,19 +32,19 @@ Route32_PokemonCenter_EventScript_FishingGuru2::
 	end
 
 Route32_Pokecenter_Text_FishingGuruGiveRod::
-	.string "Fishing is great!\p"
-	.string "If there's water, be it the sea or\n"
-	.string "a stream, try out your Rod.$"
+	.string "¡Pescar es genial!\p"
+	.string "Donde haya agua, sea en el mar o\n"
+	.string "en un arroyo, prueba tu Caña.$"
 
 Route32_Pokecenter_Text_FishingGuruYes::
-	.string "Heh, that's good to hear.\p"
-	.string "Now you're an angler too!$"
+	.string "Je, me alegra oír eso.\p"
+	.string "¡Ahora tú también eres pescador!$"
 
 Route32_Pokecenter_Text_FishingGuruQuestion::
-	.string "This is a great fishing spot.\p"
-	.string "You saw people fishing?\n"
-	.string "How about you?\p"
-	.string "Would you like one of my RODS?$"
+	.string "Este es un buen sitio para pescar.\p"
+	.string "¿Has visto a la gente pescando?\n"
+	.string "¿Y tú qué?\p"
+	.string "¿Quieres una de mis CAÑAS?$"
 
 Route32_PokemonCenter_EventScript_FishingGuru3::
 	msgbox Route32_Pokecenter_Text_FishingGuruAfter, MSGBOX_DEFAULT
@@ -52,7 +52,7 @@ Route32_PokemonCenter_EventScript_FishingGuru3::
 	end
 
 Route32_Pokecenter_Text_FishingGuruAfter::
-	.string "Yo, kid. How are they biting?$"
+	.string "Eh, chaval. ¿Pican bien o qué?$"
 
 Route32_PokemonCenter_EventScript_Lass::
 	lock
@@ -63,6 +63,6 @@ Route32_PokemonCenter_EventScript_Lass::
 	end
 
 Route32_Pokecenter_Text_CooltrainerF::
-	.string "What should I make my Pokémon hold?\p"
-	.string "Maybe an item that increases\n"
-	.string "ATTACK power…$"
+	.string "¿Qué le doy a llevar a mi Pokémon?\p"
+	.string "Quizá un objeto que aumente la\n"
+	.string "potencia de ATAQUE…$"

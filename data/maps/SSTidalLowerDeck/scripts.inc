@@ -12,28 +12,29 @@ SSTidalLowerDeck_EventScript_Leonard::
 	end
 
 SSTidalLowerDeck_Text_PhillipIntro:
-	.string "Arrrgh! I'm fed up and dog-tired of\n"
-	.string "cleaning this huge place!\p"
-	.string "Let's have a quick battle!$"
+	.string "¡Aaargh! ¡Estoy harto y molido de\n"
+	.string "limpiar un sitio tan enorme!\p"
+	.string "¡Echemos un combate rápido!$"
 
 SSTidalLowerDeck_Text_PhillipDefeat:
-	.string "Little bro, I lost!$"
+	.string "¡Hermano pequeño, he perdido!$"
 
 SSTidalLowerDeck_Text_PhillipPostBattle:
-	.string "We're the CLEANUP BROTHERS!\p"
-	.string "The old one dumps the detergent,\n"
-	.string "and the young one does the scrubbing!$"
+	.string "¡Somos los HERMANOS LIMPIEZA!\p"
+	.string "¡El mayor echa el detergente\n"
+	.string "y el pequeño pasa la fregona!$"
 
 SSTidalLowerDeck_Text_LeonardIntro:
-	.string "This is the bottom of the ship's hull.\n"
-	.string "There's plenty of room.\l"
-	.string "It'll be alright for a Pokémon battle.$"
+	.string "Este es el fondo del casco del\n"
+	.string "barco. Hay sitio de sobra.\l"
+	.string "Vendrá genial para un combate\l"
+	.string "Pokémon.$"
 
 SSTidalLowerDeck_Text_LeonardDefeat:
-	.string "Big bro, I lost!$"
+	.string "¡Hermano mayor, he perdido!$"
 
 SSTidalLowerDeck_Text_LeonardPostBattle:
-	.string "We're the CLEANUP BROTHERS!\p"
-	.string "The old one dumps the detergent,\n"
-	.string "and the young one does the scrubbing!$"
+	.string "¡Somos los HERMANOS LIMPIEZA!\p"
+	.string "¡El mayor echa el detergente\n"
+	.string "y el pequeño pasa la fregona!$"
 

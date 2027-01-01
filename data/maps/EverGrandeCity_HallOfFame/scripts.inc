@@ -80,16 +80,16 @@ EverGrandeCity_HallOfFame_Movement_WalkIntoHallOfFame2:
 	step_end
 
 EverGrandeCity_HallOfFame_Text_HereWeHonorLeagueChampions:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} This room…\p"
-	.string "This is where we keep records of\n"
-	.string "Pokémon that prevailed through\l"
-	.string "harsh battles.\p"
-	.string "It is here that the League champions\n"
-	.string "are honored.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Esta sala…\p"
+	.string "Aquí es donde guardamos el registro\n"
+	.string "de los Pokémon que triunfaron en\l"
+	.string "duros combates.\p"
+	.string "Aquí es donde se honra a los\n"
+	.string "Campeones de la Liga.$"
 
 EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Come on, let's record your\n"
-	.string "name as a trainer who triumphed over\l"
-	.string "the Pokémon League, and the names of\l"
-	.string "the partners who battled with you.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vamos, registremos tu\n"
+	.string "nombre por haber triunfado en la\l"
+	.string "Liga Pokémon, y los nombres de los\l"
+	.string "compañeros que lucharon contigo.$"
 

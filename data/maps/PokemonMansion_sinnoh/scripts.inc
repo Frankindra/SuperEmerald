@@ -7,20 +7,19 @@ PokemonMansion_EventScript_PtNpc1::
 	end
 
 PokemonMansion_Text_PtNpc1::
-	.string "Mr. Backlot is the master of this\n"
-	.string "mansion. This is his office.$"
+	.string "El Sr. Fortuny es el dueño de esta\n"
+	.string "mansión. Este es su despacho.$"
 
 PokemonMansion_EventScript_PtNpc2::
 	msgbox PokemonMansion_Text_PtNpc2, MSGBOX_NPC
 	end
 
 PokemonMansion_Text_PtNpc2::
-	.string "This is the way out to the trophy\n"
-	.string "garden.\p"
-	.string "The garden is open for all visitors to\n"
-	.string "enjoy.\p"
-	.string "However, please beware--wild Pokémon\n"
-	.string "may appear in the garden.$"
+	.string "Esta es la salida al Jardín Trofeo.\p"
+	.string "El jardín está abierto para que lo\n"
+	.string "disfruten todos los visitantes.\p"
+	.string "No obstante, tenga cuidado: pueden\n"
+	.string "aparecer Pokémon salvajes.$"
 
 PokemonMansion_EventScript_SNMAsk::
 	msgbox PokemonMansion_Text_SNMTarget, MSGBOX_YESNO
@@ -114,22 +113,21 @@ PokemonMansion_EventScript_PtNpc3::
 	goto PokemonMansion_EventScript_SNMAsk
 
 PokemonMansion_Text_SNMExplain::
-	.string "Welcome.\p"
-	.string "Here, you may challenge the mansion's\n"
-	.string "pride--the five trainer maids.\p"
-	.string "The challenge is to beat all five of us\n"
-	.string "in a row without a break.\p"
-	.string "In addition to beating us, if you can\n"
-	.string "beat us in a specific number of turns,\p"
-	.string "there will be a special gift.\p"
-	.string "Incidentally, a turn refers to the time\n"
-	.string "it takes for a trainer and the\l"
-	.string "opponent\p"
-	.string "to each make an action.\p"
-	.string "In this case, action refers to making a\n"
-	.string "Pokémon use a move, using an item, or\p"
-	.string "switching a Pokémon.\p"
-	.string "And now…$"
+	.string "Te doy la bienvenida.\p"
+	.string "Aquí puedes retar al orgullo de la\n"
+	.string "mansión: las cinco doncellas.\p"
+	.string "El desafío consiste en vencernos a\n"
+	.string "las cinco seguidas sin descanso.\p"
+	.string "Además, si nos ganas en un número\n"
+	.string "concreto de turnos,\p"
+	.string "habrá un regalo especial.\p"
+	.string "Por cierto, un turno es el tiempo\n"
+	.string "que tardan ambos Entrenadores\l"
+	.string "en realizar una acción.\p"
+	.string "En este caso, una acción es usar un\n"
+	.string "movimiento, emplear un objeto o\p"
+	.string "cambiar de Pokémon.\p"
+	.string "Y ahora…$"
 
 PokemonMansion_EventScript_SNMBoss::
 	closemessage
@@ -164,25 +162,25 @@ PokemonMansion_EventScript_SNMTomorrow::
 	end
 
 PokemonMansion_Text_SNMTomorrow::
-	.string "Please visit again tomorrow.$"
+	.string "Vuelve mañana, por favor.$"
 
 PokemonMansion_Text_SNMLiamWon::
-	.string "Your splendor is authentic!\p"
-	.string "Sweeping the floor with the five maids\n"
-	.string "wasn't enough for you, oh no!\p"
-	.string "Why, to think you would triumph over\n"
-	.string "even our Master Liam!$"
+	.string "¡Tu esplendor es auténtico!\p"
+	.string "¡No te bastó con barrer el suelo con\n"
+	.string "las cinco doncellas!\p"
+	.string "¡Quién diría que vencerías incluso\n"
+	.string "a nuestro señorito Liam!$"
 
 PokemonMansion_EventScript_SNMCelesteWon::
 	msgbox PokemonMansion_Text_SNMCelesteWon, MSGBOX_DEFAULT
 	goto PokemonMansion_EventScript_SNMTomorrow
 
 PokemonMansion_Text_SNMCelesteWon::
-	.string "Your splendor is authentic!\p"
-	.string "Sweeping the floor with the five maids\n"
-	.string "wasn't enough for you, oh no!\p"
-	.string "Why, to think you would triumph over\n"
-	.string "even our Lady Celeste!$"
+	.string "¡Tu esplendor es auténtico!\p"
+	.string "¡No te bastó con barrer el suelo con\n"
+	.string "las cinco doncellas!\p"
+	.string "¡Quién diría que vencerías incluso\n"
+	.string "a nuestra señorita Celeste!$"
 
 PokemonMansion_Movement_SNMBack::
 	walk_down
@@ -195,17 +193,17 @@ PokemonMansion_Movement_SNMLeave::
 	step_end
 
 PokemonMansion_Text_SNMLiamDefeat::
-	.string "Wonderful! You're a marvel of a trainer!\p"
-	.string "Oh, I'll ask you not to pry into what I'm\n"
-	.string "doing in the back of the mansion.\p"
-	.string "This knowing wink is all you'll get out\n"
-	.string "of me.$"
+	.string "¡Maravilloso! ¡Eres un prodigio!\p"
+	.string "Ah, te pediré que no husmees lo que\n"
+	.string "hago en la parte trasera.\p"
+	.string "Este guiño cómplice es todo lo que\n"
+	.string "sacarás de mí.$"
 
 PokemonMansion_Text_SNMLiamIntro::
-	.string "A trainer would come here and pull me\n"
-	.string "into a battle…?\p"
-	.string "I never expected this, but I may as\n"
-	.string "well enjoy it, don't you think?$"
+	.string "¿Que alguien vendría hasta aquí\n"
+	.string "para retarme a un combate…?\p"
+	.string "Nunca me lo habría esperado, pero\n"
+	.string "ya puestos, lo disfrutaré, ¿no?$"
 
 PokemonMansion_EventScript_SNMCelesteBattle::
 	msgbox PokemonMansion_Text_SNMCelesteIntro, MSGBOX_DEFAULT
@@ -215,13 +213,13 @@ PokemonMansion_EventScript_SNMCelesteBattle::
 	goto PokemonMansion_EventScript_SNMBossEnd
 
 PokemonMansion_Text_SNMCelesteDefeat::
-	.string "Oh, my! My, my, my! Your technique was\n"
-	.string "most enchanting.\p"
-	.string "I will take my leave now. Giggle…$"
+	.string "¡Oh, cielos! ¡Tu técnica ha sido\n"
+	.string "de lo más encantadora!\p"
+	.string "Me retiro ya. Ji, ji…$"
 
 PokemonMansion_Text_SNMCelesteIntro::
-	.string "Oh, my… You must show me how good you\n"
-	.string "are for the ladies to call me out.$"
+	.string "Oh, vaya… Qué nivel debes de tener\n"
+	.string "para que me hayan llamado.$"
 
 PokemonMansion_Movement_SNMEnter::
 	set_visible
@@ -234,12 +232,12 @@ PokemonMansion_Movement_SNMAside::
 	step_end
 
 PokemonMansion_Text_SNMLiamHit::
-	.string "How splendid of you! You hit the\n"
-	.string "target!\p"
-	.string "For making the sweep in the targeted\n"
-	.string "number of turns, a special gift!\p"
-	.string "The chance to battle our very own\n"
-	.string "prodigy, Master Liam!$"
+	.string "¡Qué espléndido! ¡Has dado en el\n"
+	.string "clavo!\p"
+	.string "¡Por completar el reto en los\n"
+	.string "turnos exactos, un regalo especial!\p"
+	.string "¡La oportunidad de combatir contra\n"
+	.string "nuestro prodigio, el señorito Liam!$"
 
 PokemonMansion_EventScript_SNMCeleste::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_SINNOH_LADY
@@ -247,76 +245,78 @@ PokemonMansion_EventScript_SNMCeleste::
 	goto PokemonMansion_EventScript_SNMBoss
 
 PokemonMansion_Text_SNMCelesteHit::
-	.string "How splendid of you! You hit the\n"
-	.string "target!\p"
-	.string "For making the sweep in the targeted\n"
-	.string "number of turns, a special gift!\p"
-	.string "The chance to battle our very own\n"
-	.string "prodigy, Lady Celeste!$"
+	.string "¡Qué espléndido! ¡Has dado en el\n"
+	.string "clavo!\p"
+	.string "¡Por completar el reto en los\n"
+	.string "turnos exactos, un regalo especial!\p"
+	.string "¡La oportunidad de combatir contra\n"
+	.string "nuestra prodigio, señorita Celeste!$"
 
 PokemonMansion_EventScript_SNMFail::
 	msgbox PokemonMansion_Text_SNMProud, MSGBOX_DEFAULT
 	goto PokemonMansion_EventScript_SNMTomorrow
 
 PokemonMansion_Text_SNMProud::
-	.string "Ooh… How disappointing for you.\p"
-	.string "That said, you swept the five maids.\n"
-	.string "That's plenty to be proud of!$"
+	.string "Oh… Qué lástima.\p"
+	.string "Aun así, has vencido a las cinco\n"
+	.string "doncellas. ¡Es todo un orgullo!$"
 
 PokemonMansion_Text_SNMResult::
-	.string "Congratulations for your sweep. The\n"
-	.string "targeted number of turns was\l"
-	.string "{STR_VAR_1}.\p"
-	.string "The number of turns you needed to\n"
-	.string "defeat the maids was {STR_VAR_2}.$"
+	.string "Enhorabuena por tu victoria.\n"
+	.string "El objetivo era hacerlo en\l"
+	.string "{STR_VAR_1} turnos.\p"
+	.string "Has necesitado {STR_VAR_2} turnos para\n"
+	.string "derrotar a las doncellas.$"
 
 PokemonMansion_Text_SNMM5Defeat::
-	.string "You knocked out the five of us! You\n"
-	.string "have to be splendid!$"
+	.string "¡Nos has vencido a las cinco!\n"
+	.string "¡Tienes que ser increíble!$"
 
 PokemonMansion_Text_SNMM5Intro::
-	.string "My symbolic color is red! Prepare for\n"
-	.string "no. 5!$"
+	.string "¡Mi color simbólico es el rojo!\n"
+	.string "¡Prepárate para la número 5!$"
 
 PokemonMansion_Text_SNMFour::
-	.string "Congratulations! You have defeated\n"
-	.string "four maids so far.\p"
-	.string "You have taken {STR_VAR_2} turns up to\n"
-	.string "now. The target is {STR_VAR_1} turns.$"
+	.string "¡Enhorabuena! Ya has derrotado a\n"
+	.string "cuatro doncellas.\p"
+	.string "Llevas {STR_VAR_2} turnos por ahora.\n"
+	.string "El objetivo son {STR_VAR_1} turnos.$"
 
 PokemonMansion_Text_SNMM4Defeat::
-	.string "Th-the next maid up is really strong!$"
+	.string "¡L-la siguiente doncella es muy\n"
+	.string "fuerte!$"
 
 PokemonMansion_Text_SNMM4Intro::
-	.string "Pink is the color I can't do without!\n"
-	.string "I'm the fourth in line!$"
+	.string "¡El rosa es el color sin el que no\n"
+	.string "puedo vivir! ¡Soy la cuarta!$"
 
 PokemonMansion_Text_SNMM3Defeat::
-	.string "The next maid is a wee bit stronger\n"
-	.string "than I am.$"
+	.string "La siguiente doncella es un poquito\n"
+	.string "más fuerte que yo.$"
 
 PokemonMansion_Text_SNMM3Intro::
-	.string "My lucky color is yellow! The sunshine\n"
-	.string "girl! That's me!$"
+	.string "¡Mi color de la suerte es el\n"
+	.string "amarillo! ¡Radiante como el sol!$"
 
 PokemonMansion_Text_SNMM2Defeat::
-	.string "I was no. 2, and a little bit tough! The\n"
-	.string "next maid is even tougher!$"
+	.string "¡Yo era la 2 y soy durilla!\n"
+	.string "¡La siguiente es aún más dura!$"
 
 PokemonMansion_Text_SNMM2Intro::
-	.string "I'm pleased to meet you in battle. My\n"
-	.string "best color is green!$"
+	.string "Encantada de combatir contigo.\n"
+	.string "¡Mi mejor color es el verde!$"
 
 PokemonMansion_Text_SNMM1Defeat::
-	.string "The next person up is quite strong,\n"
-	.string "really.$"
+	.string "La siguiente rival es bastante\n"
+	.string "fuerte, de verdad.$"
 
 PokemonMansion_Text_SNMM1Intro::
-	.string "First up! My favorite color is blue! I\n"
-	.string "will open the proceedings!$"
+	.string "¡Voy primera! ¡Mi color favorito es\n"
+	.string "el azul! ¡Yo abro el desafío!$"
 
 PokemonMansion_Text_SNMFirst::
-	.string "Very well! Our first maid, please!$"
+	.string "¡Muy bien! ¡Que pase la primera\n"
+	.string "doncella!$"
 
 PokemonMansion_EventScript_SNMNo::
 	msgbox PokemonMansion_Text_SNMNo, MSGBOX_DEFAULT
@@ -324,24 +324,24 @@ PokemonMansion_EventScript_SNMNo::
 	end
 
 PokemonMansion_Text_SNMNo::
-	.string "Oh, how disappointing… Please take\n"
-	.string "the challenge sometime.$"
+	.string "Oh, qué lástima… Anímate a aceptar\n"
+	.string "el desafío en otra ocasión.$"
 
 PokemonMansion_Text_SNMTarget::
-	.string "The 5-Maid Knockout Exact-Turn\n"
-	.string "Attack Challenge!\p"
-	.string "Today's targeted number of turns is\n"
-	.string "{STR_VAR_1}! Would you like to try?$"
+	.string "¡El Desafío de Turnos Exactos\n"
+	.string "contra las 5 Doncellas!\p"
+	.string "¡El objetivo de hoy son {STR_VAR_1}\n"
+	.string "turnos! ¿Quieres intentarlo?$"
 
 PokemonMansion_EventScript_PtNpc4::
 	msgbox PokemonMansion_Text_PtNpc4, MSGBOX_NPC
 	end
 
 PokemonMansion_Text_PtNpc4::
-	.string "I'm so sorry. Everything beyond this\n"
-	.string "point is strictly off-limits.\p"
-	.string "Please, you really mustn't. Mr. Backlot\n"
-	.string "will be so cross with me!$"
+	.string "Lo siento mucho. El paso más allá\n"
+	.string "de este punto está prohibido.\p"
+	.string "Por favor, no insistas. ¡El Sr.\n"
+	.string "Fortuny se enfadará mucho conmigo!$"
 
 PokemonMansion_EventScript_PtNpc5::
 	lock
@@ -351,5 +351,5 @@ PokemonMansion_EventScript_PtNpc5::
 	end
 
 PokemonMansion_Text_PtNpc5_0::
-	.string "The expensive-looking book Mr. Backlot\n"
-	.string "has… It tugs at my attention.$"
+	.string "Ese libro tan caro que tiene el Sr.\n"
+	.string "Fortuny… Llama mucho mi atención.$"

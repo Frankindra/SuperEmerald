@@ -1,234 +1,234 @@
 PetalburgCity_Gym_Text_GiveEnigmaBerry:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Dad:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi, {PLAYER}!\p"
-	.string "I just received a very rare berry.\n"
-	.string "I'd like you to have it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Papá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}!\p"
+	.string "Acabo de recibir una baya muy rara.\n"
+	.string "Quiero que te la quedes tú.$"
 
 Route104_Text_PlantBerriesInSoilTakeThis:
-	.string "If you see berries growing in loamy\n"
-	.string "soil, feel free to take them.\p"
-	.string "But make sure you plant a berry in the\n"
-	.string "same spot. That's common courtesy.\p"
-	.string "Here, I'll share this with you.$"
+	.string "Si ves bayas creciendo en tierra\n"
+	.string "fértil, cógelas sin problema.\p"
+	.string "Pero asegúrate de plantar una baya\n"
+	.string "en ese mismo sitio. Es de cortesía.\p"
+	.string "Toma, comparto esto contigo.$"
 
 Route104_Text_TrainersOftenMakeMonHoldBerries:
-	.string "The way you look, you must be a\n"
-	.string "trainer, no?\p"
-	.string "Trainers often make Pokémon hold\n"
-	.string "berries.\p"
-	.string "It's up to you whether to grow berries\n"
-	.string "or use them.$"
+	.string "Por tu aspecto, debes de ser\n"
+	.string "Entrenador, ¿no?\p"
+	.string "Los Entrenadores suelen dar bayas\n"
+	.string "a sus Pokémon para que las lleven.\p"
+	.string "Tú decides si quieres cultivar\n"
+	.string "bayas o usarlas.$"
 
 Route111_Text_WateredPlantsEveryDayTakeBerry:
-	.string "I watered the plants every day.\n"
-	.string "They grew lots of flowers.\p"
-	.string "And they gave me lots of berries, too.\p"
-	.string "Here you go!\n"
-	.string "You can have it!$"
+	.string "Regué las plantas todos los días\n"
+	.string "y les salieron muchísimas flores.\p"
+	.string "¡Y también me dieron muchas bayas!\p"
+	.string "¡Toma!\n"
+	.string "¡Puedes quedártela!$"
 
 Route111_Text_GoingToTryToMakeDifferentColorBerries:
-	.string "I'm going to try really hard and make\n"
-	.string "berries in different colors.\p"
-	.string "I hope you try hard, too!$"
+	.string "Voy a esforzarme mucho para\n"
+	.string "conseguir bayas de muchos colores.\p"
+	.string "¡Espero que tú también lo hagas!$"
 
 Route111_Text_WhatColorBerriesToLookForToday:
-	.string "I wonder what color berries I'll look\n"
-	.string "for today?$"
+	.string "¿De qué color serán las bayas\n"
+	.string "que buscaré hoy?$"
 
 Route114_Text_LoveUsingBerryCrushShareBerry:
-	.string "I love using the berry CRUSH machine,\n"
-	.string "so I'm collecting berries.\p"
-	.string "I'll share one with you, if you'd like.$"
+	.string "Me encanta usar el MACHACABAYAS,\n"
+	.string "así que estoy reuniendo bayas.\p"
+	.string "Si quieres, te doy una.$"
 
 Route114_Text_TryBerryCrushWithFriends:
-	.string "You should try the berry CRUSH\n"
-	.string "machine with your friends.$"
+	.string "Deberías probar el MACHACABAYAS\n"
+	.string "con tus amigos.$"
 
 Route114_Text_FunToThinkAboutBerries:
-	.string "Which berry should be planted?\n"
-	.string "Should you use or hoard berries?\p"
-	.string "It's fun to think about.$"
+	.string "¿Qué baya conviene plantar?\n"
+	.string "¿Hay que usarlas o guardarlas?\p"
+	.string "Es divertido darle vueltas al tema.$"
 
 Route120_Text_BerriesExpressionOfLoveIsntIt:
-	.string "Berries grow by soaking up sunlight.\p"
-	.string "We help the berries grow by watering\n"
-	.string "them regularly.\p"
-	.string "It's an expression of love, isn't it?$"
+	.string "Las bayas crecen absorbiendo\n"
+	.string "la luz del sol.\p"
+	.string "Nosotros las ayudamos a crecer\n"
+	.string "regándolas con regularidad.\p"
+	.string "Es una muestra de amor, ¿verdad?$"
 
 Route120_Text_YesYouUnderstand:
-	.string "Yes, yes.\n"
-	.string "You understand what I mean.\p"
-	.string "You should take this.$"
+	.string "Sí, sí.\n"
+	.string "Entiendes lo que quiero decir.\p"
+	.string "Deberías quedarte con esto.$"
 
 Route120_Text_MakeYourOwnImpressions:
-	.string "Oh… But it is important to make your\n"
-	.string "own impressions, I guess…\p"
-	.string "You can have this.$"
+	.string "Oh… Pero supongo que es importante\n"
+	.string "formarse una opinión propia…\p"
+	.string "Puedes quedarte con esto.$"
 
 Route120_Text_BerryIsRareRaiseItWithCare:
-	.string "I think that berry is rare.\n"
-	.string "I hope you raise it with loving care.$"
+	.string "Creo que esa baya es poco común.\n"
+	.string "Espero que la cuides con cariño.$"
 
 Route120_Text_IllGetMoreBerriesFromBerryMaster:
-	.string "I'll get more berries from\n"
-	.string "the berry MASTER.$"
+	.string "Conseguiré más bayas gracias\n"
+	.string "al BAYAMÓLOGO.$"
 
 LilycoveCity_Text_BerrySuitsYou:
-	.string "When it gets right down to it…\p"
-	.string "The same way suits suit me perfectly,\n"
-	.string "a crisp breeze suits the sea.\p"
-	.string "And you, a berry suits you to a “T”…\p"
-	.string "Why should that be so?$"
+	.string "Si nos ponemos a pensarlo…\p"
+	.string "Igual que a mí me sienta genial\n"
+	.string "el traje, al mar le va la brisa.\p"
+	.string "Y a ti te pega mucho una baya…\p"
+	.string "¿Por qué será?$"
 
 LilycoveCity_Text_BecauseYoureTrainer:
-	.string "When it gets right down to it…\p"
-	.string "It's because you're a trainer!$"
+	.string "Si nos ponemos a pensarlo…\p"
+	.string "¡Es porque eres Entrenador!$"
 
 LilycoveCity_Text_PokeblocksSuitPokemon:
-	.string "When it gets right down to it…\p"
-	.string "The way dignified simplicity suits me,\n"
-	.string "{POKEBLOCK}S perfectly suit Pokémon.$"
+	.string "Si nos ponemos a pensarlo…\p"
+	.string "Igual que me va la sobriedad,\n"
+	.string "a los Pokémon les van los {POKEBLOCK}S.$"
 
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry:
-	.string "You may call me the berry MASTER.\p"
-	.string "I dream of filling the world with\n"
-	.string "beautiful flowers, so I raise berries\l"
-	.string "and hand them out to everyone.\p"
-	.string "You're deserving of one!$"
+	.string "Puedes llamarme el BAYAMÓLOGO.\p"
+	.string "Sueño con llenar el mundo de flores\n"
+	.string "preciosas, así que cultivo bayas\l"
+	.string "y las reparto entre todo el mundo.\p"
+	.string "¡Tú te mereces una!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother:
-	.string "Why be stingy?\n"
-	.string "Take another!$"
+	.string "¿Por qué ser tacaño?\n"
+	.string "¡Llévate otra!$"
 
 Route123_BerryMastersHouse_Text_VisitPrettyPetalFlowerShop:
-	.string "Be sure to visit the PRETTY PETAL\n"
-	.string "flower shop near Rustboro.\p"
-	.string "Let flowers fill the world!$"
+	.string "No dejes de visitar la floristería\n"
+	.string "PITIMINÍ, cerca de Ciudad Férrica.\p"
+	.string "¡Que las flores llenen el mundo!$"
 
 Route123_BerryMastersHouse_Text_DoneForToday:
-	.string "I'm done for today.\n"
-	.string "Come again another day.\p"
-	.string "Let flowers fill the world!$"
+	.string "Ya he terminado por hoy.\n"
+	.string "Vuelve otro día.\p"
+	.string "¡Que las flores llenen el mundo!$"
 
 Route123_BerryMastersHouse_Text_HeardAGoodSayingLately:
-	.string "The way my husband grows berries,\n"
-	.string "oh, he's the best in the world.\p"
-	.string "He makes me proud, that he does.\p"
-	.string "Incidentally, child, have you heard\n"
-	.string "a good saying lately?$"
+	.string "Mi marido cultiva las bayas como\n"
+	.string "nadie; es el mejor del mundo.\p"
+	.string "Me llena de orgullo, de verdad.\p"
+	.string "Por cierto, ¿has oído últimamente\n"
+	.string "algún dicho bonito?$"
 
 Route123_BerryMastersHouse_Text_InspirationalTakeThis:
-	.string "Ah! What a remarkable saying!\n"
-	.string "Inspirational, it is!\p"
-	.string "I want you to have this.$"
+	.string "¡Ah! ¡Qué dicho tan extraordinario!\n"
+	.string "¡Es muy inspirador!\p"
+	.string "Quiero que te quedes con esto.$"
 
 Route123_BerryMastersHouse_Text_GoodSayingTakeThis:
-	.string "Oh! A good saying it is.\n"
-	.string "You're quite remarkable.\p"
-	.string "I want you to have this.$"
+	.string "¡Oh! Qué buen dicho es ese.\n"
+	.string "Eres una persona muy especial.\p"
+	.string "Quiero que te quedes con esto.$"
 
 Route123_BerryMastersHouse_Text_JoyNeverGoesOutOfMyLife:
-	.string "Our four grandchildren should become\n"
-	.string "more accomplished than my husband.\p"
-	.string "Joy never goes out of my life!$"
+	.string "Nuestros cuatro nietos llegarán\n"
+	.string "más lejos que mi marido.\p"
+	.string "¡La alegría nunca falta en mi vida!$"
 
 Route123_BerryMastersHouse_Text_Ah:
 	.string "Ah…$"
 
 Route104_PrettyPetalFlowerShop_Text_ThisIsPrettyPetalFlowerShop:
-	.string "Hello!\p"
-	.string "This is the PRETTY PETAL flower shop.\n"
-	.string "Spreading flowers all over the world!$"
+	.string "¡Hola!\p"
+	.string "Esta es la floristería PITIMINÍ.\n"
+	.string "¡Llenando el mundo de flores!$"
 
 Route104_PrettyPetalFlowerShop_Text_LearnAboutBerries:
-	.string "{PLAYER}{KUN}, would you like to learn about\n"
-	.string "berries?$"
+	.string "{PLAYER}{KUN}, ¿te gustaría aprender\n"
+	.string "sobre las bayas?$"
 
 Route104_PrettyPetalFlowerShop_Text_IntroLearnAboutBerries:
-	.string "Your name is?\p"
+	.string "¿Cómo te llamas?\p"
 	.string "{PLAYER}{KUN}.\n"
-	.string "That's a nice name.\p"
-	.string "{PLAYER}{KUN}, would you like to learn about\n"
-	.string "berries?$"
+	.string "Es un nombre muy bonito.\p"
+	.string "{PLAYER}{KUN}, ¿te gustaría aprender\n"
+	.string "sobre las bayas?$"
 
 Route104_PrettyPetalFlowerShop_Text_BerriesExplanation:
-	.string "Berries grow on trees that thrive\n"
-	.string "only in soft, loamy soil.\p"
-	.string "If you take some berries, be sure to\n"
-	.string "plant one in the loamy soil again.\p"
-	.string "A planted berry will soon sprout,\n"
-	.string "grow into a plant, flower beautifully,\l"
-	.string "then grow berries again.\p"
-	.string "I want to see the whole wide world\n"
-	.string "filled with beautiful flowers.\l"
-	.string "That's my dream.\p"
-	.string "Please help me, {PLAYER}{KUN}. Plant berries\n"
-	.string "and bring more flowers into the world.$"
+	.string "Las bayas nacen en árboles que solo\n"
+	.string "crecen en tierra blanda y fértil.\p"
+	.string "Si recoges bayas, asegúrate de\n"
+	.string "plantar otra en la tierra fértil.\p"
+	.string "La baya plantada brotará pronto,\n"
+	.string "se hará planta, dará bellas flores\l"
+	.string "y volverá a dar bayas.\p"
+	.string "Quiero ver todo el mundo lleno de\n"
+	.string "hermosas flores. Ese es mi sueño.\p"
+	.string "Ayúdame, {PLAYER}{KUN}. Planta bayas\n"
+	.string "y llena el mundo de más flores.$"
 
 Route104_PrettyPetalFlowerShop_Text_FlowersBringHappiness:
-	.string "Flowers bring so much happiness to\n"
-	.string "people, don't they?$"
+	.string "Las flores traen tanta felicidad\n"
+	.string "a la gente, ¿verdad?$"
 
 Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis:
-	.string "Hello!\p"
-	.string "The more attention you give to flowers,\n"
-	.string "the more beautifully they bloom.\p"
-	.string "You'll like tending flowers. I'm sure\n"
-	.string "of it. You can have this.$"
+	.string "¡Hola!\p"
+	.string "Cuantos más cuidados des a las\n"
+	.string "flores, más bellas florecerán.\p"
+	.string "Te gustará cuidar flores, estoy\n"
+	.string "segura. Puedes quedarte con esto.$"
 
 Route104_PrettyPetalFlowerShop_Text_WailmerPailExplanation:
-	.string "While berry plants are growing,\n"
-	.string "water them with the WAILMER PAIL.\p"
-	.string "Oh, another thing.\p"
-	.string "If you don't pick berries for a while,\n"
-	.string "they'll drop off onto the ground.\l"
-	.string "But they'll sprout again.\p"
-	.string "Isn't that awesome?\n"
-	.string "It's like they have the will to live.$"
+	.string "Mientras crecen las plantas,\n"
+	.string "riégalas con el CUBO WAILMER.\p"
+	.string "Ah, otra cosa.\p"
+	.string "Si tardas en recoger las bayas,\n"
+	.string "se caerán al suelo.\l"
+	.string "Pero volverán a brotar.\p"
+	.string "¿A que es increíble?\n"
+	.string "Es como si tuvieran ganas de vivir.$"
 
 Route104_PrettyPetalFlowerShop_Text_ImGrowingFlowers:
-	.string "I'm trying to be like my big sisters.\n"
-	.string "I'm growing flowers, too!\p"
-	.string "Here you go!\n"
-	.string "It's for you!$"
+	.string "Intento ser como mis hermanas\n"
+	.string "mayores. ¡Yo también cultivo flores!\p"
+	.string "¡Toma!\n"
+	.string "¡Es para ti!$"
 
 Route104_PrettyPetalFlowerShop_Text_MachineMixesBerries:
-	.string "You can plant a berry and grow it big,\n"
-	.string "or you can make a Pokémon hold it.\p"
-	.string "But now they have a machine that mixes\n"
-	.string "up different berries and makes candies\l"
-	.string "for Pokémon.\p"
-	.string "I want some candy, too.$"
+	.string "Puedes plantar una baya y hacerla\n"
+	.string "crecer, o dársela a un Pokémon.\p"
+	.string "Pero ahora hay una máquina que\n"
+	.string "mezcla varias bayas y hace dulces\l"
+	.string "para Pokémon.\p"
+	.string "Yo también quiero dulces.$"
 
 SootopolisCity_Text_NameIsKiriHaveOneOfThese:
-	.string "Hi, what's your name?\p"
+	.string "Hola, ¿cómo te llamas?\p"
 	.string "… … …  … … …  … … …\n"
-	.string "Okay. That's nice!\p"
-	.string "My name is Kiri.\p"
-	.string "My mommy and daddy named me that so\n"
-	.string "I would grow healthy and warmhearted.\l"
-	.string "That's what they wished.\p"
-	.string "You can have one of these.$"
+	.string "Vale. ¡Qué bonito!\p"
+	.string "Me llamo Kiri.\p"
+	.string "Mis papás me pusieron ese nombre\n"
+	.string "para que creciera sana y cariñosa.\l"
+	.string "Eso es lo que deseaban.\p"
+	.string "Puedes quedarte con una de estas.$"
 
 SootopolisCity_Text_GiveYouThisBerryToo:
-	.string "Kiri will give you this berry, too!\n"
-	.string "I really like it lots!$"
+	.string "¡Kiri también te da esta baya!\n"
+	.string "¡Me gusta muchísimo!$"
 
 SootopolisCity_Text_WhatKindOfWishInYourName:
-	.string "I wonder what kind of wish is included\n"
-	.string "in your name.$"
+	.string "Me pregunto qué deseo encierra\n"
+	.string "tu nombre.$"
 
 SootopolisCity_Text_LikeSeasonBornIn:
-	.string "Spring, summer, autumn, and winter.\p"
-	.string "If you're born in springtime, do you like\n"
-	.string "the spring, and if you're born in the\l"
-	.string "summer, do you like the summer?$"
+	.string "Primavera, verano, otoño e invierno.\p"
+	.string "Si naces en primavera, ¿te gusta\n"
+	.string "la primavera? ¿Y si naces en verano,\l"
+	.string "te gusta el verano?$"
 
 SootopolisCity_Text_ThenILoveAutumn:
-	.string "Then Kiri was born in the autumn,\n"
-	.string "so I love the autumn!\p"
-	.string "Which season do you like?$"
+	.string "¡Pues Kiri nació en otoño,\n"
+	.string "así que a mí me encanta el otoño!\p"
+	.string "¿Qué estación te gusta a ti?$"
 
 SootopolisCity_Text_OhDoesntMatter:
 	.string "Oh…\n"
-	.string "It doesn't matter…\p"
-	.string "There's so much that I want to know…$"
+	.string "No importa…\p"
+	.string "Hay tantas cosas que quiero saber…$"

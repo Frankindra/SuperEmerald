@@ -187,11 +187,11 @@ const u8 *GetSeRematchFlavorText(u32 idx, u32 checkPageEntry)
         if (best != TYPE_NONE && counts[best] * 2 >= partySize && counts[best] > 0)
         {
             StringCopy(gStringVar1, gTypesInfo[best].name);
-            StringExpandPlaceholders(dest, COMPOUND_STRING("Mostly {STR_VAR_1}-type Pokémon."));
+            StringExpandPlaceholders(dest, COMPOUND_STRING("Suele usar tipo {STR_VAR_1}."));
         }
         else
         {
-            StringCopy(dest, COMPOUND_STRING("Uses a varied team."));
+            StringCopy(dest, COMPOUND_STRING("Usa un equipo variado."));
         }
         break;
     }
@@ -205,12 +205,12 @@ const u8 *GetSeRematchFlavorText(u32 idx, u32 checkPageEntry)
         break;
     case CHECK_PAGE_INTRO_1:
         GetMapName(gStringVar1, Overworld_GetMapHeaderByGroupAndId(entry->mapGroup, entry->mapNum)->regionMapSectionId, 0);
-        StringExpandPlaceholders(dest, COMPOUND_STRING("We battled in {STR_VAR_1}."));
+        StringExpandPlaceholders(dest, COMPOUND_STRING("Combate en {STR_VAR_1}."));
         break;
     case CHECK_PAGE_INTRO_2:
         ConvertIntToDecimalStringN(gStringVar1, CountBattledRematchTeams(idx) > 0 ? CountBattledRematchTeams(idx) - 1 : 0, STR_CONV_MODE_LEFT_ALIGN, 1);
         ConvertIntToDecimalStringN(gStringVar2, CountMaxPossibleRematch(idx) - 1, STR_CONV_MODE_LEFT_ALIGN, 1);
-        StringExpandPlaceholders(dest, COMPOUND_STRING("Rematches won: {STR_VAR_1}/{STR_VAR_2}"));
+        StringExpandPlaceholders(dest, COMPOUND_STRING("Revanchas: {STR_VAR_1}/{STR_VAR_2}"));
         break;
     }
     return dest;

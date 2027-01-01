@@ -159,133 +159,138 @@ LilycoveCity_LilycoveMuseum_1F_EventScript_FatMan::
 	end
 
 LilycoveCity_LilycoveMuseum_1F_Text_WelcomeToLilycoveMuseum:
-	.string "Welcome to Lilycove Museum.\p"
-	.string "Please take the time to enjoy our\n"
-	.string "collection of fantastic artwork\l"
-	.string "featuring POKéMON.$"
+	.string "Te damos la bienvenida al Museo\n"
+	.string "de Ciudad Calagua.\p"
+	.string "Disfruta con calma de nuestra\n"
+	.string "colección de fantásticas obras\l"
+	.string "de arte protagonizadas por POKéMON.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings:
-	.string "I'm the CURATOR of this MUSEUM of\n"
-	.string "fine arts.\p"
-	.string "It's heartening to see someone so\n"
-	.string "young as you in our MUSEUM.\p"
-	.string "Have you viewed our collection of\n"
-	.string "paintings already?$"
+	.string "Soy el DIRECTOR de este MUSEO\n"
+	.string "de bellas artes.\p"
+	.string "Es alentador ver a alguien tan\n"
+	.string "joven en nuestro MUSEO.\p"
+	.string "¿Has visto ya nuestra colección\n"
+	.string "de cuadros?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime:
-	.string "Ah, then let me not disturb you.\n"
-	.string "Please, do take your time.$"
+	.string "Ah, entonces no te molesto más.\n"
+	.string "Por favor, tómate tu tiempo.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings:
-	.string "Oh? I do believe that you seem to\n"
-	.string "be a Pokémon trainer.\p"
-	.string "Have you an interest in paintings,\n"
-	.string "too?$"
+	.string "¿Oh? Diría que te dedicas a\n"
+	.string "entrenar Pokémon.\p"
+	.string "¿También te interesan los cuadros?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat:
-	.string "I see…\p"
-	.string "I'm honored that you would visit\n"
-	.string "us in spite of that.$"
+	.string "Ya veo…\p"
+	.string "Es todo un honor que nos visites\n"
+	.string "a pesar de ello.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ExcellentCanYouComeWithMe:
-	.string "Ah, excellent!\n"
-	.string "You do like paintings!\p"
-	.string "Then, may I ask you to come with me?$"
+	.string "¡Ah, excelente!\n"
+	.string "¡Así que te gustan los cuadros!\p"
+	.string "¿Puedo pedirte entonces que me\n"
+	.string "acompañes?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting:
-	.string "It's a very old painting.\n"
-	.string "The paint is peeling here and there.$"
+	.string "Es un cuadro muy antiguo.\n"
+	.string "La pintura se cae a trozos.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_OddLandscapeFantasticScenery:
-	.string "It's an odd landscape with bizarre\n"
-	.string "and fantastic scenery.$"
+	.string "Es un paisaje extraño de escenas\n"
+	.string "fantásticas y extravagantes.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
-	.string "It's a painting of a beautiful, smiling\n"
-	.string "woman with a POKéMON on her lap.$"
+	.string "Es el cuadro de una bella mujer\n"
+	.string "sonriente con un POKéMON en el\l"
+	.string "regazo.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-	.string "It's a painting of a legendary POKéMON\n"
-	.string "from long ago.\p"
-	.string "The artist painted this from\n"
-	.string "imagination.$"
+	.string "Es el cuadro de un POKéMON\n"
+	.string "legendario de tiempos remotos.\p"
+	.string "El artista lo pintó tirando de\n"
+	.string "su imaginación.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
-	.string "It's a painting of GRASS POKéMON\n"
-	.string "swaying in a breeze.\p"
-	.string "They appear to be enjoying the wind's\n"
-	.string "gentle caress.$"
+	.string "Es un cuadro de POKéMON PLANTA\n"
+	.string "meciéndose con la brisa.\p"
+	.string "Parecen disfrutar de la suave\n"
+	.string "caricia del viento.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBerries:
-	.string "It's a delicious-looking painting\n"
-	.string "of BERRIES.\p"
-	.string "This painting could make you hungry!$"
+	.string "Es un cuadro de BAYAS con una\n"
+	.string "pinta deliciosa.\p"
+	.string "¡Este cuadro da hasta hambre!$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
-	.string "It's a replica of a famous sculpture.\p"
-	.string "It depicts an ancient BIRD POKéMON.$"
+	.string "Es la réplica de una famosa\n"
+	.string "escultura.\p"
+	.string "Representa a un antiguo POKéMON\n"
+	.string "PÁJARO.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_BigPokeBallCarvedFromStone:
-	.string "It's a big POKé BALL carved from\n"
-	.string "a black stone.\p"
-	.string "It was apparently used in festivals\n"
-	.string "in the olden days.$"
+	.string "Es una gran POKé BALL tallada\n"
+	.string "en una piedra negra.\p"
+	.string "Al parecer se usaba en festivales\n"
+	.string "en la antigüedad.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
-	.string "It's a huge stone tablet inscribed\n"
-	.string "with POKéMON and dense text in the\l"
-	.string "small characters of an ancient,\l"
-	.string "unreadable language.$"
+	.string "Es una enorme tabla de piedra con\n"
+	.string "POKéMON grabados y un denso texto\l"
+	.string "en caracteres diminutos de una\l"
+	.string "lengua antigua e ilegible.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_WorksOfMagnificence:
-	.string "Hmmm…\n"
-	.string "What works of great magnificence…$"
+	.string "Mmm…\n"
+	.string "Qué obras tan magníficas…$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
-	.string "Battling with Pokémon is fun,\n"
-	.string "I'll grant you that.\p"
-	.string "But one mustn't forget our love for\n"
-	.string "the fine arts.$"
+	.string "Reconozco que combatir con Pokémon\n"
+	.string "es divertido.\p"
+	.string "Pero no debemos olvidar el amor\n"
+	.string "por las bellas artes.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
-	.string "This ART MUSEUM… Well, you could\n"
-	.string "see many fantastic paintings.\p"
-	.string "And the CURATOR is a wonderful person.\p"
-	.string "Among artists like myself, this MUSEUM\n"
-	.string "is an inspiration.$"
+	.string "Este MUSEO DE ARTE… Bueno, aquí\n"
+	.string "se ven cuadros fantásticos.\p"
+	.string "Y el DIRECTOR es una persona\n"
+	.string "estupenda.\p"
+	.string "Para artistas como yo, este MUSEO\n"
+	.string "es toda una inspiración.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
-	.string "This lady is pretty!\n"
-	.string "She's like Mommy!$"
+	.string "¡Esta señora es muy guapa!\n"
+	.string "¡Es como mamá!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisPokemonIsAdorable:
-	.string "This POKéMON is adorable!\n"
-	.string "Just like our little boy!$"
+	.string "¡Este POKéMON es adorable!\n"
+	.string "¡Igualito que nuestro pequeño!$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_HeardMuseumGotNewPaintings:
-	.string "I'd heard that this ART MUSEUM got\n"
-	.string "in some new paintings.\p"
-	.string "So, naturally I hurried over.\p"
-	.string "Are the new paintings up on\n"
-	.string "the second floor?$"
+	.string "Me enteré de que este MUSEO DE ARTE\n"
+	.string "había recibido cuadros nuevos.\p"
+	.string "Así que vine corriendo, claro.\p"
+	.string "¿Están los cuadros nuevos en\n"
+	.string "la segunda planta?$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_CuratorHasBeenCheerful:
-	.string "Lately, the CURATOR has been\n"
-	.string "unusually cheerful.\p"
-	.string "I bet something good happened for him.\n"
-	.string "Definitely.$"
+	.string "Últimamente, el DIRECTOR está\n"
+	.string "inusualmente alegre.\p"
+	.string "Apuesto a que le ha pasado algo\n"
+	.string "bueno. Seguro.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_AimToSeeGreatPaintings:
-	.string "I aim to see many great paintings\n"
-	.string "here and learn from them.\p"
-	.string "I have this dream of one day having\n"
-	.string "my artwork exhibited here.$"
+	.string "Quiero ver muchos grandes cuadros\n"
+	.string "aquí y aprender de ellos.\p"
+	.string "Sueño con que algún día expongan\n"
+	.string "una obra mía aquí.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_MuseumTouristDestination:
-	.string "The ART MUSEUM has become a favorite\n"
-	.string "tourist destination.\p"
-	.string "It's great for Lilycove…\n"
-	.string "No, great for the Hoenn region!\p"
-	.string "This is what I've heard--a lone trainer\n"
-	.string "procured all the paintings upstairs.$"
+	.string "El MUSEO DE ARTE se ha vuelto un\n"
+	.string "destino turístico muy popular.\p"
+	.string "Es genial para Ciudad Calagua…\n"
+	.string "¡No, para toda la región de Hoenn!\p"
+	.string "Según he oído, alguien en solitario\n"
+	.string "consiguió los cuadros de arriba.$"
 

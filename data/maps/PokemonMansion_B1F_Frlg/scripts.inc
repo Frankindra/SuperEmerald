@@ -59,57 +59,58 @@ PokemonMansion_B1F_EventScript_CookVictiniGone::
 	end
 
 PokemonMansion_B1F_Text_Crates::
-	.string "Crates of fruit, flour and bottles\n"
-	.string "of Moomoo Milk.$"
+	.string "Cajas de fruta, harina y botellas\n"
+	.string "de Leche Mu-mu.$"
 
 PokemonMansion_B1F_Text_Roster::
-	.string "It's the staff roster.\p"
-	.string "“Kitchen: 5 a.m. Dining room: 7 a.m.\n"
-	.string "Do NOT leave sweets in storage.”$"
+	.string "Es el cuadrante del personal.\p"
+	.string "“Cocina: 5:00. Comedor: 7:00.\n"
+	.string "NO dejéis dulces en el almacén”.$"
 
 PokemonMansion_B1F_Text_Cook::
-	.string "Breakfast for eighty guests…\n"
-	.string "I need more Tauros-sized pans!$"
+	.string "Desayuno para ochenta huéspedes…\n"
+	.string "¡Necesito sartenes tamaño Tauros!$"
 
 PokemonMansion_B1F_Text_Chef::
-	.string "I'm the head chef. Our Lava Cookies\n"
-	.string "are famous all over Kanto.\p"
-	.string "The secret? A pinch of salt from\n"
-	.string "the volcano. Don't tell anyone!$"
+	.string "Soy el jefe de cocina. Nuestras\n"
+	.string "Galletas Lava son famosas en Kanto.\p"
+	.string "¿El secreto? Una pizca de sal del\n"
+	.string "volcán. ¡No se lo digas a nadie!$"
 
 PokemonMansion_B1F_Text_Cook2::
-	.string "Stew's ready! Out of the way, out\n"
-	.string "of the way!$"
+	.string "¡El estofado está listo! ¡Abrid\n"
+	.string "paso, abrid paso!$"
 
 PokemonMansion_B1F_Text_Porter::
-	.string "This storeroom has everything the\n"
-	.string "hotel needs, from sheets to soap.$"
+	.string "En este almacén hay de todo para\n"
+	.string "el hotel, desde sábanas a jabón.$"
 
 PokemonMansion_B1F_Text_Maid::
-	.string "We wash the guests' sheets down\n"
-	.string "here. The laundry never stops!$"
+	.string "Aquí abajo lavamos las sábanas de\n"
+	.string "los huéspedes. ¡La colada no para!$"
 
 PokemonMansion_B1F_Text_WaitressBreak::
-	.string "Five minutes of rest… The dining\n"
-	.string "room upstairs is packed today.$"
+	.string "Cinco minutos de descanso… El\n"
+	.string "comedor de arriba está a tope hoy.$"
 
 PokemonMansion_B1F_Text_WaiterBreak::
-	.string "Madam Agatha pays well and feeds us\n"
-	.string "better. Best job on the island!$"
+	.string "La señora Agatha paga bien y nos\n"
+	.string "cuida mejor. ¡El mejor trabajo\l"
+	.string "de la isla!$"
 
 PokemonMansion_B1F_Text_CookVictini::
-	.string "Macarons keep vanishing from the\n"
-	.string "back storeroom.\p"
-	.string "All we find are tiny crumbs and a\n"
-	.string "warm feeling, like after a win.\p"
-	.string "Madam Agatha says it's a good-luck\n"
-	.string "guest. Go and see, if you like.$"
+	.string "Los macarons desaparecen sin parar\n"
+	.string "del almacén del fondo.\p"
+	.string "Solo hallamos miguitas y una cálida\n"
+	.string "sensación, como tras una victoria.\p"
+	.string "La señora Agatha dice que trae\n"
+	.string "buena suerte. Ve a ver, si quieres.$"
 
 PokemonMansion_B1F_Text_CookBeforeVictini::
-	.string "I'm making macarons for the guests.\n"
-	.string "They always go fast upstairs!$"
+	.string "Estoy haciendo macarons para los\n"
+	.string "huéspedes. ¡Arriba vuelan siempre!$"
 
 PokemonMansion_B1F_Text_CookVictiniGone::
-	.string "No more missing macarons since you\n"
-	.string "met our little guest.\p"
-	.string "I miss it a bit, to be honest.$"
+	.string "Ya no faltan macarons desde que\n"
+	.string "viste a nuestro pequeño invitado.\p"
+	.string "A decir verdad, lo echo de menos.$"

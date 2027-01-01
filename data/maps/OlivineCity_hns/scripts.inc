@@ -10,9 +10,9 @@ OlivineCity_EventScript_Youngster::
 	end
 
 OlivineCity_Text_YoungsterPokegear::
-	.string "That thing you have--\n"
-	.string "it's a PokéNav, right?\l"
-	.string "Wow, that's cool.$"
+	.string "Eso que llevas encima…\n"
+	.string "¿es un PokéNav, verdad?\l"
+	.string "¡Hala, qué pasada!$"
 
 OlivineCity_EventScript_Sailor2::
 	lock
@@ -23,16 +23,17 @@ OlivineCity_EventScript_Sailor2::
 	end
 
 OlivineCity_Text_Sailor2::
-	.string "The league has Jasmine\n"
-	.string "pegged as the sixth\l"
-	.string "strongest gym leader!\p"
-	.string "Hah! That's a load of crud.\p"
-	.string "There's no way Pryce could\n"
-	.string "hurt Jasmine's STEEL-type\l"
-	.string "Pokémon!\p"
-	.string "Bureaucracy if you ask me.\p"
-	.string "She's something to be feared,\n"
-	.string "that's for sure!$"
+	.string "¡La Liga sitúa a Yasmina\n"
+	.string "como la sexta Líder de\l"
+	.string "Gimnasio más fuerte!\p"
+	.string "¡Ja! Menuda tontería.\p"
+	.string "¡Ni hablar de que Fredo\n"
+	.string "pueda dañar a los Pokémon\l"
+	.string "de tipo ACERO de Yasmina!\p"
+	.string "Pura burocracia, si quieres\n"
+	.string "que te diga.\p"
+	.string "Es alguien a quien temer,\n"
+	.string "¡eso seguro!$"
 
 OlivineCity_EventScript_Sailor1::
 	lock
@@ -43,14 +44,14 @@ OlivineCity_EventScript_Sailor1::
 	end
 
 OlivineCity_Text_Sailor1::
-	.string "Dark roads are dangerous\n"
-	.string "at night.\p"
-	.string "But in the pitch-black of\n"
-	.string "night, the sea is even more\l"
-	.string "treacherous!\p"
-	.string "Without the beacon of the\n"
-	.string "LIGHTHOUSE to guide it,\l"
-	.string "no ship can sail.$"
+	.string "Los caminos oscuros son\n"
+	.string "peligrosos de noche.\p"
+	.string "¡Pero en la negrura de la\n"
+	.string "noche, el mar es aún más\l"
+	.string "traicionero!\p"
+	.string "Sin la luz del FARO para\n"
+	.string "guiarlo, ningún barco\l"
+	.string "puede zarpar.$"
 
 OlivineCity_EventScript_Machoke::
 	lock
@@ -63,7 +64,7 @@ OlivineCity_EventScript_Machoke::
 	end
 
 OlivineCity_Text_Machoke::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} CHO!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Machoke:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡CHO!$"
 
 SE_J_OlivineCity_hns_OlivineCity_EventScript_Item_ChargeBeam::
 	finditem ITEM_TM_SHOCK_WAVE
@@ -79,9 +80,9 @@ OlivineCity_EventScript_EonTicketWoman::
 	end
 
 OlivineCity_Text_EonTicketWoman1::
-	.string "My name is Mary!\p"
-	.string "Just kidding, but I love Mary's\n"
-	.string "radio show!$"
+	.string "¡Me llamo Rosa!\p"
+	.string "¡Es broma! Pero me encanta el\n"
+	.string "programa de radio de Rosa.$"
 
 OlivineCity_EventScript_EonTicketWomanChamp::
 	msgbox OlivineCity_Text_EonTicketWoman2, MSGBOX_DEFAULT
@@ -90,10 +91,10 @@ OlivineCity_EventScript_EonTicketWomanChamp::
 	end
 
 OlivineCity_Text_EonTicketWoman2::
-	.string "You must be {PLAYER}!!!\p"
-	.string "Oh my goodness! The champion!\p"
-	.string "I heard about your win in Kanto\n"
-	.string "on Mary's radio show!$"
+	.string "¡¡¡Tú debes de ser {PLAYER}!!!\p"
+	.string "¡Madre mía! ¡Quien ganó la Liga!\p"
+	.string "¡Oí hablar de tu victoria en Kanto\n"
+	.string "en el programa de radio de Rosa!$"
 
 OlivineCity_EventScript_GymSign::
 	lock
@@ -101,9 +102,9 @@ OlivineCity_EventScript_GymSign::
 	end
 
 OlivineCity_Text_GymSign::
-	.string "Olivine City POKéMON GYM\n"
-	.string "Leader: Jasmine\p"
-	.string "The Steel-Clad Defense Girl$"
+	.string "GIMNASIO POKéMON de Ciudad Olivo\n"
+	.string "Líder: Yasmina\p"
+	.string "La chica de defensa férrea$"
 
 OlivineCity_EventScript_LighthouseSign::
 	lock
@@ -111,9 +112,9 @@ OlivineCity_EventScript_LighthouseSign::
 	end
 
 OlivineCity_Text_LighthouseSign::
-	.string "Olivine Lighthouse\n"
-	.string "Also known as the GLITTER\l"
-	.string "LIGHTHOUSE$"
+	.string "Faro de Olivo\n"
+	.string "También conocido como el FARO\l"
+	.string "RESPLANDECIENTE$"
 
 OlivineCity_EventScript_PortSign::
 	lock
@@ -121,8 +122,8 @@ OlivineCity_EventScript_PortSign::
 	end
 
 OlivineCity_Text_PortSign::
-	.string "Olivine PORT\n"
-	.string "FAST SHIP PIER$"
+	.string "PUERTO de Olivo\n"
+	.string "MUELLE DEL BARCO RÁPIDO$"
 
 OlivineCity_EventScript_Sign::
 	lock
@@ -130,14 +131,15 @@ OlivineCity_EventScript_Sign::
 	end
 
 OlivineCity_Text_Sign::
-	.string "Olivine City\p"
-	.string "The Port Closest to Foreign Lands$"
+	.string "Ciudad Olivo\p"
+	.string "El puerto más cercano a tierras\n"
+	.string "lejanas$"
 
 OlivineCity_EventScript_CafeSign::
 	msgbox OlivineCity_Text_CafeSign, MSGBOX_SIGN
 	end
 
 OlivineCity_Text_CafeSign::
-	.string "Olivine Cafe\n"
-	.string "WHERE STRONG SAILORS ENJOY\l"
-	.string "HEARTY MEALS OF STRENGTH$"
+	.string "Cafetería Olivo\n"
+	.string "DONDE LOS MARINEROS FUERTES\l"
+	.string "DISFRUTAN DE BUENOS PLATOS$"

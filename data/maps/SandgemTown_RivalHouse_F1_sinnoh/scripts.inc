@@ -11,12 +11,12 @@ SandgemTown_RivalHouse_F1_EventScript_PtNpc1::
 	end
 
 SandgemTown_RivalHouse_F1_Text_PtNpc1::
-	.string "Ah, so that Rowan fellow is back? He's\n"
-	.string "quite the remarkable man.\p"
-	.string "He's been studying Pokémon since way,\n"
-	.string "way back.\p"
-	.string "My son and grandchild help Rowan with\n"
-	.string "his studies now.$"
+	.string "Ah, ¿así que ese tal Serbal ha\n"
+	.string "vuelto? Es un hombre extraordinario.\p"
+	.string "Lleva estudiando a los Pokémon\n"
+	.string "desde hace muchísimo tiempo.\p"
+	.string "Mi hijo y mi nieta ayudan ahora\n"
+	.string "a Serbal con sus estudios.$"
 
 SandgemTown_RivalHouse_F1_EventScript_SNNational::
 	msgbox SandgemTown_RivalHouse_F1_Text_SNNational, MSGBOX_DEFAULT
@@ -24,22 +24,22 @@ SandgemTown_RivalHouse_F1_EventScript_SNNational::
 	end
 
 SandgemTown_RivalHouse_F1_Text_SNNational::
-	.string "Oh, my! You've got a National Pokédex?\p"
-	.string "How fantastic is that?!\p"
-	.string "Rowan should be delighted. It will\n"
-	.string "greatly help his research.\p"
-	.string "But, young trainer… You should know\n"
-	.string "this.\p"
-	.string "In this world, there are 300… No, 400…\p"
-	.string "No, no, no! There're a lot more kinds of\n"
-	.string "Pokémon than that!$"
+	.string "¡Vaya! ¿Una Pokédex Nacional?\p"
+	.string "¡Qué maravilla!\p"
+	.string "Serbal estará encantado. Le será\n"
+	.string "de gran ayuda para investigar.\p"
+	.string "Pero, joven Entrenador… debes\n"
+	.string "saber una cosa.\p"
+	.string "En este mundo hay 300… No, 400…\p"
+	.string "¡Qué va, qué va! ¡Hay muchas\n"
+	.string "más especies de Pokémon que esas!$"
 
 SandgemTown_RivalHouse_F1_Text_SNSwarm1::
-	.string "Oh, hi, {PLAYER}!\p"
-	.string "There was news on TV saying there is a\n"
-	.string "massive outbreak of Pokémon!\p"
-	.string "That'd be great for filling up your\n"
-	.string "Pokédex!$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¡En las noticias de la tele han\n"
+	.string "dicho que hay una manada de Pokémon!\p"
+	.string "¡Te vendrá genial para completar\n"
+	.string "tu Pokédex!$"
 
 SE_S_SandgemTown_RivalHouse_F1_SandgemTown_RivalHouse_F1_EventScript_PtNpc2::
 	msgbox SandgemTown_RivalHouse_F1_Text_SNSwarm1, MSGBOX_NPC

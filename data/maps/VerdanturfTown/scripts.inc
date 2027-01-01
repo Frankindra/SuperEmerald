@@ -62,64 +62,65 @@ VerdanturfTown_EventScript_RusturfTunnelSign::
 	end
 
 VerdanturfTown_Text_ManTryingToDigTunnel:
-	.string "My papa told me.\p"
-	.string "He says this tunnel is full of\n"
-	.string "timid Pokémon.\p"
-	.string "They get all scared of loud noise and\n"
-	.string "make a big uproar.\p"
-	.string "So they had to stop the big tunnel\n"
-	.string "project.\p"
-	.string "But there's one man. He's trying to dig\n"
-	.string "the tunnel by himself!$"
+	.string "Me lo ha contado mi papá.\p"
+	.string "Dice que este túnel está lleno de\n"
+	.string "Pokémon muy asustadizos.\p"
+	.string "Los ruidos fuertes los asustan y\n"
+	.string "organizan un buen alboroto.\p"
+	.string "Por eso tuvieron que detener las\n"
+	.string "obras del gran túnel.\p"
+	.string "Pero hay un hombre que intenta\n"
+	.string "cavar el túnel él solo.$"
 
 VerdanturfTown_Text_ManDugTunnelForLove:
-	.string "There was a man who dug a tunnel for\n"
-	.string "a lady he loved.\p"
-	.string "I don't really get it, but hey!$"
+	.string "Hubo un hombre que cavó un túnel\n"
+	.string "por la mujer que amaba.\p"
+	.string "No lo entiendo muy bien, ¡pero oye!$"
 
 VerdanturfTown_Text_AirCleanHere:
-	.string "The way the winds blow, volcanic ash\n"
-	.string "is never blown in this direction.\p"
-	.string "The air is clean and delicious here.\n"
-	.string "Living here should do wonders for even\l"
-	.string "frail and sickly people.$"
+	.string "Por la dirección del viento, la\n"
+	.string "ceniza volcánica nunca llega aquí.\p"
+	.string "El aire aquí es puro y agradable.\n"
+	.string "Vivir en este lugar les sentará\l"
+	.string "de maravilla hasta a los enfermos.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "My Pokémon and I, we've been riding\n"
-	.string "a hot winning streak.\p"
-	.string "So I decided to make my Battle Tent\n"
-	.string "debut in this town.$"
+	.string "Mis Pokémon y yo llevamos una racha\n"
+	.string "de victorias imparable.\p"
+	.string "Así que decidí debutar aquí en\n"
+	.string "la Tienda de Batalla.$"
 
 VerdanturfTown_Text_GuyTryingToBustThroughCave:
-	.string "Did you see the cave next to the\n"
-	.string "Pokémon MART?\p"
-	.string "There's a guy in there who's trying to\n"
-	.string "bust up boulders so he can bust out\l"
-	.string "through to the other side.\p"
-	.string "It'd be great if we could go through…\n"
-	.string "It'll make it easy to visit Rustboro.$"
+	.string "¿Has visto la cueva que hay junto\n"
+	.string "a la Tienda Pokémon?\p"
+	.string "Hay un chico dentro intentando\n"
+	.string "romper rocas para abrirse paso\l"
+	.string "hasta el otro lado.\p"
+	.string "Sería genial poder pasar por ahí…\n"
+	.string "Ir a Ciudad Férrica sería fácil.$"
 
 VerdanturfTown_Text_EasyToGetToRustboroNow:
-	.string "That cave next to the Pokémon MART\n"
-	.string "is now a tunnel to the other side.\p"
-	.string "It's great--it's easy to go shop for\n"
-	.string "new Devon products in Rustboro now.$"
+	.string "La cueva junto a la Tienda Pokémon\n"
+	.string "es ahora un túnel al otro lado.\p"
+	.string "¡Es genial! Ahora es muy fácil ir\n"
+	.string "a Ciudad Férrica a comprar\l"
+	.string "nuevos productos Devon.$"
 
 VerdanturfTown_Text_TownSign:
-	.string "Verdanturf Town\p"
-	.string "“The windswept highlands with the\n"
-	.string "sweet fragrance of grass.”$"
+	.string "Pueblo Verdegal\p"
+	.string "“Tierras altas batidas por el\n"
+	.string "viento con dulce aroma a hierba.”$"
 
 VerdanturfTown_Text_WandasHouse:
-	.string "Wanda's HOUSE$"
+	.string "Casa de Clara$"
 
 VerdanturfTown_Text_BattleTentSign:
-	.string "Battle Tent Verdanturf SITE\n"
-	.string "“Feast Your Eyes on Battles!”$"
+	.string "Tienda de Batalla de Verdegal\n"
+	.string "“¡Disfruta de grandes combates!”$"
 
 VerdanturfTown_Text_RusturfTunnelSign:
-	.string "Rusturf Tunnel\n"
-	.string "“Linking Rustboro and Verdanturf\p"
-	.string "“The tunnel project has been\n"
-	.string "canceled.”$"
+	.string "Túnel Fervergal\n"
+	.string "“Uniendo Férrica y Verdegal\p"
+	.string "“Las obras del túnel han sido\n"
+	.string "canceladas.”$"
 

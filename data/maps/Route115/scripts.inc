@@ -130,16 +130,16 @@ Route115_EventScript_Marlene::
 	end
 
 Route115_Text_NeverKnowWhenCavePokemonWillAppear:
-	.string "Exploring a cave isn't like walking\n"
-	.string "on a road.\p"
-	.string "You never know when wild Pokémon will\n"
-	.string "appear. It's full of suspense.$"
+	.string "Explorar una cueva no es como ir\n"
+	.string "por un camino.\p"
+	.string "Nunca sabes cuándo saldrán Pokémon\n"
+	.string "salvajes. ¡Tiene mucha intriga!$"
 
 Route115_Text_RouteSignRustboro:
-	.string "Route 115\n"
-	.string "{DOWN_ARROW} Rustboro City$"
+	.string "Ruta 115\n"
+	.string "{DOWN_ARROW} Ciudad Férrica$"
 
 Route115_Text_MeteorFallsSign:
-	.string "Meteor Falls\n"
-	.string "Fallarbor Town THROUGH HERE$"
+	.string "Cascada Meteoro\n"
+	.string "Paso hacia Pueblo Pardal$"
 

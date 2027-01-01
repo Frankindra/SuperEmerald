@@ -712,192 +712,192 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 	return
 
 CinnabarIsland_Gym_Text_BlaineIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hah!\p"
-	.string "I am Blaine, the red-hot leader\n"
-	.string "of Cinnabar Gym!\p"
-	.string "My fiery Pokémon are all rough\n"
-	.string "and ready with intense heat!\p"
-	.string "They incinerate all challengers!\p"
-	.string "Hah!\n"
-	.string "You better have BURN HEAL!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ja!\p"
+	.string "¡Soy Blaine, el Líder al rojo vivo\n"
+	.string "del Gimnasio de Isla Canela!\p"
+	.string "¡Mis ardientes Pokémon están listos\n"
+	.string "con un calor abrasador!\p"
+	.string "¡Reducen a cenizas a todo rival!\p"
+	.string "¡Ja!\n"
+	.string "¡Más te vale llevar ANTIQUEMAR!{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}$"
 
 CinnabarIsland_Gym_Text_BlaineDefeat::
-	.string "I have burned down to nothing!\n"
-	.string "Not even ashes remain!\p"
-	.string "You have earned the VOLCANOBADGE.$"
+	.string "¡Me he consumido del todo!\n"
+	.string "¡No han quedado ni las cenizas!\p"
+	.string "Te has ganado la MEDALLA VOLCÁN.$"
 
 CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
-	.string "FIRE BLAST is the ultimate fire\n"
-	.string "technique.\p"
-	.string "Don't waste it on WATER Pokémon.$"
+	.string "LLAMARADA es la técnica de fuego\n"
+	.string "definitiva.\p"
+	.string "No la malgastes con Pokémon AGUA.$"
 
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
-	.string "Hah!\p"
-	.string "The VOLCANOBADGE heightens the\n"
-	.string "SPECIAL stats of your Pokémon.\p"
-	.string "Here, you can have this, too!$"
+	.string "¡Ja!\p"
+	.string "La MEDALLA VOLCÁN aumenta el\n"
+	.string "nivel ESPECIAL de tus Pokémon.\p"
+	.string "¡Toma, quédate también con esto!$"
 
 CinnabarIsland_Gym_Text_ReceivedTM38FromBlaine::
-	.string "{PLAYER} received TM38\n"
-	.string "from Blaine.$"
+	.string "{PLAYER} recibió la MT38\n"
+	.string "de manos de Blaine.$"
 
 CinnabarIsland_Gym_Text_BlainePostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} TM38 contains FIRE BLAST.\n"
-	.string "Teach it to FIRE-type Pokémon.\p"
-	.string "Vulpix or Charmeleon would be\n"
-	.string "ideal for that move.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Blaine:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} La MT38 contiene\n"
+	.string "LLAMARADA. Úsala en tipo FUEGO.\p"
+	.string "Vulpix o Charmeleon serían\n"
+	.string "ideales para ese movimiento.$"
 
 CinnabarIsland_Gym_Text_MakeSpaceForThis::
-	.string "Make space for this, child!$"
+	.string "¡Haz sitio para esto, joven!$"
 
 CinnabarIsland_Gym_Text_ErikIntro::
-	.string "Do you know how hot Pokémon fire\n"
-	.string "breath can get?$"
+	.string "¿Sabes lo caliente que puede ser\n"
+	.string "el aliento de fuego Pokémon?$"
 
 CinnabarIsland_Gym_Text_ErikDefeat::
-	.string "Yow!\n"
-	.string "Hot, hot, hot!$"
+	.string "¡Ay!\n"
+	.string "¡Qué calor, qué calor!$"
 
 CinnabarIsland_Gym_Text_ErikPostBattle::
-	.string "Fire, or to be more precise,\n"
-	.string "combustion…\p"
-	.string "…Oxygen in the air…\n"
-	.string "Blah, blah, blah, blah…$"
+	.string "El fuego, o para ser más exactos,\n"
+	.string "la combustión…\p"
+	.string "…El oxígeno del aire…\n"
+	.string "Bla, bla, bla, bla…$"
 
 CinnabarIsland_Gym_Text_QuinnIntro::
-	.string "I was a thief, but I went straight\n"
-	.string "as a trainer.$"
+	.string "Antes era ladrón, pero ahora voy\n"
+	.string "por el buen camino como entrenador.$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat::
-	.string "I surrender!$"
+	.string "¡Me rindo!$"
 
 CinnabarIsland_Gym_Text_QuinnPostBattle::
-	.string "I get this uncontrollable urge to\n"
-	.string "steal other people's Pokémon.$"
+	.string "Me entra un impulso irrefrenable\n"
+	.string "de robar Pokémon ajenos.$"
 
 CinnabarIsland_Gym_Text_AveryIntro::
-	.string "I've studied Pokémon thoroughly.\n"
-	.string "You can't win!$"
+	.string "He estudiado mucho a los Pokémon.\n"
+	.string "¡No puedes ganar!$"
 
 CinnabarIsland_Gym_Text_AveryDefeat::
-	.string "Waah!\n"
-	.string "My studies were insufficient!$"
+	.string "¡Buaa!\n"
+	.string "¡Mis estudios no bastaron!$"
 
 CinnabarIsland_Gym_Text_AveryPostBattle::
-	.string "My theories are too complicated\n"
-	.string "for you to understand.$"
+	.string "Mis teorías son demasiado complejas\n"
+	.string "para que las entiendas.$"
 
 CinnabarIsland_Gym_Text_RamonIntro::
-	.string "I like using FIRE-type Pokémon.\n"
-	.string "I just do.$"
+	.string "Me gusta usar Pokémon tipo FUEGO.\n"
+	.string "Porque sí.$"
 
 CinnabarIsland_Gym_Text_RamonDefeat::
-	.string "Too hot to handle!$"
+	.string "¡Demasiado calor para mí!$"
 
 CinnabarIsland_Gym_Text_RamonPostBattle::
-	.string "I wish there were a thief Pokémon.\n"
-	.string "I'd use that!$"
+	.string "Ojalá hubiera un Pokémon ladrón.\n"
+	.string "¡Usaría ese!$"
 
 CinnabarIsland_Gym_Text_DerekIntro::
-	.string "I know why Blaine became a\n"
-	.string "trainer.$"
+	.string "Sé por qué Blaine se hizo\n"
+	.string "entrenador.$"
 
 CinnabarIsland_Gym_Text_DerekDefeat::
-	.string "Ow!$"
+	.string "¡Ay!$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle::
-	.string "Our leader, Blaine, became lost\n"
-	.string "in the mountains but good.\p"
-	.string "Night fell when a fiery bird\n"
-	.string "Pokémon appeared.\p"
-	.string "Its light allowed Blaine to find\n"
-	.string "his way down safely.$"
+	.string "Nuestro Líder, Blaine, se perdió\n"
+	.string "en las montañas pero bien.\p"
+	.string "Cayó la noche y apareció un\n"
+	.string "Pokémon pájaro de fuego.\p"
+	.string "Su luz permitió a Blaine bajar\n"
+	.string "a salvo.$"
 
 CinnabarIsland_Gym_Text_DustyIntro::
-	.string "I've been to many gyms, but this\n"
-	.string "one best suits my style.$"
+	.string "He estado en muchos gimnasios,\n"
+	.string "pero este va más con mi estilo.$"
 
 CinnabarIsland_Gym_Text_DustyDefeat::
-	.string "Yowza!\n"
-	.string "Too hot!$"
+	.string "¡Caramba!\n"
+	.string "¡Qué calor!$"
 
 CinnabarIsland_Gym_Text_DustyPostBattle::
 	.string "Ponyta, Ninetales…\n"
-	.string "Those are popular FIRE Pokémon.$"
+	.string "Son Pokémon de FUEGO muy populares.$"
 
 CinnabarIsland_Gym_Text_ZacIntro::
-	.string "Fire is weak against H2O.$"
+	.string "El fuego es débil contra el H2O.$"
 
 CinnabarIsland_Gym_Text_ZacDefeat::
-	.string "Oh!\n"
-	.string "Snuffed out!$"
+	.string "¡Oh!\n"
+	.string "¡Apagado!$"
 
 CinnabarIsland_Gym_Text_ZacPostBattle::
-	.string "Water beats fire, of course.\p"
-	.string "But fire melts ice, so the FIRE\n"
-	.string "type beats ICE-type Pokémon.$"
+	.string "El agua vence al fuego, claro.\p"
+	.string "Pero el fuego derrite el hielo,\n"
+	.string "así que FUEGO vence a HIELO.$"
 
 CinnabarIsland_Gym_Text_GymGuyAdvice::
-	.string "Yo!\n"
-	.string "Hey there, champion!\p"
-	.string "The hotheaded Blaine is a FIRE\n"
-	.string "Pokémon pro.\p"
-	.string "Douse his spirits with water!\p"
-	.string "You'd better take some\n"
-	.string "BURN HEALS, too.$"
+	.string "¡Ey!\n"
+	.string "¡Hola, futuro campeón!\p"
+	.string "El fogoso Blaine es un experto en\n"
+	.string "Pokémon de tipo FUEGO.\p"
+	.string "¡Apágale los ánimos con agua!\p"
+	.string "También harías bien en llevar\n"
+	.string "algún ANTIQUEMAR.$"
 
 CinnabarIsland_Gym_Text_GymGuyPostVictory::
-	.string "{PLAYER}!\n"
-	.string "You beat that firebrand!$"
+	.string "¡{PLAYER}!\n"
+	.string "¡Venciste a ese tipo fogoso!$"
 
 CinnabarIsland_Gym_Text_GymStatue::
-	.string "Cinnabar POKéMON GYM\n"
-	.string "Leader: Blaine\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}$"
+	.string "GIMNASIO POKéMON de Isla Canela\n"
+	.string "Líder: Blaine\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo, {RIVAL}$"
 
 CinnabarIsland_Gym_Text_GymStatuePlayerWon::
-	.string "Cinnabar POKéMON GYM\n"
-	.string "Leader: Blaine\p"
-	.string "Winning Trainers:\n"
-	.string "Red, {RIVAL}, {PLAYER}$"
+	.string "GIMNASIO POKéMON de Isla Canela\n"
+	.string "Líder: Blaine\p"
+	.string "Entrenadores ganadores:\n"
+	.string "Rojo, {RIVAL}, {PLAYER}$"
 
 CinnabarIsland_Gym_Text_PokemonQuizRules::
-	.string "Pokémon Quiz!\p"
-	.string "Get it right, and the door opens to\n"
-	.string "the next room.\p"
-	.string "Get it wrong, and face a trainer!\p"
-	.string "If you want to conserve your\n"
-	.string "Pokémon for the gym leader…\p"
-	.string "Then get it right!\n"
-	.string "Here we go!$"
+	.string "¡Acertijo Pokémon!\p"
+	.string "Si aciertas, se abrirá la puerta\n"
+	.string "a la siguiente sala.\p"
+	.string "Si fallas, ¡lucha contra alguien!\p"
+	.string "Si quieres reservar tus Pokémon\n"
+	.string "para el Líder del Gimnasio…\p"
+	.string "¡Entonces acierta!\n"
+	.string "¡Allá vamos!$"
 
 CinnabarIsland_Gym_Text_QuizQuestion1::
-	.string "Caterpie evolves into Metapod?$"
+	.string "¿Caterpie evoluciona en Metapod?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion2::
-	.string "There are nine certified Pokémon\n"
-	.string "League badges?$"
+	.string "¿Hay nueve medallas oficiales\n"
+	.string "de la Liga Pokémon?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
-	.string "Poliwag evolves three times?$"
+	.string "¿Poliwag evoluciona tres veces?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion4::
-	.string "Are electric moves effective\n"
-	.string "against GROUND-type Pokémon?$"
+	.string "¿Son eficaces los ataques\n"
+	.string "eléctricos contra el tipo TIERRA?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion5::
-	.string "Pokémon of the same kind and level\n"
-	.string "are not identical?$"
+	.string "¿Los Pokémon de igual especie y\n"
+	.string "nivel no son idénticos?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion6::
-	.string "TM28 contains TOMBSTONY?$"
+	.string "¿La MT28 contiene TUMBA ROCAS?$"
 
 CinnabarIsland_Gym_Text_CorrectGoOnThrough::
-	.string "You're absolutely correct!\p"
-	.string "Go on through!$"
+	.string "¡Has acertado de pleno!\p"
+	.string "¡Adelante, pasa!$"
 
 CinnabarIsland_Gym_Text_SorryBadCall::
-	.string "Sorry!\n"
-	.string "Bad call!$"
+	.string "¡Lo siento!\n"
+	.string "¡Has fallado!$"
 

@@ -1,20 +1,21 @@
 Text_BootUpPC:
-	.string "{PLAYER} booted up the PC.$"
+	.string "{PLAYER} encendió el PC.$"
 
 gText_WhichPCShouldBeAccessed::
-	.string "Which PC should be accessed?$"
+	.string "¿A qué PC quieres acceder?$"
 
 gText_AccessedSomeonesPC::
-	.string "Accessed SOMEONE'S PC.$"
+	.string "Has accedido al PC de ALGUIEN.$"
 
 gText_StorageSystemOpened::
-	.string "Pokémon Storage System opened.$"
+	.string "Se abrió el Sistema de\n"
+	.string "Almacenamiento Pokémon.$"
 
 gText_AccessedPlayersPC::
-	.string "Accessed {PLAYER}'s PC.$"
+	.string "Has accedido al PC de {PLAYER}.$"
 
 gText_AccessedLanettesPC::
-	.string "Accessed Lanette's PC.$"
+	.string "Has accedido al PC de Aredia.$"
 
 gText_AccessedBillsPC::
-	.string "Accessed Bill's PC.$"
+	.string "Has accedido al PC de Bill.$"

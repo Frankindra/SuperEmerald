@@ -14,11 +14,11 @@ PokemonMansion_MaidsRoom_EventScript_PtNpc1::
 	end
 
 PokemonMansion_MaidsRoom_Text_PtNpc1_0::
-	.string "You know how you can catch Pokémon in\n"
-	.string "the trophy garden?\p"
-	.string "If you put this on a caught Pokémon, it\n"
-	.string "warms up to you faster.\p"
-	.string "I'll share one with you, so give it a try.$"
+	.string "¿Sabes que puedes atrapar Pokémon en\n"
+	.string "el Jardín Trofeo?\p"
+	.string "Si le das esto a un Pokémon\n"
+	.string "atrapado, te cogerá cariño antes.\p"
+	.string "Te daré uno para que lo pruebes.$"
 
 PokemonMansion_MaidsRoom_EventScript_PtNpc1_TrainerThatPokemonLove::
 	msgbox PokemonMansion_MaidsRoom_Text_PtNpc1_1, MSGBOX_DEFAULT
@@ -26,8 +26,8 @@ PokemonMansion_MaidsRoom_EventScript_PtNpc1_TrainerThatPokemonLove::
 	end
 
 PokemonMansion_MaidsRoom_Text_PtNpc1_1::
-	.string "I hope you become a trainer that\n"
-	.string "Pokémon can love and trust.$"
+	.string "Espero que los Pokémon lleguen a\n"
+	.string "quererte y confiar mucho en ti.$"
 
 PokemonMansion_MaidsRoom_EventScript_PtNpc2::
 	lock
@@ -37,49 +37,49 @@ PokemonMansion_MaidsRoom_EventScript_PtNpc2::
 	end
 
 PokemonMansion_MaidsRoom_Text_PtNpc2_0::
-	.string "I'm not loafing. I'm just taking a\n"
-	.string "personal break.\p"
-	.string "It's my official policy to sleep in a\n"
-	.string "bed when I'm officially loafing.$"
+	.string "No estoy holgazaneando. Solo me\n"
+	.string "tomo un descanso personal.\p"
+	.string "Mi política oficial es dormir en una\n"
+	.string "cama cuando holgazaneo de verdad.$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign1::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign1, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign1::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign2::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign2, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign2::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign3::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign3, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign3::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign4::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign4, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign4::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign5::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign5, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign5::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"
 
 PokemonMansion_MaidsRoom_EventScript_PtSign6::
 	msgbox PokemonMansion_MaidsRoom_Text_PtSign6, MSGBOX_SIGN
 	end
 
 PokemonMansion_MaidsRoom_Text_PtSign6::
-	.string "It's a bed… Want to take a rest?$"
+	.string "Es una cama… ¿Quieres descansar?$"

@@ -10,8 +10,8 @@ HearthomeCity_WestGate_EventScript_PtNpc1::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc1_0::
-	.string "In Amity Square, you may go for a stroll\n"
-	.string "with a cute Pokémon.$"
+	.string "En la Plaza Amistad puedes dar un\n"
+	.string "paseo con un Pokémon adorable.$"
 
 HearthomeCity_WestGate_EventScript_PtNpc2::
 	lock
@@ -21,10 +21,10 @@ HearthomeCity_WestGate_EventScript_PtNpc2::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc2_0::
-	.string "My Pikachu seems delighted to be out\n"
-	.string "of its Poké Ball for a walk outside.\p"
-	.string "See? You can tell because its cheeks\n"
-	.string "are twitching away!$"
+	.string "Mi Pikachu parece encantado de salir\n"
+	.string "de su Poké Ball a dar un paseo.\p"
+	.string "¿Ves? ¡Se nota porque sus mofletes\n"
+	.string "no paran de temblar!$"
 
 HearthomeCity_WestGate_EventScript_PtNpc3::
 	lock
@@ -35,4 +35,4 @@ HearthomeCity_WestGate_EventScript_PtNpc3::
 	end
 
 HearthomeCity_WestGate_Text_PtNpc3_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pikappi!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Pikapi!$"

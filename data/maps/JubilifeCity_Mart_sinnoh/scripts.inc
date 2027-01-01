@@ -10,29 +10,29 @@ JubilifeCity_Mart_EventScript_PtNpc1::
 	end
 
 JubilifeCity_Mart_Text_PtNpc1::
-	.string "Aww, man. I wasted money on some Poké\n"
-	.string "Balls.\p"
-	.string "I should've lowered the HP of wild\n"
-	.string "Pokémon more before throwing them.$"
+	.string "Jolín, malgasté el dinero en\n"
+	.string "unas Poké Balls.\p"
+	.string "Debí bajar más los PS a los Pokémon\n"
+	.string "salvajes antes de lanzarlas.$"
 
 JubilifeCity_Mart_EventScript_PtNpc2::
 	msgbox JubilifeCity_Mart_Text_PtNpc2, MSGBOX_NPC
 	end
 
 JubilifeCity_Mart_Text_PtNpc2::
-	.string "The one thing you must remember is to\n"
-	.string "pack some Potions.\p"
-	.string "If all your Pokémon faint, it'll be\n"
-	.string "lights out for you, too!$"
+	.string "Lo único que no debes olvidar es\n"
+	.string "llevar algunas Pociones.\p"
+	.string "Si todos tus Pokémon se debilitan,\n"
+	.string "¡tú también quedarás fuera!$"
 
 JubilifeCity_Mart_EventScript_PtNpc3::
 	msgbox JubilifeCity_Mart_Text_PtNpc3, MSGBOX_NPC
 	end
 
 JubilifeCity_Mart_Text_PtNpc3::
-	.string "Potions are important, but sometimes,\n"
-	.string "it's better to simply avoid battles.\p"
-	.string "If you want to avoid wild Pokémon for\n"
-	.string "a while, just use a REPEL.\p"
-	.string "After all, if you don't battle, your\n"
-	.string "Pokémon can't lose HP.$"
+	.string "Las Pociones importan, pero a veces\n"
+	.string "es mejor evitar los combates.\p"
+	.string "Si quieres esquivar a los Pokémon\n"
+	.string "salvajes un rato, usa un REPELENTE.\p"
+	.string "Al fin y al cabo, si no luchas,\n"
+	.string "tus Pokémon no pierden PS.$"

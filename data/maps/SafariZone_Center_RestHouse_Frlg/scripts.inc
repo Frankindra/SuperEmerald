@@ -10,10 +10,10 @@ SafariZone_Center_RestHouse_EventScript_Scientist::
 	end
 
 SafariZone_Center_Text_WhereDidErikGo::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sara:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Where did my boyfriend,\n"
-	.string "Erik, go?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Sara:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Adónde habrá ido mi\n"
+	.string "novio, Erik?$"
 
 SafariZone_Center_Text_CatchingMonsAsGifts::
-	.string "I'm catching Pokémon to take home\n"
-	.string "as gifts.$"
+	.string "Estoy atrapando Pokémon para\n"
+	.string "llevármelos a casa como regalo.$"
 

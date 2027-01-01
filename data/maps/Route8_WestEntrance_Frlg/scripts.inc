@@ -96,28 +96,28 @@ Route8_WestEntrance_Movement_BlockPlayerEntry::
 	step_end
 
 Route8_WestEntrance_Text_ThirstyOnGuardDuty::
-	.string "I'm on guard duty.\n"
-	.string "Gee, I'm thirsty, though!\p"
-	.string "Oh, wait there, the road's closed.$"
+	.string "Estoy de guardia.\n"
+	.string "¡Jo, qué sed tengo!\p"
+	.string "Eh, espera, el paso está cerrado.$"
 
 Route8_WestEntrance_Text_ThatTeaLooksTasty::
-	.string "Oh, that TEA…\n"
-	.string "It looks awfully tasty…$"
+	.string "Oh, ese TÉ…\n"
+	.string "Tiene una pinta deliciosa…$"
 
 Route8_WestEntrance_Text_ThanksIllShareTeaWithGuards::
-	.string "Huh? I can have this drink?\n"
-	.string "Gee, thanks!\l"
+	.string "¿Eh? ¿Me das de beber?\n"
+	.string "¡Vaya, gracias!\l"
 	.string "… …\l"
 	.string "Glug, glug…\l"
 	.string "… …\l"
-	.string "Gulp…\l"
-	.string "If you want to go to Saffron\l"
-	.string "CITY…\l"
+	.string "Glup…\l"
+	.string "Si quieres ir a CIUDAD\l"
+	.string "AZAFRÁN…\l"
 	.string "… …\l"
-	.string "You can go on through.\p"
-	.string "I'll share this TEA with the other\n"
-	.string "guards!$"
+	.string "Puedes pasar.\p"
+	.string "¡Compartiré este TÉ con los demás\n"
+	.string "guardias!$"
 
 Route8_WestEntrance_Text_HiHowsItGoing::
-	.string "Hi, how's it going?$"
+	.string "¡Hola! ¿Cómo va todo?$"
 

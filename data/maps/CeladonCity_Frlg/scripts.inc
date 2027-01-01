@@ -91,100 +91,101 @@ CeladonCity_EventScript_GameCornerSign::
 	end
 
 CeladonCity_Text_GotMyKoffingInCinnabar::
-	.string "I got my Koffing in Cinnabar.\p"
-	.string "It's usually nice, but it breathes\n"
-	.string "poison when it's angry.$"
+	.string "Conseguí mi Koffing en\n"
+	.string "Isla Canela.\p"
+	.string "Suele ser dócil, pero echa veneno\n"
+	.string "cuando se enfada.$"
 
 CeladonCity_Text_GymIsGreatFullOfWomen::
-	.string "Heheh! This gym is great!\n"
-	.string "It's full of women!$"
+	.string "¡Je, je! ¡Este gimnasio es genial!\n"
+	.string "¡Está lleno de chicas!$"
 
 CeladonCity_Text_GameCornerIsBadForCitysImage::
-	.string "Celadon takes pride in its efforts\n"
-	.string "to keep the city beautiful.\p"
-	.string "That's why I think the Game Corner\n"
-	.string "is bad for our city's image.$"
+	.string "Ciudad Azulona se enorgullece de\n"
+	.string "mantener la ciudad bonita.\p"
+	.string "Por eso creo que el Casino da\n"
+	.string "mala imagen a nuestra ciudad.$"
 
 CeladonCity_Text_BlewItAllAtSlots::
-	.string "Moan…\n"
-	.string "I blew it all at the slots!\p"
-	.string "I knew I should have cashed in my\n"
-	.string "COINS for prizes!$"
+	.string "Ayy…\n"
+	.string "¡Lo perdí todo en las tragaperras!\p"
+	.string "¡Sabía que debía haber canjeado\n"
+	.string "mis FICHAS por premios!$"
 
 CeladonCity_Text_MyTrustedPalPoliwrath::
-	.string "This is my trusted pal, Poliwrath.\p"
-	.string "It evolved from a Poliwhirl when\n"
-	.string "I used a WATER STONE.$"
+	.string "Este es mi fiel amigo, Poliwrath.\p"
+	.string "Evolucionó de un Poliwhirl cuando\n"
+	.string "usé una PIEDRA AGUA.$"
 
 CeladonCity_Text_Poliwrath::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ribi ribit!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Poliwrath:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Ribi ribit!$"
 
 CeladonCity_Text_ExplainXAccuracyDireHit::
-	.string "TRAINER TIPS\p"
-	.string "X ACCURACY boosts the accuracy of\n"
-	.string "techniques.\p"
-	.string "DIRE HIT jacks up the likelihood\n"
-	.string "of critical hits.\p"
-	.string "Get your items at the Celadon\n"
-	.string "Dept. Store!$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "PRECISIÓN X aumenta la precisión\n"
+	.string "de los ataques.\p"
+	.string "DIRECTO sube mucho la probabilidad\n"
+	.string "de asestar golpes críticos.\p"
+	.string "¡Compra tus objetos en el Centro\n"
+	.string "Comercial de Azulona!$"
 
 CeladonCity_Text_CitySign::
-	.string "Celadon City\n"
-	.string "The City of Rainbow Dreams$"
+	.string "Ciudad Azulona\n"
+	.string "La Ciudad de los Sueños Arcoíris$"
 
 CeladonCity_Text_GymSign::
-	.string "Celadon City POKéMON GYM\n"
-	.string "Leader: Erika\l"
-	.string "The Nature-Loving Princess!$"
+	.string "GIMNASIO POKéMON de Ciudad Azulona\n"
+	.string "Líder: Erika\l"
+	.string "¡Princesa amante de la naturaleza!$"
 
 CeladonCity_Text_MansionSign::
-	.string "Celadon Mansion$"
+	.string "Mansión Azulona$"
 
 CeladonCity_Text_DeptStoreSign::
-	.string "Find what you need at the\n"
-	.string "Celadon Dept. Store!$"
+	.string "¡Encuentra lo que buscas en el\n"
+	.string "Centro Comercial de Azulona!$"
 
 CeladonCity_Text_GuardSpecProtectsFromStatus::
-	.string "TRAINER TIPS\p"
-	.string "GUARD SPEC. protects POKéMON\n"
-	.string "from status-reduction moves during\l"
-	.string "battle.\p"
-	.string "Get your items at the\n"
-	.string "Celadon Dept. Store!$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "PROTECCIÓN ESP. evita que bajen\n"
+	.string "las características de tus POKéMON\l"
+	.string "en combate.\p"
+	.string "¡Compra tus objetos en el\n"
+	.string "Centro Comercial de Azulona!$"
 
 CeladonCity_Text_PrizeExchangeSign::
-	.string "COINS exchanged for prizes!\n"
-	.string "PRIZE EXCHANGE$"
+	.string "¡Canjea tus FICHAS por premios!\n"
+	.string "CAMBIO DE PREMIOS$"
 
 CeladonCity_Text_GameCornerSign::
-	.string "Celadon Game Corner\n"
-	.string "The playground for grown-ups!$"
+	.string "Casino de Azulona\n"
+	.string "¡El recreo de los mayores!$"
 
 CeladonCity_Text_ScaldedTongueOnTea::
-	.string "Aaaagh, ow…\n"
-	.string "I scalded my tongue!\p"
-	.string "This nice old lady in the MANSION\n"
-	.string "gave me some TEA.\p"
-	.string "But it was boiling hot!\n"
-	.string "Gotta cool it to drink it.$"
+	.string "Aaaay, qué dolor…\n"
+	.string "¡Me he quemado la lengua!\p"
+	.string "Una señora amable de la MANSIÓN\n"
+	.string "me dio un poco de TÉ.\p"
+	.string "¡Pero estaba hirviendo!\n"
+	.string "Hay que enfriarlo para beberlo.$"
 
 Text_SoftboiledTeach::
-	.string "Hello, there!\p"
-	.string "I've seen you about, but I never\n"
-	.string "had a chance to chat.\p"
-	.string "It must be good luck that brought\n"
-	.string "us together finally.\p"
-	.string "I'd like to celebrate by teaching\n"
-	.string "you the move SOFTBOILED.$"
+	.string "¡Hola!\p"
+	.string "Te he visto por aquí, pero nunca\n"
+	.string "tuve ocasión de hablar contigo.\p"
+	.string "Seguro que ha sido la buena suerte\n"
+	.string "la que nos ha reunido por fin.\p"
+	.string "Me gustaría celebrarlo enseñándote\n"
+	.string "el movimiento AMORTIGUADOR.$"
 
 Text_SoftboiledDeclined::
-	.string "I'll always be keeping an eye out\n"
-	.string "for you.\p"
-	.string "I hope we can chat again.$"
+	.string "Siempre estaré pendiente\n"
+	.string "de ti.\p"
+	.string "Espero que volvamos a charlar.$"
 
 Text_SoftboiledWhichMon::
-	.string "So, who's the Pokémon that gets\n"
-	.string "the chance to learn SOFTBOILED?$"
+	.string "¿Qué Pokémon va a tener la\n"
+	.string "suerte de aprender AMORTIGUADOR?$"
 
 Text_SoftboiledTaught::
-	.string "I wish you the best of luck!$"
+	.string "¡Te deseo mucha suerte!$"

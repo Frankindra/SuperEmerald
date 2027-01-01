@@ -10,11 +10,11 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc1::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc1_0::
-	.string "Welcome! We've looked forward to\n"
-	.string "seeing you, {PLAYER}.\p"
-	.string "I do hope you will enjoy the luxurious\n"
-	.string "atmosphere and services that only\p"
-	.string "we can provide.$"
+	.string "¡Te damos la bienvenida! Esperábamos\n"
+	.string "tu visita, {PLAYER}.\p"
+	.string "Confío en que disfrutes del lujoso\n"
+	.string "ambiente y los servicios exclusivos\p"
+	.string "que solo nosotros podemos ofrecer.$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc2::
 	lock
@@ -24,16 +24,16 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc2::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc2_0::
-	.string "Just being in here is a sign of status,\n"
-	.string "just so you know.$"
+	.string "Que sepas que solo estar aquí ya es\n"
+	.string "un símbolo de estatus.$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc3::
 	msgbox ResortArea_RibbonSyndicate_F1_Text_PtNpc3, MSGBOX_NPC
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc3::
-	.string "I wish men would pay more attention to\n"
-	.string "the way they dress themselves…$"
+	.string "Ojalá los hombres prestasen más\n"
+	.string "atención a su forma de vestir…$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc4::
 	lock
@@ -44,7 +44,7 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc4::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc4_0::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Skiii!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Skiii!$"
 
 ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	lock
@@ -55,4 +55,4 @@ ResortArea_RibbonSyndicate_F1_EventScript_PtNpc5::
 	end
 
 ResortArea_RibbonSyndicate_F1_Text_PtNpc5_0::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gyaugyau!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Psyduck:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Cuacuá!$"

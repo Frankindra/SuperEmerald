@@ -48,10 +48,11 @@ CeruleanCity_BikeShop_EventScript_ClerkCombined::
 	end
 
 CeruleanCity_BikeShop_Text_ClerkCombined::
-	.string "Whoa, RYDEL's COMBINED BIKE!\n"
-	.string "MACH and ACRO modes in one!\p"
-	.string "Nothing in this shop comes close.\n"
-	.string "Enjoy CYCLING ROAD with it!$"
+	.string "¡Anda, la BICI COMBINADA de\n"
+	.string "ANACLETO! ¡Modo CARRERA y\l"
+	.string "ACROBÁTICA en una!\p"
+	.string "Nada en esta tienda se le acerca.\n"
+	.string "¡Disfruta del CAMINO DE BICIS!$"
 
 CeruleanCity_BikeShop_EventScript_AlreadyGotBicycle::
 	msgbox CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle
@@ -86,52 +87,53 @@ CeruleanCity_BikeShop_EventScript_Bicycle::
 	end
 
 CeruleanCity_BikeShop_Text_WelcomeToBikeShop::
-	.string "Hi!\n"
-	.string "Welcome to our BIKE SHOP.\p"
-	.string "Have we got just the BIKE for\n"
-	.string "you!$"
+	.string "¡Hola!\n"
+	.string "Bienvenido a nuestra TIENDA\l"
+	.string "de BICIS.\p"
+	.string "¡Tenemos la BICI perfecta\n"
+	.string "para ti!$"
 
 CeruleanCity_BikeShop_Text_SorryYouCantAffordIt::
-	.string "Sorry!\n"
-	.string "You can't afford it!$"
+	.string "¡Lo siento!\n"
+	.string "¡No te lo puedes permitir!$"
 
 CeruleanCity_BikeShop_Text_OhBikeVoucherHereYouGo::
-	.string "Oh, that's…\p"
-	.string "A BIKE VOUCHER!\p"
-	.string "Okay!\n"
-	.string "Here you go!$"
+	.string "Oh, eso es…\p"
+	.string "¡Un BONO BICI!\p"
+	.string "¡Muy bien!\n"
+	.string "¡Aquí tienes!$"
 
 CeruleanCity_BikeShop_Text_ExchangedVoucherForBicycle::
-	.string "{PLAYER} exchanged the\n"
-	.string "BIKE VOUCHER for a BICYCLE.$"
+	.string "{PLAYER} cambió el\n"
+	.string "BONO BICI por una BICICLETA.$"
 
 CeruleanCity_BikeShop_Text_ThankYouComeAgain::
-	.string "Thank you!\n"
-	.string "Come back again sometime!$"
+	.string "¡Muchas gracias!\n"
+	.string "¡Vuelve cuando quieras!$"
 
 CeruleanCity_BikeShop_Text_HowDoYouLikeNewBicycle::
-	.string "Is that your own BIKE?\n"
-	.string "It looks like it rides well!\p"
-	.string "You can take it out on CYCLING\n"
-	.string "ROAD and even into caves!$"
+	.string "¿Esa es tu propia BICI?\n"
+	.string "¡Parece que va de maravilla!\p"
+	.string "¡Puedes usarla en el CAMINO DE\n"
+	.string "BICIS e incluso en las cuevas!$"
 
 CeruleanCity_BikeShop_Text_MakeRoomForBicycle::
-	.string "You better make room for your\n"
-	.string "BICYCLE!$"
+	.string "¡Será mejor que hagas sitio\n"
+	.string "para tu BICICLETA!$"
 
 CeruleanCity_BikeShop_Text_CityBikeGoodEnoughForMe::
-	.string "A plain city bike is good enough\n"
-	.string "for me.\p"
-	.string "After all, you can't put a shopping\n"
-	.string "basket on a mountain bike.$"
+	.string "Una bici normal de paseo me basta\n"
+	.string "y me sobra.\p"
+	.string "Al fin y al cabo, no puedes poner\n"
+	.string "una cesta en una bici de montaña.$"
 
 CeruleanCity_BikeShop_Text_BikesCoolButExpensive::
-	.string "These bikes are cool, but they're\n"
-	.string "way expensive!$"
+	.string "Estas bicis molan mucho, ¡pero\n"
+	.string "son carísimas!$"
 
 CeruleanCity_BikeShop_Text_WowYourBikeIsCool::
-	.string "Wow.\n"
-	.string "Your BIKE is really cool!$"
+	.string "Guau.\n"
+	.string "¡Tu BICI mola muchísimo!$"
 
 @ Unused
 CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
@@ -140,5 +142,5 @@ CeruleanCity_BikeShop_Text_GermanFoldableBicyleFinallyOnMarket::
 	.string "おりたたみ　じてんしゃ！$"
 
 CeruleanCity_BikeShop_Text_ShinyNewBicycle::
-	.string "A shiny new BICYCLE!$"
+	.string "¡Una BICICLETA nueva y reluciente!$"
 

@@ -10,8 +10,8 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc1::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc1_0::
-	.string "Welcome to the fabulous Veilstone\n"
-	.string "Department Store.$"
+	.string "Te damos la bienvenida al fabuloso\n"
+	.string "Centro Comercial de Rocavelo.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc2::
 	lock
@@ -21,10 +21,10 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc2::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc2_0::
-	.string "This department store knows how to\n"
-	.string "ensure customer satisfaction.\p"
-	.string "They really look after you once you\n"
-	.string "become a regular customer.$"
+	.string "Este centro comercial sabe cómo\n"
+	.string "satisfacer a su clientela.\p"
+	.string "Te tratan de maravilla en cuanto te\n"
+	.string "haces cliente habitual.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc3::
 	lock
@@ -34,17 +34,17 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc3::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc3_0::
-	.string "I like the formal air of a luxury\n"
-	.string "department store.$"
+	.string "Me gusta el aire distinguido de un\n"
+	.string "centro comercial de lujo.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc4::
 	msgbox VeilstoneCity_DepartmentStore_1F_Text_PtNpc4, MSGBOX_NPC
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtNpc4::
-	.string "Look at this Seal!\p"
-	.string "It will give your Pokémon a different\n"
-	.string "look when it comes out of its BALL.$"
+	.string "¡Mira este Sello!\p"
+	.string "Le dará a tu Pokémon un toque\n"
+	.string "especial al salir de su BALL.$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtNpc5::
 	lock
@@ -66,17 +66,17 @@ VeilstoneCity_DepartmentStore_1F_EventScript_PtSign1::
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtSign1::
-	.string "Discover a new you! Veilstone\n"
-	.string "Department Store$"
+	.string "¡Descubre un nuevo tú!\n"
+	.string "Centro Comercial de Rocavelo$"
 
 VeilstoneCity_DepartmentStore_1F_EventScript_PtSign2::
 	msgbox VeilstoneCity_DepartmentStore_1F_Text_PtSign2, MSGBOX_SIGN
 	end
 
 VeilstoneCity_DepartmentStore_1F_Text_PtSign2::
-	.string "B1F: Food & Produce\p"
-	.string "1F: TRAINERS' Zone\p"
-	.string "2F: Battle Collection\p"
-	.string "3F: TM Corner\p"
-	.string "4F: Poké Dolls & Goods\p"
-	.string "5F: Rooftop Plaza$"
+	.string "S1: Alimentación\p"
+	.string "PB: Zona de ENTRENADORES\p"
+	.string "P1: Colección Combate\p"
+	.string "P2: Rincón de las MT\p"
+	.string "P3: Muñecos Poké y artículos\p"
+	.string "P4: Terraza de la azotea$"

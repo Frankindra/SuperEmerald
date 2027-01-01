@@ -170,97 +170,97 @@ SevenIsland_House_Room1_EventScript_Box::
 	end
 
 SevenIsland_House_Room1_Text_OnlyEnjoymentWatchingBattles::
-	.string "I may not look like much now,\n"
-	.string "but when I was younger…\p"
-	.string "I flew everywhere, challenging\n"
-	.string "trainers wherever I found them.\p"
-	.string "Now, my only source of enjoyment\n"
-	.string "is reminiscing about the past while\l"
-	.string "watching battles.$"
+	.string "Puede que ahora no parezca gran\n"
+	.string "cosa, pero cuando era joven…\p"
+	.string "Volaba por todas partes retando a\n"
+	.string "Entrenadores donde los encontrara.\p"
+	.string "Ahora, mi única alegría es\n"
+	.string "recordar el pasado mientras veo\l"
+	.string "combates.$"
 
 SevenIsland_House_Room1_Text_SlightBreezeAroundBox::
-	.string "There is a slight breeze blowing\n"
-	.string "around the box.$"
+	.string "Sopla una ligera brisa alrededor\n"
+	.string "de la caja.$"
 
 SevenIsland_House_Room1_Text_ChallengeVisitingTrainer::
-	.string "Ah!\n"
-	.string "Welcome, my friend!\p"
-	.string "Let me tell you something. There's\n"
-	.string "a hidden room in the basement.\p"
-	.string "A trainer named {STR_VAR_1} is\n"
-	.string "waiting there now.\p"
-	.string "Tell me, you did come to challenge\n"
-	.string "{STR_VAR_1}, am I right?$"
+	.string "¡Ah!\n"
+	.string "¡Bienvenido, amigo mío!\p"
+	.string "Déjame decirte algo. Hay una sala\n"
+	.string "oculta en el sótano.\p"
+	.string "Un Entrenador llamado {STR_VAR_1}\n"
+	.string "está esperando allí ahora.\p"
+	.string "Dime, has venido a desafiar a\n"
+	.string "{STR_VAR_1}, ¿verdad?$"
 
 SevenIsland_House_Room1_Text_OhYouWontBattle::
-	.string "Oh…\n"
-	.string "You won't battle…\p"
-	.string "I see, I see.\n"
+	.string "Vaya…\n"
+	.string "No vas a combatir…\p"
+	.string "Ya veo, ya veo.\n"
 	.string "… …\p"
-	.string "Well, perhaps if you change your\n"
-	.string "mind, do come back.$"
+	.string "Bueno, si cambias de opinión,\n"
+	.string "vuelve por aquí.$"
 
 SevenIsland_House_Room1_Text_LimitThreeMonsPerSide::
-	.string "Ah!\n"
-	.string "You will battle for me?\p"
-	.string "It was worth my time moving the\n"
-	.string "box aside, then.\p"
+	.string "¡Ah!\n"
+	.string "¿Combatirás por mí?\p"
+	.string "Entonces mereció la pena apartar\n"
+	.string "la caja.\p"
 	.string "… …\n"
-	.string "But there is one slight problem.\p"
-	.string "This hidden room is not built very\n"
-	.string "sturdy.\p"
-	.string "Can I get you to limit it to\n"
-	.string "battles of three Pokémon per side?$"
+	.string "Pero hay un pequeño problema.\p"
+	.string "Esta sala oculta no tiene una\n"
+	.string "estructura muy sólida.\p"
+	.string "¿Podrías limitarte a combates de\n"
+	.string "tres Pokémon por bando?$"
 
 SevenIsland_House_Room1_Text_SaveProgressBeforeBattle::
-	.string "Fine! Before your battle, would\n"
-	.string "you like to save your game?$"
+	.string "¡Bien! Antes de tu combate,\n"
+	.string "¿quieres guardar la partida?$"
 
 SevenIsland_House_Room1_Text_DontHoldAnythingBack::
-	.string "All right.\n"
-	.string "Don't hold anything back!$"
+	.string "Muy bien.\n"
+	.string "¡No te contengas ni un pelo!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_1::
 	.string "{STR_VAR_1}$"
 
 SevenIsland_House_Room2_Text_MatchEndedUpDraw::
-	.string "The match ended up a draw.$"
+	.string "El combate acabó en empate.$"
 
 SevenIsland_House_Room1_Text_DrawWasIt::
-	.string "A draw, was it?\p"
-	.string "However, let me say that it was\n"
-	.string "a worthy spectacle.\p"
-	.string "I'd say it was a wonderful battle\n"
-	.string "with a real sense of depth!$"
+	.string "Un empate, ¿eh?\p"
+	.string "Sin embargo, déjame decirte que\n"
+	.string "fue un digno espectáculo.\p"
+	.string "¡Diría que fue un combate genial\n"
+	.string "y con mucha profundidad!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_2::
 	.string "{STR_VAR_1}$"
 
 SevenIsland_House_Room1_Text_AstoundingBattle::
-	.string "Bravo!\p"
-	.string "Bravo, indeed!\n"
-	.string "What an astounding battle!\p"
-	.string "It was so astounding, why, it keeps\n"
-	.string "filling my eyes with tears!\p"
-	.string "The thrust and parry of expertly\n"
-	.string "used techniques!\p"
-	.string "The clash of power upon power!\p"
-	.string "Yes!\n"
-	.string "It was sheer magnificence!$"
+	.string "¡Bravo!\n"
+	.string "¡Bravo de verdad!\p"
+	.string "¡Qué combate tan asombroso!\p"
+	.string "¡Tan asombroso que se me saltan\n"
+	.string "las lágrimas de emoción!\p"
+	.string "¡La finta y la réplica de técnicas\n"
+	.string "usadas con maestría!\p"
+	.string "¡El choque de poder contra poder!\p"
+	.string "¡Sí!\n"
+	.string "¡Ha sido pura magnificencia!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_3::
 	.string "{STR_VAR_1}$"
 
 SevenIsland_House_Room1_Text_FeelYourDisappointment::
-	.string "Too bad!\n"
-	.string "I feel your disappointment.\p"
-	.string "However, that disappointment is\n"
-	.string "what will make you better.\p"
-	.string "Use it, learn from it, and make it\n"
-	.string "motivate you to seek greatness.\p"
-	.string "Forget not this disappointment\n"
-	.string "and redouble your training!$"
+	.string "¡Qué lástima!\n"
+	.string "Siento tu decepción.\p"
+	.string "Sin embargo, esa decepción es la\n"
+	.string "que te hará mejorar.\p"
+	.string "Úsala, aprende de ella y deja que\n"
+	.string "te impulse a buscar la grandeza.\p"
+	.string "¡No olvides esta decepción y\n"
+	.string "redobla tu entrenamiento!$"
 

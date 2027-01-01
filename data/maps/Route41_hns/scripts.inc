@@ -7,20 +7,22 @@ Route41_EventScript_Berke::
 	end
 
 Route41_Text_SwimmermBerkeAfter::
-	.string "It was a dark and stormy night…\p"
-	.string "I saw this giant Pokémon flying\n"
-	.string "from the islands.\p"
-	.string "It was scattering feathers\n"
-	.string "from its silver wings.$"
+	.string "Era una noche oscura y de\n"
+	.string "tormenta…\p"
+	.string "Vi un Pokémon gigante volando\n"
+	.string "desde las islas.\p"
+	.string "Iba soltando plumas de sus\n"
+	.string "alas plateadas.$"
 
 Route41_Text_SwimmermBerkeBeaten::
-	.string "What's the secret to your\n"
-	.string "strength?$"
+	.string "¿Cuál es el secreto de tu\n"
+	.string "fuerza?$"
 
 Route41_Text_SwimmermBerkeSeen::
-	.string "See those islands that are\n"
-	.string "blocked by whirlpools?\p"
-	.string "There just has to be a secret!$"
+	.string "¿Ves esas islas bloqueadas\n"
+	.string "por remolinos?\p"
+	.string "¡Seguro que esconden algún\n"
+	.string "secreto!$"
 
 Route41_EventScript_Charlie::
 	trainerbattle_single TRAINER_CHARLIE_HNS, Route41_Text_SwimmermCharlieSeen, Route41_Text_SwimmermCharlieBeaten
@@ -28,16 +30,17 @@ Route41_EventScript_Charlie::
 	end
 
 Route41_Text_SwimmermCharlieAfter::
-	.string "Isn't it relaxing just floating\n"
-	.string "like this?$"
+	.string "¿A que relaja muchísimo\n"
+	.string "flotar así?$"
 
 Route41_Text_SwimmermCharlieBeaten::
-	.string "Yikes! I've got prune skin!$"
+	.string "¡Huy! ¡Se me han arrugado\n"
+	.string "los dedos!$"
 
 Route41_Text_SwimmermCharlieSeen::
-	.string "The water's warm here.\n"
-	.string "I'm loose and limber.\p"
-	.string "Sure, I'll take you on!$"
+	.string "El agua está calentita aquí.\n"
+	.string "Estoy ágil y relajado.\p"
+	.string "¡Claro, acepto el reto!$"
 
 Route41_EventScript_Denise::
 	trainerbattle_single TRAINER_DENISE_HNS, Route41_Text_SwimmerfDeniseSeen, Route41_Text_SwimmerfDeniseBeaten
@@ -45,16 +48,17 @@ Route41_EventScript_Denise::
 	end
 
 Route41_Text_SwimmerfDeniseAfter::
-	.string "A sunburn is the worst for skin.\p"
-	.string "But I don't use a sunblock.\p"
-	.string "I won't pollute the water.$"
+	.string "Quemarse al sol es lo peor\n"
+	.string "para la piel.\p"
+	.string "Pero no uso crema solar.\p"
+	.string "No pienso contaminar el agua.$"
 
 Route41_Text_SwimmerfDeniseBeaten::
-	.string "Ohhh!$"
+	.string "¡Ohhh!$"
 
 Route41_Text_SwimmerfDeniseSeen::
-	.string "The weather is so beautiful,\n"
-	.string "I'm in a daze!$"
+	.string "¡Hace un tiempo tan bueno que\n"
+	.string "estoy en las nubes!$"
 
 Route41_EventScript_Kara::
 	trainerbattle_single TRAINER_KARA_HNS, Route41_Text_SwimmerfKaraSeen, Route41_Text_SwimmerfKaraBeaten
@@ -62,17 +66,17 @@ Route41_EventScript_Kara::
 	end
 
 Route41_Text_SwimmerfKaraAfter::
-	.string "I heard roars from deep inside\n"
-	.string "the Islands.$"
+	.string "Oí rugidos desde lo más hondo\n"
+	.string "de las islas.$"
 
 Route41_Text_SwimmerfKaraBeaten::
-	.string "Oh! You have more energy than I do.$"
+	.string "¡Oh! Tienes más energía que yo.$"
 
 Route41_Text_SwimmerfKaraSeen::
-	.string "If you need to rest,\n"
-	.string "just tread water.\p"
-	.string "You'll get your wind back,\n"
-	.string "so you can keep on going strong.$"
+	.string "Si necesitas descansar,\n"
+	.string "mantente a flote.\p"
+	.string "Recuperarás el aliento para\n"
+	.string "seguir con fuerza.$"
 
 Route41_EventScript_Kaylee::
 	trainerbattle_single TRAINER_KAYLEE_HNS, Route41_Text_SwimmerfKayleeSeen, Route41_Text_SwimmerfKayleeBeaten
@@ -80,16 +84,17 @@ Route41_EventScript_Kaylee::
 	end
 
 Route41_Text_SwimmerfKayleeAfter::
-	.string "There's supposed to be a big\n"
-	.string "Pokémon deep beneath Whirl Islands.\p"
-	.string "I wonder what it could be?$"
+	.string "Dicen que hay un gran Pokémon\n"
+	.string "en lo profundo de las Islas\l"
+	.string "Remolino.\p"
+	.string "¿Qué podrá ser?$"
 
 Route41_Text_SwimmerfKayleeBeaten::
-	.string "Is that how you do it?$"
+	.string "¿Así es como se hace?$"
 
 Route41_Text_SwimmerfKayleeSeen::
-	.string "I'm on my way to Whirl Islands.\p"
-	.string "I'm going exploring with friends.$"
+	.string "Voy camino de las Islas Remolino.\p"
+	.string "Voy a explorar con unos amigos.$"
 
 Route41_EventScript_George::
 	trainerbattle_single TRAINER_GEORGE_HNS, Route41_Text_SwimmermGeorgeSeen, Route41_Text_SwimmermGeorgeBeaten
@@ -97,17 +102,18 @@ Route41_EventScript_George::
 	end
 
 Route41_Text_SwimmermGeorgeAfter::
-	.string "It's so far to Cianwood.\p"
-	.string "But it's no easy return trip\n"
-	.string "to Olivine either.\p"
-	.string "What should I do?$"
+	.string "Ciudad Orquídea está muy lejos.\p"
+	.string "Pero volver a Ciudad Olivo\n"
+	.string "tampoco es fácil.\p"
+	.string "¿Qué debería hacer?$"
 
 Route41_Text_SwimmermGeorgeBeaten::
-	.string "Pant, pant…$"
+	.string "Uf, uf…$"
 
 Route41_Text_SwimmermGeorgeSeen::
-	.string "I was about to take a breather.\p"
-	.string "First, how about a battle?$"
+	.string "Estaba a punto de tomarme\n"
+	.string "un respiro.\p"
+	.string "Antes, ¿qué tal un combate?$"
 
 Route41_EventScript_Kirk::
 	trainerbattle_single TRAINER_KIRK_HNS, Route41_Text_SwimmermKirkSeen, Route41_Text_SwimmermKirkBeaten
@@ -115,16 +121,15 @@ Route41_EventScript_Kirk::
 	end
 
 Route41_Text_SwimmermKirkAfter::
-	.string "The currents keep me from\n"
-	.string "reaching that island.$"
+	.string "Las corrientes me impiden\n"
+	.string "llegar a esa isla.$"
 
 Route41_Text_SwimmermKirkBeaten::
-	.string "I'm beat!$"
+	.string "¡Estoy hecho polvo!$"
 
 Route41_Text_SwimmermKirkSeen::
-	.string "The waves are wild here.\p"
-	.string "They tire you out while\n"
-	.string "you swim.$"
+	.string "Aquí las olas son muy fuertes.\p"
+	.string "Te agotan mientras nadas.$"
 
 Route41_EventScript_Susie::
 	trainerbattle_single TRAINER_SUSIE_HNS, Route41_Text_SwimmerfSusieSeen, Route41_Text_SwimmerfSusieBeaten
@@ -132,15 +137,15 @@ Route41_EventScript_Susie::
 	end
 
 Route41_Text_SwimmerfSusieAfter::
-	.string "Wasn't there a hit song about\n"
-	.string "a boy riding a Lapras?$"
+	.string "¿No había una canción famosa\n"
+	.string "sobre un chico montado en Lapras?$"
 
 Route41_Text_SwimmerfSusieBeaten::
-	.string "I'm crushed…$"
+	.string "Qué golpe…$"
 
 Route41_Text_SwimmerfSusieSeen::
-	.string "You look so elegant,\n"
-	.string "riding your Pokémon.$"
+	.string "Qué elegante te ves\n"
+	.string "montado en tu Pokémon.$"
 
 Route41_EventScript_Mathew::
 	trainerbattle_single TRAINER_MATHEW_HNS, Route41_Text_SwimmermMathewSeen, Route41_Text_SwimmermMathewBeaten
@@ -148,17 +153,17 @@ Route41_EventScript_Mathew::
 	end
 
 Route41_Text_SwimmermMathewAfter::
-	.string "Each cave entrance takes you down\n"
-	.string "a different path.\p"
-	.string "Try another island if you reach\n"
-	.string "a dead end.$"
+	.string "Cada entrada de la cueva lleva\n"
+	.string "por un camino distinto.\p"
+	.string "Prueba en otra isla si llegas a un\n"
+	.string "callejón sin salida.$"
 
 Route41_Text_SwimmermMathewBeaten::
-	.string "Ooh, you've got great endurance!$"
+	.string "¡Ooh, tienes mucha resistencia!$"
 
 Route41_Text_SwimmermMathewSeen::
-	.string "Are you seeking the secrets\n"
-	.string "of Whirl Islands?$"
+	.string "¿Buscas los secretos de las\n"
+	.string "Islas Remolino?$"
 
 Route41_EventScript_Wendy::
 	trainerbattle_single TRAINER_WENDY_HNS, Route41_Text_SwimmerfWendySeen, Route41_Text_SwimmerfWendyBeaten
@@ -166,14 +171,14 @@ Route41_EventScript_Wendy::
 	end
 
 Route41_Text_SwimmerfWendyAfter::
-	.string "The clusters of Staryu light up\n"
-	.string "at the same time.\p"
-	.string "It's so beautiful, it's scary.$"
+	.string "Los grupos de Staryu se iluminan\n"
+	.string "todos a la vez.\p"
+	.string "Es tan bonito que da miedo.$"
 
 Route41_Text_SwimmerfWendyBeaten::
-	.string "Oh, dear…$"
+	.string "Ay, madre…$"
 
 Route41_Text_SwimmerfWendySeen::
-	.string "At night, Staryu gather near\n"
-	.string "the water's surface.$"
+	.string "Por la noche, los Staryu se reúnen\n"
+	.string "cerca de la superficie del agua.$"
 

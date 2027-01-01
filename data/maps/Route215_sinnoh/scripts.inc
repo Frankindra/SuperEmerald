@@ -8,14 +8,14 @@ Route215_EventScript_Derek::
 	end
 
 Route215_Text_DerekPost::
-	.string "Back to training for us!$"
+	.string "¡Volvemos a entrenar!$"
 
 Route215_Text_DerekDefeat::
-	.string "You've dulled its sharpness…$"
+	.string "Has mellado su filo…$"
 
 Route215_Text_DerekIntro::
-	.string "Check the sharpness of my fighting\n"
-	.string "Pokémon's moves.$"
+	.string "Comprueba el filo de los ataques\n"
+	.string "de mi Pokémon luchador.$"
 
 Route215_EventScript_Gregory::
 	trainerbattle_single TRAINER_RONALD_SINNOH, Route215_Text_GregoryIntro, Route215_Text_GregoryDefeat
@@ -23,19 +23,19 @@ Route215_EventScript_Gregory::
 	end
 
 Route215_Text_GregoryPost::
-	.string "If I lose here, I wouldn't stand a\n"
-	.string "chance at the Battle Frontier.\p"
-	.string "Not against those hard-core pros, I\n"
-	.string "wouldn't!$"
+	.string "Si pierdo aquí, no tendría nada que\n"
+	.string "hacer en el Frente de Batalla.\p"
+	.string "¡Contra esos profesionales tan duros\n"
+	.string "no duraría ni un asalto!$"
 
 Route215_Text_GregoryDefeat::
-	.string "Gurgle…$"
+	.string "Glup…$"
 
 Route215_Text_GregoryIntro::
-	.string "You come along with your heart\n"
-	.string "pounding!\p"
-	.string "You think you can win like that?!\n"
-	.string "Hiyah!$"
+	.string "¡Vienes con el corazón a mil por\n"
+	.string "hora!\p"
+	.string "¡¿Crees que ganarás así?!\n"
+	.string "¡Jiyaa!$"
 
 Route215_EventScript_Nathaniel::
 	trainerbattle_single TRAINER_JACOB_SINNOH, Route215_Text_NathanielIntro, Route215_Text_NathanielDefeat
@@ -43,16 +43,16 @@ Route215_EventScript_Nathaniel::
 	end
 
 Route215_Text_NathanielPost::
-	.string "It's time for another workout. The\n"
-	.string "more I sweat, the tougher I get!$"
+	.string "Hora de entrenar de nuevo. ¡Cuanto\n"
+	.string "más sudo, más duro me vuelvo!$"
 
 Route215_Text_NathanielDefeat::
-	.string "I should be lighter by the amount of\n"
-	.string "sweat I just shed!$"
+	.string "¡Seguro que peso menos con todo el\n"
+	.string "sudor que acabo de soltar!$"
 
 Route215_Text_NathanielIntro::
-	.string "Every drop of sweat I shed makes me\n"
-	.string "that much stronger!$"
+	.string "¡Cada gota de sudor que derramo\n"
+	.string "me hace mucho más fuerte!$"
 
 Route215_EventScript_Scott::
 	trainerbattle_single TRAINER_ANTHONY_SINNOH, Route215_Text_ScottIntro, Route215_Text_ScottDefeat
@@ -60,15 +60,15 @@ Route215_EventScript_Scott::
 	end
 
 Route215_Text_ScottPost::
-	.string "Bye-huff now-huff. Huff-huff,\n"
-	.string "huff-huff.$"
+	.string "Hasta-uf luego-uf. Uf, uf,\n"
+	.string "uf, uf.$"
 
 Route215_Text_ScottDefeat::
-	.string "Huff-huff, we-huff lose-huff.$"
+	.string "Uf, uf, hemos-uf perdido-uf.$"
 
 Route215_Text_ScottIntro::
-	.string "Hufff-huff, huff-huff. Want-huff a\n"
-	.string "battle-huff?$"
+	.string "Ufff, uf, uf, uf. ¿Quieres-uf\n"
+	.string "combatir-uf?$"
 
 Route215_EventScript_Calvin::
 	trainerbattle_single TRAINER_JASMINE_SINNOH, Route215_Text_CalvinIntro, Route215_Text_CalvinDefeat
@@ -76,16 +76,16 @@ Route215_EventScript_Calvin::
 	end
 
 Route215_Text_CalvinPost::
-	.string "If one's after treasures, maybe the\n"
-	.string "UNDERGROUND is the better choice.$"
+	.string "Si buscas tesoros, quizá sea mejor\n"
+	.string "ir al SUBSUELO.$"
 
 Route215_Text_CalvinDefeat::
-	.string "I can't win. You're too strong for me\n"
-	.string "to win.$"
+	.string "No puedo ganar. Tienes demasiada\n"
+	.string "fuerza para mí.$"
 
 Route215_Text_CalvinIntro::
-	.string "I'm a treasure hunter.\p"
-	.string "Today, the loot is a victory from you!$"
+	.string "Soy cazatesoros.\p"
+	.string "¡Hoy el botín es ganarte a ti!$"
 
 Route215_EventScript_Dennis::
 	trainerbattle_single TRAINER_CAMDEN_SINNOH, Route215_Text_DennisIntro, Route215_Text_DennisDefeat
@@ -95,10 +95,10 @@ Route215_EventScript_Dennis::
 	end
 
 Route215_Text_DennisPost::
-	.string "In a Pokémon battle, it doesn't matter\n"
-	.string "how old or young you are.\p"
-	.string "Your gender doesn't matter, either.\n"
-	.string "Nothing like that means anything!$"
+	.string "En un combate Pokémon no importa\n"
+	.string "si eres joven o mayor.\p"
+	.string "Tampoco importa si eres chico o\n"
+	.string "chica. ¡Nada de eso cuenta!$"
 
 Route215_EventScript_Dennis_Rematch::
 	trainerbattle_rematch TRAINER_CAMDEN_SINNOH, Route215_Text_DennisIntro, Route215_Text_DennisDefeat
@@ -106,12 +106,12 @@ Route215_EventScript_Dennis_Rematch::
 	end
 
 Route215_Text_DennisDefeat::
-	.string "You won and I lost, but the both of us\n"
-	.string "gained something from this.$"
+	.string "Tú ganaste y yo perdí, pero ambos\n"
+	.string "hemos sacado algo en claro.$"
 
 Route215_Text_DennisIntro::
-	.string "I'll take on anyone! It can only make\n"
-	.string "me stronger!$"
+	.string "¡Me enfrento a cualquiera! ¡Eso\n"
+	.string "solo puede hacerme más fuerte!$"
 
 Route215_EventScript_Maya::
 	trainerbattle_single TRAINER_DEMETRIUS_SINNOH, Route215_Text_MayaIntro, Route215_Text_MayaDefeat
@@ -121,8 +121,8 @@ Route215_EventScript_Maya::
 	end
 
 Route215_Text_MayaPost::
-	.string "I think about Pokémon all day long. I\n"
-	.string "was confident, you know.$"
+	.string "Pienso en Pokémon todo el día.\n"
+	.string "Estaba muy segura, ¿sabes?$"
 
 Route215_EventScript_Maya_Rematch::
 	trainerbattle_rematch TRAINER_DEMETRIUS_SINNOH, Route215_Text_MayaIntro, Route215_Text_MayaDefeat
@@ -130,11 +130,11 @@ Route215_EventScript_Maya_Rematch::
 	end
 
 Route215_Text_MayaDefeat::
-	.string "…My confidence is crushed.$"
+	.string "…Mi confianza está por los suelos.$"
 
 Route215_Text_MayaIntro::
-	.string "I'm taking the Veilstone Gym\n"
-	.string "challenge. But first…$"
+	.string "Voy a retar al Gimnasio de\n"
+	.string "Ciudad Rocavelo. Pero antes…$"
 
 Route215_EventScript_Craig::
 	trainerbattle_single TRAINER_CHASE_SINNOH, Route215_Text_CraigIntro, Route215_Text_CraigDefeat
@@ -144,10 +144,10 @@ Route215_EventScript_Craig::
 	end
 
 Route215_Text_CraigPost::
-	.string "Sticking to one's own goal is more\n"
-	.string "important than it seems.\p"
-	.string "If you match your goal with someone\n"
-	.string "else, you'll lose your identity.$"
+	.string "Seguir tus propias metas es más\n"
+	.string "importante de lo que parece.\p"
+	.string "Si copias las de otra persona,\n"
+	.string "perderás tu identidad.$"
 
 Route215_EventScript_Craig_Rematch::
 	trainerbattle_rematch TRAINER_CHASE_SINNOH, Route215_Text_CraigIntro, Route215_Text_CraigDefeat
@@ -155,11 +155,11 @@ Route215_EventScript_Craig_Rematch::
 	end
 
 Route215_Text_CraigDefeat::
-	.string "My pace is completely off…$"
+	.string "He perdido el ritmo por completo…$"
 
 Route215_Text_CraigIntro::
-	.string "If I battle now, won't it mess up my\n"
-	.string "usual pace?$"
+	.string "Si combato ahora, ¿no perderé mi\n"
+	.string "ritmo habitual?$"
 
 Route215_EventScript_SNHoneyTree::
 	lock
@@ -203,24 +203,24 @@ Route215_EventScript_PtSign1::
 	end
 
 Route215_Text_PtSign1::
-	.string "Celestic Town Solaceon Town$"
+	.string "Pueblo Caelestis - Pueblo Sosiego$"
 
 Route215_EventScript_PtSign2::
 	msgbox Route215_Text_PtSign2, MSGBOX_SIGN
 	end
 
 Route215_Text_PtSign2::
-	.string "Rt. 215 Veilstone City$"
+	.string "Ruta 215 - Ciudad Rocavelo$"
 
 Route215_EventScript_PtSign3::
 	msgbox Route215_Text_PtSign3, MSGBOX_SIGN
 	end
 
 Route215_Text_PtSign3::
-	.string "TRAINER Tips POKéMON attacks are\n"
-	.string "classified as being either physical or\l"
-	.string "special.\p"
-	.string "A physical attack is based on the\n"
-	.string "Attack stat of the POKéMON.\p"
-	.string "Likewise, a special attack is based on\n"
-	.string "the Special Attack stat.$"
+	.string "CONSEJOS para ENTRENADORES:\n"
+	.string "Los ataques de los POKéMON se\l"
+	.string "clasifican en físicos o especiales.\p"
+	.string "Un ataque físico se basa en el\n"
+	.string "Ataque del POKéMON.\p"
+	.string "Del mismo modo, uno especial se\n"
+	.string "basa en el Ataque Especial.$"

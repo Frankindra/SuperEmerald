@@ -55,18 +55,18 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
-	.string "For quickly toughening up Pokémon,\n"
-	.string "items are the best.\p"
-	.string "PROTEIN boosts ATTACK,\n"
-	.string "and CALCIUM raises SP. ATK.$"
+	.string "Para fortalecer rápido a un Pokémon,\n"
+	.string "los objetos son lo mejor.\p"
+	.string "La PROTEÍNA sube el ATAQUE,\n"
+	.string "y el CALCIO aumenta el AT. ESP.$"
 
 LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
-	.string "I want my Pokémon to have more\n"
-	.string "endurance.\p"
-	.string "I'm trying to decide whether to raise\n"
-	.string "DEFENSE with Iron, or SP. DEF with ZINC.$"
+	.string "Quiero que mi Pokémon tenga más\n"
+	.string "aguante.\p"
+	.string "Dudo entre subirle la DEFENSA con\n"
+	.string "Hierro o la DEF. ESP. con ZINC.$"
 
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:
-	.string "I gave a CARBOS to my Pokémon,\n"
-	.string "and its SPEED went up.$"
+	.string "Le di un CARBURANTE a mi Pokémon\n"
+	.string "y le subió la VELOCIDAD.$"
 

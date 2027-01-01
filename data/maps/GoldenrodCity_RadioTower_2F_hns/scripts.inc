@@ -15,8 +15,8 @@ GoldenrodCity_RadioTower_2F_Text_Jigglypuff::
 	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Jigglypuff:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jiggly…$"
 
 GoldenrodCity_RadioTower_2F_Text_Teacher::
-	.string "Lullabies on the radio may make\n"
-	.string "Pokémon sleep.$"
+	.string "Las nanas de la radio pueden dormir\n"
+	.string "a los Pokémon.$"
 
 SE_J_GoldenrodCity_RadioTower_2F_hns_GoldenrodCity_RadioTower_2F_EventScript_Teacher::
 	msgbox GoldenrodCity_RadioTower_2F_Text_Teacher, MSGBOX_NPC
@@ -31,14 +31,15 @@ GoldenrodCity_RadioTower_2F_EventScript_Boy::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_SuperNerd::
-	.string "You can listen to the radio\n"
-	.string "anywhere. Tune in!$"
+	.string "Puedes escuchar la radio en\n"
+	.string "cualquier parte. ¡Sintonízala!$"
 
 GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi there! I'm Buena, the host\n"
-	.string "of Buena's PASSWORD!\p"
-	.string "The show is taking a little break\n"
-	.string "right now. Tune in again soon!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Buena:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! ¡Soy Buena,\n"
+	.string "la presentadora de LA CONTRASEÑA\l"
+	.string "de Buena!\p"
+	.string "El programa se está tomando un\n"
+	.string "descansito. ¡Sintonízanos pronto!$"
 
 SE_J_GoldenrodCity_RadioTower_2F_hns_GoldenrodCity_RadioTower_2F_EventScript_Buena::
 	msgbox GoldenrodCity_RadioTower_2F_Text_BuenaAskPassword, MSGBOX_NPC
@@ -52,7 +53,7 @@ GoldenrodCity_RadioTower_2F_EventScript_Sign1::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_SalesSign::
-	.string "2F SALES$"
+	.string "P2 VENTAS$"
 
 GoldenrodCity_RadioTower_2F_EventScript_Sign2::
 	lock
@@ -62,5 +63,5 @@ GoldenrodCity_RadioTower_2F_EventScript_Sign2::
 	end
 
 GoldenrodCity_RadioTower_2F_Text_OakTalkSign::
-	.string "Prof. Oak's POKéMON TALK\p"
-	.string "The Hottest Show on the Air!$"
+	.string "LA HORA POKéMON del Prof. Oak\p"
+	.string "¡El programa de mayor éxito!$"

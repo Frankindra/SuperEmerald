@@ -10,9 +10,9 @@ HearthomeCity_Flat1_F2_EventScript_PtNpc1::
 	end
 
 HearthomeCity_Flat1_F2_Text_PtNpc1_0::
-	.string "Some act kindly in hopes of being\n"
-	.string "treated kindly in turn.\p"
-	.string "But, how could that be a bad thing?$"
+	.string "Hay quien actúa con amabilidad\n"
+	.string "esperando que le traten igual.\p"
+	.string "Pero ¿acaso tiene eso algo de malo?$"
 
 HearthomeCity_Flat1_F2_EventScript_PtNpc2::
 	lock
@@ -22,10 +22,11 @@ HearthomeCity_Flat1_F2_EventScript_PtNpc2::
 	end
 
 HearthomeCity_Flat1_F2_Text_PtNpc2_0::
-	.string "Hearthome is a kid-friendly city, they\n"
-	.string "say, but I disagree.\p"
-	.string "Hearthome is friendly to kids,\n"
-	.string "grown-ups, and Pokémon too.$"
+	.string "Dicen que Ciudad Corazón es ideal\n"
+	.string "para los niños, pero no estoy de\l"
+	.string "acuerdo.\p"
+	.string "Es ideal para niños, adultos y\n"
+	.string "también para los Pokémon.$"
 
 HearthomeCity_Flat1_F2_EventScript_PtNpc3::
 	lock
@@ -35,10 +36,10 @@ HearthomeCity_Flat1_F2_EventScript_PtNpc3::
 	end
 
 HearthomeCity_Flat1_F2_Text_PtNpc3_0::
-	.string "All my grandchildren are clamoring for\n"
-	.string "Pokémon of their own.\p"
-	.string "It may be tricky to manage it, but it\n"
-	.string "will brighten up the mood more.$"
+	.string "Todos mis nietos piden a gritos\n"
+	.string "tener su propio Pokémon.\p"
+	.string "Puede que cueste organizarlo, pero\n"
+	.string "alegrará mucho el ambiente.$"
 
 HearthomeCity_Flat1_F2_EventScript_PtNpc4::
 	lock
@@ -48,7 +49,7 @@ HearthomeCity_Flat1_F2_EventScript_PtNpc4::
 	end
 
 HearthomeCity_Flat1_F2_Text_PtNpc4_0::
-	.string "Oh, no, there are no stairs in this\n"
-	.string "house. It's easier that way.\p"
-	.string "The lack of stairs makes it easy for\n"
-	.string "the little Pokémon to get about.$"
+	.string "Ah, en esta casa no hay escaleras.\n"
+	.string "Así resulta más cómodo.\p"
+	.string "Al no haber escaleras, los Pokémon\n"
+	.string "pequeños pueden moverse mejor.$"

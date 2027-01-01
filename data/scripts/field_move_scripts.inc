@@ -44,16 +44,16 @@ EventScript_CancelCut::
 	end
 
 Text_WantToCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!\p"
-	.string "Would you like to CUT it?$"
+	.string "¡Parece que este árbol se puede\n"
+	.string "CORTAR!\p"
+	.string "¿Quieres usar CORTE?$"
 
 Text_MonUsedFieldMove:
-	.string "{STR_VAR_1} used {STR_VAR_2}!$"
+	.string "¡{STR_VAR_1} usó {STR_VAR_2}!$"
 
 Text_CantCut:
-	.string "This tree looks like it can be\n"
-	.string "CUT down!$"
+	.string "¡Parece que este árbol se puede\n"
+	.string "CORTAR!$"
 
 @ Use rock smash from party menu
 EventScript_UseRockSmash::
@@ -229,12 +229,12 @@ EventScript_CancelSmash::
 	end
 
 Text_WantToSmash:
-	.string "This rock appears to be breakable.\n"
-	.string "Would you like to use ROCK SMASH?$"
+	.string "Esta roca parece que se puede\n"
+	.string "romper. ¿Quieres usar GOLPE ROCA?$"
 
 Text_CantSmash:
-	.string "It's a rugged rock, but a Pokémon\n"
-	.string "may be able to smash it.$"
+	.string "Es una roca muy dura, pero un\n"
+	.string "Pokémon podría romperla.$"
 
 EventScript_StrengthBoulder::
 	lockall
@@ -279,22 +279,22 @@ EventScript_CancelStrength::
 	end
 
 Text_WantToStrength:
-	.string "It's a big boulder, but a Pokémon\n"
-	.string "may be able to push it aside.\p"
-	.string "Would you like to use STRENGTH?$"
+	.string "Es una roca enorme, pero un\n"
+	.string "Pokémon podría apartarla.\p"
+	.string "¿Quieres usar FUERZA?$"
 
 Text_MonUsedStrength:
-	.string "{STR_VAR_1} used STRENGTH!\p"
-	.string "{STR_VAR_1}'s STRENGTH made it\n"
-	.string "possible to move boulders around!$"
+	.string "¡{STR_VAR_1} usó FUERZA!\p"
+	.string "¡Gracias a la FUERZA de {STR_VAR_1},\n"
+	.string "ahora se pueden mover las rocas!$"
 
 Text_CantStrength:
-	.string "It's a big boulder, but a Pokémon\n"
-	.string "may be able to push it aside.$"
+	.string "Es una roca enorme, pero un\n"
+	.string "Pokémon podría apartarla.$"
 
 Text_StrengthActivated:
-	.string "STRENGTH made it possible to move\n"
-	.string "boulders around.$"
+	.string "FUERZA permite ahora mover\n"
+	.string "las rocas de un lado a otro.$"
 
 EventScript_UseWaterfall::
 	lockall
@@ -321,15 +321,15 @@ EventScript_EndWaterfall::
 	end
 
 Text_CantWaterfall:
-	.string "A wall of water is crashing down with\n"
-	.string "a mighty roar.$"
+	.string "Un muro de agua cae con un\n"
+	.string "estruendo tremendo.$"
 
 Text_WantToWaterfall:
-	.string "It's a large waterfall.\n"
-	.string "Would you like to use WATERFALL?$"
+	.string "Es una gran cascada.\n"
+	.string "¿Quieres usar CASCADA?$"
 
 Text_MonUsedWaterfall:
-	.string "{STR_VAR_1} used WATERFALL.$"
+	.string "{STR_VAR_1} usó CASCADA.$"
 
 EventScript_UseDive::
 	lockall
@@ -415,30 +415,30 @@ EventScript_UseCutGrass::
 	goto EventScript_CutGrassCommon
 
 Text_CantDive:
-	.string "The sea is deep here. A Pokémon\n"
-	.string "may be able to go underwater.$"
+	.string "Aquí el mar es profundo. Un Pokémon\n"
+	.string "podría sumergirse bajo el agua.$"
 
 Text_WantToDive:
-	.string "The sea is deep here.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Aquí el mar es profundo.\n"
+	.string "¿Quieres usar BUCEO?$"
 
 Text_MonUsedDive:
-	.string "{STR_VAR_1} used DIVE.$"
+	.string "{STR_VAR_1} usó BUCEO.$"
 
 Text_CantSurface:
-	.string "Light is filtering down from above.\n"
-	.string "A Pokémon may be able to surface.$"
+	.string "Se filtra la luz desde arriba.\n"
+	.string "Un Pokémon podría salir a flote.$"
 
 Text_WantToSurface:
-	.string "Light is filtering down from above.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Se filtra la luz desde arriba.\n"
+	.string "¿Quieres usar BUCEO?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN
 	end
 
 Text_FailSweetScent:
-	.string "Looks like there's nothing here…$"
+	.string "Parece que no hay nada aquí…$"
 
 EventScript_UseDefog::
 	lockall
@@ -480,12 +480,12 @@ EventScript_EndRockClimb::
 	end
 
 Text_WantToRockClimb:
-	.string "The cliff is steep.\n"
-	.string "Would you like to use Rock Climb?$"
+	.string "El barranco es muy empinado.\n"
+	.string "¿Quieres usar Treparrocas?$"
 
 Text_MonUsedRockClimb:
-	.string "{STR_VAR_1} used Rock Climb!$"
+	.string "¡{STR_VAR_1} usó Treparrocas!$"
 
 Text_CantRockClimb:
-	.string "The cliff is steep.\n"
-	.string "A Pokémon may be able to climb it.$"
+	.string "El barranco es muy empinado.\n"
+	.string "Un Pokémon podría escalarlo.$"

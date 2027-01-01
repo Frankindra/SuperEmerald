@@ -36,19 +36,21 @@ ThreeIsland_Mart_EventScript_Youngster::
 	end
 
 ThreeIsland_Mart_Text_TrueThatCeldadonDeptStoreBigger::
-	.string "Is it true?\p"
-	.string "Celadon Dept. Store is several\n"
-	.string "times bigger than this shop?$"
+	.string "¿Es verdad?\p"
+	.string "¿El Centro Comercial de Ciudad\n"
+	.string "Azulona es varias veces más grande\l"
+	.string "que esta tienda?$"
 
 ThreeIsland_Mart_Text_PeopleHealWithBerriesFromForest::
-	.string "I sometimes buy medicine here.\p"
-	.string "But a lot of people heal Pokémon\n"
-	.string "with berries from Berry Forest.\p"
-	.string "After all, berries are free and\n"
-	.string "they never run out.$"
+	.string "A veces compro medicinas aquí.\p"
+	.string "Pero mucha gente cura a sus\n"
+	.string "Pokémon con bayas del Bosque Baya.\p"
+	.string "Al fin y al cabo, son gratis y\n"
+	.string "nunca se acaban.$"
 
 ThreeIsland_Mart_Text_BikersWereAboutToTrashMart::
-	.string "Those BIKERS nearly trashed this\n"
-	.string "Pokémon MART when they first came.\p"
-	.string "Am I glad they've calmed down!$"
+	.string "Esos MOTORISTAS casi destrozan la\n"
+	.string "TIENDA Pokémon cuando llegaron.\p"
+	.string "¡Cuánto me alegro de que se hayan\n"
+	.string "calmado!$"
 

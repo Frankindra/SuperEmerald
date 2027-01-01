@@ -30,16 +30,16 @@ SilphCo_9F_EventScript_FloorSign::
 	end
 
 SilphCo_9F_Text_YouShouldTakeQuickNap::
-	.string "You look tired.\n"
-	.string "You should take a quick nap.$"
+	.string "Tienes mala cara.\n"
+	.string "Deberías echar una cabezadita.$"
 
 SilphCo_9F_Text_DontGiveUp::
-	.string "Don't give up!$"
+	.string "¡No te rindas!$"
 
 SilphCo_9F_Text_StaffRestArea::
-	.string "This is the staff rest area.$"
+	.string "Esta es la zona de descanso.$"
 
 SilphCo_9F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "9F$"
+	.string "Sede Central de Silph S. A.\n"
+	.string "Planta 9$"
 

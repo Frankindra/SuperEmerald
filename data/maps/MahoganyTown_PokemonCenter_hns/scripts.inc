@@ -13,36 +13,36 @@ MahoganyTown_PokemonCenter_EventScript_Hiker::
 	end
 
 MahoganyTown_PokemonCenter_Text_PokefanM::
-    .string "What's this? Team Rocket has come\n"
-    .string "back?\p"
-    .string "I saw some men in black at LAKE OF\n"
-    .string "RAGE…$"
+	.string "¿Qué es esto? ¿Que ha vuelto el\n"
+	.string "Team Rocket?\p"
+	.string "Vi a unos hombres de negro en el\n"
+	.string "LAGO DE LA FURIA…$"
 
 MahoganyTown_PokemonCenter_EventScript_Boy::
 	msgbox MahoganyTown_PokemonCenter_Text_Youngster, MSGBOX_NPC
 	end
 
 MahoganyTown_PokemonCenter_Text_Youngster::
-    .string "I stop my Pokémon from evolving too\n"
-    .string "early.\p"
-    .string "I make them learn certain moves\n"
-    .string "before I let them evolve.$"
+	.string "Evito que mis Pokémon evolucionen\n"
+	.string "demasiado pronto.\p"
+	.string "Hago que aprendan ciertos ataques\n"
+	.string "antes de dejarles evolucionar.$"
 
 MahoganyTown_PokemonCenter_EventScript_Girl::
 	msgbox MahoganyTown_PokemonCenter_Text_CooltrainerF, MSGBOX_NPC
 	end
 
 MahoganyTown_PokemonCenter_Text_CooltrainerF::
-    .string "Pokémon do become stronger when they\n"
-    .string "evolve,\p"
-    .string "but they also learn moves more\n"
-    .string "slowly.$"
+	.string "Es cierto que los Pokémon se\n"
+	.string "vuelven más fuertes al evolucionar,\p"
+	.string "pero también aprenden movimientos\n"
+	.string "más despacio.$"
 
 SE_MahoganyPC_HikerCalm_Script::
 	msgbox SE_MahoganyPC_HikerCalm_Text, MSGBOX_NPC
 	end
 
 SE_MahoganyPC_HikerCalm_Text::
-	.string "Team Rocket had a hideout right\n"
-	.string "here in Mahogany once.\p"
-	.string "Hard to believe, isn't it?$"
+	.string "El Team Rocket tuvo una guarida\n"
+	.string "aquí mismo, en Caoba.\p"
+	.string "Cuesta creerlo, ¿verdad?$"

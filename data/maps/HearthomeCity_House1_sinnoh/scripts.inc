@@ -22,12 +22,12 @@ HearthomeCity_House1_EventScript_SNBebe::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_T2::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eevee can evolve in many\n"
-	.string "different ways. Which one will it\l"
-	.string "become, I wonder?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tecla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Eevee puede evolucionar de\n"
+	.string "muchas formas distintas. ¿En cuál\l"
+	.string "se convertirá, me pregunto?$"
 
 HearthomeCity_House1_EventScript_SNBebe_Got::
-	.string "{PLAYER} received an Eevee!$"
+	.string "¡{PLAYER} recibió un Eevee!$"
 
 HearthomeCity_House1_EventScript_SNBebe_Full::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_FullT, MSGBOX_DEFAULT
@@ -35,9 +35,9 @@ HearthomeCity_House1_EventScript_SNBebe_Full::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_FullT::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your party is full! You can use my\n"
-	.string "Pokémon Storage System at any\l"
-	.string "Pokémon Center.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tecla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Llevas el equipo lleno!\n"
+	.string "Usa mi Sistema de Almacenamiento\l"
+	.string "en cualquier Centro Pokémon.$"
 
 HearthomeCity_House1_EventScript_SNBebe_No::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_NoT, MSGBOX_DEFAULT
@@ -45,14 +45,14 @@ HearthomeCity_House1_EventScript_SNBebe_No::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_NoT::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… If you change your mind,\n"
-	.string "come back anytime.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tecla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Si cambias de opinión,\n"
+	.string "vuelve cuando quieras.$"
 
 HearthomeCity_House1_EventScript_SNBebe_T1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hi! I'm Bebe. I'm the one who made\n"
-	.string "the Pokémon Storage System!\p"
-	.string "There's a Pokémon here I'd like you to\n"
-	.string "raise. It's an Eevee. Would you like it?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tecla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola! Soy Tecla. ¡Creé el\n"
+	.string "Sistema de Almacenamiento Pokémon!\p"
+	.string "Tengo un Pokémon que me gustaría\n"
+	.string "que criaras: un Eevee. ¿Lo quieres?$"
 
 HearthomeCity_House1_EventScript_SNBebe_After::
 	msgbox HearthomeCity_House1_EventScript_SNBebe_AfterT, MSGBOX_DEFAULT
@@ -60,5 +60,5 @@ HearthomeCity_House1_EventScript_SNBebe_After::
 	end
 
 HearthomeCity_House1_EventScript_SNBebe_AfterT::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Bebe:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} How is that Eevee doing? I hope\n"
-	.string "it's happy with you!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Tecla:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Cómo está ese Eevee?\n"
+	.string "¡Espero que sea feliz contigo!$"

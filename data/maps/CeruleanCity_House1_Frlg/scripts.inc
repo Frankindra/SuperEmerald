@@ -72,74 +72,74 @@ CeruleanCity_House1_EventScript_StopDescribingBadges::
 	end
 
 CeruleanCity_House1_Text_BadgesHaveAmazingSecrets::
-	.string "Only skilled trainers can collect\n"
-	.string "Pokémon badges.\p"
-	.string "I see you have at least one.\p"
-	.string "Those badges have amazing secrets,\n"
-	.string "did you know?$"
+	.string "Solo los Entrenadores hábiles\n"
+	.string "pueden conseguir medallas Pokémon.\p"
+	.string "Veo que ya tienes al menos una.\p"
+	.string "Esas medallas guardan secretos\n"
+	.string "asombrosos, ¿sabías?$"
 
 CeruleanCity_House1_Text_DescribeWhichBadge::
-	.string "Now then…\p"
-	.string "Which of the eight badges should\n"
-	.string "I describe?$"
+	.string "Veamos…\p"
+	.string "¿Cuál de las ocho medallas\n"
+	.string "quieres que te describa?$"
 
 CeruleanCity_House1_Text_ComeVisitAnytime::
-	.string "Come visit me anytime you wish.$"
+	.string "Ven a visitarme cuando quieras.$"
 
 CeruleanCity_House1_Text_AttackStatFlash::
-	.string "The ATTACK stat of all your\n"
-	.string "Pokémon increases a little bit.\p"
-	.string "It also lets you use the move\n"
-	.string "FLASH outside of battle.$"
+	.string "El ATAQUE de todos tus Pokémon\n"
+	.string "aumenta un poco.\p"
+	.string "También te permite usar DESTELLO\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_ObeyLv30Cut::
-	.string "Pokémon up to Lv. 30 will obey\n"
-	.string "you.\p"
-	.string "That includes even outsiders you\n"
-	.string "obtain in trades.\p"
-	.string "Pokémon of higher levels will\n"
-	.string "be unruly in battle, however.\p"
-	.string "It also lets you use the move\n"
-	.string "CUT outside of battle.$"
+	.string "Los Pokémon de hasta el Nv. 30\n"
+	.string "te obedecerán.\p"
+	.string "Eso incluye también a los que\n"
+	.string "obtengas mediante intercambios.\p"
+	.string "Sin embargo, los de nivel superior\n"
+	.string "serán rebeldes en combate.\p"
+	.string "También te permite usar CORTE\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_SpeedStatFly::
-	.string "The SPEED stat of all your\n"
-	.string "Pokémon increases a little bit.\p"
-	.string "It also lets you use the move\n"
-	.string "FLY outside of battle.$"
+	.string "La VELOCIDAD de todos tus Pokémon\n"
+	.string "aumenta un poco.\p"
+	.string "También te permite usar VUELO\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_ObeyLv50Strength::
-	.string "Pokémon up to Lv. 50 will obey\n"
-	.string "you.\p"
-	.string "That includes even outsiders you\n"
-	.string "obtain in trades.\p"
-	.string "Pokémon of higher levels will\n"
-	.string "be unruly in battle, however.\p"
-	.string "It also lets you use the move\n"
-	.string "STRENGTH outside of battle.$"
+	.string "Los Pokémon de hasta el Nv. 50\n"
+	.string "te obedecerán.\p"
+	.string "Eso incluye también a los que\n"
+	.string "obtengas mediante intercambios.\p"
+	.string "Sin embargo, los de nivel superior\n"
+	.string "serán rebeldes en combate.\p"
+	.string "También te permite usar FUERZA\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_DefenseStatSurf::
-	.string "The DEFENSE stat of all your\n"
-	.string "Pokémon increases a little bit.\p"
-	.string "It also lets you use the move\n"
-	.string "SURF outside of battle.$"
+	.string "La DEFENSA de todos tus Pokémon\n"
+	.string "aumenta un poco.\p"
+	.string "También te permite usar SURF\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_ObeyLv70RockSmash::
-	.string "Pokémon up to Lv. 70 will obey\n"
-	.string "you.\p"
-	.string "That includes even outsiders you\n"
-	.string "obtain in trades.\p"
-	.string "Pokémon of higher levels will\n"
-	.string "be unruly in battle, however.\p"
-	.string "It also lets you use the move\n"
-	.string "ROCK SMASH outside of battle.$"
+	.string "Los Pokémon de hasta el Nv. 70\n"
+	.string "te obedecerán.\p"
+	.string "Eso incluye también a los que\n"
+	.string "obtengas mediante intercambios.\p"
+	.string "Sin embargo, los de nivel superior\n"
+	.string "serán rebeldes en combate.\p"
+	.string "También te permite usar GOLPE ROCA\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_SpStatsWaterfall::
-	.string "The SP. ATK and SP. DEF stats of\n"
-	.string "all your Pokémon rise a little bit.\p"
-	.string "It also lets you use the move\n"
-	.string "WATERFALL outside of battle.$"
+	.string "El AT. ESP. y la DEF. ESP. de\n"
+	.string "todos tus Pokémon suben un poco.\p"
+	.string "También te permite usar CASCADA\n"
+	.string "fuera de combate.$"
 
 CeruleanCity_House1_Text_AllMonsWillObeyYou::
-	.string "All Pokémon will obey you!$"
+	.string "¡Todos los Pokémon te obedecerán!$"
 

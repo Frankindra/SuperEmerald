@@ -11,10 +11,10 @@ AzaleaTown_EventScript_Gramps::
 	end
 
 AzaleaTown_Text_GrampsBefore::
-	.string "The Slowpoke have disappeared\n"
-	.string "from town…\p"
-	.string "I heard their TAILS are being\n"
-	.string "sold somewhere.$"
+	.string "Los Slowpoke han desaparecido\n"
+	.string "del pueblo…\p"
+	.string "He oído que están vendiendo sus\n"
+	.string "COLAS en alguna parte.$"
 
 AzaleaTown_EventScript_Gramps2::
 	msgbox AzaleaTown_Text_GrampsAfter, MSGBOX_DEFAULT
@@ -23,9 +23,9 @@ AzaleaTown_EventScript_Gramps2::
 	end
 
 AzaleaTown_Text_GrampsAfter::
-	.string "The Slowpoke have returned.\p"
-	.string "Knowing them, they could've just\n"
-	.string "been goofing off somewhere.$"
+	.string "Los Slowpoke han vuelto.\p"
+	.string "Conociéndolos, igual solo estaban\n"
+	.string "haciendo el vago por ahí.$"
 
 AzaleaTown_EventScript_Youngster::
 	lock
@@ -36,12 +36,12 @@ AzaleaTown_EventScript_Youngster::
 	end
 
 AzaleaTown_Text_Youngster::
-	.string "Cut through Azalea and you'll be\n"
-	.string "in Ilex Forest.\p"
-	.string "But these skinny trees make it\n"
-	.string "impossible to get through.\p"
-	.string "The CHARCOAL MAN's Pokémon\n"
-	.string "can CUT down trees.$"
+	.string "Cruza Pueblo Azalea y llegarás\n"
+	.string "al Encinar.\p"
+	.string "Pero estos arbolillos hacen\n"
+	.string "imposible pasar.\p"
+	.string "El Pokémon del CARBONERO puede\n"
+	.string "usar CORTE para talarlos.$"
 
 AzaleaTown_EventScript_Lass::
 	lock
@@ -52,9 +52,9 @@ AzaleaTown_EventScript_Lass::
 	end
 
 AzaleaTown_Text_Teacher::
-	.string "Did you come to get Kurt to make\n"
-	.string "some BALLS?\p"
-	.string "A lot of people do just that.$"
+	.string "¿Has venido para que César te\n"
+	.string "haga unas BALLS?\p"
+	.string "Mucha gente viene a eso.$"
 
 AzaleaTown_EventScript_Slowpoke::
 	lock
@@ -67,8 +67,8 @@ AzaleaTown_EventScript_Slowpoke::
 	end
 
 AzaleaTown_Text_Slowpoke1::
-	.string "Slowpoke:……….\p"
-	.string "……………YAWN?$"
+	.string "Slowpoke: ……….\p"
+	.string "…………… ¿BOSTEZO?$"
 
 AzaleaTown_EventScript_GymSign::
 	lock
@@ -78,11 +78,11 @@ AzaleaTown_EventScript_GymSign::
 	end
 
 AzaleaTown_Text_GymSign::
-	.string "Azalea Town\n"
-	.string "POKéMON GYM\p"
-	.string "Leader: Bugsy\p"
-	.string "The Walking Bug POKéMON\n"
-	.string "Encyclopedia$"
+	.string "Pueblo Azalea\n"
+	.string "GIMNASIO POKéMON\p"
+	.string "Líder: Antón\p"
+	.string "La enciclopedia ambulante\n"
+	.string "de los POKéMON Bicho$"
 
 AzaleaTown_EventScript_KurtSign::
 	lock
@@ -92,7 +92,7 @@ AzaleaTown_EventScript_KurtSign::
 	end
 
 AzaleaTown_Text_KurtsHouseSign::
-	.string "Kurt's HOUSE$"
+	.string "CASA de César$"
 
 AzaleaTown_EventScript_IlexSign::
 	lock
@@ -102,8 +102,8 @@ AzaleaTown_EventScript_IlexSign::
 	end
 
 AzaleaTown_Text_IlexForestSign::
-	.string "Ilex Forest\p"
-	.string "Enter through the gate.$"
+	.string "Encinar\p"
+	.string "Entra por la puerta.$"
 
 AzaleaTown_EventScript_KilnSign::
 	lock
@@ -113,7 +113,7 @@ AzaleaTown_EventScript_KilnSign::
 	end
 
 AzaleaTown_Text_CharcoalKilnSign::
-	.string "CHARCOAL KILN$"
+	.string "CARBONERÍA$"
 
 AzaleaTown_EventScript_WellSign::
 	lock
@@ -123,12 +123,12 @@ AzaleaTown_EventScript_WellSign::
 	end
 
 AzaleaTown_Text_SlowpokeWellSign::
-	.string "Slowpoke Well\p"
-	.string "Also known as the RAINMAKER WELL.\p"
-	.string "Locals believe that a Slowpoke's\n"
-	.string "yawn summons rain.\p"
-	.string "Records show that a Slowpoke's\n"
-	.string "yawn ended a drought 400 years ago.$"
+	.string "Pozo Slowpoke\p"
+	.string "También llamado POZO LLUVIA.\p"
+	.string "Los vecinos creen que el bostezo\n"
+	.string "de un Slowpoke atrae la lluvia.\p"
+	.string "Las crónicas dicen que uno acabó\n"
+	.string "con una sequía hace 400 años.$"
 
 AzaleaTown_EventScript_AzaleaSign::
 	lock
@@ -138,6 +138,6 @@ AzaleaTown_EventScript_AzaleaSign::
 	end
 
 AzaleaTown_Text_Sign::
-	.string "Azalea Town\n"
-	.string "Where People and POKéMON Live in\l"
-	.string "Happy Harmony.$"
+	.string "Pueblo Azalea\n"
+	.string "Donde personas y POKéMON viven\l"
+	.string "en feliz armonía.$"

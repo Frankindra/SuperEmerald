@@ -45,10 +45,10 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign1::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign1::
-	.string "This is…\p"
-	.string "Where life sparkles… Where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "Donde la vida brilla… Donde\n"
+	.string "la vida se ha apagado…\p"
+	.string "Un lugar donde dos mundos se cruzan…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 	call_if_set FLAG_SE_CORONET_STARTED, SE_Coronet_ReadCave
@@ -56,10 +56,10 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign2::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign2::
-	.string "This is…\p"
-	.string "Where life sparkles… Where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "Donde la vida brilla… Donde\n"
+	.string "la vida se ha apagado…\p"
+	.string "Un lugar donde dos mundos se cruzan…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 	call_if_set FLAG_SE_CORONET_STARTED, SE_Coronet_ReadCave
@@ -67,24 +67,24 @@ TurnbackCave_GiratinaRoom_EventScript_PtSign3::
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign3::
-	.string "This is…\p"
-	.string "Where life sparkles… Where\n"
-	.string "life has faded…\p"
-	.string "A place where two worlds overlap…$"
+	.string "Este es…\p"
+	.string "Donde la vida brilla… Donde\n"
+	.string "la vida se ha apagado…\p"
+	.string "Un lugar donde dos mundos se cruzan…$"
 
 TurnbackCave_GiratinaRoom_EventScript_PtSign4::
 	msgbox TurnbackCave_GiratinaRoom_Text_PtSign4, MSGBOX_SIGN
 	end
 
 TurnbackCave_GiratinaRoom_Text_PtSign4::
-	.string "This sealed portal once led to\n"
-	.string "the Distortion World.\p"
-	.string "The Griseous Orb boosts Giratina's\n"
-	.string "power. Its form stays the same.\p"
-	.string "To see its Origin Forme, have\n"
-	.string "Giratina hold the Griseous Core.\p"
-	.string "The seventeen Plates reveal the Core\n"
-	.string "at the Hall of Origin.$"
+	.string "Este portal sellado conducía antes\n"
+	.string "al Mundo Distorsión.\p"
+	.string "La Griseosfera potencia a Giratina.\n"
+	.string "Su forma sigue siendo la misma.\p"
+	.string "Para ver su Forma Origen, dale a\n"
+	.string "Giratina la Gran Griseosfera.\p"
+	.string "Las diecisiete Tablas la revelan\n"
+	.string "en la Sala del Origen.$"
 
 
 SE_Coronet_ReadCave:
@@ -96,7 +96,7 @@ SE_Coronet_ReadCave:
 	return
 
 SE_Coronet_Text_CaveNote:
-	.string "The third mark lies on the far side.\p"
-	.string "When the two powers are pulled apart,\n"
-	.string "the other side draws closer.\p"
-	.string "{PLAYER} copied the inscription.$"
+	.string "La tercera marca está al otro lado.\p"
+	.string "Al separar los dos poderes,\n"
+	.string "el otro lado se acerca.\p"
+	.string "{PLAYER} copió la inscripción.$"

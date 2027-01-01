@@ -11,7 +11,7 @@ CliffEdgeCave_EventScript_BaldMan::
 	end
 
 CliffEdgeCave_Text_Baldman::
-	.string "The ladders lead to different\n"
-	.string "parts of Route 47.\p"
-	.string "Try the other ladder if you're\n"
-	.string "looking for a way down to the sea.$"
+	.string "Las escaleras llevan a distintas\n"
+	.string "zonas de la Ruta 47.\p"
+	.string "Prueba la otra escalera si buscas\n"
+	.string "un camino para bajar al mar.$"

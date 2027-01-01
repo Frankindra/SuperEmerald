@@ -7,11 +7,11 @@ PokmonLeague_EventScript_PtSign1::
 	end
 
 PokmonLeague_Text_PtSign1::
-	.string "Victory Road Ahead$"
+	.string "Hacia la Calle Victoria$"
 
 PokmonLeague_EventScript_PtSign2::
 	msgbox PokmonLeague_Text_PtSign2, MSGBOX_SIGN
 	end
 
 PokmonLeague_Text_PtSign2::
-	.string "Pokémon League Ahead$"
+	.string "Hacia la Liga Pokémon$"

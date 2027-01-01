@@ -42,8 +42,8 @@ BugContest_EventScript_ConfirmNoSubmission::
 	end
 
 BugContest_Text_ConfirmNoSubmission:
-	.string "Leave without keeping a Pokémon\n"
-	.string "from this contest?$"
+	.string "¿Salir sin quedarte ningún Pokémon\n"
+	.string "de este concurso?$"
 
 BugContest_EventScript_WrongChoiceMon::
 	msgbox BugContest_Text_WrongChoiceMon, MSGBOX_DEFAULT
@@ -155,88 +155,91 @@ BugContest_EventScript_SideEnd::
 	end
 
 BugContest_Text_Judging0::
-	.string "The contest has now concluded.\n"
-	.string "Please pick the Pokémon you would\l"
-	.string "like to keep and have judged.$"
+	.string "El concurso ha terminado.\n"
+	.string "Elige el Pokémon que quieres\l"
+	.string "quedarte y que sea evaluado.$"
 
 BugContest_Text_Judging1::
-	.string "We will now judge the Pokémon\n"
-	.string "you've caught.\p"
+	.string "Ahora evaluaremos los Pokémon\n"
+	.string "que habéis atrapado.\p"
 	.string "……………….\n"
 	.string "……………….\p"
-	.string "We have chosen the winners! Are\n"
-	.string "ready for this?$"
+	.string "¡Ya tenemos a los ganadores!\n"
+	.string "¿Todo listo?$"
 
 BugContest_Text_WrongChoiceMon:
-	.string "Please pick the Pokémon you would\n"
-	.string "like to keep and have judged.$"
+	.string "Elige el Pokémon que quieres\n"
+	.string "quedarte y que sea evaluado.$"
 
 BugContest_Text_DidntCatch:
-	.string "Oh no! You didn't catch a Pokémon.\n"
-	.string "You've forfeited the competition.\p"
-	.string "Your party will now be returned.$"
+	.string "¡Oh, no! No has atrapado ninguno.\n"
+	.string "Has quedado descalificado.\p"
+	.string "Ahora te devolvemos tu equipo.$"
 
 BugContest_Text_TimesUp:
-	.string "Ding-dong! Time's up!$"
+	.string "¡Din, don! ¡Se acabó el tiempo!$"
 
 BugContest_Text_WhiteOut:
-	.string "{PLAYER} is out of useable Pokémon.\n"
-	.string "{PLAYER} forfeited the contest.$"
+	.string "{PLAYER} no tiene Pokémon útiles.\n"
+	.string "{PLAYER} abandona el concurso.$"
 
 BugContest_Text_First1:
-	.string "Placing third is the COOLTRAINER\n"
-	.string "Belinda, who caught a wriggling\l"
-	.string "Butterfree!$"
+	.string "En tercer lugar, la ENTRENADORA\n"
+	.string "GUAY Belinda, ¡que atrapó un\l"
+	.string "Butterfree muy inquieto!$"
 BugContest_Text_First2:
-	.string "Placing second is the BUGCATCHER\n"
-	.string "Shaun, who caught a writhing\l"
-	.string "Pinsir!$"
+	.string "En segundo lugar, el CAZABICHOS\n"
+	.string "Shaun, ¡que atrapó un Pinsir\l"
+	.string "muy revoltoso!$"
 BugContest_Text_First3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is…\p"
-	.string "{PLAYER}, who caught a whopping\n"
-	.string "{STR_VAR_1}!$"
+	.string "El ganador de este Concurso\n"
+	.string "de Captura de Bichos es…\p"
+	.string "¡{PLAYER}, que atrapó un\n"
+	.string "enorme {STR_VAR_1}!$"
 
 BugContest_Text_Second1:
-	.string "Placing third is the COOLTRAINER\n"
-	.string "Belinda, who caught a wriggling\l"
-	.string "Butterfree!$"
+	.string "En tercer lugar, la ENTRENADORA\n"
+	.string "GUAY Belinda, ¡que atrapó un\l"
+	.string "Butterfree muy inquieto!$"
 BugContest_Text_Second2:
-	.string "Placing second is {PLAYER}, who\n"
-	.string "caught a writhing {STR_VAR_1}!$"
+	.string "En segundo lugar, ¡{PLAYER}, que\n"
+	.string "atrapó un {STR_VAR_1}\l"
+	.string "muy revoltoso!$"
 BugContest_Text_Second3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is…\p"
-	.string "BUGCATCHER Shaun, who caught a\n"
-	.string "whopping Pinsir!$"
+	.string "El ganador de este Concurso\n"
+	.string "de Captura de Bichos es…\p"
+	.string "¡El CAZABICHOS Shaun, que\n"
+	.string "atrapó un enorme Pinsir!$"
 
 BugContest_Text_Third1:
-	.string "Placing third is {PLAYER}, who\n"
-	.string "caught a wriggling {STR_VAR_1}!$"
+	.string "En tercer lugar, ¡{PLAYER}, que\n"
+	.string "atrapó un {STR_VAR_1}\l"
+	.string "muy inquieto!$"
 BugContest_Text_Third2:
-	.string "Placing second is the COOLTRAINER\n"
-	.string "Belinda, who caught a writhing\l"
-	.string "Butterfree!$"
+	.string "En segundo lugar, la ENTRENADORA\n"
+	.string "GUAY Belinda, ¡que atrapó un\l"
+	.string "Butterfree muy revoltoso!$"
 BugContest_Text_Third3:
-	.string "This Bug-Catching Contest Winner\n"
-	.string "is…\p"
-	.string "BUGCATCHER Shaun, who caught a\n"
-	.string "whopping Pinsir!$"
+	.string "El ganador de este Concurso\n"
+	.string "de Captura de Bichos es…\p"
+	.string "¡El CAZABICHOS Shaun, que\n"
+	.string "atrapó un enorme Pinsir!$"
 
 BugContest_Text_TakePartInFuture:
-	.string "Thank you for participating!\n"
-	.string "We hope you'll take part in the\l"
-	.string "future.$"
+	.string "¡Gracias por participar!\n"
+	.string "Esperamos volver a verte en\l"
+	.string "el próximo concurso.$"
 
 BugContest_Text_TransferAndReturn:
-	.string "Your chosen BUG Pokémon will now\n"
-	.string "be sent to the PC and your party\l"
-	.string "will be returned to you.$"
+	.string "El Pokémon BICHO elegido se\n"
+	.string "enviará al PC y te devolveremos\l"
+	.string "tu equipo.$"
 
 BugContest_Text_TransferToParty:
-	.string "Your PC is full, so your catch will\n"
-	.string "join the rest of your party.$"
+	.string "Tu PC está lleno, así que tu\n"
+	.string "captura se unirá a tu equipo.$"
 
 BugContest_Text_NoRoomForCatch:
-	.string "Your PC and party are full, so we\n"
-	.string "can't send you the Pokémon you caught.$"
+	.string "Tu PC y tu equipo están llenos,\n"
+	.string "así que no podemos enviarte\l"
+	.string "el Pokémon que atrapaste.$"

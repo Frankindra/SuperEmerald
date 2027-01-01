@@ -7,17 +7,16 @@ OreburghMine_B1F_EventScript_PtNpc1::
 	end
 
 OreburghMine_B1F_Text_PtNpc1::
-	.string "Everyone that works in the coal mine\n"
-	.string "keeps their own Pokémon with them.\p"
-	.string "You may be challenged to battles!\n"
-	.string "Hahaha!$"
+	.string "Todos los que trabajan en la mina\n"
+	.string "llevan a sus Pokémon encima.\p"
+	.string "¡Puede que te reten a combatir!\n"
+	.string "¡Jajaja!$"
 
 OreburghMine_B1F_EventScript_PtNpc2::
 	msgbox OreburghMine_B1F_Text_PtNpc2, MSGBOX_NPC
 	end
 
 OreburghMine_B1F_Text_PtNpc2::
-	.string "I found what I thought were some\n"
-	.string "rocks, then they started moving!\p"
-	.string "They were Pokémon that looked just\n"
-	.string "like rocks!$"
+	.string "Encontré lo que creía que eran\n"
+	.string "rocas, ¡y empezaron a moverse!\p"
+	.string "¡Eran Pokémon idénticos a piedras!$"

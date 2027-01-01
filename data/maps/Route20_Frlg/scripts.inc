@@ -32,122 +32,123 @@ Route20_EventScript_SeafoamIslandsSign::
 	end
 
 Route20_Text_BarryIntro::
-	.string "The water is shallow here.\n"
-	.string "There are many people swimming.$"
+	.string "Aquí el agua no cubre mucho.\n"
+	.string "Hay mucha gente nadando.$"
 
 Route20_Text_BarryDefeat::
-	.string "Splash!$"
+	.string "¡Chof!$"
 
 Route20_Text_BarryPostBattle::
-	.string "I wish I could ride my Pokémon.\n"
-	.string "I bet you're not tired.$"
+	.string "Ojalá pudiera montar en mi Pokémon.\n"
+	.string "Seguro que no estás cansado.$"
 
 Route20_Text_ShirleyIntro::
-	.string "Seafoam is a quiet getaway.\n"
-	.string "I'm vacationing here.$"
+	.string "Islas Espuma es un remanso de paz.\n"
+	.string "Estoy aquí de vacaciones.$"
 
 Route20_Text_ShirleyDefeat::
-	.string "Quit it!$"
+	.string "¡Para ya!$"
 
 Route20_Text_ShirleyPostBattle::
-	.string "There's a huge cavern underneath\n"
-	.string "this island.$"
+	.string "Hay una caverna enorme debajo\n"
+	.string "de esta isla.$"
 
 Route20_Text_TiffanyIntro::
-	.string "I love floating with the fishes\n"
-	.string "here among the waves.$"
+	.string "Me encanta flotar entre las olas\n"
+	.string "junto a los peces.$"
 
 Route20_Text_TiffanyDefeat::
-	.string "Yowch!$"
+	.string "¡Ayayay!$"
 
 Route20_Text_TiffanyPostBattle::
-	.string "Want to float with me?$"
+	.string "¿Quieres flotar conmigo?$"
 
 Route20_Text_IreneIntro::
-	.string "Are you on vacation, too?$"
+	.string "¿Tú también estás de vacaciones?$"
 
 Route20_Text_IreneDefeat::
-	.string "No mercy at all!$"
+	.string "¡Qué poca compasión!$"
 
 Route20_Text_IrenePostBattle::
-	.string "Seafoam used to be a single island\n"
-	.string "in the distant past.$"
+	.string "Hace mucho tiempo, Islas Espuma\n"
+	.string "era una sola isla.$"
 
 Route20_Text_DeanIntro::
-	.string "Check out my buff physique!$"
+	.string "¡Fíjate qué cuerpazo tengo!$"
 
 Route20_Text_DeanDefeat::
-	.string "Wimpy!$"
+	.string "¡Flojo!$"
 
 Route20_Text_DeanPostBattle::
-	.string "I should've been buffing up my\n"
-	.string "Pokémon, not me!$"
+	.string "¡Debería haber entrenado a mis\n"
+	.string "Pokémon y no a mí mismo!$"
 
 Route20_Text_DarrinIntro::
-	.string "Why are you riding a Pokémon?\n"
-	.string "Can't you swim?$"
+	.string "¿Por qué vas sobre un Pokémon?\n"
+	.string "¿Es que no sabes nadar?$"
 
 Route20_Text_DarrinDefeat::
-	.string "Ouch!\n"
-	.string "Torpedoed!$"
+	.string "¡Ay!\n"
+	.string "¡Me has torpedeado!$"
 
 Route20_Text_DarrinPostBattle::
-	.string "Riding a Pokémon sure looks fun!$"
+	.string "¡Ir sobre un Pokémon parece\n"
+	.string "divertido!$"
 
 Route20_Text_RogerIntro::
-	.string "I rode my bird Pokémon here.$"
+	.string "Vine volando en mi Pokémon pájaro.$"
 
 Route20_Text_RogerDefeat::
-	.string "Oh, no!\n"
-	.string "Now what am I to do?$"
+	.string "¡Oh, no!\n"
+	.string "¿Y ahora qué hago?$"
 
 Route20_Text_RogerPostBattle::
-	.string "My birds are exhausted.\n"
-	.string "They can't FLY me back!$"
+	.string "Mis pájaros están agotados.\n"
+	.string "¡No pueden usar VUELO para volver!$"
 
 Route20_Text_NoraIntro::
-	.string "My boyfriend gave me big pearls.$"
+	.string "Mi novio me regaló perlas enormes.$"
 
 Route20_Text_NoraDefeat::
-	.string "Oh, no!\n"
-	.string "My pearls were in them!$"
+	.string "¡Oh, no!\n"
+	.string "¡Mis perlas estaban dentro!$"
 
 Route20_Text_NoraPostBattle::
-	.string "Will my pearls grow bigger inside\n"
-	.string "Cloyster?$"
+	.string "¿Crecerán más mis perlas dentro\n"
+	.string "de Cloyster?$"
 
 Route20_Text_MissyIntro::
-	.string "I swam here from Cinnabar Island.\n"
-	.string "It wasn't easy, I tell you.$"
+	.string "He nadado desde Isla Canela.\n"
+	.string "¡Te aseguro que no ha sido fácil!$"
 
 Route20_Text_MissyDefeat::
-	.string "I'm so disappointed!$"
+	.string "¡Qué decepción!$"
 
 Route20_Text_MissyPostBattle::
-	.string "The old mansion on Cinnabar was\n"
-	.string "rebuilt as a hotel.\p"
-	.string "Strong Trainers battle on its\n"
-	.string "terraces. I want to stay there!$"
+	.string "La vieja mansión de Isla Canela\n"
+	.string "se reconstruyó como hotel.\p"
+	.string "En sus terrazas luchan grandes\n"
+	.string "Entrenadores. ¡Quiero alojarme!$"
 
 Route20_Text_MelissaIntro::
-	.string "Cinnabar, in the west, has a LAB\n"
-	.string "for Pokémon.\p"
-	.string "My daddy works there.$"
+	.string "En Isla Canela, al oeste, hay un\n"
+	.string "LABORATORIO Pokémon.\p"
+	.string "Mi papá trabaja allí.$"
 
 Route20_Text_MelissaDefeat::
-	.string "Wait!\n"
-	.string "You're supposed to wait!$"
+	.string "¡Espera!\n"
+	.string "¡Tenías que esperar!$"
 
 Route20_Text_MelissaPostBattle::
-	.string "Cinnabar is a volcanic island.\p"
-	.string "I heard it rose out of the sea\n"
-	.string "when a volcano erupted.$"
+	.string "Isla Canela es una isla volcánica.\p"
+	.string "Oí que emergió del mar cuando\n"
+	.string "erupcionó un volcán.$"
 
 Route20_Text_SeafoamIslands::
-	.string "Seafoam Islands$"
+	.string "Islas Espuma$"
 
 Route20_Text_MistyTrainsHere::
-	.string "Strong trainers and WATER Pokémon\n"
-	.string "are common sights in these parts.\p"
-	.string "They say that Misty of the\n"
-	.string "Cerulean Gym trains here.$"
+	.string "Por aquí abundan Entrenadores\n"
+	.string "fuertes y Pokémon de tipo AGUA.\p"
+	.string "Dicen que Misty, del Gimnasio\n"
+	.string "Celeste, entrena aquí.$"

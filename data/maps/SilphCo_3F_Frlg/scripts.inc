@@ -25,15 +25,15 @@ SilphCo_3F_EventScript_FloorSign::
 	end
 
 SilphCo_3F_Text_WhatAmIToDo::
-	.string "I work for Silph Co.\n"
-	.string "What am I to do?$"
+	.string "Trabajo en Silph S.A.\n"
+	.string "¿Qué puedo hacer ahora?$"
 
 SilphCo_3F_Text_SilphBackInBusiness::
-	.string "Silph is back in business.\p"
-	.string "These warp panels still confuse\n"
-	.string "me.$"
+	.string "Silph vuelve a estar en marcha.\p"
+	.string "Estas baldosas de teletransporte\n"
+	.string "me siguen liando.$"
 
 SilphCo_3F_Text_FloorSign::
-	.string "Silph Co. Head Office\n"
-	.string "3F$"
+	.string "Sede Central de Silph S.A.\n"
+	.string "Planta 3$"
 

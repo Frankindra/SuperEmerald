@@ -540,51 +540,53 @@ LilycoveCity_Harbor_Movement_SailorBoardWithBrineyEast:
 	step_end
 
 LilycoveCity_Harbor_Text_FerryUnavailable:
-	.string "I beg your pardon?\n"
-	.string "You're looking for a ship?\p"
-	.string "I'm sorry, the ferry service isn't\n"
-	.string "available at present…$"
+	.string "¿Cómo dice?\n"
+	.string "¿Busca usted un barco?\p"
+	.string "Lo siento, el servicio de ferry no\n"
+	.string "está disponible por el momento…$"
 
 LilycoveCity_Harbor_Text_MayISeeYourTicket:
-	.string "Hello, are you here for the ferry?\n"
-	.string "May I see your TICKET?$"
+	.string "Hola, ¿viene a coger el ferry?\n"
+	.string "¿Me enseña su TICKET, por favor?$"
 
 LilycoveCity_Harbor_Text_NoTicket:
-	.string "{PLAYER} doesn't have the TICKET…\p"
-	.string "I'm terribly sorry.\p"
-	.string "You must have a TICKET to board\n"
-	.string "the ferry.$"
+	.string "{PLAYER} no tiene el TICKET…\p"
+	.string "Lo siento muchísimo.\p"
+	.string "Necesita un TICKET para subir\n"
+	.string "al ferry.$"
 
 LilycoveCity_Harbor_Text_FlashTicketWhereTo:
-	.string "{PLAYER} flashed the TICKET.\p"
-	.string "Perfect! That's all you need!\p"
-	.string "And where would you like to go?$"
+	.string "{PLAYER} enseñó el TICKET.\p"
+	.string "¡Perfecto! ¡No necesitas nada más!\p"
+	.string "¿Y adónde te gustaría ir?$"
 
 LilycoveCity_Harbor_Text_SailAnotherTime:
-	.string "Please sail with us another time!$"
+	.string "¡Vuelve a navegar con nosotros\n"
+	.string "en otra ocasión!$"
 
 LilycoveCity_Harbor_Text_SlateportItIs:
-	.string "Slateport City it is, then!$"
+	.string "¡A Ciudad Portual, pues!$"
 
 LilycoveCity_Harbor_Text_BattleFrontierItIs:
-	.string "Battle Frontier it is, then!$"
+	.string "¡Al Frente de Batalla, pues!$"
 
 LilycoveCity_Harbor_Text_PleaseBoard:
-	.string "Please board the ferry and wait for\n"
-	.string "departure.$"
+	.string "Sube a bordo del ferry y espera\n"
+	.string "a que zarpemos.$"
 
 LilycoveCity_Harbor_Text_WhereWouldYouLikeToGo:
-	.string "Then, where would you like to go?$"
+	.string "Entonces, ¿adónde te gustaría ir?$"
 
 LilycoveCity_Harbor_Text_SailorFerryUnavailable:
-	.string "Until they finish making the ferry,\n"
-	.string "we sailors have nothing to do…\p"
-	.string "I wish they'd get a move on, the folks\n"
-	.string "at the SHIPYARD in Slateport.$"
+	.string "Hasta que terminen el ferry,\n"
+	.string "los marineros no tenemos nada\l"
+	.string "que hacer…\p"
+	.string "Ojalá se den prisa los del\n"
+	.string "ASTILLERO de Ciudad Portual.$"
 
 LilycoveCity_Harbor_Text_SailorFerryAvailable:
-	.string "The ferry S.S. Tidal is finally in\n"
-	.string "operation.\p"
-	.string "The folks at the SHIPYARD in Slateport\n"
-	.string "must've worked extra hard.\p"
-	.string "Well, it's my turn to get busy now!$"
+	.string "Por fin está operativo el ferry\n"
+	.string "S.S. Marea.\p"
+	.string "Los del ASTILLERO de Ciudad\n"
+	.string "Portual debieron trabajar duro.\p"
+	.string "¡Bueno, ahora me toca a mí!$"

@@ -7,24 +7,24 @@ EternaCity_Flat1_F2_EventScript_PtNpc1::
 	end
 
 EternaCity_Flat1_F2_Text_PtNpc1::
-	.string "My grandmother knows all the old\n"
-	.string "legends of Sinnoh.$"
+	.string "Mi abuela se sabe todas las\n"
+	.string "antiguas leyendas de Sinnoh.$"
 
 EternaCity_Flat1_F2_EventScript_PtNpc2::
 	msgbox EternaCity_Flat1_F2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_Flat1_F2_Text_PtNpc2::
-	.string "Gardenia, our gym leader, goes out to\n"
-	.string "Eterna Forest every so often.\p"
-	.string "I always wonder what she does there.$"
+	.string "Gardenia, nuestra Líder de Gimnasio,\n"
+	.string "sale al Bosque Vetusto a menudo.\p"
+	.string "Siempre me pregunto qué hará allí.$"
 
 EternaCity_Flat1_F2_EventScript_PtNpc3::
 	msgbox EternaCity_Flat1_F2_Text_PtNpc3, MSGBOX_NPC
 	end
 
 EternaCity_Flat1_F2_Text_PtNpc3::
-	.string "The move RECYCLE is to be used during\n"
-	.string "battle.\p"
-	.string "When you use RECYCLE, a Pokémon can\n"
-	.string "use its item once again.$"
+	.string "El movimiento RECICLAJE se usa\n"
+	.string "durante el combate.\p"
+	.string "Al usar RECICLAJE, un Pokémon puede\n"
+	.string "volver a utilizar su objeto.$"

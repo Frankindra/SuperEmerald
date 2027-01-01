@@ -114,37 +114,37 @@ MtMoon_B2F_Movement_MiguelToDomeFossil::
 	step_end
 
 MtMoon_B2F_Text_MiguelIntro::
-	.string "Hey, stop!\p"
-	.string "I found these fossils!\n"
-	.string "They're both mine!$"
+	.string "¡Eh, alto!\p"
+	.string "¡Yo encontré estos fósiles!\n"
+	.string "¡Los dos son míos!$"
 
 MtMoon_B2F_Text_MiguelDefeat::
-	.string "Okay!\n"
-	.string "I'll share!$"
+	.string "¡Vale!\n"
+	.string "¡Compartiremos!$"
 
 MtMoon_B2F_Text_WellEachTakeAFossil::
-	.string "We'll each take a fossil!\n"
-	.string "No being greedy!$"
+	.string "¡Cada uno se lleva un fósil!\n"
+	.string "¡Nada de avaricia!$"
 
 MtMoon_B2F_Text_ThenThisFossilIsMine::
-	.string "All right.\n"
-	.string "Then this fossil is mine!$"
+	.string "De acuerdo.\n"
+	.string "¡Entonces este fósil es mío!$"
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
-	.string "Far away, on Cinnabar Island,\n"
-	.string "there's a Pokémon LAB.\p"
-	.string "They do research on regenerating\n"
-	.string "fossils.$"
+	.string "Muy lejos, en Isla Canela,\n"
+	.string "hay un LABORATORIO Pokémon.\p"
+	.string "Investigan cómo regenerar\n"
+	.string "fósiles.$"
 
 MtMoon_B2F_Text_YouWantDomeFossil::
-	.string "Do you want the DOME FOSSIL?$"
+	.string "¿Quieres el FÓSIL DOMO?$"
 
 MtMoon_B2F_Text_YouWantHelixFossil::
-	.string "Do you want the HELIX FOSSIL?$"
+	.string "¿Quieres el FÓSIL HELIX?$"
 
 MtMoon_B2F_Text_ObtainedHelixFossil::
-	.string "Obtained the HELIX FOSSIL!$"
+	.string "¡Has obtenido el FÓSIL HELIX!$"
 
 MtMoon_B2F_Text_ObtainedDomeFossil::
-	.string "Obtained the DOME FOSSIL!$"
+	.string "¡Has obtenido el FÓSIL DOMO!$"
 

@@ -49,18 +49,19 @@ LilycoveCity_PokemonCenter_1F_EventScript_ManiacBadTeamGone::
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
-	.string "I wonder how many kinds of Pokémon\n"
-	.string "there are in the world.\p"
-	.string "It'd be great to cross seas and\n"
-	.string "trade Pokémon with people far away.$"
+	.string "Me pregunto cuántas especies de\n"
+	.string "Pokémon habrá en el mundo.\p"
+	.string "Sería genial cruzar mares e\n"
+	.string "intercambiar Pokémon con gente\l"
+	.string "de muy lejos.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HeardAboutRottenScoundrels:
-	.string "I've been hearing about some rotten\n"
-	.string "scoundrels who steal Pokémon and rip\l"
-	.string "off METEORITES.$"
+	.string "He oído hablar de unos sinvergüenzas\n"
+	.string "que roban Pokémon y mangan\l"
+	.string "METEORITOS.$"
 
 LilycoveCity_PokemonCenter_1F_Text_HaventSeenRottenScoundrels:
-	.string "Those rotten scoundrels who steal\n"
-	.string "Pokémon and rip off METEORITES…\p"
-	.string "I haven't seen them around recently.$"
+	.string "Esos sinvergüenzas que roban\n"
+	.string "Pokémon y mangan METEORITOS…\p"
+	.string "Últimamente no los he visto por aquí.$"
 

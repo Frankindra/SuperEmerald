@@ -6,7 +6,7 @@ UndergroundPath_EastEntrance_EventScript_Woman::
 	end
 
 UndergroundPath_EastEntrance_Text_DoYouGoToCeladonDeptStore::
-	.string "The Department Store in Celadon\n"
-	.string "has a great selection.\p"
-	.string "Do you go there very often?$"
+	.string "El Centro Comercial de Ciudad\n"
+	.string "Azulona tiene de todo.\p"
+	.string "¿Vas muy a menudo por allí?$"
 

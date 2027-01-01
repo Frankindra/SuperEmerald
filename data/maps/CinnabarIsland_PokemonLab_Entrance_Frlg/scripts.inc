@@ -31,30 +31,30 @@ CinnabarIsland_PokemonLab_Entrance_EventScript_TestingRoomSign::
 	end
 
 CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
-	.string "It's a photo of Blaine and\n"
-	.string "Mr. Fuji.\p"
-	.string "They're standing shoulder to\n"
-	.string "shoulder with big grins.$"
+	.string "Es una foto de Blaine y el\n"
+	.string "Sr. Fuji.\p"
+	.string "Están hombro con hombro con una\n"
+	.string "gran sonrisa.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
-	.string "We study Pokémon extensively\n"
-	.string "every day.\p"
-	.string "People often bring us rare Pokémon\n"
-	.string "for examination.$"
+	.string "Estudiamos a los Pokémon a fondo\n"
+	.string "todos los días.\p"
+	.string "La gente nos suele traer Pokémon\n"
+	.string "raros para examinarlos.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::
-	.string "A photo of the LAB's founder…\n"
-	.string "Dr. Fuji?!$"
+	.string "Una foto del fundador del\n"
+	.string "LABORATORIO… ¿¡el Dr. Fuji?!$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_MeetingRoomSign::
-	.string "POKéMON LAB\n"
-	.string "Meeting Room$"
+	.string "LABORATORIO POKéMON\n"
+	.string "Sala de Reuniones$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_RAndDRoomSign::
-	.string "POKéMON LAB\n"
-	.string "R & D Room$"
+	.string "LABORATORIO POKéMON\n"
+	.string "Sala de I+D$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_TestingRoomSign::
-	.string "POKéMON LAB\n"
-	.string "Testing Room$"
+	.string "LAB. POKéMON\n"
+	.string "Sala de Pruebas$"
 

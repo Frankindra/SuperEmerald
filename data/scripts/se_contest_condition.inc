@@ -21,18 +21,19 @@ SE_EventScript_ContestConditionEgg:
 	goto SE_EventScript_ContestConditionEnd
 
 SE_Text_ContestConditionOffer:
-	.string "Has your Pokémon had its fill of\n"
-	.string "Pokéblocks? I can give it a fresh\l"
-	.string "start. Shall I help?$"
+	.string "¿Tu Pokémon se ha hartado ya de\n"
+	.string "Pokécubos? Puedo darle un nuevo\l"
+	.string "comienzo. ¿Te ayudo?$"
 
 SE_Text_ContestConditionConfirm:
-	.string "Reset {STR_VAR_1}'s five Contest\n"
-	.string "stats and Sheen to zero?\p"
-	.string "Its Ribbons will be kept.$"
+	.string "¿Restablecer a cero las cinco\n"
+	.string "cualidades de Concurso y el Brillo\l"
+	.string "de {STR_VAR_1}?\p"
+	.string "Conservará sus Cintas.$"
 
 SE_Text_ContestConditionDone:
-	.string "{STR_VAR_1} can start over with\n"
-	.string "a fresh batch of Pokéblocks.$"
+	.string "{STR_VAR_1} ya puede empezar de\n"
+	.string "nuevo con otra tanda de Pokécubos.$"
 
 SE_Text_ContestConditionEgg:
-	.string "Come back when that Egg hatches.$"
+	.string "Vuelve cuando ese Huevo eclosione.$"

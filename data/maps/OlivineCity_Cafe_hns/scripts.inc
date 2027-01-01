@@ -10,14 +10,14 @@ OlivineCity_EventScript_Cook::
 	end
 
 OlivineCity_Text_CafeFishingGuru::
-	.string "Olivine Cafe's menu is packed\n"
-	.string "with hearty fare for beefy\l"
-	.string "sailors like me!$"
+	.string "El menú de la Cafetería Olivo está\n"
+	.string "lleno de platos contundentes para\l"
+	.string "marineros fuertes como yo.$"
 
 OlivineCity_Text_CafeSailorStrength::
-	.string "See a boulder blocking the way?\p"
-	.string "A Pokémon with STRENGTH can push\n"
-	.string "it aside.$"
+	.string "¿Ves una roca cortando el paso?\p"
+	.string "Un Pokémon con FUERZA puede\n"
+	.string "apartarla del camino.$"
 
 SE_J_OlivineCity_Cafe_hns_OlivineCity_EventScript_SailorA::
 	msgbox OlivineCity_Text_CafeSailorStrength, MSGBOX_NPC
@@ -32,7 +32,7 @@ OlivineCity_EventScript_SailorB::
 	end
 
 OlivineCity_Text_CafeSailor::
-	.string "Whenever I roll into this town,\n"
-	.string "I always visit the Olivine CAFE.\p"
-	.string "Everything on the menu makes me\n"
-	.string "feel stronger. I can't stop eating!$"
+	.string "Siempre que paso por esta ciudad,\n"
+	.string "voy a la CAFETERÍA de Olivo.\p"
+	.string "Todo lo del menú me hace sentir más\n"
+	.string "fuerte. ¡No puedo parar de comer!$"

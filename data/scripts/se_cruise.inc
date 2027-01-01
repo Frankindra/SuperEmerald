@@ -124,31 +124,31 @@ SSAqua_1F_OnFrame::
 	.2byte 0
 
 SE_Text_CruiseOlivine:
-	.string "Olivine City$"
+	.string "Ciudad Olivo$"
 SE_Text_CruiseSlateport:
-	.string "Slateport City$"
+	.string "Ciudad Portual$"
 SE_Text_CruiseVermilion:
-	.string "Vermilion City$"
+	.string "Ciudad Carmín$"
 SE_Text_CruiseCanalave:
-	.string "Canalave City$"
+	.string "Ciudad Canal$"
 
 SE_Text_CruiseDepart:
-	.string "Welcome aboard! This ship is bound\n"
-	.string "for {STR_VAR_1}.\p"
-	.string "We will make an announcement when\n"
-	.string "we arrive. Please enjoy the voyage!$"
+	.string "¡Bienvenido a bordo! Este barco\n"
+	.string "zarpa rumbo a {STR_VAR_1}.\p"
+	.string "Avisaremos por megafonía al\n"
+	.string "llegar. ¡Disfruta de la travesía!$"
 
 SE_Text_CruiseArrived:
-	.string "Ladies and gentlemen, we have\n"
-	.string "arrived at {STR_VAR_1}!\p"
-	.string "Please make your way to the exit.$"
+	.string "Señoras y señores, ¡hemos llegado\n"
+	.string "a {STR_VAR_1}!\p"
+	.string "Diríjanse a la salida, por favor.$"
 
 SE_Text_CruiseStillSailing:
-	.string "We're still on our way to\n"
+	.string "Todavía vamos rumbo a\n"
 	.string "{STR_VAR_1}.\p"
-	.string "You can rest in your cabin until\n"
-	.string "we arrive.$"
+	.string "Puedes descansar en tu camarote\n"
+	.string "hasta que lleguemos.$"
 
 SE_Text_CruiseDisembark:
-	.string "We've arrived! Watch your step\n"
-	.string "on your way out.$"
+	.string "¡Hemos llegado! Mira bien dónde\n"
+	.string "pisas al salir.$"

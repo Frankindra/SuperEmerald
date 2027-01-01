@@ -67,40 +67,43 @@ LilycoveCity_MoveDeletersHouse_EventScript_LastMonWithSurf::
 	end
 
 LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove:
-	.string "Uh…\n"
-	.string "Oh, yes, I'm the move DELETER.\p"
-	.string "I can make Pokémon forget their moves.\p"
-	.string "Would you like me to do that?$"
+	.string "Eh…\n"
+	.string "Ah, sí, soy el QUITAMOVIMIENTOS.\p"
+	.string "Puedo hacer que los Pokémon olviden\n"
+	.string "sus movimientos.\p"
+	.string "¿Quieres que lo haga?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMonShouldForget:
-	.string "Which Pokémon should forget a move?$"
+	.string "¿Qué Pokémon debe olvidar\n"
+	.string "un movimiento?$"
 
 LilycoveCity_MoveDeletersHouse_Text_WhichMoveShouldBeForgotten:
-	.string "Which move should be forgotten?$"
+	.string "¿Qué movimiento quieres que olvide?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonOnlyKnowsOneMove:
-	.string "{STR_VAR_1} knows only one move\n"
-	.string "so it can't be forgotten…$"
+	.string "{STR_VAR_1} solo conoce un\n"
+	.string "movimiento y no puede olvidarlo…$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonsMoveShouldBeForgotten:
-	.string "Hm! {STR_VAR_1}'s {STR_VAR_2}?\n"
-	.string "That move should be forgotten?$"
+	.string "¡Mmm! ¿{STR_VAR_2} de {STR_VAR_1}?\n"
+	.string "¿Quieres que olvide ese movimiento?$"
 
 LilycoveCity_MoveDeletersHouse_Text_MonHasForgottenMove:
-	.string "It worked to perfection!\p"
-	.string "{STR_VAR_1} has forgotten\n"
-	.string "{STR_VAR_2} completely.$"
+	.string "¡Ha salido a la perfección!\p"
+	.string "{STR_VAR_1} ha olvidado\n"
+	.string "{STR_VAR_2} por completo.$"
 
 LilycoveCity_MoveDeletersHouse_Text_ComeAgain:
-	.string "Come again if there are moves that\n"
-	.string "need to be forgotten.$"
+	.string "Vuelve cuando haya movimientos que\n"
+	.string "haya que olvidar.$"
 
 LilycoveCity_MoveDeletersHouse_Text_EggCantForgetMoves:
-	.string "What?\n"
-	.string "No egg should know any moves.$"
+	.string "¿Qué?\n"
+	.string "Ningún huevo debería saber\l"
+	.string "movimientos.$"
 
 LilycoveCity_MoveDeletersHouse_Text_CantForgetSurf:
-	.string "Hm!\p"
-	.string "Your {STR_VAR_1} doesn't seem willing\n"
-	.string "to forget SURF.$"
+	.string "¡Mmm!\p"
+	.string "Parece que tu {STR_VAR_1} no quiere\n"
+	.string "olvidar SURF.$"
 

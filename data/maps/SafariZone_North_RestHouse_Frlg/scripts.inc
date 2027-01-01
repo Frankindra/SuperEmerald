@@ -14,17 +14,17 @@ SafariZone_North_RestHouse_EventScript_Gentleman::
 	end
 
 SafariZone_East_Text_KeepAnyItemFoundOnSafari::
-	.string "You can keep any item you find in\n"
-	.string "the Safari Zone.\p"
-	.string "But, you'll run out of time if you\n"
-	.string "try for all of them at once.$"
+	.string "Puedes quedarte cualquier objeto que\n"
+	.string "encuentres en la Zona Safari.\p"
+	.string "Pero te quedarás sin tiempo si\n"
+	.string "intentas cogerlos todos a la vez.$"
 
 SafariZone_East_Text_PrizeInDeepestPartOfSafariZone::
-	.string "Go to the deepest part of the\n"
-	.string "Safari Zone. You will win a prize!$"
+	.string "Ve a lo más profundo de la\n"
+	.string "Zona Safari. ¡Ganarás un premio!$"
 
 SafariZone_East_Text_MyEeveeEvolvedIntoFlareon::
-	.string "My Eevee evolved into Flareon.\p"
-	.string "But, a friend's Eevee turned into a\n"
-	.string "Vaporeon. I wonder why?$"
+	.string "Mi Eevee evolucionó a Flareon.\p"
+	.string "Pero el Eevee de un amigo evolucionó\n"
+	.string "a Vaporeon. ¿Por qué será?$"
 

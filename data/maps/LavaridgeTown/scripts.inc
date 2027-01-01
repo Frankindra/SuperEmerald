@@ -81,8 +81,8 @@ LavaridgeTown_EventScript_GoGogglesBagFull::
 	goto LavaridgeTown_EventScript_RivalExit
 
 LavaridgeTown_Text_GoGogglesAtHerbShop:
-	.string "I'll leave the Go-Goggles with the\n"
-	.string "clerk at the herb shop.$"
+	.string "Dejaré las Gafas Aislantes al\n"
+	.string "dependiente de la herboristería.$"
 
 LavaridgeTown_EventScript_RivalExit::
 	closemessage
@@ -285,133 +285,137 @@ LavaridgeTown_EventScript_HerbShopSign::
 	end
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}! Long time no see!\p"
-	.string "Oh? While I visited the hot springs,\n"
-	.string "you got the Lavaridge Gym badge.\p"
-	.string "You must have collected\n"
-	.string "good Pokémon…\l"
-	.string "No, I believe you raised some.\p"
-	.string "I guess it would be okay for you to\n"
-	.string "have this.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡{PLAYER}{KUN}! ¡Cuánto tiempo!\p"
+	.string "¿Eh? Mientras iba a las aguas\n"
+	.string "termales, conseguiste la medalla\l"
+	.string "del Gimnasio de Pueblo Lavacalda.\p"
+	.string "Seguro que has atrapado\n"
+	.string "buenos Pokémon…\l"
+	.string "No, creo que los has criado bien.\p"
+	.string "Supongo que te vendrá bien\n"
+	.string "tener esto.$"
 
 LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With those GO-GOGGLES, you'll\n"
-	.string "have no trouble getting through the\l"
-	.string "desert near Route 111.\p"
-	.string "But, wow, {PLAYER}{KUN}…\n"
-	.string "Challenging gyms…\p"
-	.string "You're trying hard because you don't\n"
-	.string "want to lose to me, I bet!\p"
-	.string "{PLAYER}{KUN}, I think I should challenge\n"
-	.string "your dad in Petalburg Gym.\p"
-	.string "See you again!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con esas GAFAS AISLANTES\n"
+	.string "podrás cruzar sin problemas el\l"
+	.string "desierto cerca de la Ruta 111.\p"
+	.string "Pero vaya, {PLAYER}{KUN}…\n"
+	.string "Desafiando gimnasios…\p"
+	.string "¡Seguro que te esfuerzas para no\n"
+	.string "perder contra mí, a que sí!\p"
+	.string "{PLAYER}{KUN}, creo que debería\n"
+	.string "desafiar a tu padre en el Gimnasio\l"
+	.string "de Ciudad Petalia.\p"
+	.string "¡Hasta pronto!$"
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}, hey, it's been a while.\n"
-	.string "How's it going?\p"
-	.string "Hmm…\n"
-	.string "That's a decent collection of badges.\p"
-	.string "All right, then.\n"
-	.string "You may as well have this.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, {PLAYER}! Hace tiempo.\n"
+	.string "¿Cómo te va?\p"
+	.string "Mmm…\n"
+	.string "Tienes una buena colección\n"
+	.string "de medallas.\p"
+	.string "Está bien.\n"
+	.string "Puedes quedarte con esto.$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Keep those with you if you're\n"
-	.string "planning on going into that desert near\l"
-	.string "Route 111.\p"
-	.string "There should be some Pokémon that\n"
-	.string "are exclusively desert-dwellers.\l"
-	.string "You might look around for those.\p"
-	.string "As for me…\n"
-	.string "I'm considering challenging Norman,\l"
-	.string "the gym leader of Petalburg.\p"
-	.string "Unlike you, {PLAYER}, your dad looks like\n"
-	.string "he really is tough.\p"
-	.string "See you around!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Llévalas contigo si planeas\n"
+	.string "entrar en ese desierto que hay\l"
+	.string "cerca de la Ruta 111.\p"
+	.string "Allí debería haber Pokémon que\n"
+	.string "solo viven en el desierto.\l"
+	.string "Podrías echar un vistazo por allí.\p"
+	.string "En cuanto a mí…\n"
+	.string "Estoy pensando en desafiar a Norman,\l"
+	.string "el Líder del Gimnasio de Petalia.\p"
+	.string "Al contrario que tú, {PLAYER},\n"
+	.string "tu padre sí parece duro de verdad.\p"
+	.string "¡Nos vemos!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
-	.string "I have here an egg.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with Pokémon and\l"
-	.string "carried about.\p"
-	.string "You are a trainer, yes?\n"
-	.string "And your Pokémon radiate vitality.\p"
-	.string "So, what say you?\n"
-	.string "Will you take this egg to hatch?$"
+	.string "Tengo aquí un Huevo.\p"
+	.string "Esperaba que eclosionara\n"
+	.string "cubriéndolo de arena caliente\l"
+	.string "junto a las aguas termales,\l"
+	.string "pero no parece suficiente…\p"
+	.string "He oído que lo mejor es llevarlo\n"
+	.string "encima junto con otros Pokémon.\p"
+	.string "Entrenas Pokémon, ¿verdad?\n"
+	.string "Y tus Pokémon rebosan vitalidad.\p"
+	.string "¿Qué me dices? ¿Te llevas este\n"
+	.string "Huevo para hacerlo eclosionar?$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here egg!$"
+	.string "¡Bien! ¡Espero que camines mucho\n"
+	.string "con este Huevo!$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
-	.string "{PLAYER} received the egg.$"
+	.string "{PLAYER} recibió el Huevo.$"
 
 LavaridgeTown_Text_NoRoomForThisEgg:
-	.string "Oh? You've too many Pokémon.\n"
-	.string "There's no room for this egg…$"
+	.string "¿Eh? Llevas demasiados Pokémon.\n"
+	.string "No tienes sitio para este Huevo…$"
 
 LavaridgeTown_Text_AsYouWishThen:
-	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this egg, I will be here.$"
+	.string "Como quieras, pues…\p"
+	.string "Si cambias de idea y quieres\n"
+	.string "hacer eclosionar el Huevo,\l"
+	.string "aquí estaré.$"
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Every so often, an egg will be found at\n"
-	.string "the Pokémon Day Care.\p"
-	.string "Or at least that's how the rumor goes.$"
+	.string "De vez en cuando aparece un Huevo\n"
+	.string "en la Guardería Pokémon.\p"
+	.string "O al menos eso cuenta el rumor.$"
 
 LavaridgeTown_Text_HotSpringsNeverRunDry:
-	.string "We draw as much hot water as we need,\n"
-	.string "and yet the hot springs never run dry.\p"
-	.string "Isn't it magical?\p"
-	.string "These hot springs appear near active\n"
-	.string "volcanoes. Veins of water under the\l"
-	.string "ground are heated by magma to well up\l"
-	.string "as hot springs.$"
+	.string "Sacamos toda el agua caliente que\n"
+	.string "hace falta y nunca se agotan.\p"
+	.string "¿No es mágico?\p"
+	.string "Estas aguas termales surgen cerca\n"
+	.string "de volcanes activos. El magma\l"
+	.string "calienta las corrientes bajo tierra\l"
+	.string "y brotan como aguas termales.$"
 
 LavaridgeTown_Text_PokemonNippedBackside:
-	.string "Being buried in this hot sand is…\n"
-	.string "Sigh…\p"
-	.string "So warm and heavenly…\p"
-	.string "Eh? Gyaah! Ouch!\p"
-	.string "A POKéMON nipped my backside!$"
+	.string "Estar enterrado en esta arena…\n"
+	.string "Aaaah…\p"
+	.string "Qué gustito y qué calorcito…\p"
+	.string "¿Eh? ¡Aaay! ¡Ay!\p"
+	.string "¡Un POKéMON me ha mordido\n"
+	.string "el trasero!$"
 
 LavaridgeTown_Text_OhYouLikeHotSprings:
-	.string "Oh, you like hot springs, do you?\p"
-	.string "That's surprising for one as young\n"
-	.string "as you.$"
+	.string "Vaya, ¿te gustan las termas?\p"
+	.string "Me sorprende en alguien tan joven\n"
+	.string "como tú.$"
 
 LavaridgeTown_Text_BatheInHotSpringsEveryDay:
-	.string "I bathe in the hot springs every day.\p"
-	.string "I want to become a beautiful and strong\n"
-	.string "gym leader like Flannery.$"
+	.string "Me baño en las termas cada día.\p"
+	.string "Quiero ser una Líder de Gimnasio\n"
+	.string "guapa y fuerte como Candela.$"
 
 LavaridgeTown_Text_IfPokemonInHotSprings:
-	.string "If people put Pokémon in hot springs,\n"
-	.string "it might be seriously strange.\p"
-	.string "Why, it might be an electric bath, or\n"
-	.string "a bubble bath, or even a lava bath…$"
+	.string "Si la gente metiera Pokémon en las\n"
+	.string "termas, sería de lo más extraño.\p"
+	.string "Podría ser un baño eléctrico, uno\n"
+	.string "de burbujas o hasta uno de lava…$"
 
 LavaridgeTown_Text_HotSpringsClaims:
-	.string "They're claiming that these hot springs\n"
-	.string "are good for calming nervous tension,\l"
-	.string "relieving aching muscles, solving\l"
-	.string "romantic problems, and attracting\l"
-	.string "money…$"
+	.string "Dicen que estas aguas termales\n"
+	.string "calman los nervios, alivian los\l"
+	.string "dolores musculares, arreglan líos\l"
+	.string "amorosos y atraen el dinero…$"
 
 LavaridgeTown_Text_TownSign:
-	.string "Lavaridge Town\p"
-	.string "“POKéMON CENTER HOT SPRINGS\n"
-	.string "An excellent place for relaxing!”$"
+	.string "Pueblo Lavacalda\p"
+	.string "“TERMAS DEL CENTRO POKéMON\n"
+	.string "¡Un lugar ideal para relajarse!”$"
 
 LavaridgeTown_Text_GymSign:
-	.string "Lavaridge Town POKéMON GYM\n"
-	.string "Leader: Flannery\l"
-	.string "“One with a fiery passion that burns!”$"
+	.string "GIMNASIO POKéMON de Lavacalda\n"
+	.string "Líder: Candela\l"
+	.string "“¡Pasión ardiente que quema!”$"
 
 LavaridgeTown_Text_HerbShopSign:
-	.string "POKéMON HERB SHOP\n"
-	.string "“Bitter taste--better cure!”$"
+	.string "HERBORISTERÍA POKéMON\n"
+	.string "“¡Sabor amargo, cura segura!”$"
 

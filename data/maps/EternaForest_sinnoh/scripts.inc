@@ -30,32 +30,30 @@ EternaForest_EventScript_CherylHeal::
 	end
 
 EternaForest_Text_CherylHeal::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll keep your Pokémon in\n"
-	.string "perfect health.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mantendré a tus Pokémon en\n"
+	.string "perfecto estado.$"
 
 EternaForest_Text_CherylAsk::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hello, my name's Cheryl. And you are…?\p"
-	.string "OK, so your name is {PLAYER}. I'm\n"
-	.string "sincerely glad to meet you.\p"
-	.string "{PLAYER}, may I ask a big favor of you?\p"
-	.string "I want to get through this forest, but\n"
-	.string "I'm afraid of doing it alone.\p"
-	.string "I've heard that there is a sinister\n"
-	.string "group of people called Team Galactic\p"
-	.string "about.\p"
-	.string "I think there'd be safety in numbers.\n"
-	.string "Please, may I go through with you?\p"
-	.string "{PLAYER} decided to go with Cheryl!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hola, me llamo Malta. ¿Y tú…?\p"
+	.string "Vale, así que eres {PLAYER}. Me\n"
+	.string "alegra mucho conocerte.\p"
+	.string "{PLAYER}, ¿puedo pedirte un gran favor?\p"
+	.string "Quiero cruzar este bosque, pero me\n"
+	.string "da miedo hacerlo sola.\p"
+	.string "He oído que merodea un grupo\n"
+	.string "siniestro llamado Equipo Galaxia.\p"
+	.string "Creo que juntos estaremos más\n"
+	.string "seguros. ¿Puedo ir contigo?\p"
+	.string "¡{PLAYER} decidió acompañar a Malta!$"
 
 EternaForest_EventScript_SNCherylAgain::
 	msgbox EternaForest_Text_SNCherylAgain, MSGBOX_DEFAULT
 	goto EternaForest_EventScript_SNCherylGo
 
 EternaForest_Text_SNCherylAgain::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cheryl:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}! I've been\n"
-	.string "waiting like I said.\p"
-	.string "Let's get through this forest\n"
-	.string "together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Malta:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}! Te estaba\n"
+	.string "esperando, tal como te dije.\p"
+	.string "Crucemos este bosque juntos.$"
 
 EternaForest_EventScript_Jack::
 	trainerbattle_single TRAINER_JODY_SINNOH, EternaForest_Text_JackIntro, EternaForest_Text_JackDefeat
@@ -63,16 +61,16 @@ EternaForest_EventScript_Jack::
 	end
 
 EternaForest_Text_JackPost::
-	.string "It would seem that coolness alone\n"
-	.string "doesn't add up to any wins…$"
+	.string "Parece que ser guay no basta para\n"
+	.string "ganar combates…$"
 
 EternaForest_Text_JackDefeat::
-	.string "Don't ignore bug Pokémon! That really\n"
-	.string "bugs me!$"
+	.string "¡No ignores a los Pokémon Bicho!\n"
+	.string "¡Eso me molesta mucho!$"
 
 EternaForest_Text_JackIntro::
-	.string "What's cool, you might ask? No? I'll\n"
-	.string "tell you anyway: Bug Pokémon!$"
+	.string "¿Qué mola, me preguntas? ¿No?\n"
+	.string "¡Pues te lo digo igual: los Bicho!$"
 
 EternaForest_EventScript_Briana::
 	trainerbattle_single TRAINER_WENDY_SINNOH, EternaForest_Text_BrianaIntro, EternaForest_Text_BrianaDefeat
@@ -80,16 +78,16 @@ EternaForest_EventScript_Briana::
 	end
 
 EternaForest_Text_BrianaPost::
-	.string "You can't avoid bug Pokémon ever in\n"
-	.string "the forest.\p"
-	.string "I didn't have any Antidotes with me,\n"
-	.string "either. It was the worst!$"
+	.string "Es imposible evitar a los Pokémon\n"
+	.string "Bicho en el bosque.\p"
+	.string "Encima no llevaba ningún Antídoto.\n"
+	.string "¡Ha sido lo peor!$"
 
 EternaForest_Text_BrianaDefeat::
-	.string "Oh, you!$"
+	.string "¡Oh, serás…!$"
 
 EternaForest_Text_BrianaIntro::
-	.string "We're just out on a power walk!$"
+	.string "¡Solo hemos salido a caminar rápido!$"
 
 EternaForest_EventScript_Lindsey::
 	trainerbattle_single TRAINER_KEIRA_SINNOH, EternaForest_Text_LindseyIntro, EternaForest_Text_LindseyDefeat
@@ -97,17 +95,17 @@ EternaForest_EventScript_Lindsey::
 	end
 
 EternaForest_Text_LindseyPost::
-	.string "The Old Chateau… There should be\n"
-	.string "none alive in it…\p"
-	.string "And yet there is a pervasive sense of\n"
-	.string "a presence…$"
+	.string "La Vieja Mansión… No debería haber\n"
+	.string "nadie vivo dentro…\p"
+	.string "Y aun así se percibe una extraña\n"
+	.string "presencia por todas partes…$"
 
 EternaForest_Text_LindseyDefeat::
-	.string "It is I that has gone down in defeat.$"
+	.string "Soy yo quien ha caído derrotada.$"
 
 EternaForest_Text_LindseyIntro::
-	.string "I see it… I see it…\p"
-	.string "I see you going down in defeat…$"
+	.string "Lo veo… Lo veo…\p"
+	.string "Veo cómo caes en la derrota…$"
 
 EternaForest_EventScript_Elijah::
 	trainerbattle_single TRAINER_JENNIFER_SINNOH, EternaForest_Text_ElijahIntro, EternaForest_Text_ElijahDefeat
@@ -115,15 +113,15 @@ EternaForest_EventScript_Elijah::
 	end
 
 EternaForest_Text_ElijahPost::
-	.string "There still remain many mysteries yet\n"
-	.string "to be solved in this strange world…$"
+	.string "Aún quedan muchos misterios por\n"
+	.string "resolver en este extraño mundo…$"
 
 EternaForest_Text_ElijahDefeat::
-	.string "Urmmm… Urrrrmmmmm…$"
+	.string "Mmmm… Mmmmmmmm…$"
 
 EternaForest_Text_ElijahIntro::
-	.string "When a trainer and a Pokémon bond as\n"
-	.string "one, a wondrous power is born…$"
+	.string "Cuando un Entrenador y un Pokémon\n"
+	.string "se unen en uno, nace un gran poder…$"
 
 EternaForest_EventScript_Phillip::
 	trainerbattle_single TRAINER_HOPE_SINNOH, EternaForest_Text_PhillipIntro, EternaForest_Text_PhillipDefeat
@@ -131,13 +129,14 @@ EternaForest_EventScript_Phillip::
 	end
 
 EternaForest_Text_PhillipPost::
-	.string "There's a Pokémon ability named Swarm.$"
+	.string "Existe una habilidad Pokémon llamada\n"
+	.string "Enjambre.$"
 
 EternaForest_Text_PhillipDefeat::
-	.string "Whoooh…$"
+	.string "Uuuuf…$"
 
 EternaForest_Text_PhillipIntro::
-	.string "Here comes the swarm!$"
+	.string "¡Ahí va el enjambre!$"
 
 EternaForest_EventScript_Donald::
 	trainerbattle_single TRAINER_SHANNON_SINNOH, EternaForest_Text_DonaldIntro, EternaForest_Text_DonaldDefeat
@@ -145,15 +144,15 @@ EternaForest_EventScript_Donald::
 	end
 
 EternaForest_Text_DonaldPost::
-	.string "I thought it was a rare Pokémon, but\n"
-	.string "it turned out to be just a trainer!$"
+	.string "¡Creí que era un Pokémon raro, pero\n"
+	.string "resultó ser solo un Entrenador!$"
 
 EternaForest_Text_DonaldDefeat::
-	.string "Awawawawah…$"
+	.string "Aaaayayay…$"
 
 EternaForest_Text_DonaldIntro::
-	.string "My senses tingle… I've spotted a rare\n"
-	.string "Pokémon!$"
+	.string "Mis sentidos vibran… ¡He visto un\n"
+	.string "Pokémon raro!$"
 
 EternaForest_EventScript_Kody::
 	trainerbattle_single TRAINER_MICHELLE_SINNOH, EternaForest_Text_KodyIntro, EternaForest_Text_KodyDefeat
@@ -161,15 +160,15 @@ EternaForest_EventScript_Kody::
 	end
 
 EternaForest_Text_KodyPost::
-	.string "The Old Chateau… I sense… a\n"
-	.string "particularly strong presence there.$"
+	.string "La Vieja Mansión… Siento… una\n"
+	.string "presencia muy fuerte allí.$"
 
 EternaForest_Text_KodyDefeat::
-	.string "Oh, no! My Meditite!$"
+	.string "¡Oh, no! ¡Mi Meditite!$"
 
 EternaForest_Text_KodyIntro::
-	.string "A strange presence has been felt… It\n"
-	.string "is emanating from…you!$"
+	.string "Noto una presencia extraña…\n"
+	.string "¡Emana de… ti!$"
 
 EternaForest_EventScript_Rachael::
 	trainerbattle_single TRAINER_CAROLINE_SINNOH, EternaForest_Text_RachaelIntro, EternaForest_Text_RachaelDefeat
@@ -177,26 +176,26 @@ EternaForest_EventScript_Rachael::
 	end
 
 EternaForest_Text_RachaelPost::
-	.string "Forests are mystifying… They seem to\n"
-	.string "gather such unexplainable energy.$"
+	.string "Los bosques son misteriosos… Parecen\n"
+	.string "reunir una energía inexplicable.$"
 
 EternaForest_Text_RachaelDefeat::
-	.string "Your victory… There is nothing\n"
-	.string "strange about it.$"
+	.string "Tu victoria… No tiene nada de\n"
+	.string "extraño.$"
 
 EternaForest_Text_RachaelIntro::
-	.string "This forest is strange, you know… It\n"
-	.string "seems to fill me with energy…$"
+	.string "Este bosque es extraño, ¿sabes?…\n"
+	.string "Parece llenarme de energía…$"
 
 EternaForest_EventScript_PtNpc1::
 	msgbox EternaForest_Text_PtNpc1, MSGBOX_NPC
 	end
 
 EternaForest_Text_PtNpc1::
-	.string "I'm searching for bug Pokémon so I can\n"
-	.string "win at the Eterna Gym.\p"
-	.string "Bug Pokémon are great, you know? They\n"
-	.string "grow really fast!$"
+	.string "Busco Pokémon Bicho para ganar en\n"
+	.string "el Gimnasio de Vetusta.\p"
+	.string "Los Pokémon Bicho son geniales,\n"
+	.string "¿sabes? ¡Crecen rapidísimo!$"
 
 EternaForest_EventScript_SNHoneyTree::
 	lock
@@ -240,19 +239,19 @@ EternaForest_EventScript_SNMossRock::
 	end
 
 EternaForest_EventScript_SNMossRock_Text::
-	.string "The rock is covered in moss. It feels\n"
-	.string "pleasantly cool.$"
+	.string "La roca está cubierta de musgo.\n"
+	.string "Resulta agradablemente fresca.$"
 
 EternaForest_EventScript_Sign2::
 	msgbox EternaForest_Text_Sign2, MSGBOX_SIGN
 	end
 
 EternaForest_Text_Sign2::
-	.string "Eterna Forest$"
+	.string "Bosque Vetusto$"
 
 EternaForest_EventScript_Sign1::
 	msgbox EternaForest_Text_Sign1, MSGBOX_SIGN
 	end
 
 EternaForest_Text_Sign1::
-	.string "Eterna Forest$"
+	.string "Bosque Vetusto$"

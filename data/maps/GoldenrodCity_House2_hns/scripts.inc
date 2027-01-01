@@ -21,10 +21,10 @@ GoldenrodCity_House2_EventScript_Woman::
 	end
 
 GoldenrodPPSpeechHouse_Text_Lass::
-    .string "Sometimes, a healthy Pokémon may be\n"
-    .string "unable to use its moves.\p"
-    .string "If that happens, heal it at a\n"
-    .string "Pokémon CENTER or use an item.$"
+	.string "A veces, un Pokémon sano no puede\n"
+	.string "usar sus movimientos.\p"
+	.string "Si eso ocurre, cúralo en un CENTRO\n"
+	.string "Pokémon o usa un objeto.$"
 
 GoldenrodCity_House2_EventScript_Man::
 	faceplayer
@@ -35,7 +35,7 @@ GoldenrodCity_House2_EventScript_Man::
 	end
 
 GoldenrodPPSpeechHouse_Text_Man::
-    .string "Once while I was battling, my\n"
-    .string "Pokémon couldn't make any moves.\p"
-    .string "The POWER POINTS, or PP, of its\n"
-    .string "moves were all gone.$"
+	.string "Una vez, en pleno combate, mi\n"
+	.string "Pokémon no podía atacar.\p"
+	.string "Se habían agotado los PUNTOS DE\n"
+	.string "PODER, o PP, de sus movimientos.$"

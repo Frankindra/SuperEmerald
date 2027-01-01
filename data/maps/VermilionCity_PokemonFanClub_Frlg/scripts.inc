@@ -119,98 +119,98 @@ VermilionCity_PokemonFanClub_EventScript_RulesSign2::
 	end
 
 VermilionCity_PokemonFanClub_Text_AdmirePikachusTail::
-	.string "Won't you admire my Pikachu's\n"
-	.string "adorable tail?$"
+	.string "¿No quieres admirar la adorable\n"
+	.string "cola de mi Pikachu?$"
 
 VermilionCity_PokemonFanClub_Text_PikachuTwiceAsCute::
-	.string "Humph!\p"
-	.string "My Pikachu is twice as cute as\n"
-	.string "that one!$"
+	.string "¡Jum!\p"
+	.string "¡Mi Pikachu es el doble de mono\n"
+	.string "que ese!$"
 
 VermilionCity_PokemonFanClub_Text_AdoreMySeel::
-	.string "I just adore my Seel!\n"
-	.string "It's so lovable!\p"
-	.string "It squeals, “Kyuuuh,” when I\n"
-	.string "hug it!$"
+	.string "¡Adoro a mi Seel!\n"
+	.string "¡Es tan adorable!\p"
+	.string "¡Hace “Kiuuu” cuando lo abrazo!$"
 
 VermilionCity_PokemonFanClub_Text_SeelFarMoreAttractive::
-	.string "Oh, dear!\p"
-	.string "My Seel is far more attractive.\n"
-	.string "By double, I would say.$"
+	.string "¡Vaya por Dios!\p"
+	.string "Mi Seel es mucho más atractivo.\n"
+	.string "El doble, diría yo.$"
 
 VermilionCity_PokemonFanClub_Text_Pikachu::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Chu! Pikachu!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Pikachu:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Chu! ¡Pikachu!$"
 
 VermilionCity_PokemonFanClub_Text_Seel::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Seel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Kyuoo!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Seel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Kiuuu!$"
 
 VermilionCity_PokemonFanClub_Text_DidYouComeToHearAboutMyMons::
-	.string "I chair the Pokémon Fan Club!\p"
-	.string "I raise more than a hundred\n"
-	.string "Pokémon!\p"
-	.string "I'm very fussy when it comes to\n"
-	.string "Pokémon! I surely am!\p"
-	.string "So…\p"
-	.string "Did you come visit to hear about\n"
-	.string "my Pokémon?$"
+	.string "¡Soy el presidente del Club de Fans\n"
+	.string "de Pokémon!\p"
+	.string "¡Crío más de cien Pokémon!\p"
+	.string "¡Soy muy exigente cuando se trata\n"
+	.string "de Pokémon! ¡Ya lo creo!\p"
+	.string "Y bien…\p"
+	.string "¿Has venido para que te hable de\n"
+	.string "mis Pokémon?$"
 
 VermilionCity_PokemonFanClub_Text_ChairmansStory::
-	.string "Good!\n"
-	.string "Then listen up!\p"
-	.string "My favorite Rapidash…\p"
-	.string "It's…cute…lovely…smart… \n"
-	.string "plus…amazing…you think so?…\l"
-	.string "oh yes…it's…stunning…\l"
-	.string "kindly…love it!\p"
-	.string "Hug it…when…sleeping…warm\n"
-	.string "and cuddly…spectacular…\l"
-	.string "ravishing…\l"
-	.string "…Oops! Look at the time!\l"
-	.string "I kept you too long!\p"
-	.string "Thanks for hearing me out!\n"
-	.string "I want you to have this!$"
+	.string "¡Bien!\n"
+	.string "¡Pues escucha!\p"
+	.string "Mi querido Rapidash…\p"
+	.string "Es… mono… encantador… listo…\n"
+	.string "y… alucinante… ¿tú qué crees?…\l"
+	.string "oh, sí… es… fascinante…\l"
+	.string "amable… ¡lo adoro!\p"
+	.string "Abrazarlo… al… dormir… calentito\n"
+	.string "y suave… espectacular…\l"
+	.string "deslumbrante…\l"
+	.string "¡Uy! ¡Mira qué hora es!\l"
+	.string "¡Te he retenido demasiado!\p"
+	.string "¡Gracias por escucharme!\n"
+	.string "¡Quiero darte esto!$"
 
 VermilionCity_PokemonFanClub_Text_ReceivedBikeVoucherFromChairman::
-	.string "{PLAYER} received a BIKE VOUCHER\n"
-	.string "from the CHAIRMAN.$"
+	.string "{PLAYER} recibió un BONO BICI\n"
+	.string "del PRESIDENTE.$"
 
 VermilionCity_PokemonFanClub_Text_ExplainBikeVoucher::
-	.string "Take that BIKE VOUCHER to the\n"
-	.string "BIKE SHOP in Cerulean City.\p"
-	.string "Exchange that for a BICYCLE\n"
-	.string "free of charge!\p"
-	.string "Don't worry, my favorite Fearow\n"
-	.string "will FLY me anywhere I need to go.\p"
-	.string "So, I have no need for a BICYCLE.\p"
-	.string "I hope you like cycling!$"
+	.string "Lleva ese BONO BICI a la TIENDA\n"
+	.string "DE BICIS de Ciudad Celeste.\p"
+	.string "¡Cámbialo por una BICICLETA\n"
+	.string "totalmente gratis!\p"
+	.string "No te preocupes, mi querido Fearow\n"
+	.string "me llevará con VUELO adonde quiera.\p"
+	.string "Así que no necesito BICICLETA.\p"
+	.string "¡Espero que te guste montar en bici!$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory::
-	.string "Oh. Come back when you want to\n"
-	.string "hear my story!$"
+	.string "Vaya. ¡Vuelve cuando quieras oír\n"
+	.string "mi historia!$"
 
 VermilionCity_PokemonFanClub_Text_DidntComeToSeeAboutMonsAgain::
-	.string "Hello, {PLAYER}!\p"
-	.string "Did you come see me about my\n"
-	.string "Pokémon again?\p"
-	.string "No?\n"
-	.string "Too bad!$"
+	.string "¡Hola, {PLAYER}!\p"
+	.string "¿Has vuelto a verme para hablar de\n"
+	.string "mis Pokémon?\p"
+	.string "¿No?\n"
+	.string "¡Qué lástima!$"
 
 VermilionCity_PokemonFanClub_Text_MakeRoomForThis::
-	.string "Make room for this!$"
+	.string "¡Haz sitio para esto!$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanVeryVocalAboutPokemon::
-	.string "Our CHAIRMAN is very vocal about\n"
-	.string "Pokémon.$"
+	.string "Nuestro PRESIDENTE habla sin parar\n"
+	.string "sobre los Pokémon.$"
 
 VermilionCity_PokemonFanClub_Text_ListenPolitelyToOtherTrainers::
-	.string "Let's all listen politely to other\n"
-	.string "TRAINERS!$"
+	.string "¡Escuchemos con educación a los\n"
+	.string "demás ENTRENADORES!$"
 
 VermilionCity_PokemonFanClub_Text_SomeoneBragsBragBack::
-	.string "If someone brags, brag right back!$"
+	.string "Si alguien presume, ¡presume tú\n"
+	.string "también!$"
 
 VermilionCity_PokemonFanClub_Text_ChairmanReallyAdoresHisMons::
-	.string "Our CHAIRMAN really does adore his\n"
-	.string "Pokémon.\p"
-	.string "But the person who is most liked by\n"
-	.string "Pokémon is Daisy, I think.$"
+	.string "Nuestro PRESIDENTE adora de verdad\n"
+	.string "a sus Pokémon.\p"
+	.string "Pero creo que a quien más quieren\n"
+	.string "los Pokémon es a Dalia.$"

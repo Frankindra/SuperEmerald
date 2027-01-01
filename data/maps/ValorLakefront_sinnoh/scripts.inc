@@ -48,85 +48,85 @@ ValorLakefront_EventScript_SNCynthia_Potion::
 	end
 
 ValorLakefront_EventScript_SNCynthia_T3::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I went on a big adventure with\n"
-	.string "a Pokédex when I was younger.\p"
-	.string "I hope you get to meet every kind of\n"
-	.string "Pokémon there is to see.\p"
-	.string "It may help you with the secret of the\n"
-	.string "mirage Pokémon.\p"
-	.string "See you later!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} De joven viví una gran\n"
+	.string "aventura con una Pokédex.\p"
+	.string "Espero que llegues a conocer todas\n"
+	.string "las especies de Pokémon que hay.\p"
+	.string "Puede que te ayude con el secreto\n"
+	.string "del Pokémon espejismo.\p"
+	.string "¡Hasta pronto!$"
 
 ValorLakefront_EventScript_SNCynthia_T2::
-	.string "Anyway, what you should do is use this\n"
-	.string "medicine on the Psyduck.\p"
-	.string "You're working on a Pokédex, so it\n"
-	.string "would be worthwhile for you.$"
+	.string "En fin, lo que debes hacer es usar\n"
+	.string "esta medicina en los Psyduck.\p"
+	.string "Estás completando la Pokédex, así\n"
+	.string "que te vendrá muy bien.$"
 
 ValorLakefront_Text_SNHaventSeen::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You haven't seen them? By the\n"
-	.string "café on Route 210.\p"
-	.string "There's a group of Psyduck huddled\n"
-	.string "with their heads in their, uh,\p"
-	.string "hands…?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿No los has visto?\n"
+	.string "Junto al café de la Ruta 210.\p"
+	.string "Hay un grupo de Psyduck hechos un\n"
+	.string "ovillo con la cabeza entre las,\p"
+	.string "eh… ¿manos?$"
 
 ValorLakefront_EventScript_SNCynthia_Seen::
 	msgbox ValorLakefront_EventScript_SNCynthia_T1, MSGBOX_DEFAULT
 	goto ValorLakefront_EventScript_SNCynthia_Potion
 
 ValorLakefront_EventScript_SNCynthia_T1::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Yes, that's right. By the café\n"
-	.string "on Route 210.\p"
-	.string "You've seen that group of Psyduck\n"
-	.string "huddled with their heads in their,\p"
-	.string "uh, hands…?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sí, eso es. Junto al café\n"
+	.string "de la Ruta 210.\p"
+	.string "¿Has visto a ese grupo de Psyduck\n"
+	.string "hechos un ovillo, sujetándose\p"
+	.string "con las manos la cabeza…?$"
 
 ValorLakefront_Text_SNPsyduck::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So, getting back to what I\n"
-	.string "started saying earlier…\p"
-	.string "Have you seen the group of Psyduck on\n"
-	.string "Route 210?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Bueno, volviendo a lo que\n"
+	.string "te decía antes…\p"
+	.string "¿Has visto al grupo de Psyduck\n"
+	.string "en la Ruta 210?$"
 
 ValorLakefront_Text_SNHesYourFriend::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} He's your friend?\p"
-	.string "He's more impatient than he is\n"
-	.string "energetic, isn't he?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Es amigo tuyo?\p"
+	.string "Es más impaciente que enérgico,\n"
+	.string "¿verdad?$"
 
 ValorLakefront_Text_SNBarry1::
-	.string "That explosion in the GREAT\n"
-	.string "MARSH? It wasn't anything serious.\p"
-	.string "Mr. Wake told me to tell you that.\p"
-	.string "But that Team Galactic… Wow! Are they\n"
-	.string "out of control or what?\p"
-	.string "Next time I see them, I'll teach them a\n"
-	.string "lesson they won't forget!\p"
-	.string "See you around!$"
+	.string "¿La explosión del GRAN PANTANO?\n"
+	.string "No fue nada grave.\p"
+	.string "Mananti me pidió que te lo dijera.\p"
+	.string "Pero ese Equipo Galaxia… ¡Madre mía!\n"
+	.string "¿Se han vuelto locos o qué?\p"
+	.string "La próxima vez que los vea, ¡les\n"
+	.string "daré una lección inolvidable!\p"
+	.string "¡Nos vemos!$"
 
 ValorLakefront_Text_SNSister::
-	.string "Huh?\n"
-	.string "Is this your older sister?\p"
-	.string "No? She isn't?\n"
-	.string "Oh, OK.$"
+	.string "¿Eh?\n"
+	.string "¿Es tu hermana mayor?\p"
+	.string "¿No? ¿No lo es?\n"
+	.string "Ah, vale.$"
 
 ValorLakefront_Text_SNBarry0::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, {PLAYER}!\n"
-	.string "Where'd that Galactic goon run off to?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}{RIVAL}:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Eh, {PLAYER}!\n"
+	.string "¿Adónde habrá huido ese Galaxia?$"
 
 ValorLakefront_Text_SNIHadToTalk::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cynthia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hello, long time no see! How\n"
-	.string "is your Pokédex filling up?\p"
-	.string "I came to research the folklore about\n"
-	.string "the lake, but…\p"
-	.string "Well, it doesn't appear as if the lake is\n"
-	.string "open to the public now.\p"
-	.string "Have you heard the folklore about it?\p"
-	.string "They say there is an island inside the\n"
-	.string "lake.\p"
-	.string "And inside that island is a mirage of a\n"
-	.string "Pokémon.\p"
-	.string "No one must enter the chamber of that\n"
-	.string "Pokémon…\p"
-	.string "Oh, that's right! I had to talk to you\n"
-	.string "about something else…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Cintia:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Anda, hola! ¡Cuánto tiempo!\n"
+	.string "¿Cómo va esa Pokédex?\p"
+	.string "Vine a investigar las leyendas\n"
+	.string "del lago, pero…\p"
+	.string "Parece que ahora mismo el lago\n"
+	.string "no está abierto al público.\p"
+	.string "¿Has oído hablar de su leyenda?\p"
+	.string "Dicen que hay una isla en medio\n"
+	.string "del lago.\p"
+	.string "Y que en esa isla habita un\n"
+	.string "espejismo de un Pokémon.\p"
+	.string "Nadie debe entrar en la cámara\n"
+	.string "de ese Pokémon…\p"
+	.string "¡Ah, es verdad! Tenía que hablarte\n"
+	.string "de otra cosa…$"
 
 ValorLakefront_EventScript_SNCynthia_NoBarry::
 	msgbox ValorLakefront_Text_SNIHadToTalk, MSGBOX_DEFAULT
@@ -155,20 +155,20 @@ ValorLakefront_EventScript_SNGrunt_Won::
 	goto ValorLakefront_EventScript_SNNoCyn
 
 ValorLakefront_EventScript_SNGrunt_Post::
-	.string "I can't battle anymore… I'm running on\n"
-	.string "fumes…\p"
-	.string "I'll have to give this to the\n"
-	.string "COMMANDER…\p"
-	.string "I wish… I got to use it at the lake…$"
+	.string "No puedo combatir más… Estoy sin\n"
+	.string "fuerzas…\p"
+	.string "Tendré que dárselo al COMANDANTE…\p"
+	.string "Ojalá… hubiera podido usarlo en\n"
+	.string "el lago…$"
 
 ValorLakefront_EventScript_SNGrunt_Defeat::
-	.string "Gweh! I'm running on fumes…$"
+	.string "¡Gah! Estoy sin fuerzas…$"
 
 ValorLakefront_EventScript_SNGrunt_Intro::
-	.string "Aww, no… You're still on my tail…?\p"
-	.string "The lake's within sight…\p"
-	.string "You leave me no choice… My POKéMON\n"
-	.string "will KO you…$"
+	.string "Ay, no… ¿Sigues persiguiéndome…?\p"
+	.string "El lago está a la vista…\p"
+	.string "No me dejas opción… ¡Mis POKéMON\n"
+	.string "te van a dejar KO…!$"
 
 ValorLakefront_EventScript_SNSuiteLady::
 	lock
@@ -181,10 +181,10 @@ ValorLakefront_EventScript_SNSuiteLady::
 	end
 
 ValorLakefront_EventScript_SNSuiteLady_T1::
-	.string "What am I to do…? I've gone and\n"
-	.string "dropped my SUITE KEY somewhere again…\l"
-	.string "It must be somewhere around the\l"
-	.string "lakefront.$"
+	.string "¿Qué hago ahora…? He vuelto a\n"
+	.string "perder la LLAVE SUITE por ahí…\l"
+	.string "Debe de estar en algún rincón de\l"
+	.string "la orilla del lago.$"
 
 ValorLakefront_EventScript_SNSuiteLady_Key::
 	msgbox ValorLakefront_EventScript_SNSuiteLady_T2, MSGBOX_DEFAULT
@@ -196,9 +196,9 @@ ValorLakefront_EventScript_SNSuiteLady_Key::
 	end
 
 ValorLakefront_EventScript_SNSuiteLady_T2::
-	.string "Oh! That's my SUITE KEY! You found it\n"
-	.string "for me! Thank you so much! Please,\l"
-	.string "accept this as thanks.$"
+	.string "¡Oh! ¡Es mi LLAVE SUITE! ¡La has\n"
+	.string "encontrado! ¡Muchísimas gracias!\l"
+	.string "Acepta esto como agradecimiento.$"
 
 ValorLakefront_EventScript_SNSuiteLady_After::
 	msgbox ValorLakefront_EventScript_SNSuiteLady_T3, MSGBOX_DEFAULT
@@ -206,8 +206,8 @@ ValorLakefront_EventScript_SNSuiteLady_After::
 	end
 
 ValorLakefront_EventScript_SNSuiteLady_T3::
-	.string "Thank you again for finding my key. I'll\n"
-	.string "be more careful from now on.$"
+	.string "Gracias de nuevo por encontrar mi\n"
+	.string "llave. Tendré más cuidado.$"
 
 
 ValorLakefront_EventScript_PtSign1::
@@ -215,8 +215,8 @@ ValorLakefront_EventScript_PtSign1::
 	end
 
 ValorLakefront_Text_PtSign1::
-	.string "Seven Stars Restaurant More Flavor\n"
-	.string "Than You Can WISH For$"
+	.string "Restaurante Siete Estrellas:\n"
+	.string "¡Más sabor del que puedas DESEAR!$"
 
 ValorLakefront_EventScript_SNSuiteKey::
 	goto_if_set FLAG_SN_SUITE_KEY_FOUND, ValorLakefront_EventScript_SNSuiteKey_End

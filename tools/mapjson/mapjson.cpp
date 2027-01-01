@@ -991,6 +991,21 @@ void process_layouts(string layouts_filepath, string output_asm, string output_c
     write_text_file(output_c + "layouts.h", layouts_constants_text);
 }
 
+static void append_map_arg(vector<string> &out, const char *arg) {
+    if (arg[0] == '@') {
+        std::ifstream lf(arg + 1);
+        if (!lf)
+            FATAL_ERROR("Failed to open response file '%s'\n", arg + 1);
+        string tok;
+        while (lf >> tok) {
+            if (!tok.empty())
+                out.push_back(tok);
+        }
+    } else {
+        out.push_back(arg);
+    }
+}
+
 int main(int argc, char *argv[]) {
     if (argc < 3)
         FATAL_ERROR("USAGE: mapjson <mode> <game-version> [options]\n");
@@ -1024,7 +1039,7 @@ int main(int argc, char *argv[]) {
         const int firstMapFileArg = 4;
         const int lastMapFileArg = argc - 3;
         for (int i = firstMapFileArg; i <= lastMapFileArg; i++) {
-            map_filepaths.push_back(argv[i]);
+            append_map_arg(map_filepaths, argv[i]);
         }
 
         string output_asm(argv[argc - 2]);
@@ -1047,14 +1062,14 @@ int main(int argc, char *argv[]) {
         if (argc < 5)
             FATAL_ERROR("USAGE: mapjson event_constants <game-version> <map_file> [additional_map_files] <output_ids_file>");
 
-        infer_separator(argv[3]);
-
         vector<string> filepaths;
         const int firstMapFileArg = 3;
         const int lastMapFileArg = argc - 2;
         for (int i = firstMapFileArg; i <= lastMapFileArg; i++) {
-            filepaths.push_back(argv[i]);
+            append_map_arg(filepaths, argv[i]);
         }
+        if (!filepaths.empty())
+            infer_separator(filepaths[0]);
         string output_ids_file(argv[argc - 1]);
 
         process_event_constants(filepaths, output_ids_file);

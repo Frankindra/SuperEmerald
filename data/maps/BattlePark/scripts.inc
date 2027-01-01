@@ -41,49 +41,49 @@ BattlePark_EventScript_Gentleman::
 	end
 
 BattlePark_Text_TowerSign:
-	.string "Battle Tower\n"
-	.string "Gather, All Ye Greatest!$"
+	.string "Torre Batalla\n"
+	.string "¡Reuníos aquí los mejores!$"
 
 BattlePark_Text_AceTrainerM:
-	.string "In the battle ROOMS, the seventh\n"
-	.string "trainer you face is the room's boss.\p"
-	.string "You'll need to stay focused if you\n"
-	.string "want to win!$"
+	.string "En las SALAS de combate, el séptimo\n"
+	.string "Entrenador es el jefe de la sala.\p"
+	.string "¡Tendrás que concentrarte al máximo\n"
+	.string "si quieres ganar!$"
 
 BattlePark_Text_AceTrainerF:
-	.string "If you get a big win streak at the\n"
-	.string "Battle Tower, you get to battle\l"
-	.string "some real superstars.$"
+	.string "Si consigues una buena racha en la\n"
+	.string "Torre Batalla, podrás enfrentarte\l"
+	.string "a auténticas superestrellas.$"
 
 BattlePark_Text_RichBoy:
-	.string "Mwahahaha! We earned a lot of BP\n"
-	.string "at the Battle Tower.\p"
-	.string "Now I can trade them for loads of\n"
-	.string "prizes at Hoenn's Battle Frontier!$"
+	.string "¡Muajajaja! Hemos ganado muchos PB\n"
+	.string "en la Torre Batalla.\p"
+	.string "¡Ahora podré canjearlos por premios\n"
+	.string "en el Frente de Batalla de Hoenn!$"
 
 BattlePark_Text_Kid:
 	.string "Aah.$"
 
 BattlePark_Text_Babysitter:
-	.string "I'm a babysitting trainer!\p"
-	.string "I'm off to the Battle Tower\n"
-	.string "with my beloved son!$"
+	.string "¡Soy una Entrenadora niñera!\p"
+	.string "¡Me voy a la Torre Batalla\n"
+	.string "con mi querido hijo!$"
 
 BattlePark_Text_BattleGirl:
-	.string "I heard that the world's best\n"
-	.string "gather here for battles.\p"
-	.string "This is my chance to get global\n"
-	.string "fame and recognition!$"
+	.string "He oído que los mejores del mundo\n"
+	.string "se reúnen aquí para combatir.\p"
+	.string "¡Esta es mi oportunidad de lograr\n"
+	.string "fama y prestigio mundial!$"
 
 BattlePark_Text_Maniac:
-	.string "The types of Pokémon!\p"
-	.string "The moves to be taught and used!\p"
-	.string "The items to be held!\p"
-	.string "To become number one here, there is\n"
-	.string "no detail that can be overlooked!$"
+	.string "¡Los tipos de los Pokémon!\p"
+	.string "¡Los movimientos que usar y enseñar!\p"
+	.string "¡Los objetos que llevan equipados!\p"
+	.string "¡Para ser el número uno aquí, no\n"
+	.string "se puede pasar ni un detalle!$"
 
 BattlePark_Text_Gentleman:
-	.string "I'd love to team up with a BEAUTY\n"
-	.string "for a Multi Battle.\p"
-	.string "But this TOWER only has SINGLE\n"
-	.string "and Double Battles… How sad.$"
+	.string "Me encantaría hacer pareja con una\n"
+	.string "BELLA en un Combate Múltiple.\p"
+	.string "Pero esta TORRE solo ofrece Combates\n"
+	.string "Individuales y Dobles… Qué pena.$"

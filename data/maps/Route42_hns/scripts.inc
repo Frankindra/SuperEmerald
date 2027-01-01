@@ -10,10 +10,10 @@ Route42_EventScript_Item_UltraBall::
 	end
 
 Route42_Text_FisherTullyAfter::
-	.string "I want to become the trainer\n"
-	.string "CHAMP using the Pokémon I\l"
-	.string "caught myself.\p"
-	.string "That's the best part of fishing!$"
+	.string "Quiero ser el CAMPEÓN usando\n"
+	.string "los Pokémon que he atrapado\l"
+	.string "yo mismo.\p"
+	.string "¡Eso es lo mejor de la pesca!$"
 
 SE_J_Route42_hns_Route42_EventScript_Tully::
 	msgbox Route42_Text_FisherTullyAfter, MSGBOX_NPC
@@ -25,20 +25,20 @@ Route42_EventScript_Shane::
 	end
 
 Route42_Text_PokemaniacShaneAfter::
-	.string "You're working on a Pokédex?\p"
-	.string "Wow, you must know some\n"
-	.string "pretty rare Pokémon!\p"
-	.string "May I please see it?\n"
-	.string "Please?$"
+	.string "¿Estás completando una Pokédex?\p"
+	.string "¡Caramba, debes de conocer\n"
+	.string "Pokémon muy raros!\p"
+	.string "¿Me dejas verla?\n"
+	.string "¿Por favor?$"
 
 Route42_Text_PokemaniacShaneBeaten::
-	.string "I should have used my\n"
-	.string "MOON STONE…$"
+	.string "Debería haber usado mi\n"
+	.string "PIEDRA LUNAR…$"
 
 Route42_Text_PokemaniacShaneSeen::
-	.string "HEY!\p"
-	.string "This is my secret place!\n"
-	.string "Get lost, you outsider!$"
+	.string "¡OYE!\p"
+	.string "¡Este es mi sitio secreto!\n"
+	.string "¡Lárgate, forastero!$"
 
 Route42_EventScript_Ben::
 	trainerbattle_single TRAINER_BENJAMIN_HNS, Route42_Text_HikerBenjaminSeen, Route42_Text_HikerBenjaminBeaten
@@ -46,16 +46,16 @@ Route42_EventScript_Ben::
 	end
 
 Route42_Text_HikerBenjaminAfter::
-	.string "Losing feels insignificant\n"
-	.string "if you look up at the big sky!$"
+	.string "¡Perder parece insignificante\n"
+	.string "si miras hacia el inmenso cielo!$"
 
 Route42_Text_HikerBenjaminBeaten::
-	.string "Gahahah! That was a good\n"
-	.string "battle!$"
+	.string "¡Gajaja! ¡Ha sido un buen\n"
+	.string "combate!$"
 
 Route42_Text_HikerBenjaminSeen::
-	.string "Ah, it's good to be outside!\n"
-	.string "I feel so free!$"
+	.string "¡Ah, qué bien se está al aire\n"
+	.string "libre! ¡Me siento tan libre!$"
 
 SE_J_Route42_hns_Route42_EventScript_Item_Shadow_Claw::
 	finditem ITEM_TM_SHADOW_CLAW
@@ -69,8 +69,8 @@ Route42_EventScript_MortarSign::
 	end
 
 Route42_Text_MtMortarSign1::
-	.string "Mt. Mortar\p"
-	.string "WATERFALL CAVE INSIDE$"
+	.string "Monte Mortero\p"
+	.string "CUEVA DE LA CASCADA DENTRO$"
 
 Route42_EventScript_Sign::
 	lock
@@ -80,5 +80,5 @@ Route42_EventScript_Sign::
 	end
 
 Route42_Text_Sign1::
-	.string "Route 42\p"
-	.string "Ecruteak City - Mahogany Town$"
+	.string "Ruta 42\p"
+	.string "Ciudad Iris - Pueblo Caoba$"

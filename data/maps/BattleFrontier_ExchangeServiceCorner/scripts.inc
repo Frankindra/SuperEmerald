@@ -375,199 +375,199 @@ BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
 	end
 
 BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
-	.string "Hello, this is the EXCHANGE SERVICE\n"
-	.string "CORNER.\p"
-	.string "We exchange the Battle Points you\n"
-	.string "have collected for lovely prizes.\p"
-	.string "Please choose a prize from this list.$"
+	.string "Hola, estás en el SERVICIO DE\n"
+	.string "INTERCAMBIO.\p"
+	.string "Cambiamos los Puntos de Batalla que\n"
+	.string "hayas reunido por grandes premios.\p"
+	.string "Elige un premio de esta lista.$"
 
 @ Unused
 BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
-	.string "Please choose a prize from this list.$"
+	.string "Elige un premio de esta lista.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ConfirmPurchase:
-	.string "You've chosen the {STR_VAR_1}.\n"
-	.string "Is that correct?$"
+	.string "Has elegido: {STR_VAR_1}.\n"
+	.string "¿Es correcto?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
-	.string "Thank you!\n"
-	.string "We'll send it to your PC at home.$"
+	.string "¡Gracias!\n"
+	.string "Lo enviaremos al PC de tu casa.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
-	.string "Here is your prize!$"
+	.string "¡Aquí tienes tu premio!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
-	.string "I'm so sorry…\n"
-	.string "You don't have enough Battle Points…$"
+	.string "Lo siento mucho…\n"
+	.string "Te faltan Puntos de Batalla…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
-	.string "I'm so sorry…\n"
-	.string "Your PC appears to be full…$"
+	.string "Lo siento mucho…\n"
+	.string "Parece que tu PC está lleno…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
-	.string "I'm so sorry…\n"
-	.string "You don't have space to hold it…$"
+	.string "Lo siento mucho…\n"
+	.string "No tienes sitio para llevarlo…$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
-	.string "Thank you very much.\p"
-	.string "Please visit us when you have\n"
-	.string "saved up Battle Points.$"
+	.string "Muchas gracias.\p"
+	.string "Vuelve a vernos cuando hayas\n"
+	.string "ahorrado Puntos de Batalla.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
-	.string "Oh, they're so nice!\n"
-	.string "I wish I had them!\l"
-	.string "Cute cushions!\l"
-	.string "Big plush DOLLS!\l"
-	.string "Little plush DOLLS!\l"
-	.string "I wish I had them all!$"
+	.string "¡Oh, qué bonitos son!\n"
+	.string "¡Ojalá los tuviera!\l"
+	.string "¡Cojines monos!\l"
+	.string "¡MUÑECOS grandes!\l"
+	.string "¡MUÑECOS pequeños!\l"
+	.string "¡Ojalá los tuviera todos!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
-	.string "Leave it to your mommy!\p"
-	.string "If it's anything you want, I'll go\n"
-	.string "through anything to get it, honey!$"
+	.string "¡Déjaselo a mamá!\p"
+	.string "Si es algo que quieres, haré lo que\n"
+	.string "haga falta por conseguirlo, cariño.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
-	.string "If I can get hold of the items here,\n"
-	.string "my Pokémon will get tougher.\p"
-	.string "You bet they will!\n"
-	.string "No question about it!$"
+	.string "Si consigo los objetos de aquí,\n"
+	.string "mis Pokémon se harán más fuertes.\p"
+	.string "¡Ya lo creo!\n"
+	.string "¡Sin duda alguna!$"
 
 BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
-	.string "Hah?\n"
-	.string "What are you gawking at?\p"
-	.string "I don't like you staring at my plush\n"
-	.string "doll like that.\p"
-	.string "If you want it, go get one yourself!\n"
-	.string "Isn't that right, Smoochum?$"
+	.string "¿Eh?\n"
+	.string "¿Qué miras con esa cara?\p"
+	.string "No me gusta que mires así a mi\n"
+	.string "muñeco de peluche.\p"
+	.string "¡Si quieres uno, ve a por él!\n"
+	.string "¿Verdad, Smoochum?$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
-	.string "Did you know?\p"
-	.string "If you stretch your record at any of\n"
-	.string "the battle facilities, they start\l"
-	.string "giving you more and more Battle Points.$"
+	.string "¿Sabías una cosa?\p"
+	.string "Si mejoras tu récord en cualquier\n"
+	.string "edificio de combate, empiezan a\l"
+	.string "darte más y más Puntos de Batalla.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
-	.string "A large poster with a Smoochum print.$"
+	.string "Póster grande con un Smoochum.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
-	.string "A Smoochum cushion.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un cojín de Smoochum.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
-	.string "A Smoochum DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Smoochum.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
-	.string "A Togepi DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Togepi.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
-	.string "A Meowth DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Meowth.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
-	.string "A Clefairy DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Clefairy.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
-	.string "A Ditto DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Ditto.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
-	.string "A Cyndaquil DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Cyndaquil.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
-	.string "A Chikorita DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Chikorita.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
-	.string "A Totodile DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO de Totodile.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
-	.string "A large DOLL.\n"
-	.string "Place it on a mat or a desk.$"
+	.string "Un MUÑECO grande.\n"
+	.string "Ponlo en una mesa o alfombra.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
-	.string "Raises the stat ATTACK of one\n"
-	.string "Pokémon.$"
+	.string "Sube la estadística ATAQUE\n"
+	.string "de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
-	.string "Raises the stat SP. ATK of one\n"
-	.string "Pokémon.$"
+	.string "Sube la estadística AT. ESP.\n"
+	.string "de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
-	.string "Raises the stat DEFENSE of one\n"
-	.string "Pokémon.$"
+	.string "Sube la estadística DEFENSA\n"
+	.string "de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
-	.string "Raises the stat SP. DEF of one\n"
-	.string "Pokémon.$"
+	.string "Sube la estadística DEF. ESP.\n"
+	.string "de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
-	.string "Raises the stat SPEED of one\n"
-	.string "Pokémon.$"
+	.string "Sube la estadística VELOCIDAD\n"
+	.string "de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
-	.string "Raises the HP of one Pokémon.$"
+	.string "Sube los PS de un Pokémon.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
-	.string "A hold item that gradually restores\n"
-	.string "HP in battle.$"
+	.string "Objeto equipado que restaura PS\n"
+	.string "poco a poco en combate.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
-	.string "A hold item that restores any\n"
-	.string "lowered stat.$"
+	.string "Objeto equipado que restaura\n"
+	.string "cualquier característica bajada.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
-	.string "A hold item that occasionally allows\n"
-	.string "the first strike.$"
+	.string "Objeto equipado que permite atacar\n"
+	.string "primero a veces.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
-	.string "A hold item that snaps Pokémon out\n"
-	.string "of infatuation.$"
+	.string "Objeto equipado que libra a un\n"
+	.string "Pokémon del enamoramiento.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
-	.string "A hold item that casts a glare to\n"
-	.string "reduce accuracy.$"
+	.string "Objeto equipado que emite un brillo\n"
+	.string "que baja la precisión.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
-	.string "Raises a move's power, but permits\n"
-	.string "only that move.$"
+	.string "Sube la potencia de un movimiento,\n"
+	.string "pero solo permite usar ese.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
-	.string "A hold item that may cause flinching\n"
-	.string "when the foe is hit.$"
+	.string "Objeto equipado que puede hacer\n"
+	.string "retroceder al rival al golpearlo.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
-	.string "A hold item that occasionally\n"
-	.string "prevents fainting.$"
+	.string "Objeto equipado que a veces evita\n"
+	.string "que el Pokémon se debilite.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
-	.string "A hold item that raises the\n"
-	.string "critical-hit rate.$"
+	.string "Objeto equipado que aumenta la\n"
+	.string "probabilidad de golpe crítico.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FlameOrbDesc::
-	.string "Burns its holder at the end of a\n"
-	.string "turn.$"
+	.string "Quema al portador al final\n"
+	.string "del turno.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_ToxicOrbDesc::
-	.string "Badly poisons its holder at the end\n"
-	.string "of a turn.$"
+	.string "Envenena gravemente al portador\n"
+	.string "al final del turno.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_LifeOrbDesc::
-	.string "Boosts damage dealt by the holder,\n"
-	.string "but costs it HP when it hits.$"
+	.string "Potencia los ataques, pero quita\n"
+	.string "PS al portador al golpear.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_WideLensDesc::
-	.string "Slightly boosts the holder's\n"
-	.string "move accuracy.$"
+	.string "Aumenta ligeramente la precisión\n"
+	.string "del portador.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_RockyHelmetDesc::
-	.string "Hurts opponents that make contact\n"
-	.string "with the holder.$"
+	.string "Daña al rival si hace contacto\n"
+	.string "con el portador.$"
 
 BattleFrontier_ExchangeServiceCorner_Text_FocusSashDesc::
-	.string "At full HP, the holder hangs on\n"
-	.string "with 1 HP from a knockout blow.$"
+	.string "Con los PS al máximo, resiste\n"
+	.string "un golpe fulminante con 1 PS.$"

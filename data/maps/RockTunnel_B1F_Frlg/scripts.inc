@@ -42,97 +42,98 @@ RockTunnel_B1F_EventScript_Winston::
 	end
 
 RockTunnel_B1F_Text_SofiaIntro::
-	.string "Do you know how you can avoid\n"
-	.string "getting lost in the mountains?\p"
-	.string "You can bend twigs as trail\n"
-	.string "markers.$"
+	.string "¿Sabes cómo evitar perderte en\n"
+	.string "la montaña?\p"
+	.string "Puedes doblar ramitas para marcar\n"
+	.string "el camino.$"
 
 RockTunnel_B1F_Text_SofiaDefeat::
-	.string "Ohhh!\n"
-	.string "I did my best!$"
+	.string "¡Ohhh!\n"
+	.string "¡Hice lo que pude!$"
 
 RockTunnel_B1F_Text_SofiaPostBattle::
-	.string "I want to go home!$"
+	.string "¡Quiero irme a casa!$"
 
 RockTunnel_B1F_Text_DudleyIntro::
-	.string "Hahaha!\n"
-	.string "Can you beat my power?$"
+	.string "¡Jajaja!\n"
+	.string "¿Podrás superar mi fuerza?$"
 
 RockTunnel_B1F_Text_DudleyDefeat::
-	.string "Oops!\n"
-	.string "Outmuscled!$"
+	.string "¡Uy!\n"
+	.string "¡Me superaste en fuerza!$"
 
 RockTunnel_B1F_Text_DudleyPostBattle::
-	.string "I go for power because I hate\n"
-	.string "thinking.$"
+	.string "Prefiero la fuerza porque odio\n"
+	.string "pensar.$"
 
 RockTunnel_B1F_Text_CooperIntro::
-	.string "You have a Pokédex?\n"
-	.string "I want one, too.$"
+	.string "¿Tienes una Pokédex?\n"
+	.string "¡Yo también quiero una!$"
 
 RockTunnel_B1F_Text_CooperDefeat::
-	.string "Shoot!\n"
-	.string "I am so jealous!$"
+	.string "¡Jolín!\n"
+	.string "¡Qué envidia me das!$"
 
 RockTunnel_B1F_Text_CooperPostBattle::
-	.string "When you finish your Pokédex,\n"
-	.string "can I have it?$"
+	.string "Cuando completes tu Pokédex,\n"
+	.string "¿me la das?$"
 
 RockTunnel_B1F_Text_SteveIntro::
-	.string "Um… Do you know about Pokémon\n"
-	.string "cosplay?$"
+	.string "Ejem… ¿Conoces el cosplay\n"
+	.string "de Pokémon?$"
 
 RockTunnel_B1F_Text_SteveDefeat::
-	.string "Well, that's that.$"
+	.string "Bueno, se acabó.$"
 
 RockTunnel_B1F_Text_StevePostBattle::
-	.string "Pokémon cosplay is dressing up as\n"
-	.string "Pokémon for fun.\p"
-	.string "Clefairy is a favorite.$"
+	.string "El cosplay de Pokémon consiste en\n"
+	.string "disfrazarse de Pokémon para\l"
+	.string "divertirse.\p"
+	.string "Clefairy es uno de los favoritos.$"
 
 RockTunnel_B1F_Text_AllenIntro::
-	.string "My Pokémon techniques will leave\n"
-	.string "you crying!$"
+	.string "¡Mis técnicas Pokémon te van a\n"
+	.string "hacer llorar!$"
 
 RockTunnel_B1F_Text_AllenDefeat::
-	.string "I give!\n"
-	.string "You're a better technician!$"
+	.string "¡Me rindo!\n"
+	.string "¡Tienes mejor técnica que yo!$"
 
 RockTunnel_B1F_Text_AllenPostBattle::
-	.string "In mountains, you'll often find\n"
-	.string "ROCK-type Pokémon.$"
+	.string "En las montañas suele haber\n"
+	.string "Pokémon de tipo ROCA.$"
 
 RockTunnel_B1F_Text_MarthaIntro::
-	.string "I don't often come here, but I will\n"
-	.string "battle you.$"
+	.string "No suelo venir por aquí, pero\n"
+	.string "lucharé contigo.$"
 
 RockTunnel_B1F_Text_MarthaDefeat::
-	.string "Oh!\n"
-	.string "I lost!$"
+	.string "¡Oh!\n"
+	.string "¡He perdido!$"
 
 RockTunnel_B1F_Text_MarthaPostBattle::
-	.string "I like tiny Pokémon.\n"
-	.string "Big ones are too scary!$"
+	.string "Me gustan los Pokémon pequeñitos.\n"
+	.string "¡Los grandes dan mucho miedo!$"
 
 RockTunnel_B1F_Text_EricIntro::
-	.string "Hit me with your best shot!$"
+	.string "¡Atácame con lo mejor que tengas!$"
 
 RockTunnel_B1F_Text_EricDefeat::
-	.string "Fired away!$"
+	.string "¡Disparo certero!$"
 
 RockTunnel_B1F_Text_EricPostBattle::
-	.string "I'll raise my Pokémon to beat\n"
-	.string "yours, kid.$"
+	.string "Entrenaré a mis Pokémon para\n"
+	.string "vencer a los tuyos, peque.$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-	.string "I draw illustrations of Pokémon\n"
-	.string "when I'm home.$"
+	.string "Cuando estoy en casa, dibujo\n"
+	.string "ilustraciones de Pokémon.$"
 
 RockTunnel_B1F_Text_WinstonDefeat::
-	.string "Whew…\n"
-	.string "I'm exhausted…$"
+	.string "Uf…\n"
+	.string "Estoy agotado…$"
 
 RockTunnel_B1F_Text_WinstonPostBattle::
-	.string "I'm an artist, not a fighter.\n"
-	.string "I'll go home to draw.$"
+	.string "Soy artista, no luchador.\n"
+	.string "Me vuelvo a casa a dibujar.$"
 

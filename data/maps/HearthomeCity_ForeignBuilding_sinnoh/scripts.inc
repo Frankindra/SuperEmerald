@@ -10,10 +10,10 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc1::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc1_0::
-	.string "And there do I see my father. My son.\n"
-	.string "My life.\p"
-	.string "And there do I see nature. Pokémon.\n"
-	.string "The world.$"
+	.string "Y allí veo a mi padre. A mi hijo.\n"
+	.string "Mi vida.\p"
+	.string "Y allí veo la naturaleza. Pokémon.\n"
+	.string "El mundo.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc2::
 	lock
@@ -23,11 +23,11 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc2::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc2_0::
-	.string "The art of crafting things fatigues\n"
-	.string "one's spirit.\p"
-	.string "When the spirit is healed, the desire to\n"
-	.string "make something returns.\p"
-	.string "It is such a wondrous cycle.$"
+	.string "El arte de crear cosas fatiga el\n"
+	.string "espíritu.\p"
+	.string "Cuando el espíritu sana, regresa el\n"
+	.string "deseo de volver a crear.\p"
+	.string "Es un ciclo maravilloso.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc3::
 	lock
@@ -37,10 +37,10 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc3::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc3_0::
-	.string "When people and Pokémon join hands,\n"
-	.string "everyone's happy.\p"
-	.string "It makes everyone come together. It\n"
-	.string "could even make the world one!$"
+	.string "Cuando personas y Pokémon se dan la\n"
+	.string "mano, todo el mundo es feliz.\p"
+	.string "Une a todos. ¡Hasta podría hacer\n"
+	.string "del mundo uno solo!$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc4::
 	lock
@@ -50,13 +50,15 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc4::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc4_0::
-	.string "That people are lonely is only natural.\n"
-	.string "It gives me compassion for others.\p"
-	.string "It's what makes me look forward to a\n"
-	.string "better tomorrow.\p"
-	.string "But there are still moments of\n"
-	.string "fondness for the past.\p"
-	.string "Though, time can heal some sadness…$"
+	.string "Que la gente se sienta sola es\n"
+	.string "natural. Me hace sentir compasión\l"
+	.string "por los demás.\p"
+	.string "Eso me hace esperar con ilusión un\n"
+	.string "mañana mejor.\p"
+	.string "Pero aún quedan momentos de cariño\n"
+	.string "por el pasado.\p"
+	.string "Aunque el tiempo cura parte de la\n"
+	.string "tristeza…$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc5::
 	lock
@@ -66,9 +68,9 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc5::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc5_0::
-	.string "There are still words that not\n"
-	.string "everyone can describe…\p"
-	.string "The words are “love” and “joy.”$"
+	.string "Aún existen palabras que no todo el\n"
+	.string "mundo sabe describir…\p"
+	.string "Son “amor” y “alegría”.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc6::
 	lock
@@ -78,12 +80,12 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc6::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc6_0::
-	.string "Pokémon… People… It's only natural\n"
-	.string "that we are all so very different.\p"
-	.string "Make sure that you never judge a\n"
-	.string "Pokémon on if it's weak or strong.\p"
-	.string "You must always look for the good\n"
-	.string "inside of them. That's what counts!$"
+	.string "Pokémon… Personas… Es natural que\n"
+	.string "todos seamos muy diferentes.\p"
+	.string "Nunca juzgues a un Pokémon por si\n"
+	.string "es débil o fuerte.\p"
+	.string "Busca siempre lo bueno que llevan\n"
+	.string "dentro. ¡Eso es lo que importa!$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc7::
 	lock
@@ -93,11 +95,11 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc7::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc7_0::
-	.string "Mind and matter.\p"
-	.string "It's no good if one is stronger than\n"
-	.string "the other.\p"
-	.string "Balance is what's needed. That's the\n"
-	.string "key.$"
+	.string "Mente y materia.\p"
+	.string "No es bueno que una sea más fuerte\n"
+	.string "que la otra.\p"
+	.string "Lo que hace falta es equilibrio.\n"
+	.string "Esa es la clave.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc8::
 	lock
@@ -107,12 +109,11 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc8::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc8_0::
-	.string "We cannot read the minds of others,\n"
-	.string "which causes us to feel fear and\l"
-	.string "doubt.\p"
-	.string "But to control the aspects of the\n"
-	.string "world beyond our senses is an\l"
-	.string "impossibility.$"
+	.string "No podemos leer la mente ajena,\n"
+	.string "y eso nos causa miedo y duda.\p"
+	.string "Pero controlar los aspectos del\n"
+	.string "mundo que escapan a nuestros\l"
+	.string "sentidos es imposible.$"
 
 HearthomeCity_ForeignBuilding_EventScript_PtNpc9::
 	lock
@@ -122,8 +123,8 @@ HearthomeCity_ForeignBuilding_EventScript_PtNpc9::
 	end
 
 HearthomeCity_ForeignBuilding_Text_PtNpc9_0::
-	.string "If the strong and able do too much,\n"
-	.string "they limit the contributions of others.\p"
-	.string "The strong must show restraint.\p"
-	.string "This enables everyone to live together\n"
-	.string "and share responsibility.$"
+	.string "Si los fuertes y capaces lo hacen\n"
+	.string "todo, limitan la aportación ajena.\p"
+	.string "Los fuertes deben contenerse.\p"
+	.string "Así todos podemos convivir y\n"
+	.string "compartir responsabilidades.$"

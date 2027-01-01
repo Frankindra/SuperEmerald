@@ -8,15 +8,15 @@ SSAqua_RoomSSW_EventScript_Lyle::
 	end
 
 SSAqua_RoomSSW_Text_FirebreatherLyleAfterBattle::
-    .string "I guess fire is weak on the sea.\n"
-    .string "It doesn't matter? Really?$"
+	.string "Supongo que el fuego es débil en\n"
+	.string "el mar. ¿Que no importa? ¿En serio?$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleBeaten::
-    .string "Fizzle… The flame's tiny…$"
+	.string "Fsss… La llama es diminuta…$"
 
 SSAqua_RoomSSW_Text_FirebreatherLyleSeen::
-	.string "I put on fire-breathing shows in\n"
-	.string "Kanto. Care for a preview?$"
+	.string "Hago espectáculos tragando fuego\n"
+	.string "en Kanto. ¿Quieres un adelanto?$"
 
 SSAqua_RoomSSW_EventScript_Ken::
 	trainerbattle_single TRAINER_KEN_HNS, SSAqua_RoomSSW_Text_BugCatcherKenSeen, SSAqua_RoomSSW_Text_BugCatcherKenBeaten
@@ -24,12 +24,12 @@ SSAqua_RoomSSW_EventScript_Ken::
 	end
 
 SSAqua_RoomSSW_Text_BugCatcherKenAfterBattle::
-    .string "You can find lots of Pokémon\n"
-    .string "in the trees of Johto!$"
+	.string "¡Puedes encontrar montones de\n"
+	.string "Pokémon en los árboles de Johto!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenBeaten::
-    .string "Ooh, wow. You're tough!$"
+	.string "¡Uau, qué fuerte eres!$"
 
 SSAqua_RoomSSW_Text_BugCatcherKenSeen::
-    .string "I'm visiting my grandma to\n"
-    .string "catch me some bugs!$"
+	.string "¡Voy a visitar a mi abuela para\n"
+	.string "atrapar algunos bichos!$"

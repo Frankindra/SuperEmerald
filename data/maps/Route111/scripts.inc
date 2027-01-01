@@ -560,156 +560,160 @@ Route111_EventScript_TrainerHillSign::
 	end
 
 Route111_Text_BattleOurFamily:
-	.string "Hello! I take it you're a traveler.\p"
-	.string "How's this? What do you say to taking\n"
-	.string "on our family of four in a series of\l"
-	.string "Pokémon battles?$"
+	.string "¡Hola! Veo que estás de viaje.\p"
+	.string "¿Qué te parece enfrentarte a los\n"
+	.string "cuatro miembros de nuestra familia\l"
+	.string "en una serie de combates Pokémon?$"
 
 Route111_Text_IsThatSo:
-	.string "Is that so?\n"
-	.string "Drop in, if you change your mind!$"
+	.string "¿Ah, sí?\n"
+	.string "¡Pásate si cambias de opinión!$"
 
 Route111_Text_VictorIntro:
-	.string "That's the spirit! I like you!$"
+	.string "¡Ese es el espíritu! ¡Me gustas!$"
 
 Route111_Text_VictorDefeat:
-	.string "Aiyah!\n"
-	.string "You're a lot tougher than I expected!$"
+	.string "¡Ayayay!\n"
+	.string "¡Eres mucho más fuerte de lo que\l"
+	.string "pensaba!$"
 
 Route111_Text_VictorPostBattle:
-	.string "Hey, all!\n"
-	.string "I've found a pretty strong trainer!$"
+	.string "¡Eh, familia!\n"
+	.string "¡He encontrado a un Entrenador\l"
+	.string "bastante fuerte!$"
 
 Route111_Text_VictoriaIntro:
-	.string "Oh, my goodness! Aren't you young?\p"
-	.string "You must be quite the trainer to beat\n"
-	.string "my husband, though.\p"
-	.string "It's my turn to battle now!$"
+	.string "¡Madre mía! ¡Pero qué joven eres!\p"
+	.string "Aunque debes de ser muy buen\n"
+	.string "Entrenador si venciste a mi marido.\p"
+	.string "¡Ahora me toca combatir a mí!$"
 
 Route111_Text_VictoriaDefeat:
-	.string "Oh, gosh!\n"
-	.string "I can't get over how strong you are!$"
+	.string "¡Vaya por Dios!\n"
+	.string "¡No doy crédito a lo fuerte que\l"
+	.string "eres!$"
 
 Route111_Text_VictoriaPostBattle:
-	.string "There's a strong trainer here!\n"
-	.string "This one's really strong!$"
+	.string "¡Aquí hay alguien muy fuerte!\n"
+	.string "¡De verdad que es muy fuerte!$"
 
 Route111_Text_ViviIntro:
-	.string "You're stronger than Mommy? Wow!\p"
-	.string "But I'm strong, too!\n"
-	.string "Really! Honestly!$"
+	.string "¿Eres más fuerte que mamá? ¡Guau!\p"
+	.string "¡Pero yo también soy fuerte!\n"
+	.string "¡De verdad! ¡En serio!$"
 
 Route111_Text_ViviDefeat:
-	.string "Huh? Did I just lose?$"
+	.string "¿Eh? ¿Acabo de perder?$"
 
 Route111_Text_ViviPostBattle:
-	.string "This stinks…\p"
-	.string "…Snivel… Grandma!$"
+	.string "Esto es un rollo…\p"
+	.string "… Snif… ¡Abuela!$"
 
 Route111_Text_VickyIntro:
-	.string "How dare you make my granddaughter\n"
-	.string "cry!\p"
-	.string "For that, I'm going to smack you!\n"
-	.string "Prepare to lose!$"
+	.string "¡Cómo te atreves a hacer llorar\n"
+	.string "a mi nieta!\p"
+	.string "¡Por eso te voy a dar una zurra!\n"
+	.string "¡Prepárate para perder!$"
 
 Route111_Text_VickyDefeat:
-	.string "Kwah! You are strong…\n"
-	.string "My granddaughter was right…$"
+	.string "¡Cuac! Sí que tienes fuerza…\n"
+	.string "Mi nieta tenía razón…$"
 
 Route111_Text_VickyPostBattle:
-	.string "If you're not in any hurry,\n"
-	.string "visit with us awhile.$"
+	.string "Si no tienes mucha prisa,\n"
+	.string "quédate un rato con nosotros.$"
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
-	.string "If you don't raise your Pokémon some\n"
-	.string "more, it could be tough to keep winning\l"
-	.string "up through the ranks.\p"
-	.string "I've heard the Pokémon League's\n"
-	.string "Elite Four are far stronger than\l"
-	.string "any gym leader.$"
+	.string "Si no entrenas un poco más a tus\n"
+	.string "Pokémon, te costará seguir subiendo\l"
+	.string "de categoría.\p"
+	.string "He oído que el Alto Mando de la\n"
+	.string "Liga Pokémon es mucho más fuerte\l"
+	.string "que cualquier Líder de Gimnasio.$"
 
 Route111_Text_WinstrateFamilyDestroyedMe:
-	.string "I challenged the Winstrate family,\n"
-	.string "but four matches in a row is tough\l"
-	.string "going… They destroyed me.$"
+	.string "Reté a la familia Estratega,\n"
+	.string "pero cuatro combates seguidos son\l"
+	.string "duros… Me destrozaron.$"
 
 Route111_Text_RouteSignMauville:
-	.string "Route 111\n"
-	.string "{DOWN_ARROW} Mauville City$"
+	.string "Ruta 111\n"
+	.string "{DOWN_ARROW} Ciudad Malvalona$"
 
 Route111_Text_WinstrateHouseSign:
-	.string "“Our family's hearts beat as one!”\n"
-	.string "THE Winstrate's HOUSE$"
+	.string "“¡Nuestros corazones laten al\n"
+	.string "unísono!” CASA DE LOS ESTRATEGA$"
 
 Route111_Text_RouteSign112:
-	.string "Route 111\n"
-	.string "{LEFT_ARROW} Route 112$"
+	.string "Ruta 111\n"
+	.string "{LEFT_ARROW} Ruta 112$"
 
 Route111_Text_RouteSign113:
-	.string "Route 111\n"
-	.string "{LEFT_ARROW} Route 113$"
+	.string "Ruta 111\n"
+	.string "{LEFT_ARROW} Ruta 113$"
 
 Route111_Text_OldLadysRestStopSign:
-	.string "OLD LADY'S REST STOP\n"
-	.string "“Come in and rest your tired bones.”$"
+	.string "POSADA DE LA ANCIANA\n"
+	.string "“Entra a descansar tus huesos.”$"
 
 Route111_Text_TrainerTipsSpAtkSpDef:
-	.string "TRAINER TIPS\p"
-	.string "One of the indicators of a POKéMON's\n"
-	.string "powerfulness is SP. ATK. It stands for\l"
-	.string "“SPECIAL ATTACK.”\p"
-	.string "Likewise, SP. DEF stands for “SPECIAL\n"
-	.string "DEFENSE.”$"
+	.string "PISTAS ENTRENADOR\p"
+	.string "Uno de los indicadores del poder\n"
+	.string "de un POKéMON es el AT. ESP., que\l"
+	.string "significa “ATAQUE ESPECIAL”.\p"
+	.string "Del mismo modo, DEF. ESP. significa\n"
+	.string "“DEFENSA ESPECIAL”.$"
 
 Route111_Text_ShouldBeMirageTowerAroundHere:
-	.string "There should be a tower made of sand\n"
-	.string "around here somewhere.\p"
-	.string "But for some reason, it can be seen\n"
-	.string "sometimes, and sometimes not.\p"
-	.string "That's why I call it the Mirage Tower.$"
+	.string "Por aquí debería haber una torre\n"
+	.string "hecha de arena.\p"
+	.string "Pero por alguna razón, a veces se\n"
+	.string "ve y otras veces no.\p"
+	.string "Por eso la llamo Torre Espejismo.$"
 
 Route111_Text_MirageTowerClearlyVisible:
-	.string "I see it!\n"
-	.string "The tower of sand!\p"
-	.string "The sand tower they called a mirage\n"
-	.string "is clearly visible!\p"
-	.string "But it looks so fragile…\n"
-	.string "It could crumble away anytime…\p"
-	.string "I want to go inside it, but I can't\n"
-	.string "get my courage up for it…$"
+	.string "¡La veo!\n"
+	.string "¡La torre de arena!\p"
+	.string "¡La torre de arena que llamaban\n"
+	.string "espejismo se ve con claridad!\p"
+	.string "Pero parece tan frágil…\n"
+	.string "Podría derrumbarse en cualquier\l"
+	.string "momento…\p"
+	.string "Quiero entrar, pero no logro reunir\n"
+	.string "el valor suficiente…$"
 
 Route111_Text_ThatWasShockingSandRainedDown:
-	.string "Whoa…\n"
-	.string "That was shocking.\p"
-	.string "Sand rained down in chunks all of\n"
-	.string "a sudden.\p"
-	.string "What was it like inside?\n"
-	.string "Were there sandy ghosts and such?$"
+	.string "Vaya…\n"
+	.string "Eso fue impactante.\p"
+	.string "De repente empezó a llover arena\n"
+	.string "en bloques.\p"
+	.string "¿Cómo era por dentro?\n"
+	.string "¿Había fantasmas de arena y eso?$"
 
 Route111_Text_MirageTowerHasntBeenSeenSince:
-	.string "Since I spoke to you, the tower of sand\n"
-	.string "hasn't been seen.\p"
-	.string "Perhaps it really was\n"
-	.string "the Mirage Tower…$"
+	.string "Desde que hablé contigo, la torre\n"
+	.string "de arena no se ha vuelto a ver.\p"
+	.string "Tal vez de verdad era\n"
+	.string "la Torre Espejismo…$"
 
 Route111_Text_ClawFossilDisappeared:
-	.string "The CLAW FOSSIL disappeared into\n"
-	.string "the sand…$"
+	.string "El FÓSIL GARRA desapareció entre\n"
+	.string "la arena…$"
 
 Route111_Text_RootFossilDisappeared:
-	.string "The ROOT FOSSIL disappeared into\n"
-	.string "the sand…$"
+	.string "El FÓSIL RAÍZ desapareció entre\n"
+	.string "la arena…$"
 
 Route111_Text_MauvilleUncleToldMeToTakeRockSmash:
-	.string "Oh, no!\p"
-	.string "My uncle in Mauville told me to take\n"
-	.string "ROCK SMASH with me if I was going to\l"
-	.string "Route 111!\p"
-	.string "My uncle? He lives across from\n"
-	.string "the bike shop in Mauville.$"
+	.string "¡Oh, no!\p"
+	.string "¡Mi tío de Malvalona me dijo que\n"
+	.string "me llevara GOLPE ROCA si venía a\l"
+	.string "la Ruta 111!\p"
+	.string "¿Mi tío? Vive enfrente de la tienda\n"
+	.string "de bicis de Malvalona.$"
 
 Route111_Text_TrainerHillSign:
-	.string "{RIGHT_ARROW} Trainer Hill ENTRANCE\p"
-	.string "“Scale the heights, you hot-blooded\n"
-	.string "TRAINERS!”$"
+	.string "{RIGHT_ARROW} ENTRADA Colina Desafío\p"
+	.string "“¡Alcanzad la cima, fogosos\n"
+	.string "ENTRENADORES!”$"
 

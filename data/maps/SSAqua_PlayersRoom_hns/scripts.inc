@@ -3,8 +3,8 @@ SSAqua_PlayersRoom_hns_MapScripts::
 
 
 SSAquaRooms_Text_TakeRestOnBed::
-	.string "There's a bed…\n"
-	.string "Let's take a rest.$"
+	.string "Hay una cama…\n"
+	.string "Vamos a descansar.$"
 
 SE_J_SSAqua_PlayersRoom_hns_SSAquaRooms_EventScript_Bed::
 	lockall

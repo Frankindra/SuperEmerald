@@ -47,12 +47,13 @@ ShoalCave_LowTideLowerRoom_EventScript_ReceivedFocusBand::
 	end
 
 ShoalCave_LowTideLowerRoom_Text_CanOvercomeColdWithFocus:
-	.string "The penetrating cold around these\n"
-	.string "parts is an impediment to training.\p"
-	.string "But with focus, one can overcome!\p"
-	.string "With this FOCUS BAND, buckle down and\n"
-	.string "withstand the cold!$"
+	.string "El frío penetrante de este lugar\n"
+	.string "dificulta el entrenamiento.\p"
+	.string "¡Pero con concentración todo se\n"
+	.string "supera!\p"
+	.string "¡Con esta CINTA FOCUS, aguanta y\n"
+	.string "resiste el frío!$"
 
 ShoalCave_LowTideLowerRoom_Text_EverythingStartsWithFocus:
-	.string "Everything starts with focus!$"
+	.string "¡Todo empieza por la concentración!$"
 

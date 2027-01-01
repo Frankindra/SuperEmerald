@@ -37,8 +37,8 @@ PetalburgCity_WallysHouse_EventScript_SurfBagFull::
 	end
 
 PetalburgCity_WallysHouse_Text_SurfTryAgain:
-	.string "Come back when there's room.\n"
-	.string "I'll keep Surf for you.$"
+	.string "Vuelve cuando tengas sitio.\n"
+	.string "Te guardaré Surf.$"
 
 PetalburgCity_WallysHouse_EventScript_WallysDad::
 	lock
@@ -92,72 +92,74 @@ PetalburgCity_WallysHouse_EventScript_ReceivedHMSurf::
 	end
 
 PetalburgCity_WallysHouse_Text_ThanksForPlayingWithWally:
-	.string "You're…\n"
-	.string "Ah, you must be {PLAYER}{KUN}, right?\p"
-	.string "Thank you for playing with Wally a\n"
-	.string "little while ago.\p"
-	.string "He's been frail and sickly ever\n"
-	.string "since he was a baby.\p"
-	.string "We've sent him to stay with my relatives\n"
-	.string "in Verdanturf Town for a while.\p"
-	.string "The air is a lot cleaner there\n"
-	.string "than it is here.\p"
-	.string "What's that? Where's Wally?\n"
-	.string "He's already left, our Wally.\p"
-	.string "I wonder where he could have\n"
-	.string "gotten by now?$"
+	.string "Tú eres…\n"
+	.string "Ah, debes de ser {PLAYER}{KUN}, ¿no?\p"
+	.string "Gracias por jugar con Blasco hace\n"
+	.string "un rato.\p"
+	.string "Ha sido frágil y enfermizo desde\n"
+	.string "que era un bebé.\p"
+	.string "Lo hemos enviado a pasar una\n"
+	.string "temporada con unos familiares en\l"
+	.string "Pueblo Verdegal.\p"
+	.string "Allí el aire es mucho más puro\n"
+	.string "que aquí.\p"
+	.string "¿Cómo? ¿Que dónde está Blasco?\n"
+	.string "Nuestro Blasco ya se ha marchado.\p"
+	.string "¿Dónde se habrá metido a estas\n"
+	.string "alturas?$"
 
 PetalburgCity_WallysHouse_Text_WonderHowWallyIsDoing:
-	.string "I wonder how our Wally is doing?$"
+	.string "¿Cómo estará nuestro Blasco?$"
 
 PetalburgCity_WallysHouse_Text_PleaseExcuseUs:
-	.string "{PLAYER}{KUN}! Please excuse us for\n"
-	.string "dragging you here this way.\p"
-	.string "But our Wally's become very healthy\n"
-	.string "since he went to Verdanturf Town.\p"
-	.string "We owe it all to you!\p"
-	.string "When Wally left town, you helped\n"
-	.string "him catch a Pokémon, right?\p"
-	.string "I think that made Wally really\n"
-	.string "happy.\p"
-	.string "Actually, not just Wally.\n"
-	.string "It made me, his father, happy too.\p"
-	.string "Happy that he's gained such a great\n"
-	.string "friend as you.\p"
-	.string "This isn't a bribe or anything, but\n"
-	.string "I'd really like you to have this.$"
+	.string "¡{PLAYER}{KUN}! Perdona que te hayamos\n"
+	.string "traído aquí así.\p"
+	.string "Pero nuestro Blasco se ha puesto\n"
+	.string "muy sano desde que fue a Pueblo\l"
+	.string "Verdegal.\p"
+	.string "¡Te lo debemos todo a ti!\p"
+	.string "Cuando se marchó, le ayudaste a\n"
+	.string "atrapar un Pokémon, ¿verdad?\p"
+	.string "Creo que eso hizo muy feliz a\n"
+	.string "Blasco.\p"
+	.string "Bueno, no solo a él.\n"
+	.string "A mí, su padre, también me alegró.\p"
+	.string "Me alegra que haya hecho una\n"
+	.string "amistad tan grande contigo.\p"
+	.string "No es un soborno ni nada, pero me\n"
+	.string "gustaría mucho que aceptaras esto.$"
 
 PetalburgCity_WallysHouse_Text_SurfGoAllSortsOfPlaces:
-	.string "If your Pokémon can SURF, you'll be\n"
-	.string "able to go to all sorts of places.$"
+	.string "Si tu Pokémon sabe SURF, podrás\n"
+	.string "ir a toda clase de sitios.$"
 
 PetalburgCity_WallysHouse_Text_WallyIsComingHomeSoon:
-	.string "Wally's coming home soon.\n"
-	.string "I'm looking forward to that.$"
+	.string "Blasco volverá pronto a casa.\n"
+	.string "Tengo muchas ganas de verlo.$"
 
 PetalburgCity_WallysHouse_Text_YouMetWallyInEverGrandeCity:
-	.string "Oh? You met Wally in\n"
-	.string "Ever Grande City?\p"
-	.string "Oh, {PLAYER}{KUN}, don't be silly.\p"
-	.string "He may have gotten healthy, but he\n"
-	.string "can't go somewhere far away like\l"
-	.string "that all by himself.$"
+	.string "¿Cómo? ¿Que viste a Blasco en\n"
+	.string "Ciudad Colosalia?\p"
+	.string "Ay, {PLAYER}{KUN}, no digas tonterías.\p"
+	.string "Puede que haya mejorado de salud,\n"
+	.string "pero no puede ir a un sitio tan\l"
+	.string "lejano él solo.$"
 
 PetalburgCity_WallysHouse_Text_WallyWasReallyHappy:
-	.string "Wally was really happy when he told\n"
-	.string "us that he caught a Pokémon.\p"
-	.string "It's been ages since I've seen him\n"
-	.string "smile like that.$"
+	.string "Blasco estaba radiante cuando nos\n"
+	.string "contó que atrapó un Pokémon.\p"
+	.string "Hacía siglos que no lo veía sonreír\n"
+	.string "así.$"
 
 PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
-	.string "I want you to keep this a secret\n"
-	.string "from my husband…\p"
-	.string "But our Wally left Verdanturf Town\n"
-	.string "without telling anyone.\p"
-	.string "You know, Wally is frail, but\n"
-	.string "he's surprisingly strong-willed.\p"
-	.string "I'm sure that he'll come back safe\n"
-	.string "and sound one day!$"
+	.string "Quiero que guardes esto en secreto\n"
+	.string "y no se lo digas a mi marido…\p"
+	.string "Nuestro Blasco se fue de Pueblo\n"
+	.string "Verdegal sin avisar a nadie.\p"
+	.string "Ya sabes, es delicado, pero tiene\n"
+	.string "una fuerza de voluntad increíble.\p"
+	.string "¡Estoy segura de que volverá sano\n"
+	.string "y salvo algún día!$"
 
 @ Super Emerald: WALLY's journey through JOHTO, KANTO and SINNOH (VAR_SE_WALLY_QUEST)
 PetalburgCity_WallysHouse_EventScript_DadWallyAbroad::
@@ -181,25 +183,26 @@ PetalburgCity_WallysHouse_EventScript_MomWallyHome::
 	end
 
 PetalburgCity_WallysHouse_Text_DadWallyAbroad:
-	.string "A letter came from Wally. He's\n"
-	.string "traveling in another region!\p"
-	.string "I told you he couldn't go far on his\n"
-	.string "own… I was wrong, wasn't I?\p"
-	.string "He wrote that you're out there too.\n"
-	.string "That puts my mind at ease.$"
+	.string "Ha llegado una carta de Blasco.\n"
+	.string "¡Está viajando por otra región!\p"
+	.string "Te dije que no podría ir tan lejos\n"
+	.string "solo… Me equivoqué, ¿verdad?\p"
+	.string "Escribió que tú también estás\n"
+	.string "por ahí. Eso me deja más tranquilo.$"
 
 PetalburgCity_WallysHouse_Text_DadWallyHome:
-	.string "Wally is back in Verdanturf after his\n"
-	.string "long journey.\p"
-	.string "He came to see us, and he looked so\n"
-	.string "strong. Thank you, {PLAYER}{KUN}.$"
+	.string "Blasco ha vuelto a Pueblo Verdegal\n"
+	.string "tras su largo viaje.\p"
+	.string "Vino a vernos y se le veía muy\n"
+	.string "fuerte. Gracias, {PLAYER}{KUN}.$"
 
 PetalburgCity_WallysHouse_Text_MomWallyAbroad:
-	.string "Wally's letters come from so far\n"
-	.string "away, from places I've never seen.\p"
-	.string "I read every one of them twice.$"
+	.string "Las cartas de Blasco vienen de tan\n"
+	.string "lejos, de sitios que nunca he visto.\p"
+	.string "Las leo todas dos veces.$"
 
 PetalburgCity_WallysHouse_Text_MomWallyHome:
-	.string "Wally came home! He told us all about\n"
-	.string "your battles in Sinnoh.\p"
-	.string "That boy has grown up so much.$"
+	.string "¡Blasco ha vuelto a casa! Nos contó\n"
+	.string "todo sobre vuestros combates en\l"
+	.string "Sinnoh.\p"
+	.string "Qué mayor se ha hecho ese chico.$"

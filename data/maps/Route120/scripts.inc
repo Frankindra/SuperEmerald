@@ -250,8 +250,8 @@ Route120_EventScript_DevonScopeBagFull::
 	end
 
 Route120_Text_DevonScopeTryAgain:
-	.string "I'll hold on to the Devon Scope.\n"
-	.string "Come back when there's room.$"
+	.string "Me quedaré con el Detector Devon.\n"
+	.string "Vuelve cuando tengas espacio.$"
 
 Route120_EventScript_PlayerApproachKecleonNorth::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
@@ -378,70 +378,70 @@ Route120_EventScript_Callie::
 	end
 
 Route120_Text_StevenGreeting:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hm? {PLAYER}{KUN}, hi.\n"
-	.string "It's been a while.\p"
-	.string "There's something here that you can't\n"
-	.string "see, right?\p"
-	.string "Now, if I were to use this device on\n"
-	.string "the invisible obstacle…\p"
-	.string "No, no. Rather than describing it,\n"
-	.string "I should just show you.\l"
-	.string "That would be more fun.\p"
-	.string "{PLAYER}{KUN}, are your Pokémon ready for\n"
-	.string "battle?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Mmm? Hola, {PLAYER}{KUN}.\n"
+	.string "Cuánto tiempo.\p"
+	.string "Hay algo aquí que no puedes ver,\n"
+	.string "¿verdad?\p"
+	.string "Si ahora usara este aparato sobre\n"
+	.string "el obstáculo invisible…\p"
+	.string "No, no. En lugar de explicártelo,\n"
+	.string "es mejor que te lo enseñe.\l"
+	.string "Será más divertido.\p"
+	.string "{PLAYER}{KUN}, ¿están listos tus Pokémon\n"
+	.string "para combatir?$"
 
 Route120_Text_StevenIllWaitHere:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} No?\p"
-	.string "I'll wait here, so you can get ready.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿No?\p"
+	.string "Esperaré aquí a que te prepares.$"
 
 Route120_Text_StevenReadyForBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, are your Pokémon\n"
-	.string "ready for battle?$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, ¿están listos\n"
+	.string "tus Pokémon para combatir?$"
 
 Route120_Text_StevenShowMeYourPower:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, show me your true\n"
-	.string "power as a trainer!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}, ¡demuéstrame tu\n"
+	.string "auténtico poder como entrenador!$"
 
 Route120_Text_StevenUsedDevonScope:
-	.string "Steven used the DEVON SCOPE.\p"
-	.string "An invisible Pokémon became completely\n"
-	.string "visible!\p"
-	.string "The startled Pokémon attacked!$"
+	.string "Máximo usó el DETECTOR DEVON.\p"
+	.string "¡Un Pokémon invisible se ha vuelto\n"
+	.string "completamente visible!\p"
+	.string "¡El Pokémon sorprendido atacó!$"
 
 Route120_Text_StevenGiveDevonScope:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I see…\n"
-	.string "Your battle style is intriguing.\p"
-	.string "Your Pokémon have obviously grown\n"
-	.string "since I first met you in Dewford.\p"
-	.string "I'd like you to have this\n"
-	.string "DEVON SCOPE.\p"
-	.string "Who knows, there may be other\n"
-	.string "concealed Pokémon.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ya veo…\n"
+	.string "Tu estilo de combate es fascinante.\p"
+	.string "Tus Pokémon han crecido mucho desde\n"
+	.string "que nos conocimos en Pueblo Azuliza.\p"
+	.string "Quiero que te quedes con este\n"
+	.string "DETECTOR DEVON.\p"
+	.string "Quién sabe, puede que haya más\n"
+	.string "Pokémon ocultos.$"
 
 Route120_Text_StevenGoodbye:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Steven:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}.\p"
-	.string "I enjoy seeing Pokémon and trainers\n"
-	.string "who strive together.\p"
-	.string "I think you're doing great.\p"
-	.string "Well, let's meet again somewhere.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Máximo:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} {PLAYER}{KUN}.\p"
+	.string "Me gusta ver a entrenadores y\n"
+	.string "Pokémon esforzándose juntos.\p"
+	.string "Creo que lo estás haciendo genial.\p"
+	.string "Bueno, ya nos veremos en otro sitio.$"
 
 Kecleon_Text_SomethingUnseeable:
-	.string "Something unseeable is in the way.$"
+	.string "Algo invisible bloquea el paso.$"
 
 Kecleon_Text_WantToUseDevonScope:
-	.string "Something unseeable is in the way.\p"
-	.string "Want to use the DEVON SCOPE?$"
+	.string "Algo invisible bloquea el paso.\p"
+	.string "¿Quieres usar el DETECTOR DEVON?$"
 
 Kecleon_Text_UseDevonScopeMonAttacked:
-	.string "{PLAYER} used the DEVON SCOPE.\p"
-	.string "An invisible Pokémon became completely\n"
-	.string "visible!\p"
-	.string "The startled Pokémon attacked!$"
+	.string "{PLAYER} usó el DETECTOR DEVON.\p"
+	.string "¡Un Pokémon invisible se ha vuelto\n"
+	.string "completamente visible!\p"
+	.string "¡El Pokémon sorprendido atacó!$"
 
 Route120_Text_RouteSignFortree:
-	.string "Route 120\n"
-	.string "{LEFT_ARROW} Fortree City$"
+	.string "Ruta 120\n"
+	.string "{LEFT_ARROW} Ciudad Arborada$"
 
 Route120_Text_RouteSign121:
-	.string "{RIGHT_ARROW} Route 121\n"
-	.string "{LEFT_ARROW} Route 120$"
+	.string "{RIGHT_ARROW} Ruta 121\n"
+	.string "{LEFT_ARROW} Ruta 120$"

@@ -8,17 +8,18 @@ Route229_EventScript_Deshawn::
 	end
 
 Route229_Text_DeshawnPost::
-	.string "Everyone can do their part to keep\n"
-	.string "nature clean. It doesn't take much.$"
+	.string "Todos podemos aportar algo para\n"
+	.string "mantener limpia la naturaleza.\l"
+	.string "No cuesta tanto.$"
 
 Route229_Text_DeshawnDefeat::
-	.string "Oh, my gosh! My poor Pokémon!$"
+	.string "¡Madre mía! ¡Pobres Pokémon míos!$"
 
 Route229_Text_DeshawnIntro::
-	.string "I work to protect beautiful, natural\n"
-	.string "environments.\p"
-	.string "My Pokémon are my constant\n"
-	.string "companions while I work.$"
+	.string "Trabajo para proteger los hermosos\n"
+	.string "entornos naturales.\p"
+	.string "Mis Pokémon son mis compañeros\n"
+	.string "inseparables en el trabajo.$"
 
 Route229_EventScript_Felix::
 	trainerbattle_single TRAINER_SEBASTIAN_SINNOH, Route229_Text_FelixIntro, Route229_Text_FelixDefeat
@@ -26,15 +27,15 @@ Route229_EventScript_Felix::
 	end
 
 Route229_Text_FelixPost::
-	.string "I'll be happy to battle you again!\n"
-	.string "Let's battle again sometime, yeah?$"
+	.string "¡Estaré encantado de volver a luchar\n"
+	.string "contigo! ¡Repitamos algún día, vale?$"
 
 Route229_Text_FelixDefeat::
-	.string "Did you enjoy the show? Super\n"
-	.string "fabulous, wasn't it?$"
+	.string "¿Te ha gustado el espectáculo?\n"
+	.string "¡Ha sido superfabuloso! ¿Verdad?$"
 
 Route229_Text_FelixIntro::
-	.string "Welcome to my Pokémon show!$"
+	.string "¡Bienvenido a mi espectáculo Pokémon!$"
 
 Route229_EventScript_Dana::
 	trainerbattle_single TRAINER_JENNA_SINNOH, Route229_Text_DanaIntro, Route229_Text_DanaDefeat
@@ -42,17 +43,17 @@ Route229_EventScript_Dana::
 	end
 
 Route229_Text_DanaPost::
-	.string "I grew up together with Felix and my\n"
-	.string "team, right from my childhood.\p"
-	.string "All our memories, we've always shared\n"
-	.string "them.$"
+	.string "Crecí junto a Félix y mi equipo\n"
+	.string "desde la infancia.\p"
+	.string "Todos nuestros recuerdos los hemos\n"
+	.string "compartido siempre.$"
 
 Route229_Text_DanaDefeat::
-	.string "Your love of Pokémon really shows!$"
+	.string "¡Se nota que adoras a los Pokémon!$"
 
 Route229_Text_DanaIntro::
-	.string "You're willing to battle? Let me see\n"
-	.string "what you have?$"
+	.string "¿Quieres combatir? ¡Déjame ver de\n"
+	.string "qué eres capaz!$"
 
 Route229_EventScript_Sandra::
 	trainerbattle_single TRAINER_SOPHIA_SINNOH, Route229_Text_SandraIntro, Route229_Text_SandraDefeat
@@ -60,16 +61,16 @@ Route229_EventScript_Sandra::
 	end
 
 Route229_Text_SandraPost::
-	.string "I suddenly remembered what it was like\n"
-	.string "when I had my first battle.\p"
-	.string "I wonder why that would be?$"
+	.string "De repente he recordado cómo fue mi\n"
+	.string "primer combate.\p"
+	.string "¿Por qué será?$"
 
 Route229_Text_SandraDefeat::
-	.string "You won't let me win?$"
+	.string "¿No me vas a dejar ganar?$"
 
 Route229_Text_SandraIntro::
-	.string "When eyes meet… That's when a battle\n"
-	.string "starts!$"
+	.string "Cuando se cruzan las miradas…\n"
+	.string "¡Ahí empieza un combate!$"
 
 Route229_EventScript_PtNpc1::
 	lock
@@ -83,12 +84,11 @@ Route229_EventScript_PtNpc1::
 	end
 
 Route229_Text_PtNpc1::
-	.string "Were you looking for me? Did you miss\n"
-	.string "me?\p"
-	.string "I wish I had a new nugget of wisdom to\n"
-	.string "share with you, but alas, I don't!\p"
-	.string "So, I'll have to make it up to you with\n"
-	.string "this!$"
+	.string "¿Me buscabas? ¿Me echabas de menos?\p"
+	.string "Ojalá tuviera una nueva pepita de\n"
+	.string "sabiduría que darte, ¡pero qué va!\p"
+	.string "¡Así que tendré que compensarte con\n"
+	.string "esto!$"
 
 Route229_EventScript_PtNpc1_Received::
 	msgbox Route229_Text_PtNpc1_Received, MSGBOX_DEFAULT
@@ -96,14 +96,14 @@ Route229_EventScript_PtNpc1_Received::
 	end
 
 Route229_Text_PtNpc1_Received::
-	.string "Those are my Nuggets! Try to spend\n"
-	.string "them wisely!\p"
-	.string "Nuggets of gold have to be worth more\n"
-	.string "than nuggets of my wisdom!$"
+	.string "¡Esas son mis Pepitas! ¡Procura\n"
+	.string "gastarlas con cabeza!\p"
+	.string "¡Seguro que las pepitas de oro valen\n"
+	.string "más que mis pepitas de sabiduría!$"
 
 Route229_EventScript_PtSign1::
 	msgbox Route229_Text_PtSign1, MSGBOX_SIGN
 	end
 
 Route229_Text_PtSign1::
-	.string "Rt. 229 Resort Area$"
+	.string "Ruta 229  Zona Descanso$"

@@ -447,248 +447,248 @@ PokemonWorldTournamentLobby_EventScript_ExitRules::
 	end
 
 PokemonWorldTournamentLobby_Text_WelcomeSingleBattle:
-	.string "Where the strategies of trainers\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the PWT!\p"
-	.string "I am your guide to the Single Battle\n"
-	.string "Tournament.$"
+	.string "¡Donde se ponen a prueba las\n"
+	.string "estrategias de los Entrenadores!\p"
+	.string "¡Te damos la bienvenida al PWT!\p"
+	.string "Soy tu guía para el Torneo de\n"
+	.string "Combates Individuales.$"
 
 PokemonWorldTournamentLobby_Text_TakeSinglesChallenge:
-	.string "Would you like to challenge\n"
-	.string "the Single Battle Tournament?$"
+	.string "¿Te gustaría participar en el\n"
+	.string "Torneo de Combates Individuales?$"
 
 PokemonWorldTournamentLobby_Text_HopeToSeeYouAgain:
-	.string "We hope to see you again.$"
+	.string "Esperamos volver a verte pronto.$"
 
 PokemonWorldTournamentLobby_Text_ExplainSinglesChallenge:
-	.string "The Single Battle Tournament\n"
-	.string "is exactly as the name suggests--\l"
-	.string "a tournament of Single Battles.\p"
-	.string "All participating trainers battle\n"
-	.string "with their whole party, six against\l"
-	.string "six, one Pokémon at a time.\p"
-	.string "Every Pokémon battles at Level 50.\p"
-	.string "The LEADERS CUPS and the CHAMPIONS\n"
-	.string "CUP have eight trainers: Win the\l"
-	.string "quarterfinal, semifinal and final.\p"
-	.string "The WORLD CUP has sixteen trainers:\n"
-	.string "It takes four wins.\p"
-	.string "Battle Points are awarded to\n"
-	.string "the tournament winner.\p"
-	.string "If you want to interrupt your\n"
-	.string "tournament, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "El Torneo de Combates Individuales\n"
+	.string "es justo lo que su nombre indica:\l"
+	.string "un torneo de Combates Individuales.\p"
+	.string "Todos los Entrenadores combaten con\n"
+	.string "su equipo entero, seis contra seis,\l"
+	.string "de uno en uno.\p"
+	.string "Todos los Pokémon combaten\n"
+	.string "al Nivel 50.\p"
+	.string "Las COPAS DE LÍDERES y la COPA DE\n"
+	.string "CAMPEONES tienen ocho Entrenadores:\l"
+	.string "gana cuartos, semifinal y final.\p"
+	.string "La COPA MUNDIAL tiene dieciséis:\n"
+	.string "hacen falta cuatro victorias.\p"
+	.string "Se entregan Puntos de Batalla a\n"
+	.string "quien gane el torneo.\p"
+	.string "Si quieres interrumpir tu torneo,\n"
+	.string "por favor, guarda la partida.\p"
+	.string "Si no guardas antes de salir,\n"
+	.string "se te descalificará.$"
 
 PokemonWorldTournamentLobby_Text_OkayToSaveBeforeChallenge:
-	.string "Before I show you to the PWT,\n"
-	.string "I must save the data. Is that okay?$"
+	.string "Antes de llevarte al PWT, debo\n"
+	.string "guardar los datos. ¿Te parece bien?$"
 
 PokemonWorldTournamentLobby_Text_WhichLevelMode:
-	.string "The tournament offers two levels\n"
-	.string "of challenge, Level 50 and Open Level.\l"
-	.string "Which is your choice?$"
+	.string "El torneo ofrece dos categorías,\n"
+	.string "Nivel 50 y Nivel Libre.\l"
+	.string "¿Cuál eliges?$"
 
 PokemonWorldTournamentLobby_Text_SelectThreeMons:
-	.string "All the Pokémon in your party will be\n"
-	.string "entered. They battle at Level 50.$"
+	.string "Participarán todos los Pokémon de\n"
+	.string "tu equipo. Combatirán al Nivel 50.$"
 
 PokemonWorldTournamentLobby_Text_NotEnoughValidMonsLvOpen:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible Pokémon.\p"
-	.string "Also, the Pokémon must be holding\n"
-	.string "different kinds of items.\p"
-	.string "Eggs{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres Pokémon válidos.\p"
+	.string "Además, los Pokémon deben llevar\n"
+	.string "objetos distintos entre sí.\p"
+	.string "Los Huevos{STR_VAR_1}.$"
 
 PokemonWorldTournamentLobby_Text_NotEnoughValidMonsEnd:
-	.string "Please come see me when you are ready.$"
+	.string "Vuelve a hablar conmigo cuando\n"
+	.string "estés listo.$"
 
 PokemonWorldTournamentLobby_Text_NotEnoughValidMonsLv50:
-	.string "Excuse me!\p"
-	.string "You don't have three eligible Pokémon.\p"
-	.string "You must have three different Pokémon\n"
-	.string "of Level 50 or less to enter.\p"
-	.string "They also must be holding different\n"
-	.string "kinds of items.\p"
-	.string "Eggs{STR_VAR_1}.$"
+	.string "¡Disculpa!\p"
+	.string "No tienes tres Pokémon válidos.\p"
+	.string "Debes tener tres Pokémon distintos\n"
+	.string "de Nivel 50 o inferior para entrar.\p"
+	.string "Además, deben llevar objetos\n"
+	.string "distintos entre sí.\p"
+	.string "Los Huevos{STR_VAR_1}.$"
 
 PokemonWorldTournamentLobby_Text_ShowYouToBattleDome:
-	.string "I will now show you to\n"
-	.string "the PWT.$"
+	.string "Ahora te acompañaré\n"
+	.string "al PWT.$"
 
 PokemonWorldTournamentLobby_Text_DidntSaveBeforeQuitting:
-	.string "Excuse me!\p"
-	.string "You didn't save before you quit your\n"
-	.string "challenge last time.\p"
-	.string "Because of that, your challenge so far\n"
-	.string "has been disqualified. Sorry!$"
+	.string "¡Disculpa!\p"
+	.string "La última vez saliste sin guardar\n"
+	.string "antes tu desafío.\p"
+	.string "Por ese motivo, tu desafío actual\n"
+	.string "ha sido anulado. ¡Lo siento!$"
 
 PokemonWorldTournamentLobby_Text_CongratsForWinningTourney:
-	.string "Congratulations for winning\n"
-	.string "your Battle Tournament!$"
+	.string "¡Enhorabuena por ganar\n"
+	.string "el Torneo de Combate!$"
 
 @ Unused
 PokemonWorldTournamentLobby_Text_HereIsYourPrize:
-	.string "Here is your prize for your Battle\n"
-	.string "Tournament victory.$"
+	.string "Aquí tienes tu premio por ganar\n"
+	.string "el Torneo de Combate.$"
 
 @ Used by Verdanturf Tent
 PokemonWorldTournamentLobby_Text_ReceivedPrize:
-	.string "{PLAYER} received the prize\n"
+	.string "{PLAYER} recibió como premio\n"
 	.string "{STR_VAR_1}.$"
 
 @ Unused
 PokemonWorldTournamentLobby_Text_BagFullMakeRoom:
-	.string "Oh, your Bag appears to be full.\p"
-	.string "Please make room in your Bag, then come\n"
-	.string "see me.$"
+	.string "Oh, parece que tienes la Mochila\n"
+	.string "llena.\p"
+	.string "Haz sitio en la Mochila y vuelve\n"
+	.string "a verme.$"
 
 PokemonWorldTournamentLobby_Text_ThankYouForPlaying:
-	.string "Thank you for playing!$"
+	.string "¡Gracias por participar!$"
 
 PokemonWorldTournamentLobby_Text_RecordWillBeSaved:
-	.string "Your record will be saved.\n"
-	.string "Please wait.$"
+	.string "Se va a guardar tu récord.\n"
+	.string "Espera un momento, por favor.$"
 
 PokemonWorldTournamentLobby_Text_WeveBeenWaitingForYou:
-	.string "We've been waiting for you!$"
+	.string "¡Te estábamos esperando!$"
 
 PokemonWorldTournamentLobby_Text_OkayToSaveBeforeChallenge2:
-	.string "Before I show you to the PWT,\n"
-	.string "I must save the data. Is that okay?$"
+	.string "Antes de pasar al PWT, debo\n"
+	.string "guardar los datos. ¿De acuerdo?$"
 
 PokemonWorldTournamentLobby_Text_WelcomeDoubleBattle:
-	.string "Where the strategies of trainers\n"
-	.string "are put to the test!\p"
-	.string "Welcome to the PWT!\p"
-	.string "I am your guide to the Double Battle\n"
-	.string "Tournament.$"
+	.string "¡Donde se ponen a prueba las\n"
+	.string "estrategias de los entrenadores!\p"
+	.string "¡Te damos la bienvenida al PWT!\p"
+	.string "Soy tu guía para el Torneo de\n"
+	.string "Combates Dobles.$"
 
 PokemonWorldTournamentLobby_Text_TakeDoublesChallenge:
-	.string "Would you like to challenge\n"
-	.string "the Double Battle Tournament?$"
+	.string "¿Quieres participar en el Torneo\n"
+	.string "de Combates Dobles?$"
 
 PokemonWorldTournamentLobby_Text_ExplainDoublesChallenge:
-	.string "The Double Battle Tournament\n"
-	.string "is exactly as the name suggests--\l"
-	.string "a tournament of Double Battles.\p"
-	.string "All participating trainers battle\n"
-	.string "with their whole party, six against\l"
-	.string "six, two Pokémon at a time.\p"
-	.string "Every Pokémon battles at Level 50.\p"
-	.string "The LEADERS CUPS and the CHAMPIONS\n"
-	.string "CUP have eight trainers: Win the\l"
-	.string "quarterfinal, semifinal and final.\p"
-	.string "The WORLD CUP has sixteen trainers:\n"
-	.string "It takes four wins.\p"
-	.string "Battle Points are awarded to\n"
-	.string "the tournament winner.\p"
-	.string "If you want to interrupt your\n"
-	.string "tournament, please save the game.\p"
-	.string "If you don't save before interrupting,\n"
-	.string "you will be disqualified.$"
+	.string "El Torneo de Combates Dobles es\n"
+	.string "justo lo que indica su nombre:\l"
+	.string "un torneo de Combates Dobles.\p"
+	.string "Todos los entrenadores luchan con\n"
+	.string "su equipo al completo, seis contra\l"
+	.string "seis, de dos en dos Pokémon.\p"
+	.string "Todos combaten al Nivel 50.\p"
+	.string "Las COPAS DE LÍDERES y la COPA DE\n"
+	.string "CAMPEONES reúnen a ocho rivales:\l"
+	.string "gana cuartos, semifinal y final.\p"
+	.string "La COPA MUNDIAL tiene dieciséis:\n"
+	.string "hacen falta cuatro victorias.\p"
+	.string "Quien gane el torneo recibirá\n"
+	.string "Puntos de Batalla como premio.\p"
+	.string "Si quieres interrumpir el torneo,\n"
+	.string "guarda la partida antes.\p"
+	.string "Si no guardas antes de salir,\n"
+	.string "quedarás descalificado.$"
 
 PokemonWorldTournamentLobby_Text_PrevTourneyResultsSinglesLv50:
-	.string "They're the results of the last\n"
-	.string "Level 50 SINGLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "Torneo COMBATE INDIVIDUAL Nv. 50.$"
 
 PokemonWorldTournamentLobby_Text_PrevTourneyResultsDoublesLv50:
-	.string "They're the results of the last\n"
-	.string "Level 50 DOUBLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "Torneo COMBATE DOBLE Nv. 50.$"
 
 PokemonWorldTournamentLobby_Text_PrevTourneyResultsSinglesLvOpen:
-	.string "They're the results of the last\n"
-	.string "Open Level SINGLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "Torneo COMBATE INDIVIDUAL Libre.$"
 
 PokemonWorldTournamentLobby_Text_PrevTourneyResultsDoublesLvOpen:
-	.string "They're the results of the last\n"
-	.string "Open Level DOUBLE BATTLE Tournament.$"
+	.string "Son los resultados del último\n"
+	.string "Torneo COMBATE DOBLE Libre.$"
 
 PokemonWorldTournamentLobby_Text_LastWinnerWasTough:
-	.string "Did you see it?\n"
-	.string "The last Battle Tournament?\p"
-	.string "The winner, {STR_VAR_1}, was seriously\n"
-	.string "tough.\p"
-	.string "You should check out the results\n"
-	.string "on the monitor beside the PC.$"
+	.string "¿Lo viste?\n"
+	.string "¿El último Torneo de Combate?\p"
+	.string "{STR_VAR_1}, quien ganó, era\n"
+	.string "impresionante.\p"
+	.string "Deberías mirar los resultados en\n"
+	.string "el monitor que hay junto al PC.$"
 
 PokemonWorldTournamentLobby_OutsideWest_Text_LongDreamedAboutBattleFrontier:
-	.string "The Battle Frontier…\n"
-	.string "I've long dreamed about a place like it.$"
+	.string "El Frente de Batalla…\n"
+	.string "Siempre soñé con un lugar así.$"
 
 @ Functionally unused
 PokemonWorldTournamentLobby_OutsideWest_Text_BattleDomeSign2:
-	.string "The PWT\n"
-	.string "Become the Unbeatable Superstar!$"
+	.string "El PWT\n"
+	.string "¡Conviértete en la superestrella!$"
 
 @ Functionally unused
 PokemonWorldTournamentLobby_OutsideWest_Text_QuestionMarkUnderConstruction:
-	.string "The ??????\n"
-	.string "Under Construction!$"
+	.string "El ??????\n"
+	.string "¡En construcción!$"
 
 PokemonWorldTournamentLobby_Text_WinnersGainReputation:
-	.string "When a trainer chains tournament\n"
-	.string "wins at the PWT, he or she\l"
-	.string "gains a reputation as a star.\p"
-	.string "Tough trainers are drawn by that\n"
-	.string "reputation to the PWT.\p"
-	.string "A true superstar is a trainer who\n"
-	.string "can keep winning tournaments.$"
+	.string "Cuando alguien encadena victorias\n"
+	.string "en el PWT, se gana fama de estrella.\p"
+	.string "Esa reputación atrae al PWT a\n"
+	.string "entrenadores muy fuertes.\p"
+	.string "Una verdadera superestrella es\n"
+	.string "quien logra seguir ganando.$"
 
 PokemonWorldTournamentLobby_Text_TrashedInFirstRound:
-	.string "I ran into one of the tournament\n"
-	.string "favorites in the very first round.\p"
-	.string "Of course I got trashed…$"
+	.string "Me tocó contra uno de los favoritos\n"
+	.string "del torneo en la primera ronda.\p"
+	.string "Normal que me machacara…$"
 
 PokemonWorldTournamentLobby_Text_NeedToCheckOpponentCarefully:
-	.string "I would've won if I'd kept this Pokémon\n"
-	.string "held in reserve.\p"
-	.string "You need to check your opponent's\n"
-	.string "Pokémon carefully before choosing\l"
-	.string "your battling Pokémon.$"
+	.string "Habría ganado si hubiera guardado\n"
+	.string "este Pokémon en la reserva.\p"
+	.string "Hay que fijarse bien en los Pokémon\n"
+	.string "del rival antes de elegir los tuyos.$"
 
 PokemonWorldTournamentLobby_Text_CongratsDefeatedTucker:
-	.string "Congratulations!\p"
-	.string "You defeated the DOME ACE and won\n"
-	.string "the Battle Tournament!$"
+	.string "¡Enhorabuena!\p"
+	.string "¡Has derrotado al ASTRO DE LA CÚPULA\n"
+	.string "y ganado el Torneo de Combate!$"
 
 PokemonWorldTournamentLobby_Text_AwardTheseBattlePoints:
-	.string "In recognition of your strategy--\n"
-	.string "a thing of beauty it was, too--\l"
-	.string "we award you these Battle Point(s)!$"
+	.string "En reconocimiento a tu estrategia,\n"
+	.string "que fue toda una obra de arte,\l"
+	.string "¡te damos estos Puntos de Batalla!$"
 
 PokemonWorldTournamentLobby_Text_RecordLastMatch:
-	.string "Would you like to record your\n"
-	.string "last PWT match on your\l"
-	.string "FRONTIER PASS?$"
+	.string "¿Quieres registrar tu último\n"
+	.string "combate del PWT en el\l"
+	.string "PASE DEL FRENTE?$"
 
 PokemonWorldTournamentLobby_Text_RulesAreListed:
-	.string "The Battle Tournament rules\n"
-	.string "are listed.$"
+	.string "Están las normas del\n"
+	.string "Torneo de Combate.$"
 
 PokemonWorldTournamentLobby_Text_ReadWhichHeading:
-	.string "Which heading do you want to read?$"
+	.string "¿Qué apartado quieres leer?$"
 
 PokemonWorldTournamentLobby_Text_ExplainMatchupRules:
-	.string "The tournament matchups are drawn up\n"
-	.string "based on the toughness of Pokémon\l"
-	.string "held by trainers.\p"
-	.string "The matchups avoid having tough\n"
-	.string "trainers face each other right away.$"
+	.string "Los emparejamientos se sortean\n"
+	.string "según la fuerza de los Pokémon\l"
+	.string "de cada participante.\p"
+	.string "Así se evita que los rivales más\n"
+	.string "duros se enfrenten de primeras.$"
 
 PokemonWorldTournamentLobby_Text_ExplainTourneyTree:
-	.string "The tournament chart, or as we call it,\n"
-	.string "the “Tree,” is available for viewing\l"
-	.string "in the Waiting Room from any guide.\p"
-	.string "The Tournament Tree will provide\n"
-	.string "several kinds of data.\p"
-	.string "The data on view includes the previous\n"
-	.string "tournament's results, the Pokémon held\l"
-	.string "by trainers, and the battle styles of\l"
-	.string "trainers.$"
+	.string "El cuadro del torneo, al que\n"
+	.string "llamamos “Árbol”, puede verse en\l"
+	.string "la sala de espera junto a un guía.\p"
+	.string "El Árbol del Torneo muestra varios\n"
+	.string "tipos de datos.\p"
+	.string "Incluye los resultados anteriores,\n"
+	.string "los Pokémon de los entrenadores\l"
+	.string "y sus estilos de combate.$"
 
 PokemonWorldTournamentLobby_Text_ExplainDoubleKORules:
-	.string "If battling Pokémon faint at the same\n"
-	.string "time--a double KO--in a tournament\l"
-	.string "match, the REFEREES will review\l"
-	.string "the match and declare the winner.$"
+	.string "Si ambos Pokémon caen a la vez\n"
+	.string "(un doble K.O.) en un combate,\l"
+	.string "los ÁRBITROS revisarán el encuentro\l"
+	.string "y declararán al ganador.$"

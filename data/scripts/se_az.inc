@@ -61,59 +61,57 @@ SE_EventScript_AZAfter::
 	end
 
 SE_Text_AZIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …You are the Trainer who\n"
-	.string "calmed the ancient Pokémon here.\p"
-	.string "I am called AZ. Three thousand\n"
-	.string "years ago, I lost a dear friend.\p"
-	.string "A Floette. I gave it eternal life,\n"
-	.string "and we were apart for so long…\p"
-	.string "At last we are together again.\n"
-	.string "But today, in this city, it\l"
-	.string "wandered off and has not returned.\p"
-	.string "It has always loved flowers.\n"
-	.string "Would you look for it for me?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Tú eres quien calmó al\n"
+	.string "Pokémon legendario de aquí.\p"
+	.string "Me llamo AZ. Hace tres mil años\n"
+	.string "perdí a una gran amiga.\p"
+	.string "Un Floette. Le di la vida eterna y\n"
+	.string "estuvimos separados mucho tiempo…\p"
+	.string "Por fin volvemos a estar juntos.\n"
+	.string "Pero hoy, en esta ciudad, se ha\l"
+	.string "marchado y no ha vuelto.\p"
+	.string "Siempre le han encantado las\n"
+	.string "flores. ¿Lo buscas por mí?$"
 
 SE_Text_AZWaiting:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My Floette loves flowers.\n"
-	.string "Perhaps it is somewhere in the\l"
-	.string "west of the city…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A mi Floette le encantan\n"
+	.string "las flores. Quizá esté por el\l"
+	.string "oeste de la ciudad…$"
 
 SE_Text_AZFloetteFound:
-	.string "It's a Floette holding a black\n"
-	.string "flower. It looks at you…\p"
-	.string "It seems to be looking for\n"
-	.string "someone.$"
+	.string "Es un Floette con una flor negra.\n"
+	.string "Te mira fijamente…\p"
+	.string "Parece estar buscando a alguien.$"
 
 SE_Text_AZFloetteFlewOff:
-	.string "Floette flew off toward the\n"
-	.string "Pokémon Center!$"
+	.string "¡Floette ha volado hacia el\n"
+	.string "Centro Pokémon!$"
 
 SE_Text_AZReunion:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Floette came back to me.\n"
-	.string "Thank you, Trainer.\p"
-	.string "…It keeps looking at you. I think\n"
-	.string "it wants to see the world with you.\p"
-	.string "For three thousand years I could\n"
-	.string "not give it a world without war.\p"
-	.string "You can. Please, take my Floette\n"
-	.string "with you.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Floette ha vuelto conmigo.\n"
+	.string "Gracias, Entrenador.\p"
+	.string "…No deja de mirarte. Creo que\n"
+	.string "quiere ver el mundo contigo.\p"
+	.string "Durante tres mil años no pude\n"
+	.string "darle un mundo sin guerra.\p"
+	.string "Tú sí puedes. Por favor, llévate\n"
+	.string "a mi Floette contigo.$"
 
 SE_Text_AZReceivedFloette:
-	.string "{PLAYER} received AZ's {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió el {STR_VAR_1} de AZ!$"
 
 SE_Text_AZAfterGift:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Long ago, my Floette could\n"
-	.string "Mega Evolve with a Floettite.\p"
-	.string "I hear such a stone lies hidden\n"
-	.string "in the Safari Zone of this region.\p"
-	.string "Take good care of it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hace mucho, mi Floette podía\n"
+	.string "megaevolucionar con una Floettita.\p"
+	.string "He oído que esa piedra está oculta\n"
+	.string "en la Zona Safari de esta región.\p"
+	.string "Cuídalo muy bien.$"
 
 SE_Text_AZNoRoom:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your party and your boxes\n"
-	.string "are full. Come back when you\l"
-	.string "have room for it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu equipo y tus cajas están\n"
+	.string "llenos. Vuelve cuando tengas sitio.$"
 
 SE_Text_AZAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I will travel the world, as\n"
-	.string "my Floette does with you.\p"
-	.string "Thank you, Trainer.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}AZ:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Viajaré por el mundo, igual\n"
+	.string "que mi Floette hace contigo.\p"
+	.string "Gracias, Entrenador.$"

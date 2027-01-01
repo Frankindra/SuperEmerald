@@ -290,67 +290,67 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Let's see… The Pokémon found\n"
-	.string "on Route 103 include…$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} A ver… Los Pokémon que viven\n"
+	.string "en la Ruta 103 son…$"
 
 Route103_Text_MayLetsBattle:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, hi, {PLAYER}{KUN}!\p"
-	.string "…Oh, I see, my dad gave you\n"
-	.string "a Pokémon as a gift.\p"
-	.string "Since we're here, let's have a quick\n"
-	.string "battle!\p"
-	.string "I'll give you a taste of what being\n"
-	.string "a trainer is like.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Hola, {PLAYER}{KUN}!\p"
+	.string "Ya veo, así que mi padre te ha\n"
+	.string "regalado un Pokémon.\p"
+	.string "Ya que estamos aquí, ¡echemos un\n"
+	.string "combate rápido!\p"
+	.string "Te enseñaré cómo es la vida\n"
+	.string "de los Entrenadores.$"
 
 Route103_Text_MayDefeated:
-	.string "Wow! That's great!\n"
-	.string "{PLAYER}{KUN}, you're pretty good!$"
+	.string "¡Guau! ¡Qué pasada!\n"
+	.string "¡{PLAYER}{KUN}, se te da muy bien!$"
 
 Route103_Text_MayTimeToHeadBack:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}May:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think I know why my dad has\n"
-	.string "an eye out for you now.\p"
-	.string "I mean, you just got that Pokémon,\n"
-	.string "but it already likes you.\p"
-	.string "You might be able to befriend any\n"
-	.string "kind of Pokémon easily.\p"
-	.string "Well, it's time to head back to\n"
-	.string "the LAB.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Aura:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ahora entiendo por qué mi padre\n"
+	.string "se ha fijado en ti.\p"
+	.string "Acabas de conseguir ese Pokémon\n"
+	.string "y ya te ha cogido cariño.\p"
+	.string "Seguro que podrías hacerte amigo\n"
+	.string "de cualquier Pokémon fácilmente.\p"
+	.string "Bueno, ya va siendo hora de volver\n"
+	.string "al LABORATORIO.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, so it's this one and\n"
-	.string "that one that live on Route 103…$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, así que en la Ruta 103\n"
+	.string "viven este y aquel otro…$"
 
 Route103_Text_BrendanLetsBattle:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hey, it's {PLAYER}!\p"
-	.string "…Oh, yeah, Dad gave you a Pokémon.\p"
-	.string "Since we're here, how about a little\n"
-	.string "battle?\p"
-	.string "I'll teach you what being a TRAINER's\n"
-	.string "about!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Anda, si es {PLAYER}!\p"
+	.string "Ah, claro, papá te dio un Pokémon.\p"
+	.string "Ya que estamos aquí, ¿qué tal un\n"
+	.string "pequeño combate?\p"
+	.string "¡Te enseñaré en qué consiste ser\n"
+	.string "ENTRENADOR!$"
 
 Route103_Text_BrendanDefeated:
-	.string "Huh, {PLAYER}, you're not too shabby.$"
+	.string "Vaya, {PLAYER}, no lo haces nada mal.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Brendan:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think I get it.\n"
-	.string "I think I know why my dad has his eye\l"
-	.string "out for you now.\p"
-	.string "Look, your Pokémon already likes you,\n"
-	.string "even though you just got it.\p"
-	.string "{PLAYER}, I get the feeling that you\n"
-	.string "could befriend any Pokémon with ease.\p"
-	.string "We should head back to the LAB.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Bruno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creo que ya lo pillo.\n"
+	.string "Ya sé por qué mi padre te tiene\l"
+	.string "tan echado el ojo.\p"
+	.string "Fíjate, tu Pokémon ya te quiere,\n"
+	.string "y eso que acabas de recibirlo.\p"
+	.string "{PLAYER}, me da la sensación de que\n"
+	.string "te harías amigo de cualquiera.\p"
+	.string "Deberíamos volver al LABORATORIO.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
-	.string "My Pokémon is staggeringly tired…\n"
-	.string "I should have brought a POTION…$"
+	.string "Mi Pokémon está agotadísimo…\n"
+	.string "Debería haber traído una POCIÓN…$"
 
 Route103_Text_ShortcutToOldale:
-	.string "If you cross the sea from here,\n"
-	.string "it'll be a shortcut to Oldale Town.\p"
-	.string "Fufufu, that's useful, isn't it?$"
+	.string "Si cruzas el mar desde aquí,\n"
+	.string "atajarás hasta Pueblo Escaso.\p"
+	.string "Je, je, je, ¿a que resulta útil?$"
 
 Route103_Text_RouteSign:
-	.string "Route 103\n"
-	.string "{DOWN_ARROW} Oldale Town$"
+	.string "Ruta 103\n"
+	.string "{DOWN_ARROW} Pueblo Escaso$"
 

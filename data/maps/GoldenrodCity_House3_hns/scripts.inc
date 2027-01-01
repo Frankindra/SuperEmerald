@@ -11,10 +11,10 @@ GoldenrodCity_House3_EventScript_PokefanM::
 	end
 
 GoldenrodHappinessRater_Text_PokefanM::
-    .string "I keep losing in battles, and my\n"
-    .string "Pokémon end up fainting…\p"
-    .string "Maybe that's why my Pokémon don't\n"
-    .string "like me much…$"
+	.string "No paro de perder combates y mis\n"
+	.string "Pokémon acaban debilitándose…\p"
+	.string "Quizá por eso mis Pokémon no me\n"
+	.string "tienen mucho cariño…$"
 
 GoldenrodCity_House3_EventScript_Twin::
 	lock
@@ -25,5 +25,5 @@ GoldenrodCity_House3_EventScript_Twin::
 	end
 
 GoldenrodHappinessRater_Text_Twin::
-    .string "When I use an item on my Pokémon,\n"
-    .string "it acts really glad!$"
+	.string "¡Cuando uso un objeto con mi\n"
+	.string "Pokémon, se pone muy contento!$"

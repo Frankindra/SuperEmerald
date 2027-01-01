@@ -8,19 +8,18 @@ Route210_Cafe_EventScript_Fernando::
 	end
 
 Route210_Cafe_Text_FernandoPost::
-	.string "I'm more knowledgeable than anyone\n"
-	.string "else!\p"
-	.string "I have a rare Pokémon!\p"
-	.string "But, I'm weak at battling… That's a\n"
-	.string "Pokémon Collector for you…$"
+	.string "¡Sé más sobre Pokémon que nadie!\p"
+	.string "¡Tengo un Pokémon rarísimo!\p"
+	.string "Pero soy malo combatiendo… Así\n"
+	.string "somos los Pokécolectores…$"
 
 Route210_Cafe_Text_FernandoDefeat::
-	.string "Knowledge alone isn't everything, you\n"
-	.string "know…$"
+	.string "El conocimiento no lo es todo,\n"
+	.string "¿sabes?…$"
 
 Route210_Cafe_Text_FernandoIntro::
-	.string "We were having a heated discussion\n"
-	.string "over Pokémon the way Collectors do.$"
+	.string "Estábamos debatiendo sobre Pokémon\n"
+	.string "como hacemos los Pokécolectores.$"
 
 Route210_Cafe_EventScript_Edwin::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_3_SINNOH, Route210_Cafe_Text_EdwinIntro, Route210_Cafe_Text_EdwinDefeat
@@ -28,18 +27,19 @@ Route210_Cafe_EventScript_Edwin::
 	end
 
 Route210_Cafe_Text_EdwinPost::
-	.string "I went through a lot of bother to\n"
-	.string "catch my Pokémon.\p"
-	.string "But since I've not raised it, it's as\n"
-	.string "weak as when I caught it.$"
+	.string "Me costó muchísimo esfuerzo atrapar\n"
+	.string "a mi Pokémon.\p"
+	.string "Pero como no lo he entrenado, sigue\n"
+	.string "igual de débil que entonces.$"
 
 Route210_Cafe_Text_EdwinDefeat::
-	.string "What've you done to my Pokémon?!\p"
-	.string "It took me forever to catch it using\n"
-	.string "Honey!$"
+	.string "¡¿Qué le has hecho a mi Pokémon?!\p"
+	.string "¡Me costó una eternidad atraparlo\n"
+	.string "usando Miel!$"
 
 Route210_Cafe_Text_EdwinIntro::
-	.string "I'm a Collector, and I love HONEY!$"
+	.string "¡Soy un Pokécolector y me encanta\n"
+	.string "la MIEL!$"
 
 Route210_Cafe_EventScript_Kati::
 	trainerbattle_single TRAINER_GRUNT_AQUA_HIDEOUT_4_SINNOH, Route210_Cafe_Text_KatiIntro, Route210_Cafe_Text_KatiDefeat
@@ -47,16 +47,17 @@ Route210_Cafe_EventScript_Kati::
 	end
 
 Route210_Cafe_Text_KatiPost::
-	.string "After a match, you should have some\n"
-	.string "Moomoo Milk to quench your thirst!\p"
-	.string "Just chug it right down! Glug glug!$"
+	.string "¡Tras un combate, nada mejor que\n"
+	.string "Leche Mu-mu para quitar la sed!\p"
+	.string "¡Bébetela de un trago! ¡Glug, glug!$"
 
 Route210_Cafe_Text_KatiDefeat::
-	.string "I take losses with an unusually big\n"
-	.string "smile! Do you find that odd at all?$"
+	.string "¡Me tomo las derrotas con una gran\n"
+	.string "sonrisa! ¿Te parece raro?$"
 
 Route210_Cafe_Text_KatiIntro::
-	.string "Welcome! This place is my pride and joy!$"
+	.string "¡Bienvenido! ¡Este local es mi\n"
+	.string "mayor orgullo!$"
 
 Route210_Cafe_EventScript_PtNpc1::
 	lock
@@ -66,10 +67,11 @@ Route210_Cafe_EventScript_PtNpc1::
 	end
 
 Route210_Cafe_Text_PtNpc1_0::
-	.string "Howdy, traveler!\p"
-	.string "Some of our customers are rowdy types\n"
-	.string "that want to battle.\p"
-	.string "Do what you will with them. I don't mind.$"
+	.string "¡Buenas, viajero!\p"
+	.string "Algunos clientes son algo brutos y\n"
+	.string "siempre quieren combatir.\p"
+	.string "Haz con ellos lo que quieras. Por mí\n"
+	.string "no hay problema.$"
 
 Route210_Cafe_EventScript_PtNpc2::
 	lock
@@ -97,20 +99,20 @@ Route210_Cafe_EventScript_MilkNoMoney::
 	end
 
 Route210_Cafe_Text_MilkThanks::
-	.string "Thank you kindly! Come again!$"
+	.string "¡Muchas gracias! ¡Vuelve pronto!$"
 
 Route210_Cafe_Text_MilkNo::
-	.string "All right. Take your time!$"
+	.string "Muy bien. ¡Tómate tu tiempo!$"
 
 Route210_Cafe_Text_MilkNoMoney::
-	.string "Oh, dear. You don't have enough money.$"
+	.string "Vaya, lo siento. No tienes bastante\n"
+	.string "dinero.$"
 
 Route210_Cafe_Text_PtNpc2::
-	.string "How are ya doing? Whatcha having?\p"
-	.string "Course, all we ever have is MOOMOO MILK.\p"
-	.string "Moomoo Milk, $500 a bottle.\p"
-	.string "Would you like to add some to your\n"
-	.string "traveling supplies?$"
+	.string "¿Cómo va eso? ¿Qué te pongo?\p"
+	.string "Bueno, solo servimos LECHE MU-MU.\p"
+	.string "Leche Mu-mu a 500¥ la botella.\p"
+	.string "¿Quieres llevar algo para tu viaje?$"
 
 Route210_Cafe_EventScript_PtNpc3::
 	lock
@@ -120,9 +122,9 @@ Route210_Cafe_EventScript_PtNpc3::
 	end
 
 Route210_Cafe_Text_PtNpc3_0::
-	.string "Youngster, did you hear about the\n"
-	.string "Psyduck that used to huddle outside?\p"
-	.string "Psyduck suffer from chronic\n"
-	.string "headaches, you know…\p"
-	.string "Thankfully, those ones got better\n"
-	.string "and went on their way.$"
+	.string "Joven, ¿te enteraste de los Psyduck\n"
+	.string "que se apiñaban ahí fuera?\p"
+	.string "Los Psyduck sufren dolores de\n"
+	.string "cabeza crónicos, ¿sabes?…\p"
+	.string "Por suerte, ya se han recuperado y\n"
+	.string "han seguido su camino.$"

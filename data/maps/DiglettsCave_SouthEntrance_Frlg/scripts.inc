@@ -6,8 +6,8 @@ DiglettsCave_SouthEntrance_EventScript_OldMan::
 	end
 
 DiglettsCave_SouthEntrance_Text_DiglettDugThisTunnel::
-	.string "Well, isn't this a surprise!\n"
-	.string "Diglett dug this long tunnel!\p"
-	.string "It goes right to Viridian City,\n"
-	.string "they tell me.$"
+	.string "¡Menuda sorpresa!\n"
+	.string "¡Diglett excavó este largo túnel!\p"
+	.string "Me han dicho que llega directo\n"
+	.string "hasta Ciudad Verde.$"
 

@@ -18,13 +18,14 @@ OlivineCityHouse3_EventScriptFishingGuru::
 	end
 
 OlivineCity_Text_GaveGoodRod::
-	.string "Try fishing off the docks first.\p"
-	.string "Then try a pond or a river. You\n"
-	.string "might reel in something different!$"
+	.string "Prueba primero a pescar en los\n"
+	.string "muelles.\p"
+	.string "Luego prueba en un estanque o río.\n"
+	.string "¡Quizá pesques algo distinto!$"
 
 OlivineCity_Text_GiveGoodRod::
-	.string "Ah, hahah! We have ourselves\n"
-	.string "a new angler in the making!$"
+	.string "¡Ja, ja, ja! ¡Aquí tenemos a\n"
+	.string "un nuevo pescador en ciernes!$"
 
 OlivineCityHouse3_EventScriptFishingGuruRefused::
 	msgbox OlivineCity_Text_DontWantGoodRod, MSGBOX_DEFAULT
@@ -33,16 +34,16 @@ OlivineCityHouse3_EventScriptFishingGuruRefused::
 	end
 
 OlivineCity_Text_DontWantGoodRod::
-	.string "Whaaat? You don't like to fish!?\n"
-	.string "That's incomprehensible!$"
+	.string "¿Quéee? ¿Que no te gusta pescar?\n"
+	.string "¡Es incomprensible!$"
 
 OlivineCity_Text_OfferGoodRod::
-	.string "Olivine is on the sea!\p"
-	.string "And if it's on the sea, there\n"
-	.string "are bound to be fish!\p"
-	.string "I've fished here for 30 years.\p"
-	.string "Would you like to face the sea\n"
-	.string "and try your hand at fishing?$"
+	.string "¡Ciudad Olivo da al mar!\p"
+	.string "¡Y si da al mar, seguro que hay\n"
+	.string "peces!\p"
+	.string "Llevo 30 años pescando aquí.\p"
+	.string "¿Te gustaría mirar al mar y probar\n"
+	.string "suerte con la pesca?$"
 
 OlivineCityHouse3_EventScriptFishingGuru2::
 	msgbox OlivineCity_Text_HaveGoodRod, MSGBOX_DEFAULT
@@ -51,5 +52,5 @@ OlivineCityHouse3_EventScriptFishingGuru2::
 	end
 
 OlivineCity_Text_HaveGoodRod::
-	.string "How are things?\n"
-	.string "Did you land the big one?$"
+	.string "¿Cómo va todo?\n"
+	.string "¿Has pescado alguno grande?$"

@@ -7,21 +7,20 @@ EternaCity_House1_EventScript_PtNpc1::
 	end
 
 EternaCity_House1_Text_PtNpc1::
-	.string "Eterna came to be long ago in honor of\n"
-	.string "ancient Pokémon.\p"
-	.string "Though many things have changed,\n"
-	.string "what is important has not.\p"
-	.string "I hope it remains that way forever\n"
-	.string "more…$"
+	.string "Vetusta nació hace mucho tiempo en\n"
+	.string "honor a unos antiguos Pokémon.\p"
+	.string "Aunque muchas cosas han cambiado,\n"
+	.string "lo importante sigue igual.\p"
+	.string "Espero que siga así para siempre…$"
 
 EternaCity_House1_EventScript_PtNpc2::
 	msgbox EternaCity_House1_Text_PtNpc2, MSGBOX_NPC
 	end
 
 EternaCity_House1_Text_PtNpc2::
-	.string "Have you seen the Pokémon statue?\p"
-	.string "When I was a wee child, it used to be\n"
-	.string "the centerpiece of many festivals…$"
+	.string "¿Has visto la estatua Pokémon?\p"
+	.string "Cuando era pequeño, solía ser el\n"
+	.string "centro de muchas fiestas…$"
 
 EternaCity_House1_EventScript_PtNpc3::
 	lock
@@ -33,17 +32,18 @@ EternaCity_House1_EventScript_PtNpc3::
 	end
 
 EternaCity_House1_Text_PtNpc3_Yes::
-	.string "The first inscription went like this,\n"
-	.string "sort of.\p"
-	.string "“…creation of DIA… …giver of time…\p"
-	.string "“In laughter, there is tears… And,\n"
-	.string "likewise…\p"
-	.string "“The same time flows… …the blessing\n"
-	.string "of DIA…” Yikes… I've forgotten big\l"
-	.string "chunks of it.\p"
-	.string "There was a second inscription about\n"
-	.string "PAL… and space, too. But I can't\l"
-	.string "remember a word of that one!$"
+	.string "La primera inscripción decía algo\n"
+	.string "así, más o menos.\p"
+	.string "“… creación de DIA… … dador del\n"
+	.string "tiempo…\p"
+	.string "“En la risa hay lágrimas… Y,\n"
+	.string "asimismo…\p"
+	.string "“El mismo tiempo fluye… … el don de\n"
+	.string "DIA…” ¡Uf! Se me han olvidado\l"
+	.string "trozos enteros.\p"
+	.string "Había una segunda inscripción sobre\n"
+	.string "PAL… y el espacio. ¡Pero de esa no\l"
+	.string "recuerdo ni una palabra!$"
 
 EternaCity_House1_EventScript_PtNpc3_No::
 	msgbox EternaCity_House1_Text_PtNpc3_No, MSGBOX_DEFAULT
@@ -51,13 +51,14 @@ EternaCity_House1_EventScript_PtNpc3_No::
 	end
 
 EternaCity_House1_Text_PtNpc3_No::
-	.string "Well, if you're not interested, don't\n"
-	.string "feel obligated or anything.$"
+	.string "Bueno, si no te interesa, tampoco\n"
+	.string "te sientas obligado.$"
 
 EternaCity_House1_Text_PtNpc3::
-	.string "Sheesh! What's the world coming to?!\p"
-	.string "Someone ripped off the descriptive\n"
-	.string "plate from the Pokémon statue!\p"
-	.string "Now no one can read the inscription!\n"
-	.string "Why would someone do that?\p"
-	.string "Actually, want to know what it said?$"
+	.string "¡Caramba! ¿Adónde va a llegar este\n"
+	.string "mundo?\p"
+	.string "¡Alguien ha arrancado la placa de la\n"
+	.string "estatua Pokémon!\p"
+	.string "¡Ahora nadie puede leer lo que pone!\n"
+	.string "¿Por qué haría alguien algo así?\p"
+	.string "Oye, ¿quieres saber lo que decía?$"

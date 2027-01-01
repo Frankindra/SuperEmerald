@@ -15,34 +15,34 @@ SevenIsland_TrainerTower_EventScript_TrainerTowerAheadSign::
 	end
 
 SevenIsland_TrainerTower_Text_DarioIntro::
-	.string "I sensed your approach.$"
+	.string "He sentido que te acercabas.$"
 
 SevenIsland_TrainerTower_Text_DarioDefeat::
-	.string "Give up…$"
+	.string "Ríndete…$"
 
 SevenIsland_TrainerTower_Text_DarioPostBattle::
-	.string "In your future, I sense that you\n"
-	.string "will meet many others.\p"
-	.string "I think you will be linked to each\n"
-	.string "other by a strange power.$"
+	.string "En tu futuro, presiento que\n"
+	.string "conocerás a mucha gente.\p"
+	.string "Creo que estaréis unidos por\n"
+	.string "un extraño poder.$"
 
 SevenIsland_TrainerTower_Text_RodetteIntro::
-	.string "Somewhere on this island, peculiar\n"
-	.string "Pokémon are sleeping.$"
+	.string "En algún lugar de esta isla\n"
+	.string "duermen unos Pokémon peculiares.$"
 
 SevenIsland_TrainerTower_Text_RodetteDefeat::
-	.string "What an amazing trainer!$"
+	.string "¡Qué Entrenador tan increíble!$"
 
 SevenIsland_TrainerTower_Text_RodettePostBattle::
-	.string "Somewhere on this island, peculiar\n"
-	.string "Pokémon are sleeping.\p"
-	.string "Could it be that they're waiting\n"
-	.string "for you?$"
+	.string "En algún lugar de esta isla\n"
+	.string "duermen unos Pokémon peculiares.\p"
+	.string "¿Será que te están esperando\n"
+	.string "a ti?$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerSign::
-	.string "Trainer Tower ENTRANCE\n"
-	.string "Rise to the Challenge, TRAINERS!$"
+	.string "ENTRADA a Torre Desafío\n"
+	.string "¡Aceptad el reto, ENTRENADORES!$"
 
 SevenIsland_TrainerTower_Text_TrainerTowerAhead::
-	.string "Trainer Tower AHEAD$"
+	.string "Torre Desafío MÁS ADELANTE$"
 

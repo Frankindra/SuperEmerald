@@ -31,24 +31,24 @@ Route114_FossilManiacsHouse_EventScript_Bookshelf::
 	end
 
 Route114_FossilManiacsHouse_Text_HaveThisToDigLikeMyBrother:
-	.string "My big brother's the FOSSIL MANIAC…\n"
-	.string "He's a nice guy who loves FOSSILS…\p"
-	.string "He loves digging holes, too…\n"
-	.string "He dug this hole by himself…\p"
-	.string "You can have this, so you can DIG\n"
-	.string "holes just like my big brother…$"
+	.string "Mi hermano mayor es el FOSILMANÍACO…\n"
+	.string "Es buen tío y le encantan los FÓSILES…\p"
+	.string "También le encanta cavar agujeros…\n"
+	.string "Este lo cavó él solito…\p"
+	.string "Quédate esto, así podrás usar\n"
+	.string "EXCAVAR igual que mi hermano…$"
 
 Route114_FossilManiacsHouse_Text_DigReturnsYouToEntrance:
-	.string "If you make a Pokémon DIG inside a\n"
-	.string "cave, you're returned to the entrance…$"
+	.string "Si haces que un Pokémon use EXCAVAR\n"
+	.string "en una cueva, vuelves a la entrada…$"
 
 Route114_FossilManiacsHouse_Text_RocksFillDisplayCase:
-	.string "Rocks in peculiar shapes fill\n"
-	.string "the display case…$"
+	.string "La vitrina está llena de rocas\n"
+	.string "con formas peculiares…$"
 
 Route114_FossilManiacsHouse_Text_CrammedWithBooks:
-	.string "THE COMPOSITION OF STRATA…\n"
-	.string "HOW RAIN SHAPES THE LAND…\l"
-	.string "STONES, SOIL, AND ROCK…\p"
-	.string "It's crammed with books.$"
+	.string "LA COMPOSICIÓN DE LOS ESTRATOS…\n"
+	.string "CÓMO MOLDEA LA LLUVIA EL TERRENO…\l"
+	.string "PIEDRAS, TIERRA Y ROCAS…\p"
+	.string "Está repleto de libros.$"
 

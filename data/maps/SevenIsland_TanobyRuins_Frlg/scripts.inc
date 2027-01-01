@@ -2,57 +2,57 @@ SevenIsland_TanobyRuins_Frlg_MapScripts::
 	.byte 0
 
 SevenIsland_TanobyRuins_Text_BrandonIntro::
-	.string "Do you know anything about this\n"
-	.string "stone chamber?$"
+	.string "¿Sabes algo sobre esta cámara\n"
+	.string "de piedra?$"
 
 SevenIsland_TanobyRuins_Text_BrandonDefeat::
-	.string "That was uncalled for.\n"
-	.string "You didn't have to be so rough.$"
+	.string "Eso ha sobrado.\n"
+	.string "No hacía falta ser tan brusco.$"
 
 SevenIsland_TanobyRuins_Text_BrandonPostBattle::
-	.string "The Tanoby Ruins date back at\n"
-	.string "least 1,500 years.\p"
-	.string "But it's a baffling mystery as to\n"
-	.string "why it was built in the first place.$"
+	.string "Las Ruinas Sete tienen al menos\n"
+	.string "1500 años de antigüedad.\p"
+	.string "Pero sigue siendo un misterio\n"
+	.string "por qué se construyeron.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminIntro::
-	.string "A mystic Pokémon is said to sleep\n"
-	.string "inside here.$"
+	.string "Se dice que aquí dentro duerme\n"
+	.string "un Pokémon místico.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminDefeat::
-	.string "I'm not much good in battle.$"
+	.string "No se me da muy bien combatir.$"
 
 SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
-	.string "I hear there are other ruins like\n"
-	.string "the one here.\p"
-	.string "Might they be the resting places\n"
-	.string "of other mystic Pokémon?\p"
-	.string "Some say fallen stars rest in the\n"
-	.string "chambers, a different color in\l"
-	.string "each one, like a rainbow in stone.$"
+	.string "He oído que hay otras ruinas\n"
+	.string "como estas.\p"
+	.string "¿Serán el lugar de descanso de\n"
+	.string "otros Pokémon místicos?\p"
+	.string "Dicen que estrellas caídas reposan\n"
+	.string "en las cámaras, de un color en\l"
+	.string "cada una, como un arcoíris pétreo.$"
 
 SevenIsland_TanobyRuins_Text_EdnaIntro::
-	.string "Clifford is teaching me how to\n"
-	.string "paint.$"
+	.string "Clifford me está enseñando\n"
+	.string "a pintar.$"
 
 SevenIsland_TanobyRuins_Text_EdnaDefeat::
-	.string "We might get in trouble for being\n"
-	.string "noisy here.$"
+	.string "Igual nos metemos en un lío por\n"
+	.string "hacer ruido aquí.$"
 
 SevenIsland_TanobyRuins_Text_EdnaPostBattle::
-	.string "I said that I wanted to paint an\n"
-	.string "old building.\p"
-	.string "So Clifford brought me here.$"
+	.string "Dije que quería pintar un edificio\n"
+	.string "antiguo.\p"
+	.string "Así que Clifford me trajo aquí.$"
 
 SevenIsland_TanobyRuins_Text_CliffordIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber.$"
+	.string "Hoy, además de la clase, hemos\n"
+	.string "venido a ver la cámara.$"
 
 SevenIsland_TanobyRuins_Text_CliffordDefeat::
-	.string "My, how extraordinary.$"
+	.string "Vaya, qué extraordinario.$"
 
 SevenIsland_TanobyRuins_Text_CliffordPostBattle::
-	.string "Ah, so you are studying Pokémon\n"
-	.string "on your own…\p"
-	.string "Yes, you certainly are quite the\n"
-	.string "extraordinary person, indeed.$"
+	.string "Ah, así que estudias a los\n"
+	.string "Pokémon por tu cuenta…\p"
+	.string "Sí, eres sin duda una persona\n"
+	.string "de lo más extraordinaria.$"

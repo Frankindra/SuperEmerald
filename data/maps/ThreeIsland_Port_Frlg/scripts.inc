@@ -27,18 +27,18 @@ ThreeIsland_Port_EventScript_WomanBikersGone::
 	end
 
 ThreeIsland_Port_Text_IllCallThePolice::
-	.string "Aiyeeh!\p"
-	.string "Wh-who are you?!\n"
-	.string "I… I'll call the police!$"
+	.string "¡Ay!\p"
+	.string "¡¿Q-quién eres?!\n"
+	.string "¡Ll-llamaré a la policía!$"
 
 ThreeIsland_Port_Text_ThankGoodnessBikersGone::
-	.string "Those BIKERS…\n"
-	.string "Are they gone?\p"
-	.string "Oh, thank goodness!\n"
-	.string "They certainly had me terrified!$"
+	.string "Esos MOTORISTAS…\n"
+	.string "¿Se han marchado?\p"
+	.string "¡Oh, menos mal!\n"
+	.string "¡Qué miedo me hicieron pasar!$"
 
 ThreeIsland_Port_Text_EverythingTurnedOutForBest::
-	.string "Lostelle was found safe, and those\n"
-	.string "BIKERS finally calmed down.\p"
-	.string "Everything turned out for the best!$"
+	.string "Encontraron a Pedrita sana y salva\n"
+	.string "y los MOTORISTAS ya se calmaron.\p"
+	.string "¡Todo ha salido a pedir de boca!$"
 

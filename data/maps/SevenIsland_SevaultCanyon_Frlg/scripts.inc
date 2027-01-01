@@ -6,132 +6,131 @@ SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	end
 
 SevenIsland_SevaultCanyon_Text_CyndyIntro::
-	.string "My conditioning's in top form!$"
+	.string "¡Estoy en plena forma!$"
 
 SevenIsland_SevaultCanyon_Text_CyndyDefeat::
-	.string "Huh?\n"
-	.string "Something's not right…$"
+	.string "¿Eh?\n"
+	.string "Algo no va bien…$"
 
 SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
-	.string "The way I am now, I may have to\n"
-	.string "hold off on Trainer Tower…$"
+	.string "Tal como estoy ahora, igual tengo\n"
+	.string "que aplazar la Torre Desafío…$"
 
 SevenIsland_SevaultCanyon_Text_EvanIntro::
-	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest Pokémon…\p"
-	.string "It doesn't mean a thing if you don't\n"
-	.string "know how to use them properly!$"
+	.string "Da igual que tengas los Pokémon\n"
+	.string "más fuertes…\p"
+	.string "¡No sirve de nada si no sabes\n"
+	.string "utilizarlos como es debido!$"
 
 SevenIsland_SevaultCanyon_Text_EvanDefeat::
-	.string "You're a master at this.$"
+	.string "Eres todo un maestro en esto.$"
 
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
-	.string "You see them every so often,\n"
-	.string "trainers with awesome Pokémon\l"
-	.string "who have no idea what to do.\p"
-	.string "Before training Pokémon, trainers\n"
-	.string "themselves need to grow up.$"
+	.string "De vez en cuando ves a\n"
+	.string "Entrenadores con Pokémon\l"
+	.string "increíbles que no tienen ni idea.\p"
+	.string "Antes de entrenar Pokémon, los\n"
+	.string "Entrenadores deben madurar.$"
 
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+	.string "Trabajo por el medio ambiente.\n"
+	.string "¡Y la naturaleza me protege a mí!$"
 
 SevenIsland_SevaultCanyon_Text_JacksonDefeat::
-	.string "Whoa! You're tough!\n"
-	.string "How about protecting me?$"
+	.string "¡Vaya! ¡Eres fuerte!\n"
+	.string "¿Qué tal si me proteges tú a mí?$"
 
 SevenIsland_SevaultCanyon_Text_JacksonPostBattle::
-	.string "From far out among the stars, our\n"
-	.string "planet is just a drop of water.\p"
-	.string "But we want to protect that drop\n"
-	.string "of water for everyone.$"
+	.string "Desde las estrellas, nuestro\n"
+	.string "planeta es solo una gota de agua.\p"
+	.string "Pero queremos proteger esa gota\n"
+	.string "de agua para todo el mundo.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynIntro::
-	.string "Those shoes you have are pretty\n"
-	.string "snazzy.$"
+	.string "Esas zapatillas que llevas\n"
+	.string "son muy chulas.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynDefeat::
-	.string "You're hot stuff in spite of your\n"
-	.string "cute looks.$"
+	.string "Pegas muy fuerte pese a tener\n"
+	.string "una pinta tan mona.$"
 
 SevenIsland_SevaultCanyon_Text_KatelynPostBattle::
-	.string "Those RUNNING SHOES must come in\n"
-	.string "handy on a trail like this.\p"
-	.string "I should get a pair of my own!$"
+	.string "Esas DEPORTIVAS deben de venir\n"
+	.string "genial en un sendero como este.\p"
+	.string "¡Tendré que conseguir unas!$"
 
 SevenIsland_SevaultCanyon_Text_LeroyIntro::
-	.string "You look strong.\n"
-	.string "Let me battle you, please!$"
+	.string "Pareces fuerte.\n"
+	.string "¡Déjame luchar contigo, por favor!$"
 
 SevenIsland_SevaultCanyon_Text_LeroyDefeat::
-	.string "I knew it!\n"
-	.string "You're as tough as I thought!$"
+	.string "¡Lo sabía!\n"
+	.string "¡Eres tan fuerte como pensaba!$"
 
 SevenIsland_SevaultCanyon_Text_LeroyPostBattle::
-	.string "The way you battle has given me\n"
-	.string "a lot of useful data.\p"
-	.string "Thanks so much!$"
+	.string "Tu forma de combatir me ha dado\n"
+	.string "muchos datos muy útiles.\p"
+	.string "¡Muchas gracias!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I don't want to lose to anyone!$"
+	.string "Me dieron la mejor educación para\n"
+	.string "llegar a ser así de fuerte.\p"
+	.string "¡No quiero perder contra nadie!$"
 
 SevenIsland_SevaultCanyon_Text_MichelleDefeat::
-	.string "Thank you. I feel like I've been\n"
-	.string "set free by losing to you.$"
+	.string "Gracias. Siento que me he liberado\n"
+	.string "al perder contra ti.$"
 
 SevenIsland_SevaultCanyon_Text_MichellePostBattle::
-	.string "For some reason, I get furious\n"
-	.string "over the slightest thing.\p"
-	.string "I'll calm myself by breathing\n"
-	.string "deeply.$"
+	.string "Por alguna razón, me enfado\n"
+	.string "por la mínima tontería.\p"
+	.string "Me calmaré respirando hondo.$"
 
 SevenIsland_SevaultCanyon_Text_LexIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My darling Nya, together\n"
-	.string "we could win!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Mi querida Nya, juntos\n"
+	.string "podemos ganar!$"
 
 SevenIsland_SevaultCanyon_Text_LexDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I seem to have been too\n"
-	.string "careless…$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Parece que he sido\n"
+	.string "demasiado descuidado…$"
 
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think it was a good\n"
-	.string "experience for Nya.\p"
-	.string "You have my gratitude.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creo que ha sido una\n"
+	.string "buena experiencia para Nya.\p"
+	.string "Te estoy muy agradecido.$"
 
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} May I ask you to battle the\n"
-	.string "both of us at the same time?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Lex:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Puedo pedirte que luches\n"
+	.string "contra los dos a la vez?$"
 
 SevenIsland_SevaultCanyon_Text_NyaIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll do my best so I won't\n"
-	.string "drag down my mentor, Lex!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Lo haré lo mejor posible\n"
+	.string "para no frenar a mi mentor, Lex!$"
 
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
 	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh, no…\n"
-	.string "I'm so sorry, I…$"
+	.string "Lo siento muchísimo, yo…$"
 
 SevenIsland_SevaultCanyon_Text_NyaPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I think I'm going to need\n"
-	.string "much more seasoning and tutoring\l"
-	.string "under Lex…\p"
-	.string "…So, Lex, please, may I stay with\n"
-	.string "you like this?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Creo que voy a necesitar\n"
+	.string "mucha más práctica y clases\l"
+	.string "con Lex…\p"
+	.string "Así que, Lex, por favor, ¿puedo\n"
+	.string "quedarme contigo así?$"
 
 SevenIsland_SevaultCanyon_Text_NyaNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm sorry, but may we battle\n"
-	.string "in two-on-two style?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Nya:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Lo siento, ¿podemos combatir\n"
+	.string "en un dos contra dos?$"
 
 SevenIsland_SevaultCanyon_Text_RouteSign::
-	.string "Sevault Canyon\n"
-	.string "Tanoby Ruins AHEAD$"
+	.string "Cañón Sétano\n"
+	.string "Más adelante: Ruinas Sete$"
 
 SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
-	.string "Training by oneself is certainly\n"
-	.string "not a bad thing.\p"
-	.string "But it's also not bad to aim for\n"
-	.string "the top with a partner.\p"
-	.string "Even Bruno…\n"
-	.string "He trained with a fellow by the\l"
-	.string "name of Brawly before.$"
+	.string "Entrenar por tu cuenta no está\n"
+	.string "nada mal, desde luego.\p"
+	.string "Pero tampoco está mal aspirar a lo\n"
+	.string "más alto con un compañero.\p"
+	.string "Hasta Bruno…\n"
+	.string "Antes entrenaba con un tipo\l"
+	.string "llamado Marcial.$"

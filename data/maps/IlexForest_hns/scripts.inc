@@ -10,8 +10,8 @@ IlexForest_EventScript_Picnicker::
 	end
 
 IlexForest_Text_Lass::
-	.string "Did something happen to the\n"
-	.string "forest's guardian?$"
+	.string "¿Le habrá pasado algo al guardián\n"
+	.string "del bosque?$"
 
 IlexForest_EventScript_BugcatcherWayne::
 	trainerbattle_single TRAINER_WAYNE_HNS, IlexForest_Text_BugCatcherWayneSeen, IlexForest_Text_BugCatcherWayneBeaten
@@ -19,18 +19,17 @@ IlexForest_EventScript_BugcatcherWayne::
 	end
 
 IlexForest_Text_BugCatcherWayneAfter::
-	.string "A Pokémon I've never seen before\n"
-	.string "fell out of the tree when I used\l"
-	.string "HEADBUTT.\p"
-	.string "I ought to use HEADBUTT in other\n"
-	.string "places too.$"
+	.string "Un Pokémon que no había visto nunca\n"
+	.string "cayó del árbol al usar GOLPE CABEZA.\p"
+	.string "Debería usar GOLPE CABEZA también\n"
+	.string "en otros sitios.$"
 
 IlexForest_Text_BugCatcherWayneBeaten::
-	.string "I hadn't seen that Pokémon before…$"
+	.string "No había visto ese Pokémon antes…$"
 
 IlexForest_Text_BugCatcherWayneSeen::
-	.string "Don't sneak up on me like that!\p"
-	.string "You frightened a Pokémon away!$"
+	.string "¡No te acerques así sin avisar!\p"
+	.string "¡Has ahuyentado a un Pokémon!$"
 
 IlexForest_EventScript_FullHeal::
 	finditem ITEM_FULL_HEAL
@@ -49,9 +48,9 @@ SE_J_IlexForest_hns_IlexForest_EventScript_Item_FalseSwipe::
 	end
 
 IlexForest_Text_Shrine::
-	.string "Ilex Forest SHRINE…\p"
-	.string "It's in honor of the forest's\n"
-	.string "protector…$"
+	.string "ALTAR del Encinar…\p"
+	.string "Es en honor al protector del\n"
+	.string "bosque…$"
 
 SE_J_IlexForest_hns_IlexForest_EventScript_Shrine::
 	lockall
@@ -99,16 +98,16 @@ IlexForest_EventScript_ShrineEnd::
 	end
 
 IlexForest_Text_ShrinePlaceGSBall:
-	.string "The GS BALL is trembling…\p"
-	.string "Place the GS BALL on the shrine?$"
+	.string "La GS BALL está temblando…\p"
+	.string "¿Colocar la GS BALL en el altar?$"
 
 IlexForest_Text_ShrineGSBallPlaced:
-	.string "{PLAYER} placed the GS BALL on\n"
-	.string "the shrine…$"
+	.string "{PLAYER} colocó la GS BALL en el\n"
+	.string "altar…$"
 
 IlexForest_Text_ShrineCelebi:
-	.string "Something is coming out of the\n"
-	.string "forest's shadows!$"
+	.string "¡Algo sale de las sombras del\n"
+	.string "bosque!$"
 
 IlexForest_EventScript_Sign::
 	lock
@@ -118,7 +117,7 @@ IlexForest_EventScript_Sign::
 	end
 
 IlexForest_Text_Signpost::
-	.string "Ilex Forest is so overgrown with\n"
-	.string "trees that you can't see the sky.\p"
-	.string "Please watch out for items that may\n"
-	.string "have been dropped.$"
+	.string "El Encinar es tan frondoso que no\n"
+	.string "se ve el cielo.\p"
+	.string "Fíjate bien por si hay objetos\n"
+	.string "tirados por el suelo.$"

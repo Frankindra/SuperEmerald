@@ -11,8 +11,8 @@ AbandonedShip_Rooms_B1F_EventScript_FatMan::
 	end
 
 AbandonedShip_Rooms_B1F_Text_GettingQueasy:
-	.string "Urrrrppp…\p"
-	.string "I'm getting queasy just being aboard\n"
-	.string "this ship…\p"
-	.string "It's not even moving, but…$"
+	.string "Uuuurf…\p"
+	.string "Me estoy mareando solo de estar\n"
+	.string "en este barco…\p"
+	.string "Y ni siquiera se mueve, pero…$"
 

@@ -7,18 +7,18 @@ SinnohVictoryRoad_1F_Room2_EventScript_Micah::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_MicahPost::
-	.string "Whether you're talking to people or\n"
-	.string "Pokémon, it's important to always look\p"
-	.string "them square in the eyes.$"
+	.string "Tanto si hablas con personas como\n"
+	.string "con Pokémon, es importante mirar\p"
+	.string "siempre directamente a los ojos.$"
 
 SinnohVictoryRoad_1F_Room2_Text_MicahDefeat::
-	.string "Your Pokémon have a real peppy feel to\n"
-	.string "them!$"
+	.string "¡Tus Pokémon rebosan energía!$"
 
 SinnohVictoryRoad_1F_Room2_Text_MicahIntro::
-	.string "When trainers lock eyes…\p"
-	.string "That's right! It's time to let their\n"
-	.string "Pokémon go wild!$"
+	.string "Cuando dos Entrenadores cruzan la\n"
+	.string "mirada…\p"
+	.string "¡Exacto! ¡Toca desatar el poder de\n"
+	.string "sus Pokémon!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Brandi::
 	trainerbattle_single TRAINER_STEVE_3_SINNOH, SinnohVictoryRoad_1F_Room2_Text_BrandiIntro, SinnohVictoryRoad_1F_Room2_Text_BrandiDefeat
@@ -26,16 +26,16 @@ SinnohVictoryRoad_1F_Room2_EventScript_Brandi::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_BrandiPost::
-	.string "It's not that you've won. It's just\n"
-	.string "that I lost!\p"
-	.string "…It's all the same. Go, me.$"
+	.string "No es que hayas ganado tú. ¡Es solo\n"
+	.string "que he perdido yo!\p"
+	.string "… Viene a ser lo mismo. Ánimo.$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrandiDefeat::
-	.string "But… This isn't possible!$"
+	.string "Pero… ¡esto es imposible!$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrandiIntro::
-	.string "I will win. I am sure of it. Therefore,\n"
-	.string "you will lose!$"
+	.string "Voy a ganar. Estoy segura. ¡Por lo\n"
+	.string "tanto, tú vas a perder!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Desiree::
 	trainerbattle_single TRAINER_STEVE_4_SINNOH, SinnohVictoryRoad_1F_Room2_Text_DesireeIntro, SinnohVictoryRoad_1F_Room2_Text_DesireeDefeat
@@ -43,21 +43,21 @@ SinnohVictoryRoad_1F_Room2_EventScript_Desiree::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_DesireePost::
-	.string "What can psychic power be used for?\p"
-	.string "Well, one mustn't use it for committing\n"
-	.string "crimes.\p"
-	.string "But, I don't use it for doing good,\n"
-	.string "either.\p"
-	.string "Using psychic power leaves me too worn\n"
-	.string "out!$"
+	.string "¿Para qué sirve el poder psíquico?\p"
+	.string "Bueno, no hay que usarlo para\n"
+	.string "cometer delitos.\p"
+	.string "Pero tampoco lo uso para hacer\n"
+	.string "el bien.\p"
+	.string "¡Usar el poder psíquico me deja\n"
+	.string "hecha polvo!$"
 
 SinnohVictoryRoad_1F_Room2_Text_DesireeDefeat::
-	.string "Did I get to show you anything…?\n"
-	.string "Anything at all?$"
+	.string "¿He conseguido demostrarte algo…?\n"
+	.string "¿Aunque sea un poquito?$"
 
 SinnohVictoryRoad_1F_Room2_Text_DesireeIntro::
-	.string "Allow me to demonstrate how a true\n"
-	.string "Psychic conducts a battle!$"
+	.string "¡Permíteme demostrarte cómo dirige\n"
+	.string "un combate una auténtica Médium!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Landon::
 	trainerbattle_single TRAINER_STEVE_5_SINNOH, SinnohVictoryRoad_1F_Room2_Text_LandonIntro, SinnohVictoryRoad_1F_Room2_Text_LandonDefeat
@@ -65,16 +65,16 @@ SinnohVictoryRoad_1F_Room2_EventScript_Landon::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_LandonPost::
-	.string "I can use psychic powers, but battling\n"
-	.string "isn't so simple…\p"
-	.string "It takes much more to win!$"
+	.string "Puedo usar poderes psíquicos, pero\n"
+	.string "combatir no es tan sencillo…\p"
+	.string "¡Hace falta mucho más para ganar!$"
 
 SinnohVictoryRoad_1F_Room2_Text_LandonDefeat::
 	.string "…!$"
 
 SinnohVictoryRoad_1F_Room2_Text_LandonIntro::
-	.string "Now we shall battle, and from it will\n"
-	.string "emerge one loser…$"
+	.string "Ahora combatiremos, y de aquí\n"
+	.string "saldrá un perdedor…$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Eddie::
 	trainerbattle_single TRAINER_TONY_1_SINNOH, SinnohVictoryRoad_1F_Room2_Text_EddieIntro, SinnohVictoryRoad_1F_Room2_Text_EddieDefeat
@@ -82,15 +82,15 @@ SinnohVictoryRoad_1F_Room2_EventScript_Eddie::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_EddiePost::
-	.string "We're gonna go ahead and leave… You\n"
-	.string "know, go train elsewhere.$"
+	.string "Nos vamos a marchar ya… Ya sabes,\n"
+	.string "a entrenar a otro sitio.$"
 
 SinnohVictoryRoad_1F_Room2_Text_EddieDefeat::
 	.string "D n i o e n…$"
 
 SinnohVictoryRoad_1F_Room2_Text_EddieIntro::
-	.string "I trained all of my gnarly Pokémon at\n"
-	.string "the Fighting Dojo in Kanto!$"
+	.string "¡Entrené a todos mis brutales\n"
+	.string "Pokémon en el Dojo Karate de Kanto!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Terrell::
 	trainerbattle_single TRAINER_TONY_2_SINNOH, SinnohVictoryRoad_1F_Room2_Text_TerrellIntro, SinnohVictoryRoad_1F_Room2_Text_TerrellDefeat
@@ -98,16 +98,16 @@ SinnohVictoryRoad_1F_Room2_EventScript_Terrell::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_TerrellPost::
-	.string "You may be a child, but you've taught\n"
-	.string "me a whole lot. I thank you humbly.$"
+	.string "Puede que seas joven, pero me has\n"
+	.string "enseñado mucho. Gracias de corazón.$"
 
 SinnohVictoryRoad_1F_Room2_Text_TerrellDefeat::
-	.string "My sorrow deepens…$"
+	.string "Mi tristeza se hace más honda…$"
 
 SinnohVictoryRoad_1F_Room2_Text_TerrellIntro::
-	.string "What it means to battle… Its joys, its\n"
-	.string "sorrows…\p"
-	.string "I've experienced it all!$"
+	.string "Lo que significa combatir… Sus\n"
+	.string "alegrías, sus tristezas…\p"
+	.string "¡Lo he vivido todo!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Arthur::
 	trainerbattle_single TRAINER_TONY_3_SINNOH, SinnohVictoryRoad_1F_Room2_Text_ArthurIntro, SinnohVictoryRoad_1F_Room2_Text_ArthurDefeat
@@ -115,18 +115,18 @@ SinnohVictoryRoad_1F_Room2_EventScript_Arthur::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_ArthurPost::
-	.string "I'm sorry, my Pokémon team…\p"
-	.string "I promise, I'll get better at this so\n"
-	.string "you can get a taste of victory!$"
+	.string "Lo siento, equipo…\p"
+	.string "¡Prometo mejorar para que podáis\n"
+	.string "saborear la victoria!$"
 
 SinnohVictoryRoad_1F_Room2_Text_ArthurDefeat::
-	.string "This defeat has the tang of my bitter\n"
-	.string "tears…$"
+	.string "Esta derrota tiene el sabor amargo\n"
+	.string "de mis lágrimas…$"
 
 SinnohVictoryRoad_1F_Room2_Text_ArthurIntro::
-	.string "I want my Pokémon to get a taste of\n"
-	.string "the sweetness that is victory.\p"
-	.string "I can't afford to lose this one!$"
+	.string "Quiero que mis Pokémon prueben la\n"
+	.string "dulzura de la victoria.\p"
+	.string "¡No puedo permitirme perder!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Clarice::
 	trainerbattle_single TRAINER_TONY_4_SINNOH, SinnohVictoryRoad_1F_Room2_Text_ClariceIntro, SinnohVictoryRoad_1F_Room2_Text_ClariceDefeat
@@ -134,15 +134,15 @@ SinnohVictoryRoad_1F_Room2_EventScript_Clarice::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_ClaricePost::
-	.string "Well, I don't have any advice for\n"
-	.string "someone as tough as you!$"
+	.string "¡Bueno, no tengo consejos para\n"
+	.string "alguien tan fuerte como tú!$"
 
 SinnohVictoryRoad_1F_Room2_Text_ClariceDefeat::
-	.string "You got way too much!$"
+	.string "¡Tienes muchísimo nivel!$"
 
 SinnohVictoryRoad_1F_Room2_Text_ClariceIntro::
-	.string "Let me see what you got there, kid. I\n"
-	.string "could give you some advice.$"
+	.string "A ver qué tienes ahí, peque.\n"
+	.string "Igual puedo darte algún consejo.$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Deandre::
 	trainerbattle_single TRAINER_TONY_5_SINNOH, SinnohVictoryRoad_1F_Room2_Text_DeandreIntro, SinnohVictoryRoad_1F_Room2_Text_DeandreDefeat
@@ -150,19 +150,20 @@ SinnohVictoryRoad_1F_Room2_EventScript_Deandre::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_DeandrePost::
-	.string "Psychic power…\p"
-	.string "I know it isn't easy to believe in\n"
-	.string "something that you can't see.\p"
-	.string "But love, friendship… You can't see\n"
-	.string "those, either.$"
+	.string "El poder psíquico…\p"
+	.string "Sé que cuesta creer en algo que\n"
+	.string "no se puede ver.\p"
+	.string "Pero el amor, la amistad…\n"
+	.string "Tampoco se ven.$"
 
 SinnohVictoryRoad_1F_Room2_Text_DeandreDefeat::
-	.string "But… I thought I could win!$"
+	.string "Pero… ¡pensaba que podía ganar!$"
 
 SinnohVictoryRoad_1F_Room2_Text_DeandreIntro::
-	.string "A battle is a clash of willpower!\p"
-	.string "The one who wants the win the most will\n"
-	.string "emerge the victor!$"
+	.string "¡Un combate es un choque de\n"
+	.string "voluntades!\p"
+	.string "¡Quien más desee ganar se alzará\n"
+	.string "con la victoria!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Kendra::
 	trainerbattle_single TRAINER_NOB_1_SINNOH, SinnohVictoryRoad_1F_Room2_Text_KendraIntro, SinnohVictoryRoad_1F_Room2_Text_KendraDefeat
@@ -170,14 +171,14 @@ SinnohVictoryRoad_1F_Room2_EventScript_Kendra::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_KendraPost::
-	.string "Your efforts have altered the very\n"
-	.string "path of the future!$"
+	.string "¡Tu esfuerzo ha cambiado el rumbo\n"
+	.string "del propio futuro!$"
 
 SinnohVictoryRoad_1F_Room2_Text_KendraDefeat::
-	.string "The future…is different! Why?!$"
+	.string "El futuro… ¡es distinto! ¿Por qué?$"
 
 SinnohVictoryRoad_1F_Room2_Text_KendraIntro::
-	.string "I see it! I see a victory for me!$"
+	.string "¡Lo veo! ¡Veo una victoria mía!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Autumn::
 	trainerbattle_single TRAINER_NOB_2_SINNOH, SinnohVictoryRoad_1F_Room2_Text_AutumnIntro, SinnohVictoryRoad_1F_Room2_Text_AutumnDefeat
@@ -185,15 +186,15 @@ SinnohVictoryRoad_1F_Room2_EventScript_Autumn::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnPost::
-	.string "I want to become stronger, but only\n"
-	.string "with my favorite Pokémon.$"
+	.string "Quiero volverme más fuerte, pero\n"
+	.string "solo con mis Pokémon favoritos.$"
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnDefeat::
-	.string "Don't you have an Achilles' heel?$"
+	.string "¿Es que no tienes talón de Aquiles?$"
 
 SinnohVictoryRoad_1F_Room2_Text_AutumnIntro::
-	.string "The sharp vision of my bird Pokémon\n"
-	.string "will see through your weaknesses!$"
+	.string "¡La aguda vista de mis Pokémon\n"
+	.string "pájaro descubrirá tus puntos débiles!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Joe::
 	trainerbattle_single TRAINER_NOB_3_SINNOH, SinnohVictoryRoad_1F_Room2_Text_JoeIntro, SinnohVictoryRoad_1F_Room2_Text_JoeDefeat
@@ -201,15 +202,16 @@ SinnohVictoryRoad_1F_Room2_EventScript_Joe::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_JoePost::
-	.string "Getting the best out of any Pokémon…\n"
-	.string "That's what makes a good trainer…$"
+	.string "Sacar lo mejor de cada Pokémon…\n"
+	.string "Eso es lo que hace a un buen\l"
+	.string "Entrenador…$"
 
 SinnohVictoryRoad_1F_Room2_Text_JoeDefeat::
-	.string "I lost? But how is that possible?!$"
+	.string "¿He perdido? ¡¿Pero cómo es posible?!$"
 
 SinnohVictoryRoad_1F_Room2_Text_JoeIntro::
-	.string "Learning how to manage tough Pokémon\n"
-	.string "is the shortcut to getting tough.$"
+	.string "Aprender a llevar a Pokémon duros\n"
+	.string "es el atajo para hacerse fuerte.$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Willie::
 	trainerbattle_single TRAINER_NOB_4_SINNOH, SinnohVictoryRoad_1F_Room2_Text_WillieIntro, SinnohVictoryRoad_1F_Room2_Text_WillieDefeat
@@ -217,15 +219,15 @@ SinnohVictoryRoad_1F_Room2_EventScript_Willie::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_WilliePost::
-	.string "I'll forget that we lost!\p"
-	.string "…Wait, if I did that, we'd never learn\n"
-	.string "from our mistakes…$"
+	.string "¡Olvidaré que hemos perdido!\p"
+	.string "… Espera, si hiciera eso, nunca\n"
+	.string "aprenderíamos de los errores…$"
 
 SinnohVictoryRoad_1F_Room2_Text_WillieDefeat::
-	.string "Wrroar! Judo chop defeated!$"
+	.string "¡Grr! ¡Golpe de judo derrotado!$"
 
 SinnohVictoryRoad_1F_Room2_Text_WillieIntro::
-	.string "Judo chop! Pokémon battle!$"
+	.string "¡Golpe de judo! ¡Combate Pokémon!$"
 
 SinnohVictoryRoad_1F_Room2_EventScript_Brenden::
 	trainerbattle_single TRAINER_NOB_5_SINNOH, SinnohVictoryRoad_1F_Room2_Text_BrendenIntro, SinnohVictoryRoad_1F_Room2_Text_BrendenDefeat
@@ -233,13 +235,13 @@ SinnohVictoryRoad_1F_Room2_EventScript_Brenden::
 	end
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenPost::
-	.string "I don't see what my age has to do with\n"
-	.string "playing with Pokémon, frankly.$"
+	.string "La verdad, no veo qué tiene que ver\n"
+	.string "mi edad con jugar con Pokémon.$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenDefeat::
-	.string "All I can manage now is to wheeze out a\n"
-	.string "few meek sighs…$"
+	.string "Ahora solo puedo soltar algún que\n"
+	.string "otro suspiro cansado…$"
 
 SinnohVictoryRoad_1F_Room2_Text_BrendenIntro::
-	.string "I'll wheel out some wicked Pokémon and\n"
-	.string "even wickeder moves!$"
+	.string "¡Sacaré unos Pokémon temibles con\n"
+	.string "movimientos aún más temibles!$"

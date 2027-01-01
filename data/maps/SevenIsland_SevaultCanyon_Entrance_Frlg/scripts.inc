@@ -6,95 +6,94 @@ SevenIsland_SevaultCanyon_Entrance_EventScript_RouteSign::
 	end
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro::
-	.string "Kyahaha!\n"
-	.string "I'll flick you away effortlessly!$"
+	.string "¡Jajaja!\n"
+	.string "¡Te despacharé sin esfuerzo!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat::
-	.string "Tch!\n"
-	.string "Too strong for me!$"
+	.string "¡Tch!\n"
+	.string "¡Eres demasiado fuerte para mí!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle::
-	.string "What's that?\n"
-	.string "I don't act the way I look?\p"
-	.string "Heh, that's a part of my strategy!$"
+	.string "¿Cómo?\n"
+	.string "¿Que no actúo según mi aspecto?\p"
+	.string "Je, ¡eso forma parte de mi táctica!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
-	.string "Howdy!\n"
-	.string "Are you a member of my fan club?$"
+	.string "¡Buenas!\n"
+	.string "¿Eres miembro de mi club de fans?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
-	.string "Oh, so you're not a fan…\p"
-	.string "Well, I can change that.\n"
-	.string "Let me sing for you!$"
+	.string "Vaya, así que no eres fan…\p"
+	.string "Bueno, eso puedo cambiarlo.\n"
+	.string "¡Deja que cante para ti!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
-	.string "Lalalah…\n"
-	.string "My Pokémon, I send them out,\l"
-	.string "all the girls scream and shout!$"
+	.string "Lalalá…\n"
+	.string "Saco a mis Pokémon a luchar,\l"
+	.string "y todas se ponen a gritar.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
-	.string "This island is too spread out…\n"
-	.string "It's not easy patrolling the place.$"
+	.string "Esta isla es demasiado extensa…\n"
+	.string "No es fácil patrullarla.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
-	.string "Uh-huh…$"
+	.string "Ajá…$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-	.string "Trainers like you from cities,\n"
-	.string "they sure are tough.\p"
-	.string "You'll be headed for the TOWER,\n"
-	.string "won't you?$"
+	.string "Los Entrenadores de ciudad como tú\n"
+	.string "son muy duros.\p"
+	.string "Irás hacia la TORRE, ¿verdad?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
-	.string "I punish people who abuse\n"
-	.string "Pokémon!$"
+	.string "¡Castigo a quienes maltratan a\n"
+	.string "los Pokémon!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
-	.string "You don't seem to be a problem\n"
-	.string "trainer.$"
+	.string "No pareces ser un Entrenador\n"
+	.string "problemático.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
-	.string "If you treat your Pokémon with\n"
-	.string "kindness, they'll understand.$"
+	.string "Si tratas a tus Pokémon con\n"
+	.string "cariño, lo entenderán.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll team up with Jon and\n"
-	.string "battle together.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eva:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Haré equipo con Jon y\n"
+	.string "lucharemos juntos.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Me and Jon, we lost.\n"
-	.string "Ehehe.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eva:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Jon y yo hemos perdido.\n"
+	.string "Je, je.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm going to work harder with\n"
-	.string "Jon.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eva:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Voy a esforzarme más\n"
+	.string "junto a Jon.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eve:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I want to team up with Jon\n"
-	.string "when I battle you.\p"
-	.string "Come back with two Pokémon, okay?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Eva:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Quiero hacer equipo con Jon\n"
+	.string "cuando luche contra ti.\p"
+	.string "Vuelve con dos Pokémon, ¿vale?$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, it feels\n"
-	.string "like we could never lose.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuando estoy con Eva,\n"
+	.string "siento que nunca podríamos perder.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve,\n"
-	.string "it doesn't feel like I've lost!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cuando estoy con Eva,\n"
+	.string "¡ni siento que haya perdido!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} When I'm with Eve, I feel\n"
-	.string "giddy whether I win or lose.\p"
-	.string "It's magical!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con Eva me siento feliz,\n"
+	.string "gane o pierda.\p"
+	.string "¡Es mágico!$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} If it's with Eve, I'll be\n"
-	.string "happy to battle with you.\p"
-	.string "So, I'd like to make it a\n"
-	.string "two-on-two battle, if I may.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Jon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Si es con Eva, combatiré\n"
+	.string "encantado contigo.\p"
+	.string "Así que me gustaría un combate de\n"
+	.string "dos contra dos, si no te importa.$"
 
 SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::
-	.string "Sevault Canyon ENTRANCE\p"
-	.string "TRAINERS are asked to refrain from\n"
-	.string "damaging plants in the CANYON.$"
+	.string "ENTRADA al Cañón Sétano\p"
+	.string "Se ruega a los ENTRENADORES que\n"
+	.string "no dañen las plantas del CAÑÓN.$"
 

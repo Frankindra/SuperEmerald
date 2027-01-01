@@ -10,9 +10,9 @@ FightArea_Mart_EventScript_PtNpc1::
 	end
 
 FightArea_Mart_Text_PtNpc1_0::
-	.string "An item that guarantees you won't ever\n"
-	.string "lose a battle…\p"
-	.string "They don't sell anything like that.$"
+	.string "Un objeto que garantice no perder\n"
+	.string "nunca un combate…\p"
+	.string "No venden nada parecido.$"
 
 FightArea_Mart_EventScript_PtNpc2::
 	lock
@@ -32,13 +32,13 @@ FightArea_Mart_EventScript_PtNpc2_DilemmaEveryTime::
 	end
 
 FightArea_Mart_Text_PtNpc2_1::
-	.string "Should one enhance a Pokémon's strong\n"
-	.string "point?\p"
-	.string "Or cover for a weakness instead?\p"
-	.string "It's a dilemma that comes up every time\n"
-	.string "I let a Pokémon hold an item.$"
+	.string "¿Debería potenciar el punto fuerte\n"
+	.string "de un Pokémon?\p"
+	.string "¿O cubrir mejor una debilidad?\p"
+	.string "Es un dilema que me surge cada vez\n"
+	.string "que le doy un objeto a un Pokémon.$"
 
 FightArea_Mart_Text_PtNpc2_0::
-	.string "What items should Pokémon hold? It's\n"
-	.string "an important question.\p"
-	.string "Here's something else to think about.$"
+	.string "¿Qué objetos deberían llevar los\n"
+	.string "Pokémon? Es una cuestión importante.\p"
+	.string "Aquí tienes otra cosa que pensar.$"

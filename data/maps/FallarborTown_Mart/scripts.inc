@@ -46,19 +46,20 @@ FallarborTown_Mart_EventScript_Skitty::
 	end
 
 FallarborTown_Mart_Text_DecidingSkittyEvolve:
-	.string "I'm having a hard time deciding if I\n"
-	.string "should make my Skitty evolve or not.\p"
-	.string "I only have to use this MOON STONE,\n"
-	.string "but it's so hard to decide…\p"
-	.string "If I make it evolve, it will become\n"
-	.string "much stronger.\p"
-	.string "But it will look so different, too.$"
+	.string "Me cuesta mucho decidir si hacer\n"
+	.string "evolucionar a mi Skitty o no.\p"
+	.string "Solo tengo que usar esta PIEDRA\n"
+	.string "LUNAR, pero es tan difícil elegir…\p"
+	.string "Si lo hago evolucionar, se volverá\n"
+	.string "mucho más fuerte.\p"
+	.string "Pero también cambiará mucho de\n"
+	.string "aspecto.$"
 
 FallarborTown_Mart_Text_Skitty:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Miyao?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Skitty:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Miyao?$"
 
 FallarborTown_Mart_Text_SellNuggetIFound:
-	.string "This NUGGET I found here…\n"
-	.string "I suppose I'll have to sell it, seeing\l"
-	.string "as how it has no other use.$"
+	.string "Esta PEPITA que encontré aquí…\n"
+	.string "Supongo que tendré que venderla, ya\l"
+	.string "que no tiene ningún otro uso.$"
 

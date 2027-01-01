@@ -9,8 +9,8 @@ Mahoganytown_OnLoad::
 	end
 
 MahoganyTown_Text_Gramps::
-	.string "Are you off to see the LAKE OF\n"
-	.string "RAGE? It's a fine place to fish.$"
+	.string "¿Vas a ver el LAGO DE LA FURIA?\n"
+	.string "Es un buen sitio para pescar.$"
 
 SE_J_Mahoganytown_hns_MahoganyTown_EventScript_Gramps::
 	msgbox MahoganyTown_Text_Gramps, MSGBOX_NPC
@@ -25,16 +25,17 @@ MahoganyTown_EventScript_Lass::
 	end
 
 MahoganyTown_Text_Lass::
-    .string "Visit Grandma's shop. She sells\n"
-    .string "stuff that nobody else has.$"
+	.string "Visita la tienda de la abuela.\n"
+	.string "Vende cosas que nadie más tiene.$"
 
 MahoganyTown_Text_RageCandyBarMerchantTryOne::
-	.string "Hiya, kid!\p"
-	.string "I see you're new in Mahogany Town.\p"
-	.string "Since you're new, you should try a\n"
-	.string "yummy RAGECANDYBAR!\p"
-	.string "Right now, it can be yours for just\n"
-	.string "¥300! Want one?$"
+	.string "¡Buenas, chaval!\p"
+	.string "Veo que acabas de llegar a Pueblo\n"
+	.string "Caoba.\p"
+	.string "Por ser nuevo, ¡deberías probar un\n"
+	.string "delicioso CARAMELO FURIA!\p"
+	.string "Ahora mismo puede ser tuyo por\n"
+	.string "solo 300 ¥. ¿Quieres uno?$"
 
 SE_J_Mahoganytown_hns_MahoganyTown_EventScript_Merchant::
 	lock
@@ -62,16 +63,16 @@ MahoganyTown_EventScript_MerchantNoMoney::
 	end
 
 MahoganyTown_Text_MerchantThanks::
-	.string "Thanks, kid!\n"
-	.string "Enjoy that RAGECANDYBAR!$"
+	.string "¡Gracias, chaval!\n"
+	.string "¡Disfruta ese CARAMELOFURIA!$"
 
 MahoganyTown_Text_MerchantNo::
-	.string "Suit yourself. You don't know what\n"
-	.string "you're missing!$"
+	.string "Tú mismo. ¡No sabes lo que te\n"
+	.string "pierdes!$"
 
 MahoganyTown_Text_MerchantNoMoney::
-	.string "Hm? You don't have enough money.\n"
-	.string "Come back when you do!$"
+	.string "¿Mmm? No tienes suficiente dinero.\n"
+	.string "¡Vuelve cuando tengas más!$"
 
 MahoganyTown_EventScript_Sign::
 	lock
@@ -81,8 +82,8 @@ MahoganyTown_EventScript_Sign::
 	end
 
 MahoganyTown_Text_Sign::
-    .string "Mahogany Town\p"
-    .string "Welcome to the Home of the Ninja$"
+	.string "Pueblo Caoba\p"
+	.string "Bienvenidos al hogar de los ninja$"
 
 MahoganyTown_EventScript_CandybarSign::
 	lock
@@ -92,8 +93,8 @@ MahoganyTown_EventScript_CandybarSign::
 	end
 
 MahoganyTown_Text_RagecandybarSign::
-    .string "While visiting Mahogany Town, try\n"
-    .string "a RAGECANDYBAR!$"
+	.string "En tu visita a Pueblo Caoba,\n"
+	.string "¡prueba un CARAMELOFURIA!$"
 
 MahoganyTown_EventScript_GymSign::
 	lock
@@ -103,6 +104,6 @@ MahoganyTown_EventScript_GymSign::
 	end
 
 MahoganyTown_Text_GymSign::
-    .string "Mahogany Town POKéMON GYM\p"
-    .string "Leader: Pryce\p"
-    .string "The Teacher of Winter's Harshness$"
+	.string "GIMNASIO POKéMON de Pueblo Caoba\p"
+	.string "Líder: Fredo\p"
+	.string "El maestro del crudo invierno$"

@@ -42,89 +42,87 @@ SixIsland_RuinValley_EventScript_IgnoreDottedHoleDoor::
 	end
 
 SixIsland_RuinValley_Text_CantFigureOutHowToGetInside::
-	.string "I can't figure out how I'm supposed\n"
-	.string "to get inside.$"
+	.string "No logro dar con la forma de entrar\n"
+	.string "ahí dentro.$"
 
 SixIsland_RuinValley_Text_IFoundThisPlace::
-	.string "Let me tell you, I found this\n"
-	.string "place.\p"
-	.string "Don't look so envious, will you?$"
+	.string "Que lo sepas, este sitio lo\n"
+	.string "descubrí yo.\p"
+	.string "No me mires con esa envidia, ¿eh?$"
 
 SixIsland_RuinValley_Text_CheckDoorMoreThoroughly::
-	.string "The door doesn't budge at all.\n"
-	.string "Check it more thoroughly?$"
+	.string "La puerta no se mueve ni un ápice.\n"
+	.string "¿Quieres examinarla más a fondo?$"
 
 SixIsland_RuinValley_Text_LeftDoorAlone::
-	.string "{PLAYER} left the door alone.$"
+	.string "{PLAYER} dejó la puerta en paz.$"
 
 SixIsland_RuinValley_Text_SeveralDotsOnTheDoor::
-	.string "On closer inspection, there are\n"
-	.string "several dots on the door…$"
+	.string "Al fijarte bien, ves que hay\n"
+	.string "varios puntos en la puerta…$"
 
 SixIsland_RuinValley_Text_DoorIsOpen::
-	.string "The door is open.$"
+	.string "La puerta está abierta.$"
 
 SixIsland_RuinValley_Text_StanlyIntro::
-	.string "There appear to be many secrets\n"
-	.string "still unsolved in this world.$"
+	.string "Parece que aún quedan muchos\n"
+	.string "secretos sin resolver en el mundo.$"
 
 SixIsland_RuinValley_Text_StanlyDefeat::
-	.string "Hmm…$"
+	.string "Mmm…$"
 
 SixIsland_RuinValley_Text_StanlyPostBattle::
-	.string "I suggest to you that you, too,\n"
-	.string "give a thought to the secrets and\l"
-	.string "mysteries of our world once a day.$"
+	.string "Te sugiero que tú también pienses\n"
+	.string "al menos una vez al día en los\l"
+	.string "secretos y misterios del mundo.$"
 
 SixIsland_RuinValley_Text_FosterIntro::
-	.string "I'm curious, what compelled you to\n"
-	.string "come here?$"
+	.string "Tengo curiosidad, ¿qué te ha\n"
+	.string "traído hasta aquí?$"
 
 SixIsland_RuinValley_Text_FosterDefeat::
-	.string "It's been so long since I battled,\n"
-	.string "my instincts are off.$"
+	.string "Hacía tanto que no combatía que\n"
+	.string "he perdido el instinto.$"
 
 SixIsland_RuinValley_Text_FosterPostBattle::
-	.string "There are several ruins on the\n"
-	.string "Sevii Islands.\p"
-	.string "The majority of them date back\n"
-	.string "a long way.$"
+	.string "Hay varias ruinas en Archi7.\p"
+	.string "La mayoría se remontan a tiempos\n"
+	.string "muy antiguos.$"
 
 SixIsland_RuinValley_Text_LarryIntro::
-	.string "It's been said that there are\n"
-	.string "mysterious stones on this island.\p"
-	.string "I suspect it has something to do\n"
-	.string "with the ruins here.$"
+	.string "Se dice que en esta isla hay\n"
+	.string "piedras misteriosas.\p"
+	.string "Sospecho que tienen algo que ver\n"
+	.string "con estas ruinas.$"
 
 SixIsland_RuinValley_Text_LarryDefeat::
-	.string "Oh, interesting.$"
+	.string "Oh, qué interesante.$"
 
 SixIsland_RuinValley_Text_LarryPostBattle::
-	.string "Those ruins over there…\p"
-	.string "I haven't had any luck in finding\n"
-	.string "how I can get inside.$"
+	.string "Esas ruinas de ahí…\p"
+	.string "No he tenido suerte buscando\n"
+	.string "cómo entrar en ellas.$"
 
 SixIsland_RuinValley_Text_DarylIntro::
-	.string "A battle with you, so high up!$"
+	.string "¡Un combate contigo aquí arriba!$"
 
 SixIsland_RuinValley_Text_DarylDefeat::
-	.string "Oh, the heartbreak of losing so\n"
-	.string "easily to you!$"
+	.string "¡Ay, qué disgusto perder tan\n"
+	.string "fácilmente contra ti!$"
 
 SixIsland_RuinValley_Text_DarylPostBattle::
-	.string "Experience the joy of climbing!$"
+	.string "¡Disfruta del placer de escalar!$"
 
 SixIsland_RuinValley_Text_HectorIntro::
-	.string "I'm pretty familiar with the land\n"
-	.string "around these parts.$"
+	.string "Conozco bastante bien el terreno\n"
+	.string "de esta zona.$"
 
 SixIsland_RuinValley_Text_HectorDefeat::
-	.string "You don't need to be so pushy.\n"
-	.string "I'll be happy to tell you.$"
+	.string "No hace falta que insistas tanto.\n"
+	.string "Te lo contaré encantado.$"
 
 SixIsland_RuinValley_Text_HectorPostBattle::
-	.string "The door to the ruins…\n"
-	.string "It has these strange patterns\l"
-	.string "engraved on the outside.\p"
-	.string "I don't know what they mean,\n"
-	.string "though.$"
+	.string "La puerta de las ruinas…\n"
+	.string "Tiene unos extraños motivos\l"
+	.string "grabados por fuera.\p"
+	.string "Pero no sé qué significan.$"

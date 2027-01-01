@@ -16,9 +16,9 @@ PokemonTower_1F_EventScript_ChannelerCalm::
 	end
 
 PokemonTower_1F_Text_SpiritsAtPeace::
-	.string "I am a CHANNELER.\p"
-	.string "The spirits high in the TOWER are\n"
-	.string "at peace now. I can feel it.$"
+	.string "Soy una EXORCISTA.\p"
+	.string "Los espíritus de lo alto de la\n"
+	.string "TORRE están en paz. Lo siento.$"
 
 PokemonTower_1F_EventScript_Woman1::
 	msgbox PokemonTower_1F_Text_GrowlitheWhyDidYouDie, MSGBOX_NPC
@@ -47,31 +47,31 @@ PokemonTower_1F_EventScript_WorkerF::
 	end
 
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
-	.string "Pokémon Tower was erected in the\n"
-	.string "memory of Pokémon that died.$"
+	.string "La Torre Pokémon se erigió en\n"
+	.string "recuerdo de los Pokémon muertos.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your Pokémon-loving heart,\n"
-	.string "son.$"
+	.string "¿Vienes a presentar tus respetos?\p"
+	.string "Bendito sea tu corazón, amante de\n"
+	.string "los Pokémon, hijo.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsGirl::
-	.string "Did you come to pay respects?\p"
-	.string "Bless your Pokémon-loving heart,\n"
-	.string "girl.$"
+	.string "¿Vienes a presentar tus respetos?\p"
+	.string "Bendito sea tu corazón, amante de\n"
+	.string "los Pokémon, hija.$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy::
-	.string "I came to pray for my dearly\n"
-	.string "departed Clefairy.\p"
-	.string "Sniff!\n"
-	.string "I'm awash in tears…$"
+	.string "Vine a rezar por mi querido\n"
+	.string "Clefairy difunto.\p"
+	.string "¡Snif!\n"
+	.string "No puedo parar de llorar…$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie::
-	.string "My Growlithe…\n"
-	.string "Why did you die?$"
+	.string "Mi Growlithe…\n"
+	.string "¿Por qué tuviste que morir?$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief::
-	.string "I am a CHANNELER.\p"
-	.string "There are spirits up to mischief.\n"
-	.string "I sense them high in the TOWER.$"
+	.string "Soy una EXORCISTA.\p"
+	.string "Hay espíritus tramando algo.\n"
+	.string "Los siento en lo alto de la TORRE.$"
 

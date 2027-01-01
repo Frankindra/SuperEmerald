@@ -10,12 +10,12 @@ SunyshoreCity_House1_EventScript_PtNpc1::
 	end
 
 SunyshoreCity_House1_Text_PtNpc1_0::
-	.string "I'd heard that Team Galactic was up to\n"
-	.string "no good.\p"
-	.string "But here in Sunyshore, we've never\n"
-	.string "even seen any of them around.\p"
-	.string "Of course, our gym leader Volkner is\n"
-	.string "invincible in every way.$"
+	.string "He oído que el Equipo Galaxia estaba\n"
+	.string "haciendo de las suyas.\p"
+	.string "Pero aquí en Ciudad Marina nunca\n"
+	.string "hemos visto a ninguno por la zona.\p"
+	.string "Claro que nuestro Líder, Lectro, es\n"
+	.string "invencible en todos los sentidos.$"
 
 SunyshoreCity_House1_EventScript_PtNpc2::
 	lock
@@ -25,9 +25,9 @@ SunyshoreCity_House1_EventScript_PtNpc2::
 	end
 
 SunyshoreCity_House1_Text_PtNpc2_0::
-	.string "A long time ago, there was a boy named\n"
-	.string "Cyrus who lived here.\p"
-	.string "He seemed to shun others, and he\n"
-	.string "preferred the company of machines.\p"
-	.string "He was a brilliant student, I recall. I\n"
-	.string "often wonder what became of him.$"
+	.string "Hace mucho tiempo vivía aquí un\n"
+	.string "chico llamado Helio.\p"
+	.string "Parecía evitar a los demás y\n"
+	.string "prefería estar con las máquinas.\p"
+	.string "Era un alumno brillante, recuerdo.\n"
+	.string "A menudo me pregunto qué fue de él.$"

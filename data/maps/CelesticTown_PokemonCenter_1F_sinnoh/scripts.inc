@@ -19,10 +19,10 @@ CelesticTown_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 CelesticTown_PokemonCenter_1F_Text_PtNpc1_0::
-	.string "What would compel a young person like\n"
-	.string "you to come somewhere so rustic?\p"
-	.string "Be sure to see the cave painting since\n"
-	.string "you're already here.$"
+	.string "¿Qué habrá traído a alguien tan\n"
+	.string "joven a un lugar tan rústico?\p"
+	.string "Ya que estás aquí, no dejes de ver\n"
+	.string "la pintura rupestre.$"
 
 CelesticTown_PokemonCenter_1F_EventScript_PtNpc2::
 	lock
@@ -32,18 +32,18 @@ CelesticTown_PokemonCenter_1F_EventScript_PtNpc2::
 	end
 
 CelesticTown_PokemonCenter_1F_Text_PtNpc2_0::
-	.string "They say this town has been here since\n"
-	.string "Sinnoh was made.$"
+	.string "Dicen que este pueblo existe desde\n"
+	.string "que se creó Sinnoh.$"
 
 CelesticTown_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox CelesticTown_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 CelesticTown_PokemonCenter_1F_Text_PtNpc3::
-	.string "It's about trust between the trainer\n"
-	.string "and the Pokémon.\p"
-	.string "Developing trust in each other is the\n"
-	.string "key to victory.$"
+	.string "Todo depende de la confianza entre\n"
+	.string "el Entrenador y su Pokémon.\p"
+	.string "Fomentar esa confianza mutua es la\n"
+	.string "clave de la victoria.$"
 
 SE_CelesticTown_PC_OnTransition::
 	setrespawn HEAL_LOCATION_CELESTIC_TOWN_SINNOH

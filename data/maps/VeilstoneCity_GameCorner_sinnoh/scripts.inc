@@ -6,30 +6,30 @@ VeilstoneCity_GameCorner_EventScript_Woman2::
 	end
 
 VeilstoneCity_GameCorner_Text_CoinsAreNeededToPlay::
-	.string "Hey, kid, if you want to play here,\n"
-	.string "you need a COIN CASE.\p"
-	.string "I think the clown next door gives\n"
-	.string "them away.$"
+	.string "Oye, si quieres jugar aquí,\n"
+	.string "necesitas un MONEDERO.\p"
+	.string "Creo que el payaso de al lado\n"
+	.string "regala uno.$"
 
 VeilstoneCity_GameCorner_EventScript_Gentleman::
 	msgbox VeilstoneCity_GameCorner_Text_RouletteOnlyLuck, MSGBOX_NPC
 	end
 
 VeilstoneCity_GameCorner_Text_RouletteOnlyLuck::
-	.string "I want Coins, of course, but setting\n"
-	.string "records is hot, too!$"
+	.string "Quiero Fichas, claro, ¡pero batir\n"
+	.string "récords también mola mucho!$"
 
 VeilstoneCity_GameCorner_Text_ThisIsMauvilleGameCorner::
-	.string "This is Veilstone Game Corner.$"
+	.string "Esto es el Casino de Rocavelo.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_CoinsClerk::
 	msgbox VeilstoneCity_GameCorner_Text_ThisIsMauvilleGameCorner, MSGBOX_NPC
 	end
 
 VeilstoneCity_GameCorner_Text_ExchangeCoinsForPrizes::
-	.string "Welcome.\p"
-	.string "You can exchange your COINS for\n"
-	.string "prizes here.$"
+	.string "¡Bienvenido!\p"
+	.string "Aquí puedes canjear tus FICHAS\n"
+	.string "por premios.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_PrizeCornerDolls::
 	msgbox VeilstoneCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_NPC
@@ -40,11 +40,11 @@ VeilstoneCity_GameCorner_EventScript_Girl::
 	end
 
 VeilstoneCity_GameCorner_Text_SNNothingGoingMyWay::
-	.string "Sigh… Nothing's going my way today…\p"
-	.string "Are you a trainer? Did you battle the\n"
-	.string "gym leader?\p"
-	.string "She happens to be my daughter. She's\n"
-	.string "some kind of tough!$"
+	.string "Ay… Hoy no me sale nada bien…\p"
+	.string "¿Entrenas Pokémon? ¿Has luchado\n"
+	.string "contra la Líder del Gimnasio?\p"
+	.string "Resulta que es mi hija. ¡Es dura\n"
+	.string "de pelar!$"
 
 VeilstoneCity_GameCorner_EventScript_PokefanM::
 	lock
@@ -63,10 +63,10 @@ VeilstoneCity_GameCorner_EventScript_NPCReturnToSlots::
 	end
 
 VeilstoneCity_GameCorner_Text_NeedCoinCaseGoNextDoor::
-	.string "Hey, kid, if you want to play here,\n"
-	.string "you need a COIN CASE.\p"
-	.string "The clown next door had one.\n"
-	.string "Go see him!$"
+	.string "Oye, si quieres jugar aquí,\n"
+	.string "necesitas un MONEDERO.\p"
+	.string "El payaso de al lado tenía uno.\n"
+	.string "¡Ve a verlo!$"
 
 VeilstoneCity_GameCorner_EventScript_TryGive20Coins::
 	goto_if_set FLAG_SN_RECEIVED_20_COINS, VeilstoneCity_GameCorner_EventScript_PokefanMNormal
@@ -85,14 +85,14 @@ VeilstoneCity_GameCorner_EventScript_PokefanMNormal::
 	end
 
 VeilstoneCity_GameCorner_Text_MauvilleSomethingForEveryone::
-	.string "Veilstone has something for\n"
-	.string "everyone.\p"
-	.string "For me, it's the Game Corner.$"
+	.string "Ciudad Rocavelo tiene de todo\n"
+	.string "para todos.\p"
+	.string "Para mí, lo mejor es el Casino.$"
 
 VeilstoneCity_GameCorner_Text_LuckOnlyLastSoLongTakeCoins::
-	.string "My luck can only last so long.\n"
-	.string "This is too much for me.\l"
-	.string "Here, take some COINS!$"
+	.string "La suerte no dura eternamente.\n"
+	.string "Esto es demasiado para mí.\l"
+	.string "¡Toma algunas FICHAS!$"
 
 VeilstoneCity_GameCorner_EventScript_OldMan::
 	lock
@@ -102,10 +102,10 @@ VeilstoneCity_GameCorner_EventScript_OldMan::
 	end
 
 VeilstoneCity_GameCorner_Text_RouletteTablesDifferentRates::
-	.string "A friend in my group scored a ton of\n"
-	.string "Coins here.\p"
-	.string "Why mess with a good thing? I'll try the\n"
-	.string "same spot, too!$"
+	.string "Un amigo de mi grupo ganó un\n"
+	.string "montón de Fichas aquí.\p"
+	.string "Si funciona, ¿para qué cambiar?\n"
+	.string "¡Probaré en el mismo sitio!$"
 
 VeilstoneCity_GameCorner_EventScript_Cook::
 	lock
@@ -115,12 +115,13 @@ VeilstoneCity_GameCorner_EventScript_Cook::
 	end
 
 VeilstoneCity_GameCorner_Text_EasyToLoseTrackOfTime::
-	.string "When a Poké Ball appears, it's a chance\n"
-	.string "to line up slot marks.\p"
-	.string "Replays and Pikachu line up even if\n"
-	.string "you don't make an effort.\p"
-	.string "But you need to aim for better marks,\n"
-	.string "like Poké Balls and Moon Stones.$"
+	.string "Cuando sale una Poké Ball, es tu\n"
+	.string "ocasión de alinear las figuras.\p"
+	.string "Los replays y Pikachu salen casi\n"
+	.string "sin esfuerzo.\p"
+	.string "Pero debes apuntar a figuras\n"
+	.string "mejores, como Poké Balls o\l"
+	.string "Piedras Lunares.$"
 
 SE_S_VeilstoneCity_GameCorner_VeilstoneCity_GameCorner_EventScript_PrizeCornerTMs::
 	msgbox VeilstoneCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_NPC
@@ -134,8 +135,8 @@ VeilstoneCity_GameCorner_EventScript_Man::
 	end
 
 VeilstoneCity_GameCorner_Text_UpTo3CoinsCanBeUsed::
-	.string "Up to three COINS can be used to play\n"
-	.string "the SLOTS.$"
+	.string "Se pueden usar hasta tres FICHAS\n"
+	.string "para jugar a las TRAGAPERRAS.$"
 
 VeilstoneCity_GameCorner_EventScript_Maniac::
 	lock
@@ -145,10 +146,10 @@ VeilstoneCity_GameCorner_EventScript_Maniac::
 	end
 
 VeilstoneCity_GameCorner_Text_DifficultToStopOn7::
-	.string "Listen, when Clefairy appears, that's\n"
-	.string "your chance to line up sevens.\p"
-	.string "Line those babies up and you're into\n"
-	.string "the bonus round!$"
+	.string "Escucha, cuando salga Clefairy,\n"
+	.string "es tu oportunidad de alinear sietes.\p"
+	.string "¡Si los alineas, pasarás a la\n"
+	.string "ronda de bonificación!$"
 
 VeilstoneCity_GameCorner_EventScript_Woman::
 	lock
@@ -158,13 +159,11 @@ VeilstoneCity_GameCorner_EventScript_Woman::
 	end
 
 VeilstoneCity_GameCorner_Text_HeresSomeSlotsInfo::
-	.string "Shoot for 10! Line up those bonus\n"
-	.string "rounds!\p"
-	.string "If you complete 10 uninterrupted\n"
-	.string "bonus rounds, please go to the\l"
-	.string "counter.\p"
-	.string "You will be presented with a\n"
-	.string "fabulous prize!$"
+	.string "¡Apunta al 10! ¡Encadena rondas\n"
+	.string "de bonificación!\p"
+	.string "Si completas 10 rondas seguidas,\n"
+	.string "acércate al mostrador.\p"
+	.string "¡Recibirás un premio fabuloso!$"
 
 VeilstoneCity_GameCorner_EventScript_SlotMachine0::
 	lockall
@@ -182,8 +181,8 @@ VeilstoneCity_GameCorner_EventScript_NoCoinCase::
 	end
 
 VeilstoneCity_GameCorner_Text_CantPlayWithNoCoinCase::
-	.string "You can't play if you don't have\n"
-	.string "a COIN CASE.$"
+	.string "No puedes jugar si no tienes un\n"
+	.string "MONEDERO.$"
 
 VeilstoneCity_GameCorner_EventScript_SlotMachine1::
 	lockall

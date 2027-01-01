@@ -64,33 +64,33 @@ FiveIsland_WaterLabyrinth_EventScript_ReturnForEgg::
 	end
 
 FiveIsland_WaterLabyrinth_Text_LetMeTakeLookAtMons::
-	.string "You travel all over the place,\n"
-	.string "don't you?\p"
-	.string "You're not driving your Pokémon\n"
-	.string "too harshly, are you?\p"
-	.string "Let me take a look.\n"
+	.string "Viajas por todas partes,\n"
+	.string "¿verdad?\p"
+	.string "No estarás exigiendo demasiado\n"
+	.string "a tus Pokémon, ¿no?\p"
+	.string "Déjame echar un vistazo.\n"
 	.string "… … …   … … …$"
 
 FiveIsland_WaterLabyrinth_Text_HmmISeeIsee::
-	.string "Ah, hmm…\n"
-	.string "I see, I see…$"
+	.string "Ah, mmm…\n"
+	.string "Ya veo, ya veo…$"
 
 FiveIsland_WaterLabyrinth_Text_TreatMonRightHaveThis::
-	.string "Oh, impressive.\n"
-	.string "You treat your Pokémon right.\p"
-	.string "I think you can be entrusted with\n"
-	.string "this.\p"
-	.string "Please, I'd like you to have this.$"
+	.string "Vaya, impresionante.\n"
+	.string "Tratas muy bien a tus Pokémon.\p"
+	.string "Creo que se te puede confiar esto.\p"
+	.string "Por favor, me gustaría que\n"
+	.string "te lo quedaras.$"
 
 FiveIsland_WaterLabyrinth_Text_ReceivedEggFromMan::
-	.string "{PLAYER} received an egg\n"
-	.string "from the man!$"
+	.string "¡{PLAYER} recibió un Huevo\n"
+	.string "del señor!$"
 
 FiveIsland_WaterLabyrinth_Text_DontHaveSpaceInYourParty::
-	.string "…Unfortunately, you don't have\n"
-	.string "space for this in your party.\p"
-	.string "You'd better come back for it\n"
-	.string "another time.$"
+	.string "…Por desgracia, no tienes sitio\n"
+	.string "en tu equipo para esto.\p"
+	.string "Será mejor que vuelvas a buscarlo\n"
+	.string "en otro momento.$"
 
 @ Unused
 FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
@@ -99,28 +99,29 @@ FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
 	.string "きて　くれたんだね$"
 
 FiveIsland_WaterLabyrinth_Text_GladIMetSomeoneLikeYou::
-	.string "I received that egg while I was\n"
-	.string "traveling.\p"
-	.string "I'm glad I met someone like you.$"
+	.string "Me dieron ese Huevo durante uno\n"
+	.string "de mis viajes.\p"
+	.string "Me alegro de haber conocido a\n"
+	.string "alguien como tú.$"
 
 FiveIsland_WaterLabyrinth_Text_CuteMonRemindsMeOfDaisy::
-	.string "Oh, hello.\n"
-	.string "That's a cute {STR_VAR_2}.\p"
-	.string "Seeing it reminds me of a sweet \n"
-	.string "little girl I met while traveling.\p"
-	.string "She was gently grooming Pokémon…\n"
-	.string "She was a little angel.\p"
-	.string "That little girl's name…\n"
-	.string "I think it was Daisy.$"
+	.string "Oh, hola.\n"
+	.string "Qué {STR_VAR_2} tan mono.\p"
+	.string "Verlo me recuerda a una dulce\n"
+	.string "chiquilla que conocí viajando.\p"
+	.string "Cuidaba con mimo a los Pokémon…\n"
+	.string "Era un verdadero ángel.\p"
+	.string "El nombre de aquella niña…\n"
+	.string "Creo que era Dalia.$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeIntro::
-	.string "This is an excellent environment\n"
-	.string "for raising Pokémon.$"
+	.string "Este es un entorno excelente\n"
+	.string "para criar Pokémon.$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeDefeat::
-	.string "Your Pokémon are growing up\n"
-	.string "admirably well!$"
+	.string "¡Tus Pokémon están creciendo\n"
+	.string "de maravilla!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizePostBattle::
-	.string "You know, I think you have the\n"
-	.string "talent to be a good BREEDER.$"
+	.string "¿Sabes? Creo que tienes madera\n"
+	.string "para ser un buen CRIAPOKéMON.$"

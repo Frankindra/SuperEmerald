@@ -7,16 +7,16 @@ DragonsDen_Cavern_EventScript_Darin::
 	end
 
 DragonsDen_Cavern_Text_CooltrainermDarinAfter::
-    .string "The SHRINE ahead is home to the\n"
-    .string "MASTER of our dragon-user clan.\p"
-    .string "You're not allowed to just go in!$"
+	.string "El SANTUARIO de delante es el hogar\n"
+	.string "del MAESTRO de nuestro clan dragón.\p"
+	.string "¡No puedes entrar sin permiso!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinBeaten::
-    .string "S-strong!$"
+	.string "¡F-fuerte!$"
 
 DragonsDen_Cavern_Text_CooltrainermDarinSeen::
-    .string "You! How dare you enter\n"
-    .string "uninvited!$"
+	.string "¡Tú! ¿Cómo te atreves a entrar\n"
+	.string "sin invitación?$"
 
 DragonsDen_Cavern_EventScript_TwinPia::
 	trainerbattle_double TRAINER_LEA_AND_PIA_HNS, DragonsDen_Cavern_Text_TwinsLeaandPia2Seen, DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten, SE_Text_NeedsTwoMons_Pia
@@ -26,14 +26,14 @@ DragonsDen_Cavern_EventScript_TwinPia::
 	end
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2After::
-    .string "We'll tell on you.\p"
-    .string "MASTER will be angry with you.$"
+	.string "Se lo vamos a chivar.\p"
+	.string "El MAESTRO se enfadará contigo.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Beaten::
-    .string "Meanie.$"
+	.string "¡Eres muy cruel!$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia2Seen::
-    .string "Who are you?$"
+	.string "¿Quién eres?$"
 
 DragonsDen_Cavern_EventScript_TwinLea::
 	trainerbattle_double TRAINER_LEA_AND_PIA_HNS, DragonsDen_Cavern_Text_TwinsLeaandPia1Seen, DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten, SE_Text_NeedsTwoMons_Lea
@@ -43,14 +43,14 @@ DragonsDen_Cavern_EventScript_TwinLea::
 	end
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1After::
-    .string "It was like having to battle\n"
-    .string "Lance.$"
+	.string "Ha sido como luchar contra\n"
+	.string "Lance.$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Beaten::
-    .string "Ouchies.$"
+	.string "¡Ay, qué daño!$"
 
 DragonsDen_Cavern_Text_TwinsLeaandPia1Seen::
-    .string "It's a stranger we don't know.$"
+	.string "Es alguien que no conocemos.$"
 
 DragonsDen_Cavern_EventScript_Cara::
 	trainerbattle_single TRAINER_CARA_HNS, DragonsDen_Cavern_Text_CooltrainerfCaraSeen, DragonsDen_Cavern_Text_CooltrainerfCaraBeaten
@@ -58,17 +58,17 @@ DragonsDen_Cavern_EventScript_Cara::
 	end
 
 DragonsDen_Cavern_Text_CooltrainerfCaraAfter::
-    .string "Soon I'm going to get permission\n"
-    .string "from our MASTER to use dragons.\p"
-    .string "When I do, I'm going to become an\n"
-    .string "admirable dragon trainer and gain\l"
-    .string "our MASTER's approval.$"
+	.string "Pronto nuestro MAESTRO me dará\n"
+	.string "permiso para usar dragones.\p"
+	.string "Entonces seré una entrenadora\n"
+	.string "admirable y me ganaré el respeto\l"
+	.string "del MAESTRO.$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraBeaten::
-    .string "Oh yikes, I lost!$"
+	.string "¡Vaya, he perdido!$"
 
 DragonsDen_Cavern_Text_CooltrainerfCaraSeen::
-    .string "You shouldn't be in here!$"
+	.string "¡No deberías estar aquí dentro!$"
 
 DragonsDen_Cavern_EventScript_Item_PP_Max::
 	finditem ITEM_PP_MAX

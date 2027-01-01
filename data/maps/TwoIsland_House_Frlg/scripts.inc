@@ -11,7 +11,8 @@ TwoIsland_House_EventScript_MoveManiac::
 	end
 
 TwoIsland_House_Text_MoveManiac:
-	.string "I'm the Pokémon move MANIAC.\p"
-	.string "I teach Egg Moves to Pokémon that\n"
-	.string "can learn them by breeding.\p"
-	.string "Bring me one HEART SCALE per move.$"
+	.string "Soy el MANIACO de movimientos.\p"
+	.string "Enseño movimientos huevo a los\n"
+	.string "Pokémon que los aprenden por cría.\p"
+	.string "Tráeme una ESCAMA CORAZÓN por\n"
+	.string "cada movimiento.$"

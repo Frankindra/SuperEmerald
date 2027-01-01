@@ -28,42 +28,44 @@ MtPyre_6F_EventScript_Cedric::
 	end
 
 MtPyre_6F_Text_ValerieIntro:
-	.string "When I'm here…\n"
-	.string "A curious power flows into me…$"
+	.string "Cuando estoy aquí…\n"
+	.string "Me invade un curioso poder…$"
 
 MtPyre_6F_Text_ValerieDefeat:
-	.string "The power is ebbing away…$"
+	.string "El poder se desvanece…$"
 
 MtPyre_6F_Text_ValeriePostBattle:
-	.string "Perhaps the power is from the spirits\n"
-	.string "of Pokémon in fitful sleep here…$"
+	.string "Quizá ese poder venga de los\n"
+	.string "espíritus de los Pokémon que\l"
+	.string "aquí duermen inquietos…$"
 
 MtPyre_6F_Text_ValerieRegister:
-	.string "Fufufu… I lost the match, but…\n"
-	.string "I have this little ability…\p"
-	.string "Without ever laying my hands on\n"
-	.string "your PokéNav… Hiyah!$"
+	.string "Je, je, je… He perdido, pero…\n"
+	.string "tengo una pequeña habilidad…\p"
+	.string "Sin ni siquiera tocar tu PokéNav…\n"
+	.string "¡Hiiih!$"
 
 MtPyre_6F_Text_ValerieRematchIntro:
-	.string "Behind you…\n"
-	.string "What is it…$"
+	.string "Detrás de ti…\n"
+	.string "¿Qué es eso…?$"
 
 MtPyre_6F_Text_ValerieRematchDefeat:
-	.string "Something faded away…$"
+	.string "Algo se ha desvanecido…$"
 
 MtPyre_6F_Text_ValeriePostRematch:
-	.string "The Pokémon at rest here…\n"
-	.string "Sometimes, they play…$"
+	.string "Los Pokémon que descansan aquí…\n"
+	.string "A veces se ponen a jugar…$"
 
 MtPyre_6F_Text_CedricIntro:
-	.string "Have you lost your bearings?\n"
-	.string "Have no fear for I am here!$"
+	.string "¿Has perdido el rumbo?\n"
+	.string "¡No temas, que ya estoy yo aquí!$"
 
 MtPyre_6F_Text_CedricDefeat:
-	.string "Weren't you lost?$"
+	.string "¿Pero no te habías perdido?$"
 
 MtPyre_6F_Text_CedricPostBattle:
-	.string "I had this feeling that a lost trainer\n"
-	.string "would be panicked and easy to beat.\p"
-	.string "It's dirty and I won't try it again…$"
+	.string "Pensaba que un entrenador perdido\n"
+	.string "estaría nervioso y sería fácil\l"
+	.string "de vencer.\p"
+	.string "Es juego sucio, no lo repetiré…$"
 

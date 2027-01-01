@@ -16,30 +16,31 @@ SandgemTown_PokemonCenter_1F_EventScript_PtNpc1::
 	end
 
 SandgemTown_PokemonCenter_1F_Text_PtNpc1::
-	.string "Talk to that nice lady at the counter\n"
-	.string "and hand her your Pokémon.\p"
-	.string "She'll heal your Pokémon to perfect\n"
-	.string "health in no time at all!$"
+	.string "Habla con esa amable chica del\n"
+	.string "mostrador y dale tus Pokémon.\p"
+	.string "¡Los dejará como nuevos en un\n"
+	.string "abrir y cerrar de ojos!$"
 
 SandgemTown_PokemonCenter_1F_EventScript_PtNpc2::
 	msgbox SandgemTown_PokemonCenter_1F_Text_PtNpc2, MSGBOX_NPC
 	end
 
 SandgemTown_PokemonCenter_1F_Text_PtNpc2::
-	.string "Do you see that PC over there? That\n"
-	.string "fancy blue one?\p"
-	.string "If you've got Pokémon with you, it's\n"
-	.string "free to use.$"
+	.string "¿Ves aquel PC de allí? ¿Ese azul\n"
+	.string "tan moderno?\p"
+	.string "Si llevas Pokémon contigo, puedes\n"
+	.string "usarlo gratis.$"
 
 SandgemTown_PokemonCenter_1F_EventScript_PtNpc3::
 	msgbox SandgemTown_PokemonCenter_1F_Text_PtNpc3, MSGBOX_NPC
 	end
 
 SandgemTown_PokemonCenter_1F_Text_PtNpc3::
-	.string "The top floor of any Pokémon CENTER\n"
-	.string "is the Pokémon Communication Club.\p"
-	.string "There, you can have all sorts of fun\n"
-	.string "with your friends.$"
+	.string "La planta superior de cualquier\n"
+	.string "CENTRO POKéMON es el Club de\l"
+	.string "Comunicación Pokémon.\p"
+	.string "Allí podrás pasarlo en grande\n"
+	.string "con tus amigos.$"
 
 SE_SandgemTown_PC_OnTransition::
 	setrespawn HEAL_LOCATION_SANDGEM_TOWN_SINNOH

@@ -69,21 +69,21 @@ CeladonCity_DepartmentStore_2F_TMs::
 	end
 
 CeladonCity_DepartmentStore_2F_Text_SuperRepelMorePowerfulRepel::
-	.string "SUPER REPEL keeps weak Pokémon at\n"
-	.string "bay…\p"
-	.string "Hmm, it's a more powerful REPEL.$"
+	.string "SUPERREPELENTE mantiene a raya a\n"
+	.string "los Pokémon débiles…\p"
+	.string "Mmm, es un REPELENTE más potente.$"
 
 CeladonCity_DepartmentStore_2F_Text_BuyReviveForLongOutings::
-	.string "For long outings, you should buy\n"
-	.string "REVIVE.$"
+	.string "Para viajes largos, deberías\n"
+	.string "comprar REVIVIR.$"
 
 CeladonCity_DepartmentStore_2F_Text_FloorSign::
-	.string "Top-Grade Items for TRAINERS!\p"
-	.string "2F: TRAINER'S MARKET$"
+	.string "¡Lo mejor para ENTRENADORES!\p"
+	.string "P2: MERCADO ENTRENADOR$"
 
 CeladonCity_DepartmentStore_2F_Text_LanceComesToBuyCapes::
-	.string "We have a customer, Lance, who\n"
-	.string "occasionally comes.\p"
-	.string "He always buys capes.\p"
-	.string "I wonder… Does he have many\n"
-	.string "identical capes at home?$"
+	.string "Tenemos un cliente, Lance, que\n"
+	.string "viene de vez en cuando.\p"
+	.string "Siempre compra capas.\p"
+	.string "Me pregunto… ¿Tendrá muchas\n"
+	.string "capas iguales en casa?$"

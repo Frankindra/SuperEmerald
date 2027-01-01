@@ -377,10 +377,10 @@ SE_EventScript_LookerBeforeLeague::
 	end
 
 SE_Text_LookerBeforeLeague:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm following a lead\n"
-	.string "from Team Galactic's old warehouse.\p"
-	.string "Come see me after the League. I\n"
-	.string "should know more by then.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sigo una pista del\n"
+	.string "antiguo almacén del Equipo Galaxia.\p"
+	.string "Ven a verme tras la Liga. Para\n"
+	.string "entonces sabré algo más.$"
 
 SE_EventScript_LookerMars::
 	msgbox SE_Text_LookerMars, MSGBOX_DEFAULT
@@ -426,8 +426,8 @@ SE_EventScript_LookerKeepsOvalCharm::
 	return
 
 SE_Text_LookerKeepsOvalCharm:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'll hold on to the Oval Charm until\n"
-	.string "you have space for it.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Guardaré el Amuleto Oval\n"
+	.string "hasta que tengas sitio para él.$"
 
 SE_EventScript_LookerCase6::
 	msgbox SE_Text_Looker6, MSGBOX_DEFAULT
@@ -461,8 +461,8 @@ SE_EventScript_LookerCyrusReward::
 	return
 
 SE_Text_LookerCyrusReward:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus left something for you. I've\n"
-	.string "been keeping it safe.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Helio dejó algo para ti.\n"
+	.string "Lo he tenido bien guardado.$"
 
 SE_EventScript_Mars::
 	lock
@@ -545,456 +545,468 @@ SE_EventScript_RotomCollectorDone::
 @ Texts
 @ ===========================================================================
 SE_Text_RocketOfficer0:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You're the new Johto\n"
-	.string "champion, right? I need your help.\p"
-	.string "Team Rocket's old executives were\n"
-	.string "seen in Johto again.\p"
-	.string "One of them was hanging around the\n"
-	.string "Slowpoke Well in Azalea Town.\l"
-	.string "Could you check it out?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Eres el nuevo Campeón de\n"
+	.string "Johto, verdad? Necesito tu ayuda.\p"
+	.string "Han vuelto a ver en Johto a los\n"
+	.string "antiguos Ejecutivos del Team Rocket.\p"
+	.string "Uno de ellos merodeaba por el\n"
+	.string "Pozo Slowpoke de Pueblo Azalea.\l"
+	.string "¿Podrías ir a echar un vistazo?$"
 
 SE_Text_RocketOfficer1:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You beat Proton? Great!\p"
-	.string "That shipping slip he dropped is\n"
-	.string "addressed to the Lake of Rage.\l"
-	.string "Petrel must be there. Please hurry!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Venciste a Protón? ¡Bien!\p"
+	.string "Ese albarán que se le cayó va\n"
+	.string "dirigido al Lago de la Furia.\l"
+	.string "Petrel estará allí. ¡Date prisa!$"
 
 SE_Text_RocketOfficer2:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Petrel's receipt matches a\n"
-	.string "storage room in Goldenrod's\l"
-	.string "Underground. Ariana is guarding the\l"
-	.string "money there. Be careful!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El recibo de Petrel apunta\n"
+	.string "a un almacén del Subterráneo de\l"
+	.string "Trigal. Atenea vigila el dinero\l"
+	.string "allí dentro. ¡Ten mucho cuidado!$"
 
 SE_Text_RocketOfficer3:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Archer wants to call every\n"
-	.string "old Rocket member back with a\l"
-	.string "broadcast from the Radio Tower!\l"
-	.string "Stop him before it goes out!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Atlas quiere reunir a los\n"
+	.string "antiguos Rocket con una emisión\l"
+	.string "desde la Torre Radio! ¡Detenlo\l"
+	.string "antes de que se emita!$"
 
 SE_Text_RocketOfficer4:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The broadcast was cut, but\n"
-	.string "Archer fled to Mahogany Town.\p"
-	.string "They're using their old hideout\n"
-	.string "under the souvenir shop!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Se cortó la emisión, pero\n"
+	.string "Atlas huyó a Pueblo Caoba.\p"
+	.string "¡Están usando su antigua guarida\n"
+	.string "bajo la tienda de recuerdos!$"
 
 SE_Text_RocketOfficer5:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Look for Rocket supplies\n"
-	.string "in the warehouse on Five Island.\p"
-	.string "If you need a ferry pass, Bill can\n"
-	.string "help. His cottage is north of\l"
-	.string "Cerulean City.\p"
-	.string "With his pass, take the ferry from\n"
-	.string "Vermilion City.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Busca provisiones Rocket en\n"
+	.string "el almacén de Isla Inta.\p"
+	.string "Si necesitas un pase para el ferry,\n"
+	.string "Bill puede ayudarte. Su casa está\l"
+	.string "al norte de Ciudad Celeste.\p"
+	.string "Con su pase, coge el ferry en\n"
+	.string "Ciudad Carmín.$"
 
 SE_Text_RocketOfficer6:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Proton's cargo manifest\n"
-	.string "sends every crate to Celadon.\p"
-	.string "Giovanni himself is back, in the old\n"
-	.string "hideout under the Game Corner…\l"
-	.string "Please, stop him!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El manifiesto de Protón\n"
+	.string "envía todas las cajas a Azulona.\p"
+	.string "El propio Giovanni ha vuelto, a la\n"
+	.string "antigua guarida bajo el Casino…\l"
+	.string "¡Por favor, detenlo!$"
 
 SE_Text_RocketOfficerDone:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Officer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Team Rocket is gone for\n"
-	.string "good, thanks to you. Johto owes you\l"
-	.string "one, champion!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Agente:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Team Rocket se ha ido\n"
+	.string "para siempre gracias a ti. ¡Johto\l"
+	.string "te debe una, Campeón!$"
 
 SE_Text_ProtonIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You again? We're only here\n"
-	.string "for a few SLOWPOKETAILS…\p"
-	.string "Team Rocket needs money to bring\n"
-	.string "back Giovanni. Get lost!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Protón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Tú otra vez? Solo hemos\n"
+	.string "venido por unas COLASLOWPOKE…\p"
+	.string "El Team Rocket necesita dinero\n"
+	.string "para traer a Giovanni. ¡Lárgate!$"
 
 SE_Text_ProtonDefeat:
-	.string "Still the same nasty brat…$"
+	.string "Sigues siendo un mocoso molesto…$"
 
 SE_Text_ProtonAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Proton:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, fine… But Petrel's plan\n"
-	.string "at the Lake of Rage will work!\p"
-	.string "…Huh? Where's my shipping slip?\n"
-	.string "Forget you saw that!\p"
-	.string "Here, take this junk and leave me\n"
-	.string "alone!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Protón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, vale… ¡El plan de\n"
+	.string "Petrel en el Lago de la Furia\l"
+	.string "sí que saldrá bien!\p"
+	.string "¿Eh? ¿Dónde está mi albarán?\n"
+	.string "¡Olvida que has visto eso!\p"
+	.string "¡Toma esta porquería y déjame\n"
+	.string "en paz!$"
 
 SE_Text_PetrelIntro:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The red Gyarados made us\n"
-	.string "famous once. Let's do it again!\p"
-	.string "And you won't stop us this time!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El Gyarados rojo nos hizo\n"
+	.string "famosos una vez. ¡Repitámoslo!\p"
+	.string "¡Y esta vez no nos detendrás!$"
 
 SE_Text_PetrelDefeat:
-	.string "Not again!$"
+	.string "¡Otra vez no!$"
 
 SE_Text_PetrelAfter:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Okay, okay! I'm out!\p"
-	.string "…Wait, give that receipt back!\p"
-	.string "Ariana is guarding our money under\n"
-	.string "Goldenrod. You'll never find it!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Petrel:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Vale, vale! ¡Me largo!\p"
+	.string "…¡Espera, devuélveme ese recibo!\p"
+	.string "Atenea vigila nuestro dinero bajo\n"
+	.string "Trigal. ¡Nunca lo encontrarás!$"
 
 SE_Text_ArianaIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So you're the one beating\n"
-	.string "my boys. How annoying.\p"
-	.string "This money is for Giovanni's return.\n"
-	.string "I won't let you touch it!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Atenea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Conque tú estás venciendo\n"
+	.string "a mis chicos. Qué fastidio.\p"
+	.string "Este dinero es para el regreso de\n"
+	.string "Giovanni. ¡No dejaré que lo toques!$"
 
 SE_Text_ArianaDefeat:
-	.string "You really are strong…$"
+	.string "De verdad que eres fuerte…$"
 
 SE_Text_ArianaAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Ariana:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Archer will finish this at\n"
-	.string "the Radio Tower.\p"
-	.string "One broadcast, and every Rocket\n"
-	.string "in the country will come back.\p"
-	.string "Here. Consider it a gift from the\n"
-	.string "losing side.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Atenea:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Atlas acabará con esto en\n"
+	.string "la Torre Radio.\p"
+	.string "Una emisión y todos los Rocket del\n"
+	.string "país volverán.\p"
+	.string "Toma. Considéralo un regalo del\n"
+	.string "bando perdedor.$"
 
 SE_Text_ArcherIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} So it's you. Johto's new\n"
-	.string "champion… and Hoenn's too, I hear.\p"
-	.string "I'll broadcast one last call to\n"
-	.string "Giovanni from this tower.\p"
-	.string "Nothing will stop Team Rocket's\n"
-	.string "return! Not even you!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Atlas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Así que eres tú. El Campeón\n"
+	.string "de Johto… y de Hoenn, según oí.\p"
+	.string "Emitiré una última llamada para\n"
+	.string "Giovanni desde esta torre.\p"
+	.string "¡Nada impedirá el regreso del Team\n"
+	.string "Rocket! ¡Ni siquiera tú!$"
 
 SE_Text_ArcherDefeat:
-	.string "…So this is the end of Team Rocket.$"
+	.string "…Así que este es el fin del Team\n"
+	.string "Rocket.$"
 
 SE_Text_ArcherAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Grr… Giovanni hasn't\n"
-	.string "answered us… yet.\p"
-	.string "Take this. We stole it from a lab\n"
-	.string "in Kanto. I have no use for it now.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Atlas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Grr… Giovanni no nos ha\n"
+	.string "respondido… todavía.\p"
+	.string "Toma. Lo robamos de un laboratorio\n"
+	.string "en Kanto. Ya no me sirve de nada.$"
 
 SE_Text_ArcherBye:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Archer:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} But this isn't over. We\n"
-	.string "always keep a second way out.\p"
-	.string "We'll regroup where it all began,\n"
-	.string "under Mahogany…\p"
-	.string "Don't follow us, champion!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Atlas:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Pero esto no ha acabado.\n"
+	.string "Siempre tenemos una segunda salida.\p"
+	.string "Nos reuniremos donde empezó todo,\n"
+	.string "bajo Pueblo Caoba…\p"
+	.string "¡No nos sigas, Campeón!$"
 
 SE_Text_MoomooSick:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Moo…\n"
-	.string "It looks very weak.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} …Muu…\n"
+	.string "Parece estar muy débil.$"
 
 SE_Text_MoomooFeed:
-	.string "Give an Oran Berry to Miltank?$"
+	.string "¿Le das una Baya Aranja a Miltank?$"
 
 SE_Text_MoomooAte:
-	.string "Miltank ate the Oran Berry.\n"
-	.string "It still looks a little weak…$"
+	.string "Miltank se comió la Baya Aranja.\n"
+	.string "Aún parece algo débil…$"
 
 SE_Text_MoomooBetter:
-	.string "Miltank ate the Oran Berry.\n"
-	.string "It's looking a lot better!$"
+	.string "Miltank se comió la Baya Aranja.\n"
+	.string "¡Tiene mucho mejor aspecto!$"
 
 SE_Text_MoomooCured:
-	.string "Miltank ate the Oran Berry.\p"
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!\n"
-	.string "Miltank is full of energy again!$"
+	.string "Miltank se comió la Baya Aranja.\p"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muuu!\n"
+	.string "¡Miltank rebosa energía otra vez!$"
 
 SE_Text_MoomooHealthy:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mooo!\n"
-	.string "It looks healthy and happy.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Miltank:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Muuu!\n"
+	.string "Se la ve sana y feliz.$"
 
 SE_Text_MoomooNoBerry:
-	.string "Maybe an Oran Berry would help it…$"
+	.string "Quizá una Baya Aranja le ayudaría…$"
 
 SE_Text_MoomooTwinsSick:
-	.string "Moomoo is sick…\p"
-	.string "She needs lots of Oran Berries.\n"
-	.string "Can you give her some?$"
+	.string "Mumu está enferma…\p"
+	.string "Necesita muchas Bayas Aranja.\n"
+	.string "¿Puedes darle algunas?$"
 
 SE_Text_MoomooTwinsHappy:
-	.string "Moomoo is all better!\n"
-	.string "Thank you so much!$"
+	.string "¡Mumu ya está del todo curada!\n"
+	.string "¡Muchas gracias!$"
 
 SE_Text_MoomooFarmerSick:
-	.string "Our Miltank's sick, so there's no\n"
-	.string "MOOMOO MILK to sell right now.\p"
-	.string "Our milk even goes out to Kanto,\n"
-	.string "you know. We're in big trouble!$"
+	.string "Nuestra Miltank está enferma y no\n"
+	.string "hay LECHE MU-MU que vender ahora.\p"
+	.string "Nuestra leche llega hasta Kanto,\n"
+	.string "¿sabes? ¡Estamos en un buen lío!$"
 
 SE_Text_MoomooFarmerShop:
-	.string "Thanks to you, Moomoo's healthy\n"
-	.string "again! Want some fresh MOOMOO MILK?$"
+	.string "¡Gracias a ti, Mumu está sana otra\n"
+	.string "vez! ¿Quieres LECHE MU-MU fresca?$"
 
 SE_Text_MoomooFarmerBye:
-	.string "Give it to Pokémon to restore HP!$"
+	.string "¡Dásela a tus Pokémon para\n"
+	.string "restaurar sus PS!$"
 
 SE_Text_MoomooWifeSick:
-	.string "Moomoo won't give any milk…\n"
-	.string "The twins say she needs berries.$"
+	.string "Mumu no da nada de leche…\n"
+	.string "Necesita bayas, dicen las gemelas.$"
 
 SE_Text_MoomooWifeThanks:
-	.string "You cured Moomoo? Bless you!\n"
-	.string "Please, take these as thanks.$"
+	.string "¿Curaste a Mumu? ¡Bendito seas!\n"
+	.string "Por favor, acepta esto en gratitud.$"
 
 SE_Text_MoomooWifeAfter:
-	.string "Have your Pokémon hold LEFTOVERS and\n"
-	.string "it'll slowly restore HP in battle.$"
+	.string "Si un Pokémon lleva RESTOS, curará\n"
+	.string "sus PS poco a poco en combate.$"
 
 SE_Text_MoomooWifeDone:
-	.string "Moomoo's milk is the best it's ever\n"
-	.string "been. Come back anytime!$"
+	.string "La leche de Mumu está mejor que\n"
+	.string "nunca. ¡Vuelve cuando quieras!$"
 
 SE_Text_Curator0:
-	.string "Oh, a champion! Please, you must\n"
-	.string "help me!\p"
-	.string "Our MOON STONE, the pride of this\n"
-	.string "MUSEUM, was stolen last night!\p"
-	.string "A guard saw a man in a striped shirt\n"
-	.string "running toward Mt. Moon.\l"
-	.string "Could you look for him?$"
+	.string "¡Oh, un Campeón! ¡Por favor, debes\n"
+	.string "ayudarme!\p"
+	.string "¡Anoche robaron nuestra PIEDRA\n"
+	.string "LUNAR, el orgullo de este MUSEO!\p"
+	.string "Un guardia vio a un hombre con\n"
+	.string "camisa a rayas huir al Monte Moon.\l"
+	.string "¿Podrías buscarlo?$"
 
 SE_Text_Curator1:
-	.string "The thief ran toward Mt. Moon.\n"
-	.string "Please, find him!$"
+	.string "El ladrón huyó hacia el Monte Moon.\n"
+	.string "¡Por favor, encuéntralo!$"
 
 SE_Text_Curator2:
-	.string "He ran away again? He must be going\n"
-	.string "north, past Cerulean City!$"
+	.string "¿Volvió a escapar? ¡Seguro que va\n"
+	.string "al norte, tras Ciudad Celeste!$"
 
 SE_Text_Curator3:
-	.string "Our MOON STONE! You got it back!\p"
-	.string "I can't thank you enough. Please,\n"
-	.string "take these from our collection.$"
+	.string "¡Nuestra PIEDRA LUNAR! ¡La has\n"
+	.string "recuperado!\p"
+	.string "No sé cómo agradecértelo. Toma esto\n"
+	.string "de nuestra colección, por favor.$"
 
 SE_Text_CuratorReward:
-	.string "The OLD AMBER holds an ancient\n"
-	.string "Pokémon. A lab on Cinnabar Island\l"
-	.string "can bring it back to life!$"
+	.string "El ÁMBAR VIEJO contiene un Pokémon\n"
+	.string "antiguo. ¡Un laboratorio en Isla\l"
+	.string "Canela puede devolverlo a la vida!$"
 
 SE_Text_CuratorDone:
-	.string "Our MOON STONE is safe again.\n"
-	.string "Thank you, champion!$"
+	.string "Nuestra PIEDRA LUNAR vuelve a estar\n"
+	.string "a salvo. ¡Gracias, Campeón!$"
 
 SE_Text_ThiefMtMoon:
-	.string "Huh?! Are you from the MUSEUM?\p"
-	.string "You'll never catch me!\n"
-	.string "Bye-bye!$"
+	.string "¡¿Eh?! ¿Vienes del MUSEO?\p"
+	.string "¡Nunca me atraparás!\n"
+	.string "¡Hasta nunca!$"
 
 SE_Text_ThiefRoute24:
-	.string "You followed me all the way here?\n"
-	.string "Fine! If I win, the MOON STONE is\l"
-	.string "mine for good!$"
+	.string "¿Me has seguido hasta aquí? ¡Vale!\n"
+	.string "¡Si gano, la PIEDRA LUNAR será mía\l"
+	.string "para siempre!$"
 
 SE_Text_ThiefDefeat:
-	.string "Okay, okay! I give up!$"
+	.string "¡Vale, vale! ¡Me rindo!$"
 
 SE_Text_ThiefAfter:
-	.string "Here, take the MOON STONE back to\n"
-	.string "the MUSEUM. I'm done with stealing!$"
+	.string "Toma, devuelve la PIEDRA LUNAR al\n"
+	.string "MUSEO. ¡Se acabó lo de robar!$"
 
 SE_Text_SpiritElder0:
-	.string "Ah, you have a strong spirit.\p"
-	.string "Since Team Rocket's time, the\n"
-	.string "spirits in Pokémon Tower can't rest.\p"
-	.string "Three channelers went up to calm\n"
-	.string "them, but the spirits took them over.\p"
-	.string "Will you go to the TOWER and free\n"
-	.string "them with a Pokémon battle?$"
+	.string "Ah, tienes un espíritu fuerte.\p"
+	.string "Desde los tiempos del Team Rocket,\n"
+	.string "las almas de la Torre Pokémon no\l"
+	.string "descansan.\p"
+	.string "Tres médiums subieron a calmarlas,\n"
+	.string "pero los espíritus las poseyeron.\p"
+	.string "¿Irás a la TORRE a liberarlas\n"
+	.string "mediante un combate Pokémon?$"
 
 SE_Text_SpiritElderYes:
-	.string "Thank you. The first one is on the\n"
-	.string "3rd floor. Be careful in there.$"
+	.string "Gracias. La primera está en la\n"
+	.string "planta 3. Ten cuidado ahí dentro.$"
 
 SE_Text_SpiritElderNo:
-	.string "I see… The spirits will wait.$"
+	.string "Ya veo… Los espíritus esperarán.$"
 
 SE_Text_SpiritElderWaiting:
-	.string "The spirits still can't rest. Please,\n"
-	.string "keep going up the Pokémon Tower.$"
+	.string "Los espíritus aún no descansan.\n"
+	.string "Sigue subiendo la Torre Pokémon.$"
 
 SE_Text_SpiritElder4:
-	.string "The TOWER feels calm again.\n"
-	.string "The spirits are finally at peace.\p"
-	.string "Please take these. They were left in\n"
-	.string "the TOWER long ago.$"
+	.string "La TORRE vuelve a estar en calma.\n"
+	.string "Los espíritus descansan al fin.\p"
+	.string "Acepta esto, por favor. Lo dejaron\n"
+	.string "en la TORRE hace mucho tiempo.$"
 
 SE_Text_SpiritElderBye:
-	.string "Some GHOST Pokémon evolve when traded\n"
-	.string "holding a REAPER CLOTH, they say.$"
+	.string "Dicen que algunos Pokémon FANTASMA\n"
+	.string "evolucionan si se intercambian\l"
+	.string "con una TELA TERRIBLE.$"
 
 SE_Text_SpiritElder5:
-	.string "Now the spirits can rest, and so\n"
-	.string "can I. Thank you.$"
+	.string "Ahora las almas pueden descansar,\n"
+	.string "y yo también. Muchas gracias.$"
 
 SE_Text_Spirit1:
-	.string "…Leave… this place…\n"
-	.string "…Or join us… forever…$"
+	.string "…Vete… de este lugar…\n"
+	.string "…O únete a nosotros… para siempre…$"
 
 SE_Text_Spirit2:
-	.string "…Why do you climb…?\n"
-	.string "…The dead… want silence…$"
+	.string "…¿Por qué subes…?\n"
+	.string "…Los muertos… quieren silencio…$"
 
 SE_Text_Spirit3:
-	.string "…This is the top…\n"
-	.string "…There is no way back…$"
+	.string "…Esta es la cima…\n"
+	.string "…No hay vuelta atrás…$"
 
 SE_Text_SpiritDefeat:
-	.string "…Ah… I can see the light…$"
+	.string "…Ah… Veo la luz…$"
 
 SE_Text_Spirit1After:
-	.string "Wh-where am I? The spirit is gone…\n"
-	.string "The others are still up there!$"
+	.string "¿D-dónde estoy? El alma se ha ido…\n"
+	.string "¡Las demás siguen allá arriba!$"
 
 SE_Text_Spirit2After:
-	.string "Thank you… One of us is still on the\n"
-	.string "top floor. Please, save her!$"
+	.string "Gracias… Otra compañera sigue en la\n"
+	.string "última planta. ¡Por favor, sálvala!$"
 
 SE_Text_Spirit3After:
-	.string "It's over… The TOWER is quiet now.\n"
-	.string "Please tell the elder in Lavender.$"
+	.string "Se acabó… La TORRE ya está en paz.\n"
+	.string "Avisa al anciano de Pueblo Lavanda.$"
 
 SE_Text_Looker0:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I'm with the International\n"
-	.string "Police. I could use your help.\p"
-	.string "Team Galactic fell, but its former\n"
-	.string "commanders escaped. We think they\l"
-	.string "plan to use the three LAKES again.\p"
-	.string "Mars was last seen at Lake Verity.\n"
-	.string "That's where I'd start.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Soy de la Policía\n"
+	.string "Internacional. Necesito tu ayuda.\p"
+	.string "El Equipo Galaxia cayó, pero sus\n"
+	.string "comandantes escaparon. Creemos que\l"
+	.string "quieren usar los LAGOS otra vez.\p"
+	.string "Vieron a Venus en el Lago Veraz.\n"
+	.string "Yo empezaría por allí.$"
 
 SE_Text_LookerMars:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Start at Lake Verity.\n"
-	.string "Mars was seen near Twinleaf Town.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Ve primero al Lago Veraz.\n"
+	.string "Vieron a Venus cerca de Pueblo\l"
+	.string "Hojaverde.$"
 
 SE_Text_LookerJupiter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mars pointed us north.\n"
-	.string "Try Lake Acuity near Snowpoint City.\l"
-	.string "Jupiter has the readings.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Venus apunta al norte.\n"
+	.string "Ve al Lago Agudeza, cerca de Ciudad\l"
+	.string "Puntaneva. Ceres tiene los datos.$"
 
 SE_Text_LookerSaturn:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Next is Lake Valor.\n"
-	.string "Look for Saturn off Valor Lakefront.\l"
-	.string "He knows what the readings are for.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Toca el Lago Valor.\n"
+	.string "Busca a Saturno en la Orilla Valor.\l"
+	.string "Él sabe para qué son esos datos.$"
 
 SE_Text_LookerCharon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Charon is here in\n"
-	.string "Veilstone, in the Galactic Warehouse.\p"
-	.string "I'll wait here while you go in.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Plutón está aquí, en\n"
+	.string "Rocavelo, en el Almacén Galaxia.\p"
+	.string "Esperaré aquí mientras entras.$"
 
 SE_Text_Looker5:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You caught Charon! But his\n"
-	.string "notes worry me…\p"
-	.string "The INTERNATIONAL POLICE thanks you.\n"
-	.string "Please, accept this.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Atrapaste a Plutón! Pero\n"
+	.string "sus notas me preocupan…\p"
+	.string "La POLICÍA INTERNACIONAL te lo\n"
+	.string "agradece. Acepta esto, por favor.$"
 
 SE_Text_LookerOvalCharmEffect:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} With that charm, Pokémon eggs will\n"
-	.string "be found more often at the Day Care.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Con ese amuleto hallarás\n"
+	.string "Huevos Pokémon más a menudo en la\l"
+	.string "Guardería.$"
 
 SE_Text_LookerNext:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Charon's notes mention a\n"
-	.string "scientist working for Cyrus himself!\p"
-	.string "He is hiding in the old Galactic\n"
-	.string "BUILDING of Eterna City. Go!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Las notas de Plutón\n"
+	.string "hablan de un científico de Helio!\p"
+	.string "Se oculta en el antiguo EDIFICIO\n"
+	.string "Galaxia de Ciudad Vetusta. ¡Ve!$"
 
 SE_Text_Looker6:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The scientist is in the\n"
-	.string "Galactic BUILDING of Eterna City.\l"
-	.string "Be careful, my friend!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} El científico está en el\n"
+	.string "EDIFICIO Galaxia de Ciudad Vetusta.\l"
+	.string "¡Ten mucho cuidado, amigo!$"
 
 SE_Text_Looker7:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus is back?! In the\n"
-	.string "Galactic HQ, here in Veilstone?\p"
-	.string "This is beyond the INTERNATIONAL\n"
-	.string "POLICE. Only you can face him!$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡¿Helio ha vuelto?! ¿En\n"
+	.string "la Sede Galaxia, aquí en Rocavelo?\p"
+	.string "Esto supera a la POLICÍA\n"
+	.string "INTERNACIONAL. ¡Solo tú puedes\l"
+	.string "hacerle frente!$"
 
 SE_Text_LookerBye:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Cyrus gave up for good…\n"
-	.string "The case of Team Galactic is closed\l"
-	.string "at last, thanks to you.\p"
-	.string "The machines, the readings and\n"
-	.string "Charon's plans are with the police\l"
-	.string "now. The LAKE trio is safe.\p"
-	.string "I'll send my report before I leave.\n"
-	.string "Thank you for seeing this through.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Helio se ha rendido…\n"
+	.string "El caso del Equipo Galaxia queda\l"
+	.string "cerrado al fin gracias a ti.\p"
+	.string "La policía ya tiene las máquinas,\n"
+	.string "los datos y los planes de Plutón.\l"
+	.string "El trío del LAGO está a salvo.\p"
+	.string "Enviaré mi informe antes de irme.\n"
+	.string "Gracias por llegar hasta el final.$"
 
 SE_Text_LookerClosed:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Looker:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} My report is on its way.\p"
-	.string "If you visit the lakes again, I hope\n"
-	.string "it's to enjoy the scenery.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Handsome:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi informe va de camino.\p"
+	.string "Si vuelves a visitar los lagos,\n"
+	.string "espero que sea por el paisaje.$"
 
 SE_Text_MarsIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The champion, here?\n"
-	.string "Looker must have sent you.\p"
-	.string "Cyrus is gone, but his dream isn't!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Venus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿El Campeón, aquí?\n"
+	.string "Seguro que te envió Handsome.\p"
+	.string "¡Helio se fue, pero su sueño no!$"
 
 SE_Text_MarsDefeat:
-	.string "Ugh! So that's why he sent you!$"
+	.string "¡Argh! ¡Así que por eso te envió!$"
 
 SE_Text_MarsAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mars:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine, take the machines. They\n"
-	.string "only measure the lake. Jupiter has\l"
-	.string "the readings, at Lake Acuity.\l"
-	.string "She won't go easy on you!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Venus:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale, llévate las máquinas.\n"
+	.string "Solo miden el lago. Ceres tiene\l"
+	.string "los datos, en el Lago Agudeza.\l"
+	.string "¡No tendrá piedad contigo!$"
 
 SE_Text_JupiterIntro:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jupiter:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} You beat Mars? Then I'll\n"
-	.string "freeze you out right here!$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ceres:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Venciste a Venus? ¡Pues\n"
+	.string "aquí mismo te dejo helado!$"
 
 SE_Text_JupiterDefeat:
-	.string "How annoying…$"
+	.string "Qué fastidio…$"
 
 SE_Text_JupiterAfter:
-	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Jupiter:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The readings? They show the\n"
-	.string "LAKE trio's power, nothing more.\p"
-	.string "Only Saturn knows what they're for.\n"
-	.string "He's at Lake Valor. Go on, if you\l"
-	.string "can.$"
+	.string "{TEXT_COLORS GREEN LIGHT_GREEN WHITE}Ceres:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Los datos? Muestran el poder\n"
+	.string "del trío del LAGO, nada más.\p"
+	.string "Solo Saturno sabe para qué sirven.\n"
+	.string "Está en el Lago Valor. Ve, si\l"
+	.string "puedes.$"
 
 SE_Text_SaturnIntro:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} I thought it would be you.\p"
-	.string "Honestly, I don't believe in Cyrus's\n"
-	.string "plan anymore. But I'll battle you to\l"
-	.string "see if I'm right to quit.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sabía que serías tú.\p"
+	.string "La verdad, ya no creo en el plan de\n"
+	.string "Helio. Pero lucharé para ver si\l"
+	.string "hago bien en dejarlo.$"
 
 SE_Text_SaturnDefeat:
-	.string "…Yes. I think I'm done.$"
+	.string "…Sí. Creo que ya he acabado.$"
 
 SE_Text_SaturnAfter:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturn:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} The readings were meant to\n"
-	.string "build a machine that controls the\l"
-	.string "LAKE trio, like Cyrus's red chain.\p"
-	.string "Charon is the one pushing this.\n"
-	.string "He's in the Galactic WAREHOUSE in\l"
-	.string "Veilstone. Stop him.$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Saturno:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Los datos servían para\n"
+	.string "crear una máquina que controle al\l"
+	.string "trío del LAGO, como la Cadena Roja.\p"
+	.string "Quien impulsa todo esto es Plutón.\n"
+	.string "Está en el ALMACÉN Galaxia de\l"
+	.string "Rocavelo. Detenlo.$"
 
 SE_Text_CharonIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Charon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Heh heh heh… You found me.\p"
-	.string "With Cyrus gone, Team Galactic is\n"
-	.string "mine! The LAKE trio will obey ME!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Plutón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Je, je, je… Me encontraste.\p"
+	.string "¡Sin Helio, el Equipo Galaxia es\n"
+	.string "mío! ¡El trío del LAGO solo me\l"
+	.string "obedece a MÍ!$"
 
 SE_Text_CharonDefeat:
-	.string "Wh-what?! My genius, defeated?!$"
+	.string "¡¿Q-qué?! ¡¿Mi genio, derrotado?!$"
 
 SE_Text_CharonAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Charon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Fine… I'll go quietly.\p"
-	.string "But my plans already left this\n"
-	.string "warehouse. They went to someone\l"
-	.string "in Eterna, heh heh…\p"
-	.string "Looker is waiting outside, isn't he?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Plutón:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Vale… Iré sin resistirme.\p"
+	.string "Pero mis planes ya salieron de\n"
+	.string "este almacén rumbo a alguien de\l"
+	.string "Vetusta, je, je…\p"
+	.string "Handsome espera fuera, ¿verdad?$"
 
 SE_Text_RotomCollector:
-	.string "I collect old appliances. This\n"
-	.string "CHATEAU has an old TV that people\l"
-	.string "say moves on its own at night…\p"
-	.string "If you ever catch the ghost in it,\n"
-	.string "please show it to me!$"
+	.string "Colecciono aparatos viejos. Dicen\n"
+	.string "que en esta MANSIÓN hay un viejo\l"
+	.string "televisor que se mueve de noche…\p"
+	.string "¡Si atrapas al fantasma que vive\n"
+	.string "en él, enséñamelo, por favor!$"
 
 SE_Text_RotomCollectorNoRotom:
-	.string "It's in the room upstairs, I think.\n"
-	.string "Go and look, if you dare!$"
+	.string "Creo que está en el cuarto de\n"
+	.string "arriba. ¡Ve a mirar, si te atreves!$"
 
 SE_Text_RotomCollectorShow:
-	.string "That's Rotom! It can get inside\n"
-	.string "appliances and change its form!\p"
-	.string "Here, take my catalog. With it,\n"
-	.string "Rotom can enter any appliance!$"
+	.string "¡Es Rotom! ¡Puede meterse en\n"
+	.string "electrodomésticos y cambiar de\l"
+	.string "forma!\p"
+	.string "Toma mi catálogo. Con él, Rotom\n"
+	.string "podrá entrar en cualquiera.$"
 
 SE_Text_RotomCollectorAfter:
-	.string "Use the ROTOM CATALOG from your Bag\n"
-	.string "to choose Rotom's appliance.$"
+	.string "Usa el CATÁLOGO ROTOM de tu\n"
+	.string "Mochila para elegir el\l"
+	.string "electrodoméstico de Rotom.$"
 
 SE_Text_RotomCollectorDone:
-	.string "How's Rotom? Has it tried the\n"
-	.string "lawn mower yet?$"
+	.string "¿Qué tal Rotom? ¿Ha probado ya\n"
+	.string "el cortacésped?$"

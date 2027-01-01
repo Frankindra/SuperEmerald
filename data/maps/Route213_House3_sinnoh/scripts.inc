@@ -18,33 +18,33 @@ Route213_House3_EventScript_PtNpc1_ExplainTrickRoom::
 	end
 
 Route213_House3_Text_PtNpc1_1::
-	.string "TRICK ROOM is a doozy of a weird\n"
-	.string "time-twister move.\p"
-	.string "Use it, and for a while afterward, the\n"
-	.string "slowest Pokémon move first!\p"
-	.string "Before the faster can move, the\n"
-	.string "slowest gets to attack!\p"
-	.string "How you use the move is up to you,\n"
-	.string "trainer…$"
+	.string "ESPACIO RARO es un movimiento muy\n"
+	.string "extraño que altera el tiempo.\p"
+	.string "¡Úsalo y durante un rato los Pokémon\n"
+	.string "más lentos se moverán primero!\p"
+	.string "¡Antes de que actúen los rápidos,\n"
+	.string "atacarán los más lentos!\p"
+	.string "Cómo uses este movimiento es cosa\n"
+	.string "tuya, Entrenador…$"
 
 Route213_House3_Text_PtNpc1_0::
-	.string "We're a traveling troupe of street\n"
-	.string "performers.\p"
-	.string "In place of a formal introduction,\n"
-	.string "please take this!$"
+	.string "Somos una compañía ambulante de\n"
+	.string "artistas callejeros.\p"
+	.string "A modo de presentación formal,\n"
+	.string "¡por favor, acepta esto!$"
 
 Route213_House3_EventScript_PtNpc2::
 	msgbox Route213_House3_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route213_House3_Text_PtNpc2::
-	.string "Many are the eyes that I have gazed\n"
-	.string "into over the years, be they human\p"
-	.string "or Pokémon…\p"
-	.string "But your eyes swirl with compassion,\n"
-	.string "strength, joy, sorrow, and more…\p"
-	.string "The ever-shifting colors in your eyes\n"
-	.string "make you difficult to read…$"
+	.string "Muchos son los ojos en los que he\n"
+	.string "mirado con los años, ya fueran\p"
+	.string "humanos o Pokémon…\p"
+	.string "Pero en tu mirada hay compasión,\n"
+	.string "fuerza, alegría, tristeza y más…\p"
+	.string "Los colores cambiantes de tus ojos\n"
+	.string "hacen difícil leerte…$"
 
 Route213_House3_EventScript_PtNpc3::
 	lock
@@ -54,10 +54,10 @@ Route213_House3_EventScript_PtNpc3::
 	end
 
 Route213_House3_Text_PtNpc3_0::
-	.string "Me, I'm just a simple guy. I let my\n"
-	.string "guitar do all my talking.\p"
-	.string "All I need is music and Pokémon.\p"
-	.string "I can shine wherever I go if I have\n"
-	.string "those things in my life.\p"
-	.string "I hear there are guys like me who go\n"
-	.string "around Pokémon Centers.$"
+	.string "Yo soy un tipo sencillo. Dejo que\n"
+	.string "mi guitarra hable por mí.\p"
+	.string "Solo necesito música y Pokémon.\p"
+	.string "Puedo brillar vaya adonde vaya si\n"
+	.string "tengo esas cosas en mi vida.\p"
+	.string "Dicen que hay tipos como yo que van\n"
+	.string "por los Centros Pokémon.$"

@@ -7,19 +7,20 @@ Route222_Access_EventScript_PtNpc1::
 	end
 
 Route222_Access_Text_PtNpc1::
-	.string "If I had to describe Sunyshore Gym in\n"
-	.string "a word, it'd be…\p"
-	.string "Shockingly electric!\p"
-	.string "Whoops, that's two words!$"
+	.string "Si tuviera que definir el Gimnasio\n"
+	.string "de Ciudad Marina en una palabra,\l"
+	.string "sería…\p"
+	.string "¡Electrizantemente chocante!\p"
+	.string "¡Uy, eso son dos palabras!$"
 
 Route222_Access_EventScript_PtNpc2::
 	msgbox Route222_Access_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route222_Access_Text_PtNpc2::
-	.string "Sunyshore's gym leader Volkner's\n"
-	.string "been bored lately, I hear.\p"
-	.string "We need tough challengers to visit so\n"
-	.string "he doesn't get bored.\p"
-	.string "People get up to no good if they have\n"
-	.string "too much time on their hands.$"
+	.string "Dicen que Lectro, el Líder de\n"
+	.string "Ciudad Marina, está aburrido.\p"
+	.string "Hacen falta aspirantes duros que\n"
+	.string "vayan a retarlo para entretenerlo.\p"
+	.string "La gente acaba tramando algo malo\n"
+	.string "si tiene demasiado tiempo libre.$"

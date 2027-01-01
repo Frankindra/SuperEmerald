@@ -16,9 +16,9 @@ SafariZoneGate_PokemonCenter_EventScript_NPC1::
 	end
 
 SafariZoneGate_PokemonCenter_Text_NPC1::
-	.string "Those who come to a Pokémon CENTER\n"
-	.string "often take good care of their Pokémon.\p"
-	.string "Wouldn't you agree?$"
+	.string "Quienes vienen a un Centro Pokémon\n"
+	.string "suelen cuidar bien de sus Pokémon.\p"
+	.string "¿No estás de acuerdo?$"
 
 SafariZoneGate_PokemonCenter_EventScript_NPC2::
 	lock
@@ -29,10 +29,10 @@ SafariZoneGate_PokemonCenter_EventScript_NPC2::
 	end
 
 SafariZoneGate_PokemonCenter_Text_NPC2::
-	.string "After a long walk in the mountains to\n"
-	.string "find a Pokémon CENTER, when you're\l"
-	.string "just about to fall flat…\p"
-	.string "Then it feels like you are in paradise!$"
+	.string "Tras una larga caminata por la\n"
+	.string "montaña buscando un Centro Pokémon,\l"
+	.string "cuando ya casi te caes redondo…\p"
+	.string "¡entonces parece el paraíso!$"
 
 SafariZoneGate_PokemonCenter_Text_Boy::
 	lock
@@ -43,8 +43,8 @@ SafariZoneGate_PokemonCenter_Text_Boy::
 	end
 
 SafariZoneGate_PokemonCenter_Text_SafariSong::
-	.string "Safari, safari, it is so much fun.\n"
-	.string "Safari, safari, so interesting, huh!\p"
-	.string "So many Pokémon are waiting for us!\p"
-	.string "…That's a song I made up.\n"
-	.string "I sing it when I am in the Safari Zone.$"
+	.string "Safari, safari, ¡qué divertido es!\n"
+	.string "Safari, safari, ¡qué genial es, eh!\p"
+	.string "¡Cuántos Pokémon nos esperan allí!\p"
+	.string "…Es una canción que me inventé.\n"
+	.string "La canto si voy a la Zona Safari.$"

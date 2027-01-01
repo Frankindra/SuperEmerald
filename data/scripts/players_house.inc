@@ -111,8 +111,8 @@ PlayersHouse_2F_EventScript_AdjustWallClock::
 	end
 
 PlayersHouse_2F_Text_AdjustClock:
-	.string "It's the clock. Would you like to\n"
-	.string "set the time?$"
+	.string "Es el reloj. ¿Quieres ponerlo\n"
+	.string "en hora?$"
 
 PlayersHouse_2F_EventScript_SetWallClock::
 	fadescreen FADE_TO_BLACK
@@ -336,8 +336,8 @@ PlayersHouse_1F_EventScript_MomExplainFerry::
 	return
 
 PlayersHouse_1F_Text_DadLeftSSTicket:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mom:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Your dad left a ferry ticket here\n"
-	.string "for you.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Mamá:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Tu padre ha dejado aquí\n"
+	.string "un billete de ferry para ti.$"
 
 PlayersHouse_1F_EventScript_DontPushYourselfTooHard::
 	msgbox PlayersHouse_1F_Text_DontPushYourselfTooHard, MSGBOX_DEFAULT
@@ -522,7 +522,7 @@ PlayersHouse_1F_EventScript_DadExplainFerry::
 	return
 
 PlayersHouse_1F_Text_DadName:
-	.string "Dad$"
+	.string "Papá$"
 
 @ Never called.
 PlayersHouse_1F_EventScript_AirLatiBroadcast::

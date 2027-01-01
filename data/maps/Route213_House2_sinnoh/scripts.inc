@@ -7,17 +7,17 @@ Route213_House2_EventScript_PtNpc1::
 	end
 
 Route213_House2_Text_PtNpc1::
-	.string "I've always relied on the old Coin Toss\n"
-	.string "to make any decision.\p"
-	.string "It gives me courage because I'm not\n"
-	.string "accountable for my decisions.$"
+	.string "Siempre me he fiado del viejo\n"
+	.string "Cara o Cruz para tomar decisiones.\p"
+	.string "Me da valor porque así no soy\n"
+	.string "responsable de mis decisiones.$"
 
 Route213_House2_EventScript_PtNpc2::
 	msgbox Route213_House2_Text_PtNpc2, MSGBOX_NPC
 	end
 
 Route213_House2_Text_PtNpc2::
-	.string "We wanted to be together alone so we\n"
-	.string "could talk without being disturbed.\p"
-	.string "We really need this time together, just\n"
-	.string "the two of us.$"
+	.string "Queríamos estar a solas para hablar\n"
+	.string "sin que nadie nos molestara.\p"
+	.string "De verdad necesitamos este tiempo\n"
+	.string "juntos, nosotros dos solos.$"

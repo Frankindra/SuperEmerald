@@ -41,38 +41,39 @@ FortreeCity_House1_EventScript_Zigzagoon::
 	end
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
-	.string "Wrooooaaar! I need it!\n"
-	.string "I have to get me a {STR_VAR_1}!\l"
-	.string "I'll do anything for it!\p"
-	.string "…Uh… Did you hear that?\n"
-	.string "My shout from the bottom of my heart?\p"
-	.string "Having heard that, you will trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "won't you?$"
+	.string "¡Guaaaau! ¡Lo necesito!\n"
+	.string "¡Tengo que conseguir un {STR_VAR_1}!\l"
+	.string "¡Haré lo que sea por él!\p"
+	.string "…Eh… ¿Has oído eso?\n"
+	.string "¿Mi grito desde el fondo del alma?\p"
+	.string "Ahora que lo has oído, cambiarás\n"
+	.string "tu {STR_VAR_1} por mi {STR_VAR_2},\l"
+	.string "¿verdad?$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "Oh, yeah, right on!\p"
-	.string "{STR_VAR_1}, welcome!\n"
-	.string "{STR_VAR_2}, you take care!$"
+	.string "¡Oh, sí, qué pasada!\p"
+	.string "¡{STR_VAR_1}, bienvenido!\n"
+	.string "¡{STR_VAR_2}, cuídate mucho!$"
 
 FortreeCity_House1_Text_ThisIsntAMon:
-	.string "Uh, no, I don't think so.\n"
-	.string "That isn't a {STR_VAR_1}.$"
+	.string "Eh, no, me temo que no.\n"
+	.string "Eso no es un {STR_VAR_1}.$"
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "No? You won't trade me?\n"
-	.string "Even after I bared my heart to you?$"
+	.string "¿No? ¿No me lo cambias?\n"
+	.string "¿Ni siquiera tras abrirte mi corazón?$"
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "I'm going to make Volbeat super\n"
-	.string "strong from this moment on!\p"
-	.string "I hope you do the same with Plusle!$"
+	.string "¡Voy a hacer a Volbeat superfuerte\n"
+	.string "a partir de ahora!\p"
+	.string "¡Espero que hagas lo mismo\n"
+	.string "con Plusle!$"
 
 FortreeCity_House1_Text_TradingMemoriesWithOthers:
-	.string "Trading Pokémon with others…\p"
-	.string "It's as if you're trading your own\n"
-	.string "memories with other people.$"
+	.string "Intercambiar Pokémon con otros…\p"
+	.string "Es como intercambiar tus propios\n"
+	.string "recuerdos con los demás.$"
 
 FortreeCity_House1_Text_Zigzagoon:
-	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Gumomoh?$"
+	.string "{TEXT_COLORS BLUE LIGHT_BLUE WHITE}Zigzagoon:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Gumomoh?$"
 

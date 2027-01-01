@@ -6,10 +6,10 @@ OldaleTown_House1_EventScript_Woman::
 	end
 
 OldaleTown_House1_Text_LeftPokemonGoesOutFirst:
-	.string "When a Pokémon battle starts, the one\n"
-	.string "at the left of the list goes out first.\p"
-	.string "So, when you get more Pokémon in your\n"
-	.string "party, try switching around the order\l"
-	.string "of your Pokémon.\p"
-	.string "It could give you an advantage.$"
+	.string "Al empezar un combate Pokémon, sale\n"
+	.string "primero el que está a la izquierda.\p"
+	.string "Así que, cuando tengas más Pokémon\n"
+	.string "en el equipo, prueba a cambiar su\l"
+	.string "orden.\p"
+	.string "Puede darte ventaja.$"
 

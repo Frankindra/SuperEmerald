@@ -27,43 +27,44 @@ SE_EventScript_MysteriousSistersNeedTwo::
 	end
 
 SE_Text_AliceIntro:
-	.string "I dreamed of a girl in a pink\n"
-	.string "dress, battling on this very road…\p"
-	.string "Wait, that's me! Let's battle!$"
+	.string "Soñé con una chica de vestido\n"
+	.string "rosa luchando en este camino…\p"
+	.string "¡Espera, soy yo! ¡A combatir!$"
 
 SE_Text_AliceDefeat:
-	.string "Am I still dreaming?$"
+	.string "¿Sigo soñando?$"
 
 SE_Text_AlicePostBattle:
-	.string "When I lose, I just go back to\n"
-	.string "sleep and dream of winning.$"
+	.string "Cuando pierdo, vuelvo a dormir\n"
+	.string "y sueño que gano.$"
 
 SE_Text_SistersIntro:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Hehehe… The spirits of the\n"
-	.string "mountain told us you would come.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} And I saw you in my dream\n"
-	.string "last night! We are the\l"
-	.string "Mysterious Sisters!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Je, je… Los espíritus del\n"
+	.string "monte nos dijeron que vendrías.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¡Y yo te vi en sueños\n"
+	.string "anoche! ¡Somos las\l"
+	.string "Hermanas Misteriosas!$"
 
 SE_Text_SistersIntro2:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Shall we see whose dream\n"
-	.string "comes true?$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} ¿Vemos el sueño de quién\n"
+	.string "se hace realidad?$"
 
 SE_Text_SistersNeedTwo:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… The spirits say you need\n"
-	.string "two Pokémon to face us both.$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Oh… Los espíritus dicen\n"
+	.string "que necesitas dos Pokémon\l"
+	.string "para enfrentarte a ambas.$"
 
 SE_Text_LunaDefeat:
-	.string "The spirits… were wrong?$"
+	.string "¿Los espíritus… se equivocaron?$"
 
 SE_Text_StellaDefeat:
-	.string "This wasn't in my dream…$"
+	.string "Esto no salía en mi sueño…$"
 
 SE_Text_SistersAfter:
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Sister dreams and I listen.\n"
-	.string "Together, we see everything.\p"
-	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Except how you beat us.\n"
-	.string "I'll dream about that tonight!$"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Luna:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Mi hermana sueña y yo\n"
+	.string "escucho. Juntas lo vemos todo.\p"
+	.string "{TEXT_COLORS RED LIGHT_RED WHITE}Stella:{TEXT_COLORS DARK_GRAY LIGHT_GRAY WHITE} Menos cómo nos ganaste.\n"
+	.string "¡Esta noche soñaré con ello!$"
 
 @ Fairy Tale Girls across the regions, themed on sleep, dreams and the moon.
 
@@ -73,16 +74,16 @@ SE_EventScript_DreamerLucy::
 	end
 
 SE_Text_LucyIntro:
-	.string "I dreamed of a shooting star\n"
-	.string "falling on Meteor Falls…\p"
-	.string "Let's battle under it!$"
+	.string "Soñé con una estrella fugaz\n"
+	.string "cayendo en Cascada Meteoro…\p"
+	.string "¡Luchemos bajo ella!$"
 
 SE_Text_LucyDefeat:
-	.string "A falling star… of defeat.$"
+	.string "Una estrella fugaz… de derrota.$"
 
 SE_Text_LucyPostBattle:
-	.string "Swablu sings me to sleep every\n"
-	.string "night. My dreams are so fluffy!$"
+	.string "Swablu me canta cada noche.\n"
+	.string "¡Mis sueños son esponjosos!$"
 
 SE_EventScript_DreamerIvy::
 	trainerbattle_single TRAINER_SE_DREAMER_IVY, SE_Text_IvyIntro, SE_Text_IvyDefeat
@@ -90,16 +91,16 @@ SE_EventScript_DreamerIvy::
 	end
 
 SE_Text_IvyIntro:
-	.string "At night, the Drowzee here eat\n"
-	.string "people's dreams.\p"
-	.string "Will they eat yours after I win?$"
+	.string "De noche, los Drowzee de aquí\n"
+	.string "se comen los sueños de la gente.\p"
+	.string "¿Comerán los tuyos si gano?$"
 
 SE_Text_IvyDefeat:
-	.string "That was a bad dream…$"
+	.string "Eso ha sido una pesadilla…$"
 
 SE_Text_IvyPostBattle:
-	.string "Hypno keeps the nightmares away.\n"
-	.string "I sleep like a Snorlax!$"
+	.string "Hypno aleja las pesadillas.\n"
+	.string "¡Duermo como un Snorlax!$"
 
 SE_EventScript_DreamerClara::
 	trainerbattle_single TRAINER_SE_DREAMER_CLARA, SE_Text_ClaraIntro, SE_Text_ClaraDefeat
@@ -107,15 +108,16 @@ SE_EventScript_DreamerClara::
 	end
 
 SE_Text_ClaraIntro:
-	.string "Noctowl watches over me while I\n"
-	.string "sleep. Now it watches you!$"
+	.string "Noctowl me vigila mientras\n"
+	.string "duermo. ¡Ahora te vigila a ti!$"
 
 SE_Text_ClaraDefeat:
-	.string "I must still be half asleep…$"
+	.string "Debo de seguir medio dormida…$"
 
 SE_Text_ClaraPostBattle:
-	.string "Ecruteak's ghosts visit my dreams.\n"
-	.string "They're nicer than they look!$"
+	.string "Los fantasmas de Ciudad Iris me\n"
+	.string "visitan en sueños.\l"
+	.string "¡Son más majos de lo que parece!$"
 
 SE_EventScript_DreamerBelle::
 	trainerbattle_single TRAINER_SE_DREAMER_BELLE, SE_Text_BelleIntro, SE_Text_BelleDefeat
@@ -123,16 +125,16 @@ SE_EventScript_DreamerBelle::
 	end
 
 SE_Text_BelleIntro:
-	.string "A Snorlax sleeps near here, you\n"
-	.string "know. I want to sleep like it!\p"
-	.string "But first, a battle!$"
+	.string "Aquí cerca duerme un Snorlax,\n"
+	.string "¿sabes? ¡Quiero dormir como él!\p"
+	.string "¡Pero antes, un combate!$"
 
 SE_Text_BelleDefeat:
-	.string "Yawn… I lost…$"
+	.string "Bostezo… He perdido…$"
 
 SE_Text_BellePostBattle:
-	.string "Snorlax snores so loudly that I\n"
-	.string "have the strangest dreams.$"
+	.string "Snorlax ronca tan fuerte que\n"
+	.string "tengo los sueños más raros.$"
 
 SE_EventScript_DreamerSelene::
 	trainerbattle_single TRAINER_SE_DREAMER_SELENE, SE_Text_SeleneIntro, SE_Text_SeleneDefeat
@@ -140,16 +142,16 @@ SE_EventScript_DreamerSelene::
 	end
 
 SE_Text_SeleneIntro:
-	.string "They say Clefairy dance under\n"
-	.string "the moon on Mt. Moon.\p"
-	.string "I dream of dancing with them!$"
+	.string "Dicen que los Clefairy bailan\n"
+	.string "bajo la luna en el Monte Moon.\p"
+	.string "¡Sueño con bailar con ellos!$"
 
 SE_Text_SeleneDefeat:
-	.string "Even my dream has its limits…$"
+	.string "Hasta mi sueño tiene límites…$"
 
 SE_Text_SelenePostBattle:
-	.string "One day I'll see the moon dance\n"
-	.string "with my own eyes.$"
+	.string "Algún día veré el baile lunar\n"
+	.string "con mis propios ojos.$"
 
 SE_EventScript_DreamerMelody::
 	trainerbattle_single TRAINER_SE_DREAMER_MELODY, SE_Text_MelodyIntro, SE_Text_MelodyDefeat
@@ -157,16 +159,16 @@ SE_EventScript_DreamerMelody::
 	end
 
 SE_Text_MelodyIntro:
-	.string "At night, Shiinotic light up\n"
-	.string "Berry Forest like lanterns.\p"
-	.string "Mine can light up a battle too!$"
+	.string "De noche, los Shiinotic iluminan\n"
+	.string "el Bosque Baya como faroles.\p"
+	.string "¡El mío ilumina combates igual!$"
 
 SE_Text_MelodyDefeat:
-	.string "My dream broke into pieces…$"
+	.string "Mi sueño se rompió en pedazos…$"
 
 SE_Text_MelodyPostBattle:
-	.string "The sea breeze of Three Island\n"
-	.string "is the best lullaby.$"
+	.string "La brisa marina de Isla Tera\n"
+	.string "es la mejor nana.$"
 
 SE_EventScript_DreamerNina::
 	trainerbattle_single TRAINER_SE_DREAMER_NINA, SE_Text_NinaIntro, SE_Text_NinaDefeat
@@ -174,16 +176,17 @@ SE_EventScript_DreamerNina::
 	end
 
 SE_Text_NinaIntro:
-	.string "In Canalave, a boy had awful\n"
-	.string "nightmares. I wish him sweet ones.\p"
-	.string "Will you battle me?$"
+	.string "En Ciudad Canal, un niño tenía\n"
+	.string "terribles pesadillas. ¡Ojalá\l"
+	.string "tenga dulces sueños!\p"
+	.string "¿Combates conmigo?$"
 
 SE_Text_NinaDefeat:
-	.string "A sweet dream… of losing.$"
+	.string "Un dulce sueño… de derrota.$"
 
 SE_Text_NinaPostBattle:
-	.string "They say a Pokémon of the full\n"
-	.string "moon brings good dreams.$"
+	.string "Dicen que un Pokémon de la luna\n"
+	.string "llena trae buenos sueños.$"
 
 SE_EventScript_DreamerAurora::
 	trainerbattle_single TRAINER_SE_DREAMER_AURORA, SE_Text_AuroraIntro, SE_Text_AuroraDefeat
@@ -191,13 +194,13 @@ SE_EventScript_DreamerAurora::
 	end
 
 SE_Text_AuroraIntro:
-	.string "The fog on this route feels like\n"
-	.string "a dream, doesn't it?\p"
-	.string "Let's see if you wake up!$"
+	.string "La niebla de esta ruta parece\n"
+	.string "un sueño, ¿verdad?\p"
+	.string "¡A ver si despiertas!$"
 
 SE_Text_AuroraDefeat:
-	.string "I woke up from my dream…$"
+	.string "He despertado de mi sueño…$"
 
 SE_Text_AuroraPostBattle:
-	.string "When the fog lifts, I always\n"
-	.string "wish I were still dreaming.$"
+	.string "Cuando la niebla se disipa,\n"
+	.string "siempre desearía seguir soñando.$"

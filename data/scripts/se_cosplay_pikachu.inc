@@ -78,75 +78,77 @@ SE_EventScript_CosplayFanNotPikachu::
 	end
 
 SE_Text_CosplayFanIntro:
-	.string "Oh! You look like a great Trainer!\p"
-	.string "I raised this Pikachu to dazzle\n"
-	.string "the crowds at Contests, but I'm so\l"
-	.string "busy making costumes that I can't\l"
-	.string "take it on stage anymore.\p"
-	.string "Would you like to take Cosplay\n"
-	.string "Pikachu with you?$"
+	.string "¡Oh! ¡Tienes pinta de ser un gran\n"
+	.string "Entrenador!\p"
+	.string "Crié a esta Pikachu para deslumbrar\n"
+	.string "al público en los Concursos, pero\l"
+	.string "estoy tan liado haciendo trajes que\l"
+	.string "ya no puedo subirla al escenario.\p"
+	.string "¿Te gustaría llevarte contigo a\n"
+	.string "Pikachu Coqueta?$"
 
 SE_Text_CosplayFanReceived:
-	.string "{PLAYER} received Cosplay {STR_VAR_1}!$"
+	.string "¡{PLAYER} recibió a\n"
+	.string "{STR_VAR_1} Coqueta!$"
 
 SE_Text_CosplayFanAfterGift:
-	.string "Come back anytime, and I'll change\n"
-	.string "its costume for you!\p"
-	.string "Each costume comes with its own\n"
-	.string "special move, too!$"
+	.string "¡Vuelve cuando quieras y le\n"
+	.string "cambiaré de traje!\p"
+	.string "¡Además, cada traje incluye su\n"
+	.string "propio movimiento especial!$"
 
 SE_Text_CosplayFanDecline:
-	.string "Come back anytime!$"
+	.string "¡Vuelve cuando quieras!$"
 
 SE_Text_CosplayFanNoRoom:
-	.string "Oh, you don't have room for it.\n"
-	.string "Make some space and come back!$"
+	.string "Vaya, no tienes sitio para ella.\n"
+	.string "¡Haz hueco y vuelve más tarde!$"
 
 SE_Text_CosplayFanAskCostume:
-	.string "Would you like me to change\n"
-	.string "Cosplay Pikachu's costume?$"
+	.string "¿Quieres que le cambie el traje\n"
+	.string "a Pikachu Coqueta?$"
 
 SE_Text_CosplayFanChoosePikachu:
-	.string "Which one is your Cosplay Pikachu?$"
+	.string "¿Cuál es tu Pikachu Coqueta?$"
 
 SE_Text_CosplayFanNotPikachu:
-	.string "Hmm… That's not a Cosplay Pikachu.\n"
-	.string "My costumes are made just for it!$"
+	.string "Mmm… Esa no es Pikachu Coqueta.\n"
+	.string "¡Mis trajes son solo para ella!$"
 
 SE_Text_CosplayFanWhichCostume:
-	.string "Which costume should it wear?$"
+	.string "¿Qué traje quieres ponerle?$"
 
 SE_Text_CosplayFanChangedMove:
-	.string "Ta-da! {STR_VAR_1} looks amazing!\p"
-	.string "And now it knows {STR_VAR_2}!$"
+	.string "¡Tachán! ¡{STR_VAR_1} está genial!\p"
+	.string "¡Y ahora conoce {STR_VAR_2}!$"
 
 SE_Text_CosplayFanChangedPlain:
-	.string "Ta-da! {STR_VAR_1} is back to its\n"
-	.string "classic look!$"
+	.string "¡Tachán! ¡{STR_VAR_1} ha vuelto a\n"
+	.string "su aspecto clásico!$"
 
 SE_Text_CosplayFanChangedNoMove:
-	.string "Ta-da! {STR_VAR_1} looks amazing!\p"
-	.string "It wanted to learn {STR_VAR_2},\n"
-	.string "but it already knows four moves.\l"
-	.string "Make room and change again!$"
+	.string "¡Tachán! ¡{STR_VAR_1} está genial!\p"
+	.string "Quería aprender {STR_VAR_2},\n"
+	.string "pero ya conoce cuatro movimientos.\l"
+	.string "¡Haz hueco y vuelve a cambiarla!$"
 
 SE_Text_CostumeCosplay:
-	.string "Cosplay$"
+	.string "Coqueta$"
 
 SE_Text_CostumeRockStar:
-	.string "Rock Star$"
+	.string "Roquera$"
 
 SE_Text_CostumeBelle:
-	.string "Belle$"
+	.string "Aristócrata$"
 
 SE_Text_CostumePopStar:
-	.string "Pop Star$"
+	.string "Superstar$"
 
 SE_Text_CostumePhD:
-	.string "Ph. D.$"
+	.string "Erudita$"
 
 SE_Text_CostumeLibre:
-	.string "Libre$"
+	.string "Enmascarada$"
 
 SE_Text_CostumeCancel:
-	.string "Cancel$"
+	.string "Cancelar$"
