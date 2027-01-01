@@ -12091,7 +12091,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT01"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Poderoso, pero falla\n"
+            "si el usuario recibe\n"
+            "un golpe del rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12103,7 +12105,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT02"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Araña al rival con\n"
+            "garras largas y\n"
+            "afiladas."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12115,7 +12119,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT03"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza una onda\n"
+            "ultrasónica que\n"
+            "puede confundir."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12127,7 +12133,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT04"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Sube el At. Esp. y\n"
+            "la Def. Esp. al\n"
+            "concentrar la mente."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12139,7 +12147,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT05"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Rugido que obliga a\n"
+            "cambiar al rival o\n"
+            "acaba el combate."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12151,7 +12161,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT06"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Envenena al rival\n"
+            "con una toxina que\n"
+            "empeora cada turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12163,7 +12175,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT07"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Sube la Defensa de\n"
+            "los tipo Hielo\n"
+            "durante 5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12175,7 +12189,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT08"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Robustece el cuerpo\n"
+            "para subir el Ataque\n"
+            "y la Defensa."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12187,7 +12203,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT09"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Dispara de 2 a 5\n"
+            "semillas seguidas\n"
+            "contra el rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12199,7 +12217,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT10"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "El tipo de este\n"
+            "movimiento varía\n"
+            "según el Pokémon."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12211,7 +12231,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT11"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Potencia ataques\n"
+            "de tipo Fuego\n"
+            "durante 5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12223,7 +12245,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT12"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Impide al rival usar\n"
+            "movimientos de\n"
+            "estado 3 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12235,7 +12259,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT13"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Dispara un rayo\n"
+            "gélido que puede\n"
+            "helar al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12247,7 +12273,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT14"),
         .price = 5500,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Tormenta de nieve y\n"
+            "viento que puede\n"
+            "helar al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12259,7 +12287,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT15"),
         .price = 7500,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Muy potente, pero\n"
+            "requiere descansar\n"
+            "el siguiente turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12271,7 +12301,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT16"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Crea una pared de\n"
+            "luz que reduce el\n"
+            "daño especial."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12283,7 +12315,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT17"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Evita cualquier\n"
+            "ataque, pero falla\n"
+            "si se usa seguido."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12295,7 +12329,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT18"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Potencia ataques\n"
+            "de tipo Agua\n"
+            "durante 5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12307,7 +12343,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT19"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Recupera la mitad\n"
+            "de los PS del daño\n"
+            "que inflige."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12319,7 +12357,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT20"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Protege al equipo\n"
+            "de problemas de\n"
+            "estado 5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12331,7 +12371,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT21"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Cuanto menos cariño\n"
+            "te tenga, más fuerte\n"
+            "será este ataque."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12343,7 +12385,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT22"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Absorbe luz solar el\n"
+            "1.er turno y ataca\n"
+            "en el siguiente."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12355,7 +12399,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT23"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Golpea con su dura\n"
+            "cola. Puede bajar\n"
+            "la Defensa."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12367,7 +12413,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT24"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Potente ataque\n"
+            "eléctrico que puede\n"
+            "paralizar al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12379,7 +12427,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT25"),
         .price = 5500,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza un rayo sobre\n"
+            "el rival. Puede\n"
+            "paralizar."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12391,7 +12441,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT26"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Provoca un seísmo\n"
+            "que golpea a los\n"
+            "demás Pokémon."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12403,7 +12455,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT27"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Cuanto más cariño\n"
+            "te tenga, más fuerte\n"
+            "será este ataque."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12415,7 +12469,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT28"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Cava bajo tierra el\n"
+            "1.er turno y ataca\n"
+            "en el siguiente."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12427,7 +12483,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT29"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Potente ataque\n"
+            "psíquico que puede\n"
+            "bajar la Def. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12439,7 +12497,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT30"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza una bola\n"
+            "oscura. Puede bajar\n"
+            "la Def. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12451,7 +12511,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT31"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Rompe barreras como\n"
+            "Pantalla de Luz e\n"
+            "inflige daño."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12463,7 +12525,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT32"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Crea copias falsas\n"
+            "para aumentar la\n"
+            "evasión."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12475,7 +12539,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT33"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Crea una pared de\n"
+            "luz que debilita los\n"
+            "ataques físicos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12487,7 +12553,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT34"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Descarga eléctrica\n"
+            "contra el rival que\n"
+            "nunca falla."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12499,7 +12567,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT35"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza una llamarada\n"
+            "que puede quemar\n"
+            "al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12511,7 +12581,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT36"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza lodo al rival.\n"
+            "Puede envenenar\n"
+            "al objetivo."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12523,7 +12595,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT37"),
         .price = 2000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Desata una tormenta\n"
+            "de arena que dura\n"
+            "5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12535,7 +12609,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT38"),
         .price = 5500,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Potente ataque de\n"
+            "fuego que puede\n"
+            "quemar al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12547,7 +12623,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT39"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Inmoviliza al rival\n"
+            "con rocas. Puede\n"
+            "bajar su Velocidad."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12559,7 +12637,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT40"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataque veloz e\n"
+            "ineludible que nunca\n"
+            "falla."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12571,7 +12651,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT41"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Impide al rival usar\n"
+            "el mismo ataque dos\n"
+            "veces seguidas."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12583,7 +12665,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT42"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Gana potencia bajo\n"
+            "veneno, quemadura\n"
+            "o parálisis."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12595,7 +12679,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT43"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Añade un efecto al\n"
+            "ataque según el\n"
+            "lugar del combate."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12607,7 +12693,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT44"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Duerme 2 turnos para\n"
+            "restaurar todos sus\n"
+            "PS y estado."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12619,7 +12707,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT45"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Dificulta atacar al\n"
+            "rival si es del sexo\n"
+            "opuesto."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12631,7 +12721,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT46"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Mientras ataca,\n"
+            "roba el objeto que\n"
+            "lleva el rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12643,7 +12735,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT47"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Embiste al rival.\n"
+            "Puede subir la\n"
+            "Defensa del usuario."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12655,7 +12749,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT48"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Intercambia la\n"
+            "habilidad con el\n"
+            "rival ese turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12667,7 +12763,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT49"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Roba el efecto del\n"
+            "próximo movimiento\n"
+            "que cure o potencie."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12679,7 +12777,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT50"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataque a máxima\n"
+            "potencia, pero baja\n"
+            "mucho el At. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12691,7 +12791,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT51"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Restaura la mitad\n"
+            "de los PS máximos\n"
+            "del usuario."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12703,7 +12805,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT52"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataca con todas sus\n"
+            "fuerzas. Puede\n"
+            "bajar la Def. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12715,7 +12819,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT53"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Reúne poder natural\n"
+            "para atacar. Puede\n"
+            "bajar la Def. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12727,7 +12833,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT54"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Golpe contenido que\n"
+            "deja al rival con al\n"
+            "menos 1 PS."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12739,7 +12847,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT55"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Inflige el doble de\n"
+            "daño si al rival le\n"
+            "queda mitad de PS."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12751,7 +12861,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT56"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Su potencia y efecto\n"
+            "varían según el\n"
+            "objeto equipado."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12763,7 +12875,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT57"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Dispara un rayo\n"
+            "eléctrico. Puede\n"
+            "subir el At. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12775,7 +12889,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT58"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Resiste cualquier\n"
+            "golpe con 1 PS\n"
+            "durante un turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12787,7 +12903,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT59"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Genera una onda de\n"
+            "choque para dañar\n"
+            "al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12799,7 +12917,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT60"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Puño que absorbe\n"
+            "la mitad del daño\n"
+            "infligido."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12811,7 +12931,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT61"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Quema al rival con\n"
+            "una intensa llama\n"
+            "fantasmagórica."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12823,7 +12945,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT62"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataque de escamas\n"
+            "que puede subir\n"
+            "sus estadísticas."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12835,7 +12959,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT63"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Impide al rival usar\n"
+            "cualquier objeto en\n"
+            "combate."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12847,7 +12973,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT64"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Inflige gran daño,\n"
+            "pero debilita al\n"
+            "usuario."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12859,7 +12987,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT65"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataca con una garra\n"
+            "sombría. Alto índice\n"
+            "de golpe crítico."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12871,7 +13001,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT66"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataque que gana\n"
+            "fuerza si el usuario\n"
+            "actúa el último."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12883,7 +13015,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT67"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Recicla un objeto\n"
+            "ya usado para poder\n"
+            "usarlo otra vez."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12895,7 +13029,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT68"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Muy potente, pero\n"
+            "el usuario descansa\n"
+            "el siguiente turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12907,7 +13043,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT69"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Pule su cuerpo para\n"
+            "subir mucho su\n"
+            "Velocidad."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12919,7 +13057,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT70"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Disipa niebla y\n"
+            "barreras y baja la\n"
+            "evasión del rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12931,7 +13071,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT71"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Clava piedras\n"
+            "afiladas. Alto índice\n"
+            "de golpe crítico."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12943,7 +13085,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT72"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Gana potencia si el\n"
+            "usuario recibió daño\n"
+            "ese mismo turno."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12955,7 +13099,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT73"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Débil descarga\n"
+            "eléctrica que\n"
+            "paraliza al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12967,7 +13113,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT74"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Giro veloz que daña\n"
+            "más cuanto más\n"
+            "rápido sea el rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12979,7 +13127,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT75"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Danza de combate\n"
+            "que sube mucho\n"
+            "el Ataque."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -12991,7 +13141,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT76"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Coloca rocas que\n"
+            "dañan al rival al\n"
+            "entrar en combate."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13003,7 +13155,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT77"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Copia los cambios\n"
+            "de características\n"
+            "del rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13015,7 +13169,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT78"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Baja mucho el At.\n"
+            "Esp. del rival si es\n"
+            "del sexo opuesto."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13027,7 +13183,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT79"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataca con un aura\n"
+            "siniestra. Puede\n"
+            "hacer retroceder."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13039,7 +13197,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT80"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza grandes rocas\n"
+            "al rival. Puede\n"
+            "hacer retroceder."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13051,7 +13211,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT81"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataca al rival con\n"
+            "garras cruzadas\n"
+            "como tijeras."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13063,7 +13225,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT82"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Usa al azar uno de\n"
+            "sus movimientos\n"
+            "mientras duerme."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13075,7 +13239,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT83"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Su tipo y potencia\n"
+            "varían según la\n"
+            "Baya equipada."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13087,7 +13253,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT84"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataque punzante que\n"
+            "puede envenenar\n"
+            "al rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13099,7 +13267,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT85"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Come el sueño de un\n"
+            "rival dormido y\n"
+            "recupera la mitad."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13111,7 +13281,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT86"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lazo que inflige más\n"
+            "daño cuanto más\n"
+            "pesa el rival."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13123,7 +13295,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT87"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Confunde al rival,\n"
+            "pero también le sube\n"
+            "mucho el Ataque."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13135,7 +13309,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT88"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Devora la Baya del\n"
+            "rival y obtiene\n"
+            "su efecto."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13147,7 +13323,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT89"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Ataca y regresa de\n"
+            "inmediato para\n"
+            "cambiar de Pokémon."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13159,7 +13337,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT90"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Crea un señuelo\n"
+            "usando 1/4 de los\n"
+            "PS máximos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13171,7 +13351,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT91"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Lanza un destello\n"
+            "de luz que puede\n"
+            "bajar la Def. Esp."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13183,7 +13365,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT92"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Los Pokémon más\n"
+            "lentos atacan antes\n"
+            "durante 5 turnos."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13195,7 +13379,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT93"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "Teraexplosión. Toma\n"
+            "el Teratipo del\n"
+            "usuario."),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13207,7 +13393,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT94"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13219,7 +13405,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT95"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13231,7 +13417,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT96"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13243,7 +13429,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT97"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13255,7 +13441,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT98"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
@@ -13267,7 +13453,7 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("MT99"),
         .price = 3000,
         .description = COMPOUND_STRING(
-            "N/A"),
+            "?????"),
         .importance = I_REUSABLE_TMS,
         .pocket = POCKET_TM_HM,
         .type = ITEM_USE_PARTY_MENU,
