@@ -294,7 +294,7 @@ PlayersHouse_2F_Text_Notebook:
 
 Common_Text_LookCloserAtMap:
 	.string "{PLAYER} miró de cerca el\n"
-	.string "MAPA DE HOENN.$"
+	.string "MAPA DE LA REGIÓN.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
 	.string "Es una Nintendo GameCube.\p"

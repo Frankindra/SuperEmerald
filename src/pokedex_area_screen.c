@@ -291,9 +291,9 @@ static const struct WindowTemplate sTimeOfDayWindowLabelTemplates[] =
     [DEX_AREA_LABEL_AREA_UNKNOWN] =
     {
         .bg = LABEL_WINDOW_BG,
-        .tilemapLeft = 12,
+        .tilemapLeft = 10,
         .tilemapTop = 18,
-        .width = 10,
+        .width = 12,
         .height = 2,
         .paletteNum = 0,
         .baseBlock = 0x240
@@ -304,10 +304,10 @@ static const struct WindowTemplate sTimeOfDayWindowLabelTemplates[] =
         .bg = LABEL_WINDOW_BG,
         .tilemapLeft = 1,
         .tilemapTop = 18,
-        .width = 11,
+        .width = 9,
         .height = 2,
         .paletteNum = 0,
-        .baseBlock = 0x254
+        .baseBlock = 0x258
     }
 };
 
@@ -754,9 +754,9 @@ static void ShowEncounterInfoLabel(void)
 
 static void ShowAreaUnknownLabel(void)
 {
-    static const u8 gText_AreaUnknown[] = _("ÁREA DESCONOCIDA");
+    static const u8 gText_AreaUnknown[] = _("ZONA DESCONOCIDA");
     static const u8 sText_NoLabel[] = _("");
-    int stringXPos = GetStringCenterAlignXOffset(FONT_NORMAL, gText_AreaUnknown, 80);
+    int stringXPos = GetStringCenterAlignXOffset(FONT_NORMAL, gText_AreaUnknown, 96);
 
     // Super Emerald: the label windows are the bottom bar, so when the species
     // has areas print an empty label instead of leaving a hole in the bar
