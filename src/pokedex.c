@@ -685,7 +685,7 @@ static const u8 sText_TenDashes[] = _("----------");
 static const u8 sText_UnkHeight[] = _("{CLEAR_TO 12}??'??”");
 static const u8 sText_UnkHeightMetric[] = _("???.? m");
 static const u8 sText_UnkWeight[] = _("????,? lbs.");
-static const u8 sText_UnkWeightMetric[] = _("???,? kg.");
+static const u8 sText_UnkWeightMetric[] = _("???.? kg");
 static const u8 sText_PokedexRegistration[] = _("Registro de la POKéDEX completado.");
 static const u8 sText_HTHeight[] = _("ALT.");
 static const u8 sText_WTWeight[] = _("PESO");
@@ -4467,7 +4467,6 @@ static u8* ConvertMonWeightToMetricString(u32 weight)
 
     weightString[index++] = CHAR_k;
     weightString[index++] = CHAR_g;
-    weightString[index++] = CHAR_PERIOD;
     weightString[index++] = EOS;
     return weightString;
 }
